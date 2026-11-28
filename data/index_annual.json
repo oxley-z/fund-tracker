@@ -1,281 +1,201 @@
 {
-  "费城半导体指数": {
-    "ticker": "SOX",
+  "沪深300": {
+    "ticker": "000300",
     "data": [
       {
-        "year": 2000,
-        "close": null,
-        "pct": -18.16
-      },
-      {
-        "year": 2001,
-        "close": null,
-        "pct": -9.44
-      },
-      {
-        "year": 2002,
-        "close": null,
-        "pct": -44.61
-      },
-      {
-        "year": 2003,
-        "close": null,
-        "pct": 75.67
-      },
-      {
-        "year": 2004,
-        "close": null,
-        "pct": -14.72
-      },
-      {
         "year": 2005,
-        "close": null,
-        "pct": 10.66
+        "close": 923.45,
+        "pct": -7.17
       },
       {
         "year": 2006,
-        "close": null,
-        "pct": -2.6
+        "close": 2041.05,
+        "pct": 121.02
       },
       {
         "year": 2007,
-        "close": null,
-        "pct": -12.63
+        "close": 5338.27,
+        "pct": 161.55
       },
       {
         "year": 2008,
-        "close": null,
-        "pct": -48.0
+        "close": 1817.72,
+        "pct": -65.95
       },
       {
         "year": 2009,
-        "close": null,
-        "pct": 69.63
+        "close": 3575.68,
+        "pct": 96.71
       },
       {
         "year": 2010,
-        "close": null,
-        "pct": 14.42
+        "close": 3128.26,
+        "pct": -12.51
       },
       {
         "year": 2011,
-        "close": null,
-        "pct": -11.51
+        "close": 2345.74,
+        "pct": -25.01
       },
       {
         "year": 2012,
-        "close": null,
-        "pct": 5.44
+        "close": 2522.95,
+        "pct": 7.55
       },
       {
         "year": 2013,
-        "close": null,
-        "pct": 39.31
+        "close": 2330.03,
+        "pct": -7.65
       },
       {
         "year": 2014,
-        "close": null,
-        "pct": 28.38
+        "close": 3533.71,
+        "pct": 51.66
       },
       {
         "year": 2015,
-        "close": null,
-        "pct": -3.41
+        "close": 3731.0,
+        "pct": 5.58
       },
       {
         "year": 2016,
-        "close": null,
-        "pct": 36.62
+        "close": 3310.08,
+        "pct": -11.28
       },
       {
         "year": 2017,
-        "close": null,
-        "pct": 38.23
+        "close": 4030.85,
+        "pct": 21.78
       },
       {
         "year": 2018,
-        "close": null,
-        "pct": -7.81
+        "close": 3010.65,
+        "pct": -25.31
       },
       {
         "year": 2019,
-        "close": null,
-        "pct": 60.12
+        "close": 4096.58,
+        "pct": 36.07
       },
       {
         "year": 2020,
-        "close": null,
-        "pct": 51.14
+        "close": 5211.29,
+        "pct": 27.21
       },
       {
         "year": 2021,
-        "close": null,
-        "pct": 41.16
+        "close": 4940.37,
+        "pct": -5.2
       },
       {
         "year": 2022,
-        "close": null,
-        "pct": -35.83
+        "close": 3871.63,
+        "pct": -21.63
       },
       {
         "year": 2023,
-        "close": null,
-        "pct": 64.9
+        "close": 3431.11,
+        "pct": -11.38
       },
       {
         "year": 2024,
-        "close": null,
-        "pct": 19.27
+        "close": 3934.91,
+        "pct": 14.68
       },
       {
         "year": 2025,
-        "close": null,
-        "pct": 42.23
+        "close": 4629.94,
+        "pct": 17.66
       },
       {
         "year": 2026,
-        "close": null,
-        "pct": 35.36
+        "close": 4063.06,
+        "pct": -12.24
       }
     ]
   },
-  "纳指100": {
-    "ticker": "NDX",
+  "恒生科技": {
+    "ticker": "HSTECH",
     "data": [
       {
-        "year": 2000,
-        "close": 2470.52,
-        "pct": -39.29
-      },
-      {
-        "year": 2001,
-        "close": 1950.4,
-        "pct": -21.05
-      },
-      {
-        "year": 2002,
-        "close": 1335.51,
-        "pct": -31.53
-      },
-      {
-        "year": 2003,
-        "close": 2003.37,
-        "pct": 50.01
-      },
-      {
-        "year": 2004,
-        "close": 2175.44,
-        "pct": 8.59
-      },
-      {
-        "year": 2005,
-        "close": 2205.32,
-        "pct": 1.37
-      },
-      {
-        "year": 2006,
-        "close": 2415.29,
-        "pct": 9.52
-      },
-      {
-        "year": 2007,
-        "close": 2652.28,
-        "pct": 9.81
-      },
-      {
-        "year": 2008,
-        "close": 1577.03,
-        "pct": -40.54
-      },
-      {
-        "year": 2009,
-        "close": 2269.15,
-        "pct": 43.89
-      },
-      {
-        "year": 2010,
-        "close": 2652.87,
-        "pct": 16.91
-      },
-      {
-        "year": 2011,
-        "close": 2605.15,
-        "pct": -1.8
-      },
-      {
-        "year": 2012,
-        "close": 3019.51,
-        "pct": 15.91
-      },
-      {
-        "year": 2013,
-        "close": 4176.59,
-        "pct": 38.32
-      },
-      {
-        "year": 2014,
-        "close": 4736.05,
-        "pct": 13.4
-      },
-      {
-        "year": 2015,
-        "close": 5007.41,
-        "pct": 5.73
-      },
-      {
-        "year": 2016,
-        "close": 5383.12,
-        "pct": 7.5
-      },
-      {
-        "year": 2017,
-        "close": 6903.39,
-        "pct": 28.24
-      },
-      {
-        "year": 2018,
-        "close": 6635.28,
-        "pct": -3.88
-      },
-      {
-        "year": 2019,
-        "close": 8972.6,
-        "pct": 35.23
-      },
-      {
         "year": 2020,
-        "close": 12888.28,
-        "pct": 43.64
+        "close": 8425.9,
+        "pct": 21.8
       },
       {
         "year": 2021,
-        "close": 15644.97,
-        "pct": 21.39
+        "close": 5670.96,
+        "pct": -32.7
       },
       {
         "year": 2022,
-        "close": 10466.48,
-        "pct": -33.1
+        "close": 4128.79,
+        "pct": -27.19
       },
       {
         "year": 2023,
-        "close": 15011.35,
-        "pct": 43.42
+        "close": 3764.29,
+        "pct": -8.83
       },
       {
         "year": 2024,
-        "close": 19310.79,
-        "pct": 28.64
+        "close": 4468.11,
+        "pct": 18.7
       },
       {
         "year": 2025,
-        "close": 23241.99,
-        "pct": 20.36
+        "close": 5515.98,
+        "pct": 23.45
       },
       {
         "year": 2026,
-        "close": 22617.73,
-        "pct": -2.69
+        "close": 3637.88,
+        "pct": -34.05
+      }
+    ]
+  },
+  "科创50": {
+    "ticker": "000688",
+    "data": [
+      {
+        "year": 2019,
+        "close": 1000.0,
+        "pct": 0.0
+      },
+      {
+        "year": 2020,
+        "close": 1393.03,
+        "pct": 39.3
+      },
+      {
+        "year": 2021,
+        "close": 1398.19,
+        "pct": 0.37
+      },
+      {
+        "year": 2022,
+        "close": 959.9,
+        "pct": -31.35
+      },
+      {
+        "year": 2023,
+        "close": 852.0,
+        "pct": -11.24
+      },
+      {
+        "year": 2024,
+        "close": 988.93,
+        "pct": 16.07
+      },
+      {
+        "year": 2025,
+        "close": 1344.2,
+        "pct": 35.92
+      },
+      {
+        "year": 2026,
+        "close": 1346.25,
+        "pct": 0.15
       }
     ]
   },
@@ -414,212 +334,292 @@
       },
       {
         "year": 2026,
-        "close": 6910.39,
-        "pct": 0.95
+        "close": 7297.49,
+        "pct": 6.6
       }
     ]
   },
-  "沪深300": {
-    "ticker": "000300",
+  "费城半导体指数": {
+    "ticker": "SOX",
     "data": [
       {
+        "year": 2000,
+        "close": null,
+        "pct": -18.16
+      },
+      {
+        "year": 2001,
+        "close": null,
+        "pct": -9.44
+      },
+      {
+        "year": 2002,
+        "close": null,
+        "pct": -44.61
+      },
+      {
+        "year": 2003,
+        "close": null,
+        "pct": 75.67
+      },
+      {
+        "year": 2004,
+        "close": null,
+        "pct": -14.72
+      },
+      {
         "year": 2005,
-        "close": 923.45,
-        "pct": -7.17
+        "close": null,
+        "pct": 10.66
       },
       {
         "year": 2006,
-        "close": 2041.05,
-        "pct": 121.02
+        "close": null,
+        "pct": -2.6
       },
       {
         "year": 2007,
-        "close": 5338.27,
-        "pct": 161.55
+        "close": null,
+        "pct": -12.63
       },
       {
         "year": 2008,
-        "close": 1817.72,
-        "pct": -65.95
+        "close": null,
+        "pct": -48.0
       },
       {
         "year": 2009,
-        "close": 3575.68,
-        "pct": 96.71
+        "close": null,
+        "pct": 69.63
       },
       {
         "year": 2010,
-        "close": 3128.26,
-        "pct": -12.51
+        "close": null,
+        "pct": 14.42
       },
       {
         "year": 2011,
-        "close": 2345.74,
-        "pct": -25.01
+        "close": null,
+        "pct": -11.51
       },
       {
         "year": 2012,
-        "close": 2522.95,
-        "pct": 7.55
+        "close": null,
+        "pct": 5.44
       },
       {
         "year": 2013,
-        "close": 2330.03,
-        "pct": -7.65
+        "close": null,
+        "pct": 39.31
       },
       {
         "year": 2014,
-        "close": 3533.71,
-        "pct": 51.66
+        "close": null,
+        "pct": 28.38
       },
       {
         "year": 2015,
-        "close": 3731.0,
-        "pct": 5.58
+        "close": null,
+        "pct": -3.41
       },
       {
         "year": 2016,
-        "close": 3310.08,
-        "pct": -11.28
+        "close": null,
+        "pct": 36.62
       },
       {
         "year": 2017,
-        "close": 4030.85,
-        "pct": 21.78
+        "close": null,
+        "pct": 38.23
       },
       {
         "year": 2018,
-        "close": 3010.65,
-        "pct": -25.31
+        "close": null,
+        "pct": -7.81
       },
       {
         "year": 2019,
-        "close": 4096.58,
-        "pct": 36.07
+        "close": null,
+        "pct": 60.12
       },
       {
         "year": 2020,
-        "close": 5211.29,
-        "pct": 27.21
+        "close": null,
+        "pct": 51.14
       },
       {
         "year": 2021,
-        "close": 4940.37,
-        "pct": -5.2
+        "close": null,
+        "pct": 41.16
       },
       {
         "year": 2022,
-        "close": 3871.63,
-        "pct": -21.63
+        "close": null,
+        "pct": -35.83
       },
       {
         "year": 2023,
-        "close": 3431.11,
-        "pct": -11.38
+        "close": null,
+        "pct": 64.9
       },
       {
         "year": 2024,
-        "close": 3934.91,
-        "pct": 14.68
+        "close": null,
+        "pct": 19.27
       },
       {
         "year": 2025,
-        "close": 4629.94,
-        "pct": 17.66
+        "close": null,
+        "pct": 42.23
       },
       {
         "year": 2026,
-        "close": 3958.29,
-        "pct": -14.51
+        "close": null,
+        "pct": 29.7
       }
     ]
   },
-  "科创50": {
-    "ticker": "000688",
+  "纳指100": {
+    "ticker": "NDX",
     "data": [
+      {
+        "year": 2000,
+        "close": 2470.52,
+        "pct": -39.29
+      },
+      {
+        "year": 2001,
+        "close": 1950.4,
+        "pct": -21.05
+      },
+      {
+        "year": 2002,
+        "close": 1335.51,
+        "pct": -31.53
+      },
+      {
+        "year": 2003,
+        "close": 2003.37,
+        "pct": 50.01
+      },
+      {
+        "year": 2004,
+        "close": 2175.44,
+        "pct": 8.59
+      },
+      {
+        "year": 2005,
+        "close": 2205.32,
+        "pct": 1.37
+      },
+      {
+        "year": 2006,
+        "close": 2415.29,
+        "pct": 9.52
+      },
+      {
+        "year": 2007,
+        "close": 2652.28,
+        "pct": 9.81
+      },
+      {
+        "year": 2008,
+        "close": 1577.03,
+        "pct": -40.54
+      },
+      {
+        "year": 2009,
+        "close": 2269.15,
+        "pct": 43.89
+      },
+      {
+        "year": 2010,
+        "close": 2652.87,
+        "pct": 16.91
+      },
+      {
+        "year": 2011,
+        "close": 2605.15,
+        "pct": -1.8
+      },
+      {
+        "year": 2012,
+        "close": 3019.51,
+        "pct": 15.91
+      },
+      {
+        "year": 2013,
+        "close": 4176.59,
+        "pct": 38.32
+      },
+      {
+        "year": 2014,
+        "close": 4736.05,
+        "pct": 13.4
+      },
+      {
+        "year": 2015,
+        "close": 5007.41,
+        "pct": 5.73
+      },
+      {
+        "year": 2016,
+        "close": 5383.12,
+        "pct": 7.5
+      },
+      {
+        "year": 2017,
+        "close": 6903.39,
+        "pct": 28.24
+      },
+      {
+        "year": 2018,
+        "close": 6635.28,
+        "pct": -3.88
+      },
       {
         "year": 2019,
-        "close": 1000.0,
-        "pct": 0.0
+        "close": 8972.6,
+        "pct": 35.23
       },
       {
         "year": 2020,
-        "close": 1393.03,
-        "pct": 39.3
+        "close": 12888.28,
+        "pct": 43.64
       },
       {
         "year": 2021,
-        "close": 1398.19,
-        "pct": 0.37
+        "close": 15644.97,
+        "pct": 21.39
       },
       {
         "year": 2022,
-        "close": 959.9,
-        "pct": -31.35
+        "close": 10466.48,
+        "pct": -33.1
       },
       {
         "year": 2023,
-        "close": 852.0,
-        "pct": -11.24
+        "close": 15011.35,
+        "pct": 43.42
       },
       {
         "year": 2024,
-        "close": 988.93,
-        "pct": 16.07
+        "close": 19310.79,
+        "pct": 28.64
       },
       {
         "year": 2025,
-        "close": 1344.2,
-        "pct": 35.92
+        "close": 23241.99,
+        "pct": 20.36
       },
       {
         "year": 2026,
-        "close": 1260.07,
-        "pct": -6.26
-      }
-    ]
-  },
-  "恒生科技": {
-    "ticker": "HSTECH",
-    "data": [
-      {
-        "year": 2020,
-        "close": 8425.9,
-        "pct": 21.8
-      },
-      {
-        "year": 2021,
-        "close": 5670.96,
-        "pct": -32.7
-      },
-      {
-        "year": 2022,
-        "close": 4128.79,
-        "pct": -27.19
-      },
-      {
-        "year": 2023,
-        "close": 3764.29,
-        "pct": -8.83
-      },
-      {
-        "year": 2024,
-        "close": 4468.11,
-        "pct": 18.7
-      },
-      {
-        "year": 2025,
-        "close": 5515.98,
-        "pct": 23.45
-      },
-      {
-        "year": 2026,
-        "close": 3534.39,
-        "pct": -35.92
+        "close": 24129.5,
+        "pct": 3.82
       }
     ]
   },
   "_meta": {
-    "generated_at": "2026-11-24 09:47:02"
+    "generated_at": "2026-11-28 22:40:53"
   }
 }

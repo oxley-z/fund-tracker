@@ -19592,6 +19592,7 @@ def main():
     deadline = time.time() + budget
     executor = ThreadPoolExecutor(max_workers=max_workers)
     done_count = 0
+    ok_count = 0
     try:
         futures = [executor.submit(process_single_fund, code) for code in target_funds]
         completed_iter = as_completed(futures, timeout=max(0.1, deadline - time.time()))
@@ -19610,6 +19611,7 @@ def main():
                 print(f"[{done_count}/{len(target_funds)}] 处理异常: {exc}", flush=True)
                 continue
             if res:
+                ok_count += 1
                 c_date = res["countries_info"].get("date", "--")
                 print(f"[{done_count}/{len(target_funds)}] {code} - {name} ... ✅ 完成 (国家披露期: {c_date})", flush=True)
             else:
@@ -19620,6 +19622,18 @@ def main():
         executor.shutdown(wait=False, cancel_futures=True)
     if done_count < len(target_funds):
         print(f"⚠️ 本轮完成 {done_count}/{len(target_funds)} 只，其余跳过（未完成的缓存为空，下轮自动重抓）", flush=True)
+
+    # ★ 完成率保护（2026-11-28）：低于阈值直接中止，不生成也不发布残缺页面。
+    #   背景：2026-11-27 那轮被东财限流，50 分钟预算只跑完 64/167（38%），
+    #   但脚本仍以 0 退出并发布，线上纳指被动等分组从 18 只剩 9 只，
+    #   空数据直接覆盖了 11-24 的完整版本。宁可保留上一版完整数据，也不上线残缺页。
+    _total = len(target_funds)
+    if not is_debug and ok_count < _total * 0.8:
+        print(f"❌ 本轮仅成功 {ok_count}/{_total}（{ok_count / _total:.1%}），"
+              f"低于 80% 完成率阈值 → 中止构建，保留线上上一版完整数据。", flush=True)
+        print("   排查方向：东财接口限流 / 单个基金请求挂起（见 pending 待办）。", flush=True)
+        sys.stdout.flush()
+        os._exit(3)
 
     if _F10_ERR["n"] > 3:
         print(f"    [F10] 费率页累计 {_F10_ERR['n']} 次请求异常（已由蛋卷费率兜底，不影响出图）")
