@@ -73,7 +73,7 @@
   .chart-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px 2px}
   .chart-title{font-size:13px;font-weight:650}
   .chart-note{font-size:11px;color:var(--muted);text-align:right}
-  #chart{width:100%;height:520px}
+  #chart{position:relative;width:100%;height:520px}
   /* 桌面端：数值浮层默认隐藏，由 JS 判定「鼠标在同一位置静止满 1 秒」后再放开。
      原生 hovermode:'x unified' 是即时跟随，鼠标扫过折线会一路弹浮层，很碍眼。 */
   @media (hover:hover) and (pointer:fine) and (min-width:769px){
@@ -369,9 +369,9 @@ function drawChart(){
   var pending=Plotly.react('chart',chartData(),layoutConfig(),config);
   // Plotly.react 在 2.x 返回 Promise；老版本没有则直接绑
   if(pending&&typeof pending.then==='function'){
-    pending.then(function(gd){bindMobileTapHover(gd);bindDelayedHover(gd);});
+    pending.then(function(gd){bindMobileTapHover(gd);bindDelayedHover(gd);bindDesktopCrosshair(gd);});
   }else{
-    bindMobileTapHover(chart);bindDelayedHover(chart);
+    bindMobileTapHover(chart);bindDelayedHover(chart);bindDesktopCrosshair(chart);
   }
 }
 // ===== 移动端：点一下显示十字线 + 数值框，1.5 秒后淡出 =====
@@ -395,6 +395,29 @@ function _etfCrossLayer(gd){
   return layer;
 }
 
+// 竖线 / 横线统一按像素定位：1px，4px 实 4px 空，跟量化看板的十字线一致
+function _etfSetCrossPix(gd,xPix,yPix){
+  var fl=gd._fullLayout;
+  if(!fl||!fl._size) return;
+  var size=fl._size;
+  if(!isFinite(xPix)||!isFinite(yPix)) return;
+  var layer=_etfCrossLayer(gd);
+  var v=layer.querySelector('.ch-v'),h=layer.querySelector('.ch-h');
+  v.style.cssText='position:absolute;pointer-events:none;width:1px;'
+    +'left:'+Math.round(xPix)+'px;top:'+size.t+'px;height:'+size.h+'px;'
+    +'background:repeating-linear-gradient(to bottom,#70757a 0 4px,transparent 4px 8px);';
+  h.style.cssText='position:absolute;pointer-events:none;height:1px;'
+    +'top:'+Math.round(yPix)+'px;left:'+size.l+'px;width:'+size.w+'px;'
+    +'background:repeating-linear-gradient(to right,#70757a 0 4px,transparent 4px 8px);';
+  layer.style.transition='';
+  layer.style.opacity='1';
+}
+
+function _etfHideCross(gd){
+  var layer=gd.querySelector('.etf-crosshair-layer');
+  if(layer){ layer.style.transition=''; layer.style.opacity='0'; }
+}
+
 function _etfDrawCross(gd,pt){
   var fl=gd._fullLayout;
   if(!fl||!fl._size) return;
@@ -402,18 +425,7 @@ function _etfDrawCross(gd,pt){
   // 拿不到就退回主轴，保证任何情况下都能画出来
   var xa=pt.xaxis||fl.xaxis, ya=pt.yaxis||fl.yaxis;
   if(!xa||!ya) return;
-  var size=fl._size;
-  var xPix=xa._offset+xa.d2p(pt.x);
-  var yPix=ya._offset+ya.d2p(pt.y);
-  if(!isFinite(xPix)||!isFinite(yPix)) return;
-  var layer=_etfCrossLayer(gd);
-  var v=layer.querySelector('.ch-v'),h=layer.querySelector('.ch-h');
-  v.style.cssText='position:absolute;left:'+xPix+'px;top:'+size.t+'px;bottom:'+size.b+'px;'
-    +'border-left:1px dashed #7b8794;';
-  h.style.cssText='position:absolute;top:'+yPix+'px;left:'+size.l+'px;right:'+size.r+'px;'
-    +'border-top:1px dashed #7b8794;';
-  layer.style.transition='';
-  layer.style.opacity='1';
+  _etfSetCrossPix(gd, xa._offset+xa.d2p(pt.x), ya._offset+ya.d2p(pt.y));
 }
 
 function _etfClearCross(gd){
@@ -488,6 +500,32 @@ function bindDelayedHover(gd){
   gd.addEventListener('mouseleave',function(){ _etfHoverSuppress(gd); });
   // 拖拽缩放 / 点击时不希望浮层跟着乱闪
   gd.addEventListener('mousedown',function(){ _etfHoverSuppress(gd); });
+}
+
+// ===== 桌面端：鼠标当前位置画十字虚线（跟量化看板一致） =====
+// 数值浮层延迟 1 秒才出，但十字线必须即时跟随，否则不知道自己在看哪一天。
+// 只按像素画，不做数据吸附，跟鼠标严丝合缝；拖拽缩放期间收起，避免来回乱闪。
+function bindDesktopCrosshair(gd){
+  if(!gd||isMobileViewport()) return;
+  if(gd._etfCrossBound) return;
+  gd._etfCrossBound=true;
+  var dragging=false;
+  gd.addEventListener('mousemove',function(ev){
+    if(dragging){ _etfHideCross(gd); return; }
+    var fl=gd._fullLayout;
+    if(!fl||!fl._size){ _etfHideCross(gd); return; }
+    var rect=gd.getBoundingClientRect();
+    var x=ev.clientX-rect.left, y=ev.clientY-rect.top, size=fl._size;
+    if(x<size.l||x>size.l+size.w||y<size.t||y>size.t+size.h){ _etfHideCross(gd); return; }
+    _etfSetCrossPix(gd,x,y);
+  });
+  gd.addEventListener('mouseleave',function(){ _etfHideCross(gd); });
+  gd.addEventListener('mousedown',function(){ dragging=true; _etfHideCross(gd); });
+  window.addEventListener('mouseup',function(){ dragging=false; });
+  // 缩放 / 切换区间会重算坐标系，旧位置的线已经不准了，先收起
+  if(typeof gd.on==='function'){
+    try{ gd.on('plotly_relayout',function(){ _etfHideCross(gd); }); }catch(e){}
+  }
 }
 
 function rowStats(t){
