@@ -4,6 +4,226 @@
   "history_exhausted": true,
   "periods": [
     {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.38,
+          "code": "BRK_B"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.37,
+          "code": "MU"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.33,
+          "code": "INTC"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.28,
+          "code": "CAT"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 0.24,
+          "code": "SNDK"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.24,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.23,
+          "code": "AAPL"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.21,
+          "code": "AMD"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.18,
+          "code": "MSFT"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.17,
+          "code": "AMZN"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美光科技",
+          "ratio": 2.37,
+          "code": "MU"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 2.33,
+          "code": "SNDK"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 1.24,
+          "code": "AMAT"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.95,
+          "code": "INTC"
+        },
+        {
+          "name": "康宁",
+          "ratio": 0.87,
+          "code": "GLW"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.79,
+          "code": "AMD"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.79,
+          "code": "WDC"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.74,
+          "code": "LRCX"
+        },
+        {
+          "name": "Arm Holdings plc ADR",
+          "ratio": 0.73,
+          "code": "ARM"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.68,
+          "code": "ASML"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.51,
+          "code": "MRVL"
+        },
+        {
+          "name": "泰瑞达",
+          "ratio": 0.5,
+          "code": "TER"
+        },
+        {
+          "name": "KIOXIA",
+          "ratio": 0.38,
+          "code": "285A"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.36,
+          "code": "CAT"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.34,
+          "code": "BRK_B"
+        },
+        {
+          "name": "村田制作所",
+          "ratio": 0.34,
+          "code": "6981"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.31,
+          "code": "KLAC"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.21,
+          "code": "NVDA"
+        },
+        {
+          "name": "诺基亚",
+          "ratio": 0.18,
+          "code": "NOK"
+        },
+        {
+          "name": "太阳诱电",
+          "ratio": 0.08,
+          "code": "6976"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.06,
+          "code": "TSLA"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.85,
+          "code": "BRK_B"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.74,
+          "code": "GOOGL"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.51,
+          "code": "COP"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.46,
+          "code": "CAT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.45,
+          "code": "NVDA"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 0.44,
+          "code": "XOM"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.34,
+          "code": "ASML"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 0.22,
+          "code": "AMAT"
+        },
+        {
+          "name": "康宁",
+          "ratio": 0.17,
+          "code": "GLW"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.17,
+          "code": "WDC"
+        }
+      ]
+    },
+    {
       "date": "2025年4季度股票投资明细",
       "holdings": [
         {
