@@ -1390,6 +1390,12 @@ __DUAL_THEME_JS__
   .chart-title{font-size:13px;font-weight:650}
   .chart-note{font-size:11px;color:var(--muted);text-align:right}
   #chart{width:100%;height:520px}
+  /* 桌面端：数值浮层默认隐藏，由 JS 判定「鼠标在同一位置静止满 1 秒」后再放开。
+     原生 hovermode:'x unified' 是即时跟随，鼠标扫过折线会一路弹浮层，很碍眼。 */
+  @media (hover:hover) and (pointer:fine) and (min-width:769px){
+    #chart .hoverlayer{opacity:0 !important;transition:opacity .16s ease !important;}
+    #chart.etf-hover-ready .hoverlayer{opacity:1 !important;}
+  }
   .table-panel{margin-top:14px;overflow:hidden}
   .table-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 18px;border-bottom:1px solid var(--border)}
   .table-title{font-size:14px;font-weight:650}
@@ -1663,9 +1669,9 @@ function drawChart(){
   var pending=Plotly.react('chart',chartData(),layoutConfig(),config);
   // Plotly.react 在 2.x 返回 Promise；老版本没有则直接绑
   if(pending&&typeof pending.then==='function'){
-    pending.then(function(gd){bindMobileTapHover(gd);});
+    pending.then(function(gd){bindMobileTapHover(gd);bindDelayedHover(gd);});
   }else{
-    bindMobileTapHover(chart);
+    bindMobileTapHover(chart);bindDelayedHover(chart);
   }
 }
 // ===== 移动端：点一下显示十字线 + 数值框，1.5 秒后淡出 =====
@@ -1742,6 +1748,48 @@ function bindMobileTapHover(gd){
     },1500);
   });
 }
+// ===== 桌面端：鼠标静止满 1 秒才显示数值浮层 =====
+// 不改 Plotly 的 hover 计算（浮层内容仍随鼠标实时更新），只门控 .hoverlayer 的可见性：
+// 鼠标一动就藏起来并重置计时，停满 ETF_HOVER_DELAY 才放出来。
+// 这样扫过折线时不会再一路弹浮层，读数时又不用额外点击。
+var ETF_HOVER_DELAY=1000;
+var _etfHoverTimer=null;
+
+function _etfHoverSuppress(gd){
+  gd.classList.remove('etf-hover-ready');
+  if(_etfHoverTimer){ clearTimeout(_etfHoverTimer); _etfHoverTimer=null; }
+}
+
+function _etfHoverRelease(gd){
+  var hl=gd.querySelector('.hoverlayer');
+  if(!hl) return;
+  // 移到空白区域 / 图外时 Plotly 会留下空的 hoverlayer，别把空气放出来
+  var texts=hl.querySelectorAll('text');
+  var hasText=false;
+  for(var i=0;i<texts.length;i++){
+    if((texts[i].textContent||'').trim()){ hasText=true; break; }
+  }
+  if(!hasText) return;
+  gd.classList.add('etf-hover-ready');
+}
+
+function bindDelayedHover(gd){
+  if(!gd||isMobileViewport()) return;
+  if(gd._etfDelayedHoverBound) return;
+  gd._etfDelayedHoverBound=true;
+  var restart=function(){
+    _etfHoverSuppress(gd);
+    _etfHoverTimer=setTimeout(function(){
+      _etfHoverTimer=null;
+      _etfHoverRelease(gd);
+    },ETF_HOVER_DELAY);
+  };
+  gd.addEventListener('mousemove',restart);
+  gd.addEventListener('mouseleave',function(){ _etfHoverSuppress(gd); });
+  // 拖拽缩放 / 点击时不希望浮层跟着乱闪
+  gd.addEventListener('mousedown',function(){ _etfHoverSuppress(gd); });
+}
+
 function rowStats(t){
   var y=t.y;
   var latestIdx=-1,prevIdx=-1,rangeStart=currentStart(),baseIdx=firstValid(y,rangeStart);
