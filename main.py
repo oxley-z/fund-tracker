@@ -6665,6 +6665,8 @@ CMP_META_JS = r'''
             // 每行「更优」标注：方向固定写在这里，避免在每处 cell 渲染里重复判断
             const BEST_DIR = {
                 '区间收益': 'max',
+                // 每日净值表的摘要行也参与「更优」标注，与指标表的「区间收益」同口径
+                '区间累计': 'max',
                 '区间最大回撤': 'min',
                 '区间年化波动': 'min',
                 '近一周': 'max', '近一月': 'max', '近三月': 'max',
@@ -6678,8 +6680,17 @@ CMP_META_JS = r'''
             };
             // 只认「纯数值」单元格：带日期、区间标签或文字的列一律跳过，避免误标
             function parseCellNum(td) {
-                // 去掉可能已加上的「优」角标，保证重复调用时仍然解析得出数值
-                const t = (td.textContent || '').replace(/\s+/g, '').replace(/^优/, '');
+                // 只读单元格自己的首个文本节点：指标格下面常跟一行 <div class="fcmp-sub">
+                // 说明（「上季 11.20% · +1.14pp」「5 个净值日」），用 textContent 会把两段
+                // 拼在一起，导致这类带副标题的格子永远解析不通过、标不出「优」。
+                let raw = '';
+                for (let n = td.firstChild; n; n = n.nextSibling) {
+                    if (n.nodeType === 3) { raw += n.nodeValue; continue; }
+                    // 重复调用时首个子节点是上一次插入的「优」角标，跳过继续取文本
+                    if (n.nodeType === 1 && n.classList && n.classList.contains('fcmp-best-tag')) continue;
+                    break;
+                }
+                const t = String(raw).replace(/\s+/g, '').replace(/^优/, '');
                 if (!t || t === '--') return null;
                 const m = t.match(/^([+\-]?)(\d[\d,]*(?:\.\d+)?)(%|亿|天)?$/);
                 if (!m) return null;
@@ -13985,7 +13996,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
            超出高度交给 #cmpBody 自己滚动。 */
         .fcmp-section {{ display: flex; flex-direction: column; gap: 6px; flex: 0 0 auto; }}
         .fcmp-section-head {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
-        .fcmp-section-title {{ font-size: 12px; font-weight: 700; color: var(--header-text); }}
+        .fcmp-section-title {{ font-size: 12px; font-weight: 800; color: var(--link-color); letter-spacing: 0.2px; }}
         .fcmp-section-note {{ font-size: 11px; color: var(--footer-text); }}
         .fcmp-nav-inputs {{
             display: inline-flex;
@@ -14100,12 +14111,17 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             white-space: normal;
         }}
         .fcmp-table thead th:first-child {{ z-index: 4; }}
+        /* 分组标题：左侧主题色竖条 + 主题色加粗文字。
+           指标表有 6 个分组纵向堆叠，标题若与正文同色，翻看时很难判断「现在读到哪一块」；
+           用 --link-color 而不是写死色值，深浅两套主题都能自动适配。 */
         .fcmp-table tr.fcmp-group td {{
             background: var(--hover-bg);
-            font-size: 11px;
-            font-weight: 700;
-            color: var(--header-text);
+            font-size: 11.5px;
+            font-weight: 800;
+            color: var(--link-color);
             text-align: left;
+            letter-spacing: 0.2px;
+            box-shadow: inset 3px 0 0 var(--link-color);
         }}
         .fcmp-table tr:last-child td {{ border-bottom: none; }}
         .fcmp-val {{ font-variant-numeric: tabular-nums; }}
@@ -14144,6 +14160,10 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         [data-theme="dark"] .fcmp-table td.fcmp-best {{
             background: rgba(249, 171, 0, 0.22);
         }}
+        /* 深色主题下「优」格的琥珀底色本身就偏暗，再叠 #d93025 红字几乎糊成一团；
+           只在这类格子里把涨跌色提亮，红色/绿色的语义不变 */
+        [data-theme="dark"] .fcmp-table td.fcmp-best.gain-positive {{ color: #ff9a8f; }}
+        [data-theme="dark"] .fcmp-table td.fcmp-best.gain-negative {{ color: #7fe0a2; }}
         /* 「优」角标：光靠底色在暗色主题/低亮度屏上不好认，补一个文字标记 */
         .fcmp-best-tag {{
             display: inline-block;
@@ -18531,6 +18551,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                     startEl.min = endEl.min = keys[0];
                     startEl.max = endEl.max = keys[keys.length - 1];
                 }}
+                // 「区间累计」行同样标出本行更优（收益最高）的那只，与下方指标表一致
+                markBest(wrap);
             }}
 
             function render() {{
