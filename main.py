@@ -4060,6 +4060,7 @@ def build_cmp_meta(r):
         "buy_limit": r.get("buy_limit") or "无限额",
         "alloc": None,
         "holder": None,
+        "country": None,
         "top": [],
         "top_date": "",
         "top_sum": None,
@@ -4085,6 +4086,31 @@ def build_cmp_meta(r):
             "inst": holder.get("inst"),
             "indiv": holder.get("indiv"),
         }
+
+    # 国家 / 地区配置：只取最近一期「真实披露」。
+    # A 股基金不做国家配置，抓取层给的是「长期基准 / 中国大陆 100%」占位数据，
+    # 放进对比表会让人误以为它真有海外配置，所以只认 YYYYQn 或「指数成份分布」。
+    country = r.get("countries_info")
+    if isinstance(country, dict):
+        periods = country.get("periods") or []
+        if not periods and country.get("countries"):
+            periods = [{"date": country.get("date", "--"), "countries": country.get("countries")}]
+        for period in periods:
+            if not isinstance(period, dict):
+                continue
+            label = _period_label(period.get("date") or "")
+            if label != "指数成份分布" and not re.fullmatch(r"\d{4}Q[1-4]", label):
+                continue
+            rows = [
+                [str(c.get("country") or ""), round(float(c.get("ratio") or 0), 2)]
+                for c in (period.get("countries") or [])
+                if (c.get("ratio") or 0) > 0 and c.get("country")
+            ]
+            if not rows:
+                continue
+            rows.sort(key=lambda x: x[1], reverse=True)
+            meta["country"] = {"date": label, "rows": rows[:12]}
+            break
 
     periods = [p for p in (r.get("holdings") or []) if isinstance(p, dict) and p.get("holdings")]
     if periods:
@@ -6524,6 +6550,61 @@ CMP_META_JS = r'''
                     + '<div class="fcmp-sub">' + sub + '</div>' + extra + '</td>';
             }
 
+            // 国家/地区占比：行 = 各基金披露过的地区并集（按最大占比降序），列 = 基金。
+            // 同一地区在不同公告里写法不同（中国 / 中国内地 / 中国大陆），先归一再比对，
+            // 否则同一条「中国内地」会被拆成两行，看起来像两只基金配置完全不同。
+            // 地区构成属于风格差异，不做「更优」标注。
+            function countryRows(cols, rowOf) {
+                const ALIAS = {
+                    '中国': '中国内地', '中国大陆': '中国内地', '内地': '中国内地',
+                    '香港': '中国香港', '中国香港特别行政区': '中国香港',
+                    '台湾': '中国台湾', '澳门': '中国澳门'
+                };
+                const norm = function (n) { return ALIAS[n] || n; };
+                const perFund = {};
+                const names = [];
+                const maxOf = {};
+                cols.forEach(function (c) {
+                    const m = metaOf(c.series.code);
+                    const rows = (m && m.country && m.country.rows) || [];
+                    const map = {};
+                    rows.forEach(function (item) {
+                        const raw = String(item[0] || '');
+                        if (!raw) return;
+                        const n = norm(raw);
+                        const v = Number(item[1]) || 0;
+                        if (!(n in map) || v > map[n]) map[n] = v;
+                    });
+                    perFund[c.series.code] = map;
+                    Object.keys(map).forEach(function (n) {
+                        if (!(n in maxOf)) { maxOf[n] = 0; names.push(n); }
+                        maxOf[n] = Math.max(maxOf[n], map[n]);
+                    });
+                });
+                if (!names.length) {
+                    return '<tr><td class="fcmp-label">披露情况</td>'
+                        + '<td class="fcmp-val fcmp-sub" colspan="' + cols.length + '">'
+                        + '所选基金均无国家/地区披露（A 股基金不做国家配置）</td></tr>';
+                }
+                names.sort(function (a, b) { return maxOf[b] - maxOf[a]; });
+                let out = rowOf('报告期', function (c) {
+                    const m = metaOf(c.series.code);
+                    if (!m || !m.country) return '<td class="fcmp-val fcmp-sub">--</td>';
+                    return '<td class="fcmp-val fcmp-sub">' + esc(m.country.date) + '</td>';
+                });
+                names.forEach(function (name) {
+                    out += rowOf(esc(name), function (c) {
+                        const map = perFund[c.series.code] || {};
+                        if (!(name in map)) return '<td class="fcmp-val fcmp-sub">--</td>';
+                        const v = map[name];
+                        return '<td class="fcmp-val">' + v.toFixed(2) + '%'
+                            + '<span class="fcmp-vbar"><i style="width:'
+                            + Math.max(1, Math.min(100, v)) + '%"></i></span></td>';
+                    });
+                });
+                return out;
+            }
+
             function renderCmpMetaSections(cols, rowOf, colspan) {
                 // 统计各股在被选基金里出现的次数，用于标记「共同重仓」
                 const nameCount = {};
@@ -6567,6 +6648,10 @@ CMP_META_JS = r'''
                 html += '<tr class="fcmp-group"><td colspan="' + colspan + '">🏆 十大重仓股'
                     + '<span class="fcmp-group-hint">● = 多只基金共同持有</span></td></tr>';
                 html += rowOf('重仓明细', function (c) { return topCell(c.series.code, nameCount); });
+
+                html += '<tr class="fcmp-group"><td colspan="' + colspan + '">🌍 国家/地区配置'
+                    + '<span class="fcmp-group-hint">最近报告期，占基金净值比 · A 股基金不适用</span></td></tr>';
+                html += countryRows(cols, rowOf);
 
                 html += '<tr class="fcmp-group"><td colspan="' + colspan + '">👥 持有人结构</td></tr>';
                 html += rowOf('机构 / 个人', function (c) { return holderCell(c.series.code); });
@@ -13116,6 +13201,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             .dca-mobile-row .view-mode-row .view-mode-label {{
                 display: none;
             }}
+            /* 对比开关跟着视图切换走，手机上同样压到 10px 一行放得下 */
+            .dca-mobile-row .view-mode-row #cmpToggleBtn {{
+                padding: 2px 7px;
+                font-size: 10px;
+                line-height: 1.4;
+                border-radius: 10px;
+                flex-shrink: 0;
+            }}
             /* 第二行：搜索框自适应剩余宽度 */
             .dca-mobile-row .buy-status-filter-card .search-box-wrap {{
                 order: 4;
@@ -13778,12 +13871,18 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         #fundView.cmp-mode .cmp-head-normal {{ display: none; }}
         #fundView.cmp-mode .cmp-head-cmp {{ display: inline; }}
 
-        /* 工具栏上的对比开关：未开启时描边按钮，开启后实心，状态一眼可辨 */
+        /* 工具栏上的对比开关：未开启时描边按钮，开启后实心，状态一眼可辨。
+           按钮从「动态定投参数配置」卡片里挪到视图切换行 —— 那张卡片在默认（简洁）
+           视图下是隐藏的，按钮跟着一起消失，默认视图就没法进对比了。 */
         #cmpToggleBtn.cmp-toggle-btn {{
             background: transparent;
             color: var(--link-color);
             border: 1px solid var(--link-color);
             font-weight: 600;
+            border-radius: 14px;
+            padding: 3px 10px;
+            font-size: 11px;
+            cursor: pointer;
         }}
         #cmpToggleBtn.cmp-toggle-btn:hover {{ background: var(--hover-bg); }}
         #cmpToggleBtn.cmp-toggle-btn.active {{
@@ -13880,6 +13979,46 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         .fcmp-btn-ghost:hover {{ color: var(--text); border-color: var(--footer-text); }}
         #fundView.cmp-bar-on .table-container {{ padding-bottom: 64px; }}
 
+        /* 对比弹窗内的次分组（每日净值 / 国家地区）。
+           #cmpBody 是 flex 列容器，子项默认 flex-shrink:1 —— 加了新区块后
+           下方的指标表会被压成一百多像素，只剩两行可见。这里统一不参与压缩，
+           超出高度交给 #cmpBody 自己滚动。 */
+        .fcmp-section {{ display: flex; flex-direction: column; gap: 6px; flex: 0 0 auto; }}
+        .fcmp-section-head {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
+        .fcmp-section-title {{ font-size: 12px; font-weight: 700; color: var(--header-text); }}
+        .fcmp-section-note {{ font-size: 11px; color: var(--footer-text); }}
+        .fcmp-nav-inputs {{
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 11px;
+            color: var(--footer-text);
+        }}
+        .fcmp-nav-inputs input {{
+            border: 1px solid var(--input-border);
+            border-radius: 6px;
+            background: var(--input-bg);
+            color: var(--text);
+            font-size: 11px;
+            padding: 2px 4px;
+            font-family: inherit;
+        }}
+        .fcmp-nav-wrap {{ max-height: 320px; flex: 0 0 auto; }}
+        .fcmp-nav-sum td {{ background: var(--hover-bg); font-weight: 600; }}
+        .fcmp-table.fcmp-sub-table th:first-child,
+        .fcmp-table.fcmp-sub-table td.fcmp-label {{ min-width: 92px; max-width: 92px; }}
+        /* 国家/地区占比的迷你条形：只做量级提示，具体数值仍在文字上 */
+        .fcmp-vbar {{
+            display: block;
+            height: 3px;
+            border-radius: 2px;
+            background: var(--hover-bg);
+            margin-top: 3px;
+            overflow: hidden;
+        }}
+        .fcmp-vbar i {{ display: block; height: 100%; background: var(--link-color); border-radius: 2px; }}
+        .fcmp-empty-static {{ padding: 18px 12px; text-align: center; font-size: 12px; color: var(--footer-text); }}
+
         /* 对比弹窗 */
         #cmpBody {{
             padding: 10px 12px;
@@ -13904,7 +14043,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             color: var(--btn-active-text);
             border-color: transparent;
         }}
-        .fcmp-chart-box {{ position: relative; height: 320px; min-height: 240px; }}
+        .fcmp-chart-box {{ position: relative; height: 320px; min-height: 240px; flex: 0 0 auto; }}
         .fcmp-empty {{
             position: absolute;
             inset: 0;
@@ -13919,6 +14058,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         .fcmp-empty[hidden] {{ display: none; }}
         .fcmp-table-wrap {{
+            flex: 0 0 auto;
             overflow: auto;
             max-height: 46vh;
             border: 1px solid var(--border);
@@ -13983,6 +14123,11 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         .fcmp-col-x:hover {{ color: #d93025; }}
         .fcmp-sub {{ font-size: 10px; color: var(--footer-text); font-weight: 400; }}
+        /* 每日净值里「净值 + 当日涨跌」是同格两行，涨跌那行要保住红绿。
+           .fcmp-sub 与 .gain-* 同为单类选择器，靠后者（.fcmp-sub）会覆盖颜色，
+           这里用双类提高优先级，别去动全局的 .gain-* */
+        .fcmp-sub.gain-positive {{ color: #d93025; font-weight: 600; }}
+        .fcmp-sub.gain-negative {{ color: #188038; font-weight: 600; }}
         .fcmp-note {{ font-size: 11px; color: var(--footer-text); line-height: 1.7; }}
         .fcmp-group-hint {{
             margin-left: 8px;
@@ -14434,6 +14579,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         <span class="category-title view-mode-label" style="margin-right: 2px;">视图:</span>
                         <button class="cat-btn view-mode-btn active" data-view-mode="simple" title="简洁模式：精简列 + 仅折线图">⚡ 默认</button>
                         <button class="cat-btn view-mode-btn" data-view-mode="default" title="详细模式：完整列 + 持仓/持有人/国家/图表">📋 详细</button>
+                        <button id="cmpToggleBtn" type="button" class="cmp-toggle-btn" aria-pressed="false" title="进入对比选择：首列由「自选星标」切换为「勾选框」，最多选 6 只">⚖ 基金对比</button>
                     </div>
 
                     <!-- 搜索框：常驻显示，不再放在悬停菜单里 -->
@@ -14504,7 +14650,6 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                             <input type="date" id="gDcaEnd" aria-label="定投结束日期">
                         </span>
                         <button id="gDcaApplyBtn">计算并刷新排序</button>
-                        <button id="cmpToggleBtn" type="button" class="cmp-toggle-btn" aria-pressed="false" title="进入对比选择：首列由「自选星标」切换为「勾选框」，最多选 6 只">⚖ 基金对比</button>
                     </div>
                 </div>
             </div>
@@ -14549,7 +14694,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
             <div class="footer-note">
                 <div class="footer-left">
-                    <span>💡 <strong>使用提示：</strong> 点击首列 ☆ 添加自选；点工具栏「<strong>⚖ 基金对比</strong>」后首列切换成勾选框（此时自选星标隐藏），勾选最多 6 只，底部浮条点「开始对比」即可看归一化净值曲线与指标横向对比（含资产配置、持股集中度、十大重仓、持有人结构、申购限额，每行更优值标「<strong>优</strong>」）；点击行内「📊 定投」呼出单只回测小工具；点击基金行弹出详情浮窗：上方是最近 8 个季度的前十大持仓 + 持有人结构饼图（QDII 基金另附国家/地区配置），<strong>季度条可横向滚动</strong>，滚到最右侧点「<strong>加载更早季度</strong>」即可回溯该基金全部历史季度；下方依次为年度收益率与双轴走势图。每个季度卡片右上角的「<strong>详细</strong>」可查看该季度<strong>全部持仓</strong>，浮窗内「上季 / 本季」两列并排对照、点表头可按占净值或环比变化量排序、底部可展开本季退出披露名单的个股；季度切换支持 chips 与 ‹ › 翻页。浮窗内按 <strong>Esc</strong> 或点击遮罩即可关闭。</span>
+                    <span>💡 <strong>使用提示：</strong> 点击首列 ☆ 添加自选；点工具栏「<strong>⚖ 基金对比</strong>」（在「视图：默认 / 详细」右侧，两种视图下都可用）后首列切换成勾选框（此时自选星标隐藏），勾选最多 6 只，底部浮条点「开始对比」即可看归一化净值曲线（区间可选近 1 周 / 2 周 / 1 月 / 3 月 / 6 月 / 今年内 / 1 年 / 3 年 / 5 年 / 10 年 / 全区间）、<strong>每日净值对比</strong>（可选近 5/10/20/60 个交易日，或自定义起止日期）与指标横向对比（含资产配置、持股集中度、十大重仓、<strong>国家/地区配置</strong>、持有人结构、申购限额，每行更优值标「<strong>优</strong>」）；点击行内「📊 定投」呼出单只回测小工具；点击基金行弹出详情浮窗：上方是最近 8 个季度的前十大持仓 + 持有人结构饼图（QDII 基金另附国家/地区配置），<strong>季度条可横向滚动</strong>，滚到最右侧点「<strong>加载更早季度</strong>」即可回溯该基金全部历史季度；下方依次为年度收益率与双轴走势图。每个季度卡片右上角的「<strong>详细</strong>」可查看该季度<strong>全部持仓</strong>，浮窗内「上季 / 本季」两列并排对照、点表头可按占净值或环比变化量排序、底部可展开本季退出披露名单的个股；季度切换支持 chips 与 ‹ › 翻页。浮窗内按 <strong>Esc</strong> 或点击遮罩即可关闭。</span>
                 </div>
                 <div class="footer-right">
                     <span>⏱️ 统计更新于: <strong>{update_time_str}</strong></span>
@@ -14723,6 +14868,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 <div class="fcmp-controls">
                     <span class="fcmp-sub">对比区间</span>
                     <div class="fcmp-periods" id="cmpPeriods">
+                        <button type="button" class="fcmp-period-btn" data-period="week">近1周</button>
+                        <button type="button" class="fcmp-period-btn" data-period="2w">近2周</button>
                         <button type="button" class="fcmp-period-btn" data-period="month">近1月</button>
                         <button type="button" class="fcmp-period-btn active" data-period="quarter">近3月</button>
                         <button type="button" class="fcmp-period-btn" data-period="half">近6月</button>
@@ -14740,6 +14887,27 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                     <canvas id="cmpChartCanvas"></canvas>
                     <div class="fcmp-empty" id="cmpChartEmpty" hidden></div>
                 </div>
+
+                <!-- 每日净值对比：逐日净值 + 当日涨跌，默认最近 5 个交易日 -->
+                <div class="fcmp-section">
+                    <div class="fcmp-section-head">
+                        <span class="fcmp-section-title">📅 每日净值对比</span>
+                        <div class="fcmp-periods" id="cmpNavWindows">
+                            <button type="button" class="fcmp-period-btn active" data-days="5">近5日</button>
+                            <button type="button" class="fcmp-period-btn" data-days="10">近10日</button>
+                            <button type="button" class="fcmp-period-btn" data-days="20">近20日</button>
+                            <button type="button" class="fcmp-period-btn" data-days="60">近60日</button>
+                        </div>
+                        <span class="fcmp-nav-inputs">
+                            <input type="date" id="cmpNavStart" aria-label="净值对比起始日">
+                            <span>→</span>
+                            <input type="date" id="cmpNavEnd" aria-label="净值对比结束日">
+                        </span>
+                        <span class="fcmp-section-note" id="cmpNavNote"></span>
+                    </div>
+                    <div class="fcmp-table-wrap fcmp-nav-wrap" id="cmpNavWrap"></div>
+                </div>
+
                 <div class="fcmp-table-wrap" id="cmpTableWrap"></div>
                 <div class="fcmp-note" id="cmpFoot"></div>
             </div>
@@ -17579,10 +17747,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 HALF: 18, YTD: 19, YEAR: 20, YEAR3: 21, YEAR5: 22, YEAR10: 23
             }};
             const PERIOD_MONTHS = {{
-                month: 1, quarter: 3, half: 6, year: 12,
+                week: 0, '2w': 0, month: 1, quarter: 3, half: 6, year: 12,
                 '3y': 36, '5y': 60, '10y': 120, all: 0
             }};
+            // 按「日历日」回溯的区间：一周 / 两周，避免用月数近似导致差几天
+            const PERIOD_DAYS = {{ week: 7, '2w': 14 }};
             const PERIOD_LABEL = {{
+                week: '近1周', '2w': '近2周',
                 month: '近1月', quarter: '近3月', half: '近6月', ytd: '今年内',
                 year: '近1年', '3y': '近3年', '5y': '近5年', '10y': '近10年', all: '全区间'
             }};
@@ -17597,6 +17768,10 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             let isOpen = false;
             let cmpMode = false;   // 对比选择模式：由工具栏「⚖ 基金对比」开关，默认关闭
             let hintTimer = null;
+            // 每日净值对比：默认最近 5 个交易日；选了自定义日期就用日期区间（navDays = 0）
+            let navDays = 5;
+            let navStart = '';
+            let navEnd = '';
 
             // ---------- 小工具 ----------
             function esc(s) {{
@@ -17770,6 +17945,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 const pad = function (n) {{ return n < 10 ? '0' + n : String(n); }};
                 return target.getFullYear() + '-' + pad(target.getMonth() + 1) + '-' + pad(day);
             }}
+            // 按日历日偏移（近一周 / 近两周用），负数向前回溯
+            function shiftDays(dateStr, days) {{
+                const parts = String(dateStr).split('-');
+                const d = new Date(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10));
+                d.setDate(d.getDate() + days);
+                const pad = function (n) {{ return n < 10 ? '0' + n : String(n); }};
+                return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+            }}
             // 区间末端取「所选基金里最晚的净值日」：早收市的用前向填充补到这一天
             function commonAnchor(codes) {{
                 let anchor = '';
@@ -17787,6 +17970,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             function periodStart(anchor, key) {{
                 if (!anchor) return '';
                 if (key === 'ytd') return anchor.slice(0, 4) + '-01-01';
+                const days = PERIOD_DAYS[key];
+                if (days) return shiftDays(anchor, -days);
                 const months = PERIOD_MONTHS[key];
                 if (!months) return '';
                 return shiftMonths(anchor, months);
@@ -18221,6 +18406,133 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 }});
             }}
 
+            // ---------- 每日净值对比 ----------
+            // 数据源与曲线同一份 fundNavData，不额外发请求。
+            // 与曲线口径的关键差别：这里**不做前向填充**。曲线为了跨市场对齐要前向填充，
+            // 但「每天的净值」如果被昨天的数字顶替，看起来就像没更新，读数会错。
+            function navSeriesMap(code) {{
+                const raw = fundNavData[code];
+                if (!raw || !Array.isArray(raw.dates) || !raw.dates.length) return null;
+                let dates = raw.dates.slice();
+                let navs = (raw.navs || []).slice();
+                if (dates[0] > dates[dates.length - 1]) {{
+                    dates.reverse();
+                    navs.reverse();
+                }}
+                const byDate = new Map();
+                let prev = null;
+                for (let i = 0; i < dates.length; i++) {{
+                    const v = Number(navs[i]);
+                    if (!isFinite(v) || v <= 0) continue;
+                    const chg = (prev != null && prev > 0) ? (v / prev - 1) * 100 : null;
+                    byDate.set(dates[i], {{ nav: v, chg: chg }});
+                    prev = v;
+                }}
+                return byDate.size ? byDate : null;
+            }}
+            function navWindowDates(maps) {{
+                const all = new Set();
+                maps.forEach(function (m) {{
+                    if (!m) return;
+                    m.forEach(function (_v, d) {{ all.add(d); }});
+                }});
+                let list = Array.from(all).sort();
+                if (navStart) list = list.filter(function (d) {{ return d >= navStart; }});
+                if (navEnd) list = list.filter(function (d) {{ return d <= navEnd; }});
+                if (!navStart && !navEnd && navDays > 0) list = list.slice(-navDays);
+                return list;
+            }}
+            function renderNavTable() {{
+                const wrap = document.getElementById('cmpNavWrap');
+                const note = document.getElementById('cmpNavNote');
+                if (!wrap) return;
+                const codes = selected.slice();
+                const maps = codes.map(function (c) {{ return navSeriesMap(c); }});
+                const dates = navWindowDates(maps);
+                if (!dates.length) {{
+                    wrap.innerHTML = '<div class="fcmp-empty-static">所选区间内没有可用净值，换个时间范围试试</div>';
+                    if (note) note.textContent = '';
+                    return;
+                }}
+                const pal = palette();
+                const head = ['<table class="fcmp-table fcmp-sub-table"><thead><tr><th>日期</th>'];
+                codes.forEach(function (code, i) {{
+                    const name = (typeof fundNames !== 'undefined' && fundNames[code]) || code;
+                    head.push('<th><div>'
+                        + '<span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:'
+                        + pal[i % pal.length] + ';margin-right:4px;"></span>'
+                        + '<span class="fcmp-col-code">' + esc(code) + '</span></div>'
+                        + '<div class="fcmp-col-head" title="' + esc(name) + '">' + esc(name) + '</div></th>');
+                }});
+                head.push('</tr></thead><tbody>');
+
+                // 区间累计放第一行：60 日窗口要滚动，摘要放表尾就看不见了
+                let sumTd = '<td class="fcmp-label">区间累计</td>';
+                codes.forEach(function (code, i) {{
+                    const m = maps[i];
+                    let first = null, last = null, cnt = 0;
+                    if (m) {{
+                        for (let k = 0; k < dates.length; k++) {{
+                            const cell = m.get(dates[k]);
+                            if (!cell) continue;
+                            if (first == null) first = cell.nav;
+                            last = cell.nav;
+                            cnt++;
+                        }}
+                    }}
+                    if (first == null || last == null || first <= 0) {{
+                        sumTd += '<td class="fcmp-val fcmp-sub">--</td>';
+                        return;
+                    }}
+                    const p = (last / first - 1) * 100;
+                    const cls = p > 0 ? 'gain-positive' : (p < 0 ? 'gain-negative' : '');
+                    // 计数按该基金自己的有效净值日算，不按窗口长度 —— QDII 常有 1~2 天披露延迟
+                    sumTd += '<td class="fcmp-val ' + cls + '">' + (p > 0 ? '+' : '') + p.toFixed(2) + '%'
+                        + '<div class="fcmp-sub">' + cnt + ' 个净值日</div></td>';
+                }});
+                let html = head.join('') + '<tr class="fcmp-nav-sum">' + sumTd + '</tr>';
+
+                // 新 → 旧
+                for (let k = dates.length - 1; k >= 0; k--) {{
+                    const d = dates[k];
+                    let tds = '<td class="fcmp-label fcmp-val">' + esc(d) + '</td>';
+                    codes.forEach(function (code, i) {{
+                        const m = maps[i];
+                        const cell = m ? m.get(d) : null;
+                        if (!cell) {{
+                            tds += '<td class="fcmp-val fcmp-sub">--</td>';
+                            return;
+                        }}
+                        const cls = cell.chg == null ? '' : (cell.chg > 0 ? 'gain-positive' : (cell.chg < 0 ? 'gain-negative' : ''));
+                        const sign = (cell.chg != null && cell.chg > 0) ? '+' : '';
+                        tds += '<td class="fcmp-val">' + cell.nav.toFixed(4)
+                            + (cell.chg == null ? ''
+                                : '<div class="fcmp-sub ' + cls + '">' + sign + cell.chg.toFixed(2) + '%</div>')
+                            + '</td>';
+                    }});
+                    html += '<tr>' + tds + '</tr>';
+                }}
+                wrap.innerHTML = html + '</tbody></table>';
+
+                if (note) {{
+                    note.textContent = dates[0] + ' ~ ' + dates[dates.length - 1]
+                        + ' · ' + dates.length + ' 个交易日（新→旧）';
+                }}
+                // 自定义日期的上下限取自数据本身，避免选到空区间
+                const startEl = document.getElementById('cmpNavStart');
+                const endEl = document.getElementById('cmpNavEnd');
+                const allDates = {{}};
+                maps.forEach(function (m) {{
+                    if (!m) return;
+                    m.forEach(function (_v, d) {{ allDates[d] = 1; }});
+                }});
+                const keys = Object.keys(allDates).sort();
+                if (keys.length && startEl && endEl) {{
+                    startEl.min = endEl.min = keys[0];
+                    startEl.max = endEl.max = keys[keys.length - 1];
+                }}
+            }}
+
             function render() {{
                 if (!selected.length) return;
                 const codes = selected.slice();
@@ -18244,6 +18556,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 }}
                 renderChart(payload);
                 renderTable(payload, domRows);
+                renderNavTable();
                 renderFoot(payload);
             }}
 
@@ -18295,6 +18608,40 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 }}
                 const startBtn = document.getElementById('cmpStartBtn');
                 if (startBtn) startBtn.addEventListener('click', openModal);
+
+                // 每日净值的窗口切换：预置交易日数 / 自定义日期，二者互斥
+                const navWin = document.getElementById('cmpNavWindows');
+                const navStartEl = document.getElementById('cmpNavStart');
+                const navEndEl = document.getElementById('cmpNavEnd');
+                if (navWin) {{
+                    navWin.addEventListener('click', function (e) {{
+                        const btn = e.target.closest('.fcmp-period-btn');
+                        if (!btn) return;
+                        navDays = parseInt(btn.dataset.days, 10) || 5;
+                        navStart = '';
+                        navEnd = '';
+                        if (navStartEl) navStartEl.value = '';
+                        if (navEndEl) navEndEl.value = '';
+                        navWin.querySelectorAll('.fcmp-period-btn').forEach(function (b) {{
+                            b.classList.toggle('active', b === btn);
+                        }});
+                        if (isOpen) renderNavTable();
+                    }});
+                }}
+                [navStartEl, navEndEl].forEach(function (el) {{
+                    if (!el) return;
+                    el.addEventListener('change', function () {{
+                        navStart = navStartEl ? navStartEl.value : '';
+                        navEnd = navEndEl ? navEndEl.value : '';
+                        navDays = 0;
+                        if (navWin) {{
+                            navWin.querySelectorAll('.fcmp-period-btn').forEach(function (b) {{
+                                b.classList.remove('active');
+                            }});
+                        }}
+                        if (isOpen) renderNavTable();
+                    }});
+                }});
                 const modeBtn = document.getElementById('cmpToggleBtn');
                 if (modeBtn) {{
                     modeBtn.addEventListener('click', function () {{ setMode(!cmpMode); }});
