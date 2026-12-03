@@ -6109,41 +6109,36 @@ def fetch_cme_fedwatch(opener) -> dict:
         "Accept-Language": "zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7",
     }
 
-    # ============ 并行竞速 2 个 QuikStrike iframe URL ============
-    def _try_iframe(url):
+    # ============ 顺序抓取 QuikStrike iframe URL ============
+    # 原来用两个 URL 并行竞速 + as_completed(timeout=6)：该页首次字节常在 3~5 秒，
+    # 4 秒的请求超时加 6 秒的总预算经常同时撞线，TimeoutError 会直接冒泡到调用方，
+    # 整张卡片退化成 '--'（2026-12 线上就是这个症状）。改成顺序重试，单个 12 秒，
+    # 任何一个 URL 拿到「带表格」的页面就停。
+    def _try_iframe(url, timeout=12):
         try:
             req = urllib.request.Request(url, headers=headers)
-            with get_thread_opener().open(req, timeout=4) as resp:   # 5→4
+            with get_thread_opener().open(req, timeout=timeout) as resp:
                 return resp.read().decode('utf-8', errors='ignore')
         except Exception:
             return ""
 
     raw_html = ""
     best_len = 0
-    with ThreadPoolExecutor(max_workers=2) as ex:
-        futures = [ex.submit(_try_iframe, url) for url in iframe_urls]
-        for fut in as_completed(futures, timeout=6):
-            try:
-                candidate = fut.result()
-            except Exception:
-                continue
-            if not candidate:
-                continue
-            # 优先命中"好"页面
-            if len(candidate) > 5000 and (
-                'MEETING INFORMATION' in candidate.upper()
-                or 'TARGET RATE' in candidate.upper()
-                or 'FedWatch' in candidate
-            ):
-                raw_html = candidate
-                # 取消另一个还没回来的请求
-                for f in futures:
-                    f.cancel()
-                break
-            # 否则保留最长的备选
-            if len(candidate) > best_len:
-                best_len = len(candidate)
-                raw_html = candidate
+    for _url in iframe_urls:
+        try:
+            candidate = _try_iframe(_url)
+        except Exception:
+            candidate = ""
+        if not candidate:
+            continue
+        upper = candidate.upper()
+        if len(candidate) > 2000 and ('MEETING DATE' in upper or 'TARGET RATE' in upper):
+            raw_html = candidate
+            break
+        # 否则先留着最长的备选，继续试下一个 URL
+        if len(candidate) > best_len:
+            best_len = len(candidate)
+            raw_html = candidate
 
     if not raw_html:
         return result
@@ -6242,6 +6237,63 @@ def fetch_cme_fedwatch(opener) -> dict:
     return result
 
 
+def fetch_fomc_calendar_next(opener=None):
+    """从美联储官网 FOMC 日历页取「下一次议息会议」的决议日（当地日期）。
+
+    只解决「会议是哪天」，不含市场隐含概率。CME FedWatch 挂掉时用它兜底，
+    至少让卡片能显示会议时间与倒计时，而不是整块 '--'。
+    页面结构：每年一个 "YYYY FOMC Meetings" 区块，块内按月给 "27-28" 这类日期区间，
+    决议日在区间后一天（14:00 ET 公布声明）。
+    """
+    url = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    try:
+        req = urllib.request.Request(url, headers=DEFAULT_HEADERS)
+        _opener = opener or get_thread_opener()
+        with _opener.open(req, timeout=10) as resp:
+            html_content = resp.read().decode('utf-8', errors='ignore')
+    except Exception:
+        return None
+
+    month_map = {
+        'january': 1, 'february': 2, 'march': 3, 'april': 4, 'may': 5, 'june': 6,
+        'july': 7, 'august': 8, 'september': 9, 'october': 10, 'november': 11, 'december': 12,
+        # 缩写兜底
+        'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'jun': 6, 'jul': 7, 'aug': 8,
+        'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12,
+    }
+    token_re = re.compile(
+        r'(?P<year>\d{4})\s+FOMC\s+Meetings'
+        r'|fomc-meeting__month[^>]*>\s*<strong>\s*(?P<month>[A-Za-z]+)\s*</strong>'
+        r'|fomc-meeting__date[^>]*>\s*(?P<d1>\d{1,2})\s*[-–—]\s*(?P<d2>\d{1,2})',
+        re.I,
+    )
+
+    today = now_beijing().date()
+    year_ctx = None
+    month_ctx = None
+    candidates = []
+    for m in token_re.finditer(html_content):
+        if m.group('year'):
+            year_ctx = int(m.group('year'))
+            month_ctx = None
+        elif m.group('month'):
+            month_ctx = month_map.get(m.group('month').lower()[:3])
+        else:
+            if not year_ctx or not month_ctx:
+                continue
+            day = int(m.group('d2'))          # 决议日 = 会议区间最后一天
+            try:
+                candidates.append(datetime(year_ctx, month_ctx, day).date())
+            except ValueError:
+                continue
+
+    future = sorted(d for d in candidates if d >= today)
+    if future:
+        return datetime(future[0].year, future[0].month, future[0].day)
+    # 跨年兜底：日历页还没更新到次年时，用同一套节奏估一个月底会议没有意义，直接返回 None
+    return None
+
+
 def fetch_fed_rate_monitor(opener) -> dict:
     """美联储利率观测器：CME FedWatch(QuikStrike) 为主源，Investing.com 为备用源。
 
@@ -6325,7 +6377,26 @@ def fetch_fed_rate_monitor(opener) -> dict:
             for key in ('meeting_text', 'meeting_iso', 'futures_price', 'source_url', 'source_name'):
                 if cme_result.get(key):
                     result[key] = cme_result[key]
-        result['update_text'] = "数据获取失败：无法访问 CME FedWatch / Investing.com"
+            result['update_text'] = "利率概率获取失败：CME FedWatch / Investing.com 均不可用，仅保留会议时间"
+        else:
+            # 两个概率源全挂：退一步只取会议日期。宁可少一块概率，也不要整张卡片都是 '--'
+            calendar_dt = fetch_fomc_calendar_next(opener)
+            if calendar_dt:
+                try:
+                    from zoneinfo import ZoneInfo
+                    meeting_tz = datetime(calendar_dt.year, calendar_dt.month, calendar_dt.day, 14, 0,
+                                          tzinfo=ZoneInfo("America/New_York")).astimezone(ZoneInfo("Asia/Shanghai"))
+                except Exception:
+                    from datetime import timezone
+                    meeting_tz = datetime(calendar_dt.year, calendar_dt.month, calendar_dt.day, 2, 0,
+                                          tzinfo=timezone(timedelta(hours=8)))
+                result['meeting_text'] = meeting_tz.strftime("%Y年%m月%d日 %H:%M")
+                result['meeting_iso'] = meeting_tz.isoformat()
+                result['source_url'] = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+                result['source_name'] = "美联储官网 FOMC 日历"
+                result['update_text'] = "利率概率源暂不可用，会议时间取自美联储官网日历"
+            else:
+                result['update_text'] = "数据获取失败：无法访问 CME FedWatch / Investing.com"
 
     try:
         from datetime import timezone

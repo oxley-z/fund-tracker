@@ -74,12 +74,34 @@
   .chart-title{font-size:13px;font-weight:650}
   .chart-note{font-size:11px;color:var(--muted);text-align:right}
   #chart{position:relative;width:100%;height:520px}
-  /* 桌面端：数值浮层默认隐藏，由 JS 判定「鼠标在同一位置静止满 1 秒」后再放开。
-     原生 hovermode:'x unified' 是即时跟随，鼠标扫过折线会一路弹浮层，很碍眼。 */
-  @media (hover:hover) and (pointer:fine) and (min-width:769px){
-    #chart .hoverlayer{opacity:0 !important;transition:opacity .16s ease !important;}
-    #chart.etf-hover-ready .hoverlayer{opacity:1 !important;}
+  /* 十字线读数层：竖线吸附到交易日，底部标注该日、左右轴标注光标所在位置的数值。
+     不复用 Plotly 的浮层，避免长浮层盖住折线。 */
+  .etf-crosshair-layer .ch-tag{
+    position:absolute;pointer-events:none;white-space:nowrap;
+    font-family:Consolas,"SFMono-Regular",monospace;font-size:10px;line-height:1;
+    padding:3px 5px;border-radius:3px;background:#3c4043;color:#fff;
+    font-variant-numeric:tabular-nums;box-shadow:0 1px 3px rgba(16,24,40,.18)
   }
+  .etf-crosshair-layer .ch-x{transform:translate(-50%,0)}
+  .etf-crosshair-layer .ch-yr{background:var(--red)}
+  .etf-crosshair-layer .ch-dot{position:absolute;pointer-events:none}
+  .etf-readout{
+    position:absolute;left:8px;top:8px;z-index:6;width:322px;max-width:46%;max-height:62%;
+    overflow:auto;padding:8px 10px;border:1px solid var(--border);border-radius:6px;
+    background:rgba(255,255,255,.97);box-shadow:0 8px 22px rgba(16,24,40,.16);
+    font-size:11px;display:none
+  }
+  .etf-readout .ro-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+    padding-bottom:6px;margin-bottom:6px;border-bottom:1px solid var(--border);font-weight:700}
+  .etf-readout .ro-head em{font-style:normal;font-weight:400;font-size:10px;color:var(--muted)}
+  .etf-readout .ro-row{display:flex;align-items:center;gap:6px;padding:2px 0;white-space:nowrap}
+  .etf-readout .ro-dot{flex:0 0 auto;width:6px;height:6px;border-radius:50%}
+  .etf-readout .ro-name{flex:1 1 auto;overflow:hidden;text-overflow:ellipsis}
+  .etf-readout .ro-val,.etf-readout .ro-chg{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+  .etf-readout .ro-chg{width:62px;text-align:right}
+  .etf-readout .ro-idx{margin-top:5px;padding-top:5px;border-top:1px dashed var(--border)}
+  /* Plotly 原生浮层一律不显示：桌面关掉 hovermode，移动端点按改由读数面板承担 */
+  #chart .hoverlayer{opacity:0 !important}
   .table-panel{margin-top:14px;overflow:hidden}
   .table-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 18px;border-bottom:1px solid var(--border)}
   .table-title{font-size:14px;font-weight:650}
@@ -100,7 +122,7 @@
   .empty{padding:50px 20px;text-align:center;color:var(--muted)}
   @media(max-width:1280px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.header{flex-direction:column}.badges{justify-content:flex-start}}
   @media(max-width:900px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-  @media(max-width:720px){body{padding:14px}.header h1{font-size:20px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .card:last-child{grid-column:1/-1}.toolbar{gap:12px}.control,.control select{width:100%;max-width:none}.segmented{max-width:100%;overflow-x:auto}.chart-head{align-items:flex-start;flex-direction:column}.chart-note{text-align:left}#chart{height:430px}.cval{font-size:21px}.chart-panel,.table-panel{overflow:hidden}}
+  @media(max-width:720px){body{padding:14px}.header h1{font-size:20px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .card:last-child{grid-column:1/-1}.toolbar{gap:12px}.control,.control select{width:100%;max-width:none}.segmented{max-width:100%;overflow-x:auto}.chart-head{align-items:flex-start;flex-direction:column}.chart-note{text-align:left}#chart{height:430px}.cval{font-size:21px}.chart-panel,.table-panel{overflow:hidden}.etf-readout{width:auto;max-width:78%;font-size:10px;padding:7px 8px}}
 
   /* ============ 🌙 深色主题（与主看板联动） ============ */
   [data-theme="dark"]{
@@ -268,8 +290,8 @@ function fillSelect(){
 function chartData(){
   var start=currentStart();
   var x=dates.slice(start);
-  var traces=[];
-  visibleEtfs().forEach(function(t){
+  var traces=[],series=[],active=visibleEtfs();
+  active.forEach(function(t){
     var y=t.y.slice(start);
     var first=firstValid(y,0);
     if(first>=0&&state.mode==='BASE100'){
@@ -278,14 +300,16 @@ function chartData(){
         return v===null||v===undefined?null:(Number(v)/baseline*100);
       });
     }
+    series.push({name:t.short_name,code:t.code,color:t.line.color,y:y});
     traces.push({
       x:x,y:y,name:t.short_name+' ('+t.code+')',type:'scatter',mode:'lines',
-      line:{color:t.line.color,width:visibleEtfs().length===1?2.8:1.7,dash:t.line.dash||'solid'},
+      line:{color:t.line.color,width:active.length===1?2.8:1.7,dash:t.line.dash||'solid'},
       connectgaps:true,yaxis:'y',
       hovertemplate:'<b>'+t.short_name+' ('+t.code+')</b><br>%{x}<br>'+
         (state.mode==='ABS'?'总份额: <b>%{y:,.2f} 亿份</b>':'区间指数: <b>%{y:.1f}</b>')+'<extra></extra>'
     });
   });
+  var indexSeries=null;
   if(indexTrace&&state.indexOn){
     var iy=indexTrace.y.slice(start);
     var firstIdx=firstValid(iy,0);
@@ -293,6 +317,7 @@ function chartData(){
       var idxBase=Number(iy[firstIdx]);
       iy=iy.map(function(v){return v===null||v===undefined?null:Number(v)/idxBase*100;});
     }
+    indexSeries={color:'#c43d3d',y:iy};
     traces.push({
       x:x,y:iy,name:'上证指数',type:'scatter',mode:'lines',
       line:{color:'#c43d3d',width:2.3},connectgaps:true,
@@ -301,6 +326,9 @@ function chartData(){
         (state.mode==='ABS'?'收盘: <b>%{y:,.2f}</b> 点':'区间指数: <b>%{y:.1f}</b>')+'<extra></extra>'
     });
   }
+  // 十字线读数层的数据源：与上面 trace 一一对应，索引即 pointNumber
+  _etfView={x:x,series:series,index:indexSeries};
+  _etfPinned=null;
   return traces;
 }
 function isMobileViewport(){
@@ -316,9 +344,9 @@ function layoutConfig(){
   return {
     paper_bgcolor:'#ffffff',plot_bgcolor:'#ffffff',
     font:{family:'"Microsoft YaHei","PingFang SC",sans-serif',color:'#66717d',size:11},
-    // 桌面端用 x unified 一次看齐所有序列；移动端这样会把十几只 ETF 堆成一个
-    // 超长浮层直接盖住折线图，所以改成 closest 只显示最近一条。
-    hovermode:mobile?'closest':'x unified',
+    // 桌面端关掉 Plotly 原生 hover：横竖十字线与轴上的数值都由自己的读数层绘制，
+    // 原生浮层（x unified）会把折线整片盖住。移动端保留 closest，点按才有数值框。
+    hovermode:mobile?'closest':false,
     hoverlabel:mobile
       ?{bgcolor:'#17212b',bordercolor:'#17212b',font:{size:10,color:'#ffffff'},align:'left',namelength:-1}
       :{bgcolor:'#17212b',bordercolor:'#17212b',font:{size:12,color:'#ffffff'}},
@@ -339,7 +367,8 @@ function layoutConfig(){
       spikecolor:'#8b97a3',spikethickness:1,spikedash:'dot'
     },
     yaxis2:{
-      title:{text:'上证指数（点）',font:{color:'#c43d3d',size:11},standoff:8},
+      // 右轴不设竖排标题：右侧那条窄边要留给光标数值胶囊，
+      // 轴含义由图上方的说明文字承担（左轴：亿份 · 右轴：上证指数点位）
       overlaying:'y',side:'right',visible:!normalized,showgrid:false,
       tickfont:{color:'#c43d3d',size:10},zeroline:false,automargin:true,tickformat:',.0f',
       showspikes:mobile,spikemode:'across',spikesnap:'data',
@@ -356,8 +385,8 @@ function drawChart(){
   document.getElementById('chart-title').textContent=
     state.etf==='ALL'?'ETF 总份额走势':'单只 ETF 总份额走势';
   document.getElementById('chart-note').textContent=state.mode==='ABS'
-    ?'左轴：亿份 · 右轴：上证指数点位'
-    :'所有序列以所选区间首个有效值归一为 100';
+    ?'左轴：亿份 · 右轴：上证指数点位 · 悬停看十字线读数 · 点击固定当天明细'
+    :'所有序列以所选区间首个有效值归一为 100 · 悬停看十字线读数 · 点击固定当天明细';
   if(typeof Plotly==='undefined'){
     chart.innerHTML='<div class="empty">图表组件加载失败，请检查网络后刷新页面。</div>';
     return;
@@ -367,19 +396,26 @@ function drawChart(){
     modeBarButtonsToRemove:['sendDataToCloud','editInChartStudio','lasso2d','select2d']
   };
   var pending=Plotly.react('chart',chartData(),layoutConfig(),config);
+  // 重绘后旧读数一律作废（坐标系、区间都可能变了）
+  _etfHideCross(chart); _etfHideReadout(chart); _etfPinned=null;
   // Plotly.react 在 2.x 返回 Promise；老版本没有则直接绑
   if(pending&&typeof pending.then==='function'){
-    pending.then(function(gd){bindMobileTapHover(gd);bindDelayedHover(gd);bindDesktopCrosshair(gd);});
+    pending.then(function(gd){bindMobileTapHover(gd);bindDesktopCrosshair(gd);});
   }else{
-    bindMobileTapHover(chart);bindDelayedHover(chart);bindDesktopCrosshair(chart);
+    bindMobileTapHover(chart);bindDesktopCrosshair(chart);
   }
 }
-// ===== 移动端：点一下显示十字线 + 数值框，1.5 秒后淡出 =====
-// 触屏没有 hover，Plotly 默认只在手指按住的瞬间闪一下，松手就没了。
-// 而且实测 Plotly 的 showspikes 在「点击钉住」场景下不会绘制（Fx.hover 不走
-// spike 分支），所以十字线自己用一层绝对定位的虚线画，位置按数据点换算，
-// 这样既准又能自己控制淡出节奏。
+// ===== 十字线读数（桌面悬停 / 移动端点按共用） =====
+// 参照行情软件的习惯：鼠标一进图就出十字线，竖线吸附到最近的交易日，底部给出该
+// 交易日、左右轴给出光标所在位置的数值，各条折线在当天打一个点；不弹浮层，折线
+// 不会被遮住。点击（非拖拽）可把当天的逐只份额明细钉在左上角，再次点击图外或
+// 按 Esc 收起。
+// 触屏没有 hover，改成点一下出同样的读数，1.5 秒后淡出。
 var _etfCrossTimer=null;
+// chartData() 每次重算时刷新：x 与各序列数值（已按区间切片、已归一）
+var _etfView={x:[],series:[],index:null};
+var _etfPinned=null;
+var _WEEK_CN=['周日','周一','周二','周三','周四','周五','周六'];
 
 function _etfCrossLayer(gd){
   var layer=gd.querySelector('.etf-crosshair-layer');
@@ -390,27 +426,56 @@ function _etfCrossLayer(gd){
   layer=document.createElement('div');
   layer.className='etf-crosshair-layer';
   layer.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:4;opacity:0;';
-  layer.innerHTML='<div class="ch-v"></div><div class="ch-h"></div>';
+  layer.innerHTML='<div class="ch-v"></div><div class="ch-h"></div><div class="ch-dots"></div>'
+    +'<div class="ch-tag ch-x"></div><div class="ch-tag ch-yr"></div>';
   gd.appendChild(layer);
   return layer;
 }
 
-// 竖线 / 横线统一按像素定位：1px，4px 实 4px 空，跟量化看板的十字线一致
-function _etfSetCrossPix(gd,xPix,yPix){
-  var fl=gd._fullLayout;
-  if(!fl||!fl._size) return;
-  var size=fl._size;
-  if(!isFinite(xPix)||!isFinite(yPix)) return;
-  var layer=_etfCrossLayer(gd);
-  var v=layer.querySelector('.ch-v'),h=layer.querySelector('.ch-h');
-  v.style.cssText='position:absolute;pointer-events:none;width:1px;'
-    +'left:'+Math.round(xPix)+'px;top:'+size.t+'px;height:'+size.h+'px;'
-    +'background:repeating-linear-gradient(to bottom,#70757a 0 4px,transparent 4px 8px);';
-  h.style.cssText='position:absolute;pointer-events:none;height:1px;'
-    +'top:'+Math.round(yPix)+'px;left:'+size.l+'px;width:'+size.w+'px;'
-    +'background:repeating-linear-gradient(to right,#70757a 0 4px,transparent 4px 8px);';
-  layer.style.transition='';
-  layer.style.opacity='1';
+// 圆点池：序列数量固定，复用节点，避免每次 mousemove 都重建 DOM
+function _etfDotPool(layer,count){
+  var box=layer.querySelector('.ch-dots');
+  while(box.children.length<count){
+    var dot=document.createElement('span');
+    dot.className='ch-dot';
+    dot.style.cssText='width:5px;height:5px;border-radius:50%;margin:-3px 0 0 -3px;'
+      +'box-shadow:0 0 0 1px #fff;display:none;';
+    box.appendChild(dot);
+  }
+  return box.children;
+}
+
+// 像素 → 该轴的数值（返回 null 表示这条轴不可用，例如归一化模式下的右轴）。
+// 注意纵轴是「上大下小」，与横轴方向相反，所以 y 轴要按翻转载荷算。
+function _etfPixVal(axis,pix,flip){
+  if(!axis||!axis.range||!axis._length) return null;
+  var r0=Number(axis.range[0]), r1=Number(axis.range[1]);
+  if(!isFinite(r0)||!isFinite(r1)||r1===r0) return null;
+  var t=(pix-axis._offset)/axis._length;
+  return flip?r1+(r0-r1)*t:r0+(r1-r0)*t;
+}
+
+function _etfDateLabel(value){
+  var dt=typeof value==='number'?new Date(value):new Date(String(value).replace(/-/g,'/'));
+  if(isNaN(dt.getTime())) return String(value);
+  var y=dt.getFullYear(), m=String(dt.getMonth()+1).padStart(2,'0'), d=String(dt.getDate()).padStart(2,'0');
+  return y+'-'+m+'-'+d+' '+_WEEK_CN[dt.getDay()];
+}
+
+// 光标像素 → 最近的交易日下标。交易日近似等距，先按比例估个位置再在附近细找，
+// 比逐个算像素快得多，也不会因为某段时间密集而偏掉。
+function _etfNearestIdx(gd,xPix){
+  var fl=gd._fullLayout, xa=fl&&fl.xaxis, xs=_etfView.x;
+  if(!xa||!xa._length||!xs.length) return -1;
+  var n=xs.length;
+  var est=Math.round((xPix-xa._offset)/xa._length*(n-1));
+  est=Math.max(0,Math.min(n-1,est));
+  var best=est, bestD=Infinity;
+  for(var i=Math.max(0,est-5);i<=Math.min(n-1,est+5);i++){
+    var d=Math.abs(xa._offset+xa.d2p(xs[i])-xPix);
+    if(d<bestD){ bestD=d; best=i; }
+  }
+  return best;
 }
 
 function _etfHideCross(gd){
@@ -418,22 +483,133 @@ function _etfHideCross(gd){
   if(layer){ layer.style.transition=''; layer.style.opacity='0'; }
 }
 
-function _etfDrawCross(gd,pt){
+// 按数据下标画整套读数：竖线（吸附）、横线（跟光标）、底部日期、左右轴数值、各序列圆点
+function _etfShowIndex(gd,idx,yPix){
   var fl=gd._fullLayout;
-  if(!fl||!fl._size) return;
-  // 真实点击时 Plotly 会在 point 上挂 xaxis/yaxis（右轴序列是 yaxis2）；
-  // 拿不到就退回主轴，保证任何情况下都能画出来
-  var xa=pt.xaxis||fl.xaxis, ya=pt.yaxis||fl.yaxis;
-  if(!xa||!ya) return;
-  _etfSetCrossPix(gd, xa._offset+xa.d2p(pt.x), ya._offset+ya.d2p(pt.y));
+  if(!fl||!fl._size||!fl.xaxis) return;
+  var xs=_etfView.x;
+  if(idx<0||idx>=xs.length) return;
+  var size=fl._size, xa=fl.xaxis;
+  var sx=xa._offset+xa.d2p(xs[idx]);
+  if(!isFinite(sx)) return;
+  if(!isFinite(yPix)) yPix=size.t+size.h/2;
+  yPix=Math.max(size.t,Math.min(size.t+size.h,yPix));
+
+  var layer=_etfCrossLayer(gd);
+  var v=layer.querySelector('.ch-v'), h=layer.querySelector('.ch-h');
+  v.style.cssText='position:absolute;pointer-events:none;width:1px;'
+    +'left:'+Math.round(sx)+'px;top:'+size.t+'px;height:'+size.h+'px;'
+    +'background:repeating-linear-gradient(to bottom,#70757a 0 4px,transparent 4px 8px);';
+  h.style.cssText='position:absolute;pointer-events:none;height:1px;'
+    +'top:'+Math.round(yPix)+'px;left:'+size.l+'px;width:'+size.w+'px;'
+    +'background:repeating-linear-gradient(to right,#70757a 0 4px,transparent 4px 8px);';
+
+  // 底部日期胶囊：贴着竖线，靠近两端时向内收，避免被容器裁掉
+  var tagX=layer.querySelector('.ch-x');
+  var tx=Math.max(size.l+30,Math.min(size.l+size.w-30,sx));
+  tagX.textContent=_etfDateLabel(xs[idx]);
+  tagX.style.cssText='position:absolute;transform:translate(-50%,0);top:'+(size.t+size.h+22)+'px;left:'+tx+'px;';
+
+  // 光标所在高度对应的数值，统一放在右轴外侧：
+  // 有右轴时给上证指数点位（红底），归一化模式下没有右轴，就给左侧「区间指数」（深底）。
+  // 放在同一侧而不是两边各放一个，左侧竖排轴标题才不会被压住。
+  var tagR=layer.querySelector('.ch-yr');
+  var y2=(state.mode==='ABS'&&fl.yaxis2)?fl.yaxis2:null;
+  var onRight=y2?true:false;
+  var yv=onRight?_etfPixVal(y2,yPix,true):_etfPixVal(fl.yaxis,yPix,true);
+  if(yv!==null){
+    tagR.textContent=onRight?yv.toFixed(0):yv.toFixed(1);
+    tagR.style.cssText='position:absolute;top:'+Math.round(yPix-8)+'px;'
+      +'left:'+(size.l+size.w+2)+'px;width:auto;'
+      +(onRight?'':'background:#3c4043;');
+    tagR.style.display='';
+  }else{ tagR.style.display='none'; }
+
+  // 各序列在当天的落点
+  var series=_etfView.series, pool=_etfDotPool(layer,series.length+1), used=0;
+  var place=function(val,color,axis){
+    if(val===null||val===undefined||!isFinite(Number(val))) return;
+    if(used>=pool.length) return;
+    var py=axis._offset+axis.d2p(Number(val));
+    if(!isFinite(py)) return;
+    var dot=pool[used++];
+    dot.style.display='';
+    dot.style.left=Math.round(sx)+'px';
+    dot.style.top=Math.round(py)+'px';
+    dot.style.background=color;
+  };
+  for(var i=0;i<series.length;i++) place(series[i].y[idx],series[i].color,fl.yaxis);
+  var ix=_etfView.index;
+  if(ix&&ix.color) place(ix.y[idx],ix.color,y2||fl.yaxis);
+  for(var j=used;j<pool.length;j++) pool[j].style.display='none';
+
+  layer.style.transition='';
+  layer.style.opacity='1';
+}
+
+// ===== 点击固定：把当天的逐只份额明细钉在左上角 =====
+function _etfReadout(gd){
+  var box=gd.querySelector('.etf-readout');
+  if(box) return box;
+  if(getComputedStyle(gd).position==='static') gd.style.position='relative';
+  box=document.createElement('div');
+  box.className='etf-readout';
+  gd.appendChild(box);
+  return box;
+}
+
+function _etfShowReadout(gd,idx,onlyIdx){
+  var xs=_etfView.x, series=_etfView.series;
+  if(idx<0||idx>=xs.length) return;
+  // onlyIdx 有值时只列这一条（移动端点按只关心手指点到的那只 ETF）
+  var list=series;
+  if(typeof onlyIdx==='number'&&onlyIdx>=0&&onlyIdx<series.length) list=[series[onlyIdx]];
+  var html='<div class="ro-head"><span>'+_etfDateLabel(xs[idx])
+    +(state.mode==='BASE100'?' · 区间指数':'')+'</span>'
+    +'<em>'+(isMobileViewport()?'几秒后自动收起':'点击图外或 Esc 收起')+'</em></div>';
+  for(var i=0;i<list.length;i++){
+    var s=list[i], y=s.y, val=y[idx];
+    var chg='<span class="ro-chg">—</span>';
+    var prev=idx>0?y[idx-1]:null;
+    if(val!==null&&val!==undefined&&prev!==null&&prev!==undefined
+       &&isFinite(Number(val))&&isFinite(Number(prev))&&Number(prev)!==0){
+      var diff=Number(val)-Number(prev);
+      chg='<span class="ro-chg '+(diff>=0?'positive':'negative')+'">'
+        +(diff>=0?'+':'')+fmtNumber(diff,2)+'</span>';
+    }
+    html+='<div class="ro-row"><i class="ro-dot" style="background:'+s.color+'"></i>'
+      +'<span class="ro-name">'+s.name+'</span>'
+      +'<span class="ro-val">'+(val===null||val===undefined?'—':fmtNumber(val,2))+'</span>'
+      +chg+'</div>';
+  }
+  var ix=_etfView.index;
+  if(ix&&ix.color&&ix.y[idx]!==null&&ix.y[idx]!==undefined){
+    html+='<div class="ro-row ro-idx"><i class="ro-dot" style="background:'+ix.color+'"></i>'
+      +'<span class="ro-name">上证指数</span>'
+      +'<span class="ro-val">'+fmtNumber(ix.y[idx],2)+'</span></div>';
+  }
+  var box=_etfReadout(gd);
+  box.innerHTML=html;
+  // 贴着绘图区左上角，不压住左侧的刻度与竖排轴标题
+  var fl=gd._fullLayout;
+  box.style.left=((fl&&fl._size?fl._size.l:8)+8)+'px';
+  box.style.transition='';
+  box.style.opacity='1';
+  box.style.display='block';
+}
+
+function _etfHideReadout(gd){
+  var box=gd.querySelector('.etf-readout');
+  if(box){ box.style.display='none'; box.innerHTML=''; }
 }
 
 function _etfClearCross(gd){
   if(_etfCrossTimer){ clearTimeout(_etfCrossTimer); _etfCrossTimer=null; }
   var layer=gd.querySelector('.etf-crosshair-layer');
   if(layer){ layer.style.transition=''; layer.style.opacity='0'; }
-  var hl=gd.querySelector('.hoverlayer');
-  if(hl){ hl.style.transition=''; hl.style.opacity=''; }
+  var box=gd.querySelector('.etf-readout');
+  if(box){ box.style.transition=''; box.style.opacity='1'; }
+  _etfHideReadout(gd);
 }
 
 function bindMobileTapHover(gd){
@@ -449,83 +625,106 @@ function bindMobileTapHover(gd){
       return;
     }
     var pt=evt.points[0];
-    try{ Plotly.Fx.hover(gd,[{curveNumber:pt.curveNumber,pointNumber:pt.pointNumber}]); }catch(e){}
-    _etfDrawCross(gd,pt);
-    // 1.5 秒后一起淡出：十字线留 25%（还能看出位置），数值框留 35%（还能读）
+    var idx=(typeof pt.pointNumber==='number')
+      ?pt.pointNumber:_etfNearestIdx(gd,pt.xaxis?pt.xaxis._offset+pt.xaxis.d2p(pt.x):0);
+    var yPix=(pt.yaxis&&isFinite(pt.yaxis.d2p(pt.y)))
+      ?pt.yaxis._offset+pt.yaxis.d2p(pt.y):null;
+    if(idx<0) return;
+    _etfShowIndex(gd,idx,yPix);
+    _etfShowReadout(gd,idx,pt.curveNumber);
+    // 2.6 秒后一起淡出；再点一下会重新计时
     _etfCrossTimer=setTimeout(function(){
       var layer=gd.querySelector('.etf-crosshair-layer');
-      if(layer){ layer.style.transition='opacity .6s ease'; layer.style.opacity='0.25'; }
-      var hl=gd.querySelector('.hoverlayer');
-      if(hl){ hl.style.transition='opacity .6s ease'; hl.style.opacity='0.35'; }
-    },1500);
+      if(layer){ layer.style.transition='opacity .6s ease'; layer.style.opacity='0'; }
+      var box=gd.querySelector('.etf-readout');
+      if(box){ box.style.transition='opacity .6s ease'; box.style.opacity='0'; }
+      _etfCrossTimer=setTimeout(function(){ _etfHideReadout(gd); },700);
+    },2600);
   });
 }
-// ===== 桌面端：鼠标静止满 1 秒才显示数值浮层 =====
-// 不改 Plotly 的 hover 计算（浮层内容仍随鼠标实时更新），只门控 .hoverlayer 的可见性：
-// 鼠标一动就藏起来并重置计时，停满 ETF_HOVER_DELAY 才放出来。
-// 这样扫过折线时不会再一路弹浮层，读数时又不用额外点击。
-var ETF_HOVER_DELAY=1000;
-var _etfHoverTimer=null;
-
-function _etfHoverSuppress(gd){
-  gd.classList.remove('etf-hover-ready');
-  if(_etfHoverTimer){ clearTimeout(_etfHoverTimer); _etfHoverTimer=null; }
-}
-
-function _etfHoverRelease(gd){
-  var hl=gd.querySelector('.hoverlayer');
-  if(!hl) return;
-  // 移到空白区域 / 图外时 Plotly 会留下空的 hoverlayer，别把空气放出来
-  var texts=hl.querySelectorAll('text');
-  var hasText=false;
-  for(var i=0;i<texts.length;i++){
-    if((texts[i].textContent||'').trim()){ hasText=true; break; }
-  }
-  if(!hasText) return;
-  gd.classList.add('etf-hover-ready');
-}
-
-function bindDelayedHover(gd){
-  if(!gd||isMobileViewport()) return;
-  if(gd._etfDelayedHoverBound) return;
-  gd._etfDelayedHoverBound=true;
-  var restart=function(){
-    _etfHoverSuppress(gd);
-    _etfHoverTimer=setTimeout(function(){
-      _etfHoverTimer=null;
-      _etfHoverRelease(gd);
-    },ETF_HOVER_DELAY);
-  };
-  gd.addEventListener('mousemove',restart);
-  gd.addEventListener('mouseleave',function(){ _etfHoverSuppress(gd); });
-  // 拖拽缩放 / 点击时不希望浮层跟着乱闪
-  gd.addEventListener('mousedown',function(){ _etfHoverSuppress(gd); });
-}
-
-// ===== 桌面端：鼠标当前位置画十字虚线（跟量化看板一致） =====
-// 数值浮层延迟 1 秒才出，但十字线必须即时跟随，否则不知道自己在看哪一天。
-// 只按像素画，不做数据吸附，跟鼠标严丝合缝；拖拽缩放期间收起，避免来回乱闪。
+// ===== 桌面端：悬停即时出十字线，点击固定当天明细 =====
+// 竖线吸附到交易日，横线跟随光标；底部日期与左右轴数值都由我们自己画，
+// 因此可以把 Plotly 原生 hover 整体关掉（hovermode:false），折线不再被浮层遮住。
 function bindDesktopCrosshair(gd){
   if(!gd||isMobileViewport()) return;
   if(gd._etfCrossBound) return;
   gd._etfCrossBound=true;
-  var dragging=false;
-  gd.addEventListener('mousemove',function(ev){
-    if(dragging){ _etfHideCross(gd); return; }
+
+  var dragging=false, moved=false, downX=0, downY=0, raf=0, px=0, py=0;
+
+  var paint=function(){
+    raf=0;
     var fl=gd._fullLayout;
     if(!fl||!fl._size){ _etfHideCross(gd); return; }
+    // 固定状态下即使光标移出绘图区也保留读数，只让横线跟着光标走
+    if(_etfPinned!==null){ _etfShowIndex(gd,_etfPinned,py); return; }
+    var size=fl._size;
+    if(px<size.l-2||px>size.l+size.w+2||py<size.t-2||py>size.t+size.h+2){ _etfHideCross(gd); return; }
+    var idx=_etfNearestIdx(gd,px);
+    if(idx>=0) _etfShowIndex(gd,idx,py);
+  };
+
+  gd.addEventListener('mousemove',function(ev){
+    var rect=gd.getBoundingClientRect();
+    px=ev.clientX-rect.left; py=ev.clientY-rect.top;
+    if(dragging){
+      // 拖拽框选缩放时收起，避免线跟着乱闪；位移超过 4px 判定为拖拽而非点击
+      if(Math.abs(ev.clientX-downX)>4||Math.abs(ev.clientY-downY)>4){
+        moved=true;
+        _etfHideCross(gd);
+      }
+      return;
+    }
+    if(!raf) raf=requestAnimationFrame(paint);
+  });
+
+  gd.addEventListener('mouseleave',function(){
+    if(_etfPinned!==null) return;   // 固定状态下保留读数，方便移开鼠标慢慢看
+    _etfHideCross(gd);
+  });
+
+  gd.addEventListener('mousedown',function(ev){
+    if(ev.target&&ev.target.closest&&ev.target.closest('.etf-readout')) return;
+    dragging=true; moved=false;
+    downX=ev.clientX; downY=ev.clientY;
+  });
+
+  window.addEventListener('mouseup',function(ev){
+    if(!dragging) return;
+    dragging=false;
+    if(moved){ _etfUnpin(gd); return; }
+    var fl=gd._fullLayout;
+    if(!fl||!fl._size) return;
     var rect=gd.getBoundingClientRect();
     var x=ev.clientX-rect.left, y=ev.clientY-rect.top, size=fl._size;
-    if(x<size.l||x>size.l+size.w||y<size.t||y>size.t+size.h){ _etfHideCross(gd); return; }
-    _etfSetCrossPix(gd,x,y);
+    if(x<size.l||x>size.l+size.w||y<size.t||y>size.t+size.h){ _etfUnpin(gd); return; }
+    var idx=_etfNearestIdx(gd,x);
+    if(idx<0) return;
+    if(_etfPinned===idx){ _etfUnpin(gd); return; }
+    _etfPin(gd,idx,y);
   });
-  gd.addEventListener('mouseleave',function(){ _etfHideCross(gd); });
-  gd.addEventListener('mousedown',function(){ dragging=true; _etfHideCross(gd); });
-  window.addEventListener('mouseup',function(){ dragging=false; });
+
+  document.addEventListener('keydown',function(ev){
+    if(ev.key==='Escape') _etfUnpin(gd);
+  });
+
   // 缩放 / 切换区间会重算坐标系，旧位置的线已经不准了，先收起
   if(typeof gd.on==='function'){
-    try{ gd.on('plotly_relayout',function(){ _etfHideCross(gd); }); }catch(e){}
+    try{ gd.on('plotly_relayout',function(){ _etfUnpin(gd); }); }catch(e){}
   }
+}
+
+function _etfPin(gd,idx,yPix){
+  _etfPinned=idx;
+  _etfShowIndex(gd,idx,yPix);
+  _etfShowReadout(gd,idx);
+}
+
+function _etfUnpin(gd){
+  if(_etfPinned===null) return;
+  _etfPinned=null;
+  _etfHideReadout(gd);
+  _etfHideCross(gd);
 }
 
 function rowStats(t){
