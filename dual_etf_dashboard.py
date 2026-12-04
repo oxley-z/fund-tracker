@@ -1038,8 +1038,10 @@ def _tencent_kline(code, count=160):
     """腾讯日 K 兜底：返回 [(date, close, pct, amount_yi)]。
 
     东财 push2his 会按出口 IP 突发限流（连续 20 次以后常见 RemoteDisconnected），
-    此时退到腾讯：它给 OHLC + 成交量（手），成交额按「量 × 收盘价」估算，
-    与东财口径的误差在 1% 上下，足够撑住 20 日均额与近 30 日 sparkline。
+    此时退到腾讯：它给 OHLC + 成交量（手）。成交额按「量 × 四价均值」估算 ——
+    只用收盘价会在单边行情里系统性偏低（实测 12-04 大跌日 159915 低估 2.7%），
+    换成开高低收四价均值后误差压到 0.5% 以内。
+    当日成交额不用估算：由 _tencent_quote 的真实字段覆盖，见 fetch_etf_quotes。
     """
     sym = ('sh' if str(code)[0] in '56' else 'sz') + str(code)
     url = f'https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={sym},day,,,{count},'
@@ -1052,12 +1054,15 @@ def _tencent_kline(code, count=160):
         if len(item) < 6:
             continue
         try:
-            close = float(item[2])
+            op, close = float(item[1]), float(item[2])
+            hi, lo = float(item[3]), float(item[4])
             volume = float(item[5])
         except (ValueError, TypeError):
             continue
         pct = ((close / prev - 1) * 100) if prev else 0.0
-        out.append((item[0], round(close, 4), round(pct, 2), round(volume * 100 * close / 1e8, 4)))
+        px = [p for p in (op, close, hi, lo) if p > 0]
+        avg = sum(px) / len(px) if px else close
+        out.append((item[0], round(close, 4), round(pct, 2), round(volume * 100 * avg / 1e8, 4)))
         prev = close
     return out
 
@@ -1077,6 +1082,8 @@ def fetch_etf_quotes(codes=None):
         'Accept': '*/*',
     }
     ok = fail = fallback = 0
+    # 东财不可用时才去取腾讯实时快照（批量一次，20 只共用），用来校正当日成交额
+    spot_holder = {}
     for code in codes:
         url = (
             'https://push2his.eastmoney.com/api/qt/stock/kline/get'
@@ -1114,12 +1121,33 @@ def fetch_etf_quotes(codes=None):
             # 东财不可用：用腾讯日 K 补「缓存里还没有的日期」，已有数据不覆盖
             try:
                 rows = store.setdefault(code, {})
-                added = 0
-                for d, close, pct, amount in _tencent_kline(code):
+                kl = _tencent_kline(code)
+                last_d = kl[-1][0] if kl else None
+                # 当日成交额取腾讯实时接口的真实字段：量 × 均价只是估算，
+                # 12-04 单边下跌日实测 159915 低估 2.7%（185.06 vs 190.24）
+                if not spot_holder.get('done'):
+                    spot_holder['done'] = True
+                    try:
+                        spot_holder['data'] = _tencent_quote(codes)
+                    except Exception:
+                        spot_holder['data'] = {}
+                s = (spot_holder.get('data') or {}).get(code) or {}
+                # 只认日期对得上的快照，盘前跑时腾讯可能还停在上一交易日
+                real = s.get('amount_yi') if (s.get('date') and s.get('date') == last_d) else None
+                touched = 0
+                for d, close, pct, amount in kl:
+                    if last_d and d == last_d and real:
+                        amount = real
                     if d not in rows:
                         rows[d] = [close, pct, amount]
-                        added += 1
-                if added:
+                        touched += 1
+                    elif last_d and d == last_d and real:
+                        # 缓存里当天可能是早前估算写进去的，与真实成交额不等就纠正
+                        old = rows[d][2] if len(rows[d]) > 2 else None
+                        if old is None or abs(old - amount) > 1e-6:
+                            rows[d] = [close, pct, amount]
+                            touched += 1
+                if touched:
                     fallback += 1
                 else:
                     fail += 1
@@ -1127,7 +1155,9 @@ def fetch_etf_quotes(codes=None):
                 fail += 1
                 print(f'   [行情] {code} 日 K 获取失败，沿用缓存: {str(e)[:70]}')
         time.sleep(0.15)
-    if ok:
+    # 东财全灭但腾讯兜底成功时也要落盘：否则每次跑都从旧缓存重抓，
+    # 当日真实成交额永远写不进去（12-04 实测踩到）
+    if ok or fallback:
         # 只留最近 QUOTE_KEEP_DAYS 个交易日：20 日均额要 21 天、sparkline 要 30 天，
         # 再多的历史对页面没用，却会让仓库每天多背 200KB
         store = {
