@@ -123,6 +123,9 @@ for _g, _items in ETF_GROUPS.items():
         # 先出现的组优先：重叠代码归「宽基」，避免宽基表被拆散
         ETF_GROUP_OF.setdefault(_code, _g)
 
+# 汪汪队 20 只（分钟观测按这批代码合计）
+HUIJIN_CODES: list[str] = [c for c, _t in ETF_GROUPS["汪汪队"]]
+
 # ── 美股主动 QDII：与 main.py 的 US_ACTIVE_CODES 同一份 51 只 ──
 # 第三列是「参考基准」：QDII 场外基金没有盘中市场价，只能拿美股指数涨幅当参考。
 # 名称里带 日本 / 中韩 / 亚洲 / 新兴 的，跟纳指100、标普500 都不搭，标 None，
@@ -564,6 +567,81 @@ def _gt_code(code: str) -> str:
     return ("sh" if code[:1] in ("5", "6", "9") else "sz") + code
 
 
+def _trends_minutes(session: requests.Session, secid: str) -> tuple[str, list[list]]:
+    """东财分时：返回 (交易日, [[HH:MM, 收盘价, 成交额元], ...])（当日，含集合竞价）。"""
+    url = "https://push2his.eastmoney.com/api/qt/stock/trends2/get"
+    params = {
+        "secid": secid,
+        "fields1": "f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,f13",
+        "fields2": "f51,f52,f53,f54,f55,f56,f57,f58",
+        "iscr": 0, "ndays": 1,
+    }
+    j = _json(session, url, params=params, headers=EM_HEADERS)
+    data = (j or {}).get("data") or {}
+    out: list[list] = []
+    day = ""
+    for row in data.get("trends") or []:
+        parts = str(row).split(",")
+        if len(parts) < 7:
+            continue
+        try:
+            stamp = parts[0].split(" ")
+            hhmm = stamp[-1]
+            if len(stamp) > 1 and not day:
+                day = stamp[0]
+            price = float(parts[2])
+            amount = float(parts[6])
+        except (TypeError, ValueError):
+            continue
+        out.append([hhmm, price, amount])
+    return day, out
+
+
+def fetch_minute_flow(session: requests.Session, codes: list[str],
+                      quiet: bool = False) -> Optional[dict]:
+    """汪汪队：今日「每分钟成交额合计」+ 上证综指分钟点位。
+
+    为什么按分钟累加 20 只：单只 ETF 的分钟成交额小且噪声大，20 只合计才是
+    「汇金名单这批宽基今天资金在哪个时段动手」的可读信号。
+    东财分时是逐只接口，20 只 + 指数共 21 个请求，串行约 4~6 秒；
+    失败就整块返回 None（前端沿用上一轮）。
+    """
+    day, idx_rows = _trends_minutes(session, "1.000001")
+    if not idx_rows:
+        log("  [warn] 分钟观测：上证指数分时拿不到，跳过", quiet)
+        return None
+    amt: dict[str, float] = {}
+    ok = 0
+    for code in codes:
+        try:
+            _day, rows = _trends_minutes(session, _secid(code))
+        except Exception as e:  # noqa: BLE001
+            log(f"  [warn] 分钟观测 {code}: {type(e).__name__}", quiet)
+            continue
+        if not rows:
+            continue
+        ok += 1
+        for hhmm, _price, amount in rows:
+            amt[hhmm] = amt.get(hhmm, 0.0) + amount
+        _throttle()
+    if ok < max(6, len(codes) // 3):
+        log(f"  [warn] 分钟观测：仅 {ok}/{len(codes)} 只取到，数据不完整，跳过", quiet)
+        return None
+
+    t: list[str] = []
+    amt_yi: list[float] = []
+    idx_px: list[Optional[float]] = []
+    for hhmm, price, _amount in idx_rows:
+        t.append(hhmm)
+        amt_yi.append(round(amt.get(hhmm, 0.0) / 1e8, 3))
+        idx_px.append(round(price, 2) if price else None)
+    return {
+        "date": day or now_beijing().strftime("%Y-%m-%d"),
+        "t": t, "amt": amt_yi, "idx": idx_px,
+        "codes": ok, "total": round(sum(amt_yi), 2),
+    }
+
+
 def fetch_etf_iopv(session: requests.Session) -> dict[str, dict]:
     """腾讯行情：一次批量取全部 ETF 的 IOPV 与溢价率（实测 44 只单请求 0.5s / 417 字符）。
 
@@ -976,11 +1054,17 @@ def fetch_all(quiet: bool = False,
         us_bench, us_funds, us_failed, us_meta = {}, [], ["us"], {"cached": False, "age": 0}
     failed.extend(us_failed)
 
+    try:
+        minute = fetch_minute_flow(session, HUIJIN_CODES, quiet=quiet)
+    except Exception as e:  # noqa: BLE001
+        log(f"  [warn] 分钟观测失败: {type(e).__name__}: {e}", quiet)
+        minute = None
+
     # 保持 MACRO_KEYS 的固定顺序，方便人眼 diff
     quotes = {k: quotes.get(k) for k in MACRO_KEYS}
     return quotes, {"rows": etf_rows,
                     "us": {"bench": us_bench, "funds": us_funds},
-                    "us_meta": us_meta}, failed, trade_date
+                    "us_meta": us_meta, "minute": minute}, failed, trade_date
 
 
 def main() -> int:
@@ -1066,9 +1150,14 @@ def main() -> int:
         old_at = prev_us.get("nav_checked_at")
         nav_at = old_at if isinstance(old_at, str) and old_at else None
 
+    minute = etf_meta.get("minute")
+    if not minute and isinstance(previous.get("minute"), dict):
+        minute = previous["minute"]      # 本轮拿不到就沿用上一轮的分时，不留空白
+
     payload = {
         "updated_at_beijing": now_beijing().strftime("%Y-%m-%d %H:%M:%S"),
         "trade_date": trade_date,
+        "minute": minute or {},
         "stale": bool(stale_keys),
         "stale_keys": stale_keys,
         "quotes": quotes,

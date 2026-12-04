@@ -107,6 +107,26 @@ a:hover{text-decoration:underline}
 .badge.open .dot{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 
+/* ── 汪汪队：盘中分钟观测 ── */
+.minute{display:none; padding:10px 14px 8px; border-bottom:1px solid var(--border);
+  background:linear-gradient(180deg, var(--chip-bg), transparent)}
+.minute.on{display:block}
+.minute .mh{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:4px}
+.minute .mh b{font-size:12.5px; font-weight:600}
+.minute .msub{font-size:11.5px; color:var(--muted)}
+.minute .mleg{margin-left:auto; display:flex; align-items:center; gap:12px; font-size:11px; color:var(--muted)}
+.minute .mleg i{display:inline-block; vertical-align:middle; margin-right:4px}
+.minute .mleg i.bar{width:9px; height:9px; border-radius:2px; background:#5b8def}
+.minute .mleg i.ln{width:14px; height:2px; border-radius:1px; background:var(--up)}
+.mchart{position:relative}
+.mchart svg{display:block; width:100%; height:auto}
+.mtip{position:absolute; pointer-events:none; opacity:0; transition:opacity .12s; z-index:3;
+  padding:5px 8px; border-radius:6px; font-size:11px; line-height:1.55; white-space:nowrap;
+  background:var(--card); border:1px solid var(--border); box-shadow:0 6px 18px rgba(16,24,40,.18)}
+.mtip .k{color:var(--muted)}
+.mtip b{font-family:var(--mono); font-variant-numeric:tabular-nums}
+.mempty{padding:16px; text-align:center; color:var(--muted); font-size:12px}
+
 /* 窄屏按列裁剪左表次要列，避免横向滚动把「成交额 / 更新」推出视野 */
 @media (max-width:1460px){
   #etfTable th:nth-child(7), #etfTable td:nth-child(7){display:none}
@@ -205,6 +225,18 @@ footer b{color:var(--sub); font-weight:500}
         <span class="spacer"></span>
         <span class="hint" id="cnHint">—</span>
         <span class="badge halt" id="cnBadge"><span class="dot"></span><span id="cnBadgeTxt">—</span></span>
+      </div>
+      <!-- 只在「汪汪队」页签展开：20 只合计的分钟成交额 + 上证综指 -->
+      <div class="minute" id="huiMinute">
+        <div class="mh">
+          <b>汪汪队 · 盘中分钟观测</b>
+          <span class="msub" id="mSub">—</span>
+          <span class="mleg">
+            <span><i class="bar"></i>分钟成交额（亿元）</span>
+            <span><i class="ln"></i>上证综指（点，右轴）</span>
+          </span>
+        </div>
+        <div class="mchart" id="mChart"><div class="mempty">正在加载…</div></div>
       </div>
       <div class="table-wrap">
         <table id="etfTable">
@@ -341,7 +373,8 @@ footer b{color:var(--sub); font-weight:500}
     lastSnapFetch: 0,
     timer: null,
     paused: false,
-    etfFilter: 'all',   // 场内 ETF 筛选：all | cn | ndx | spx | global
+    etfFilter: 'all',   // 场内 ETF 筛选：all | cn | hui | ndx | spx | global
+    minute: null,       // 汪汪队今日分钟成交额 + 上证综指分时
     cnSort: null,       // {key:'pct'|'prem', dir:±1}，null = 原始顺序
     usSort: null        // {key:'pct'|'bench', dir:±1}
   };
@@ -526,6 +559,7 @@ footer b{color:var(--sub); font-weight:500}
       tabs[i].classList.toggle('on', tabs[i].getAttribute('data-f') === key);
     }
     layoutCN();
+    syncMinute();
   }
 
   // 统一收口：按筛选决定显隐，按当前排序决定顺序，隐藏行扔到表尾
@@ -872,6 +906,9 @@ footer b{color:var(--sub); font-weight:500}
       if (!Object.keys(CN_REF).length || rerender) renderCN(state.etf);
       else state.etf.forEach(function (r) { updateCN(r, false); });
 
+      if (j.minute && j.minute.t && j.minute.t.length) state.minute = j.minute;
+      syncMinute();
+
       var ua = j.us_active || {};
       state.bench = Object.assign({}, ua.bench || {}, state.bench);
       state.us = Array.isArray(ua.funds) ? ua.funds : [];
@@ -882,6 +919,128 @@ footer b{color:var(--sub); font-weight:500}
       // 快照拿不到不影响行情本身，静默降级
       return false;
     });
+  }
+
+  // ============ 汪汪队 · 盘中分钟观测 ============
+  // 柱＝20 只汇金名单 ETF 当分钟成交额合计（亿元），线＝上证综指（右轴）。
+  // 数据由 live_quotes.py 抓东财分时后按分钟累加，随快照一起下发。
+  function renderMinute() {
+    var host = $('#mChart');
+    if (!host) return;
+    var M = state.minute;
+    var sub = $('#mSub');
+    if (!M || !M.t || !M.t.length) {
+      host.innerHTML = '<div class="mempty">今日分钟数据暂不可用（数据源未返回，收盘后仍会保留当日分时）</div>';
+      if (sub) sub.textContent = '—';
+      return;
+    }
+    var n = M.t.length, amt = M.amt || [], idx = M.idx || [];
+    var amax = 0, i, v;
+    for (i = 0; i < n; i++) { v = num(amt[i]); if (v !== null && v > amax) amax = v; }
+    if (!amax) amax = 1;
+    var iv = [];
+    for (i = 0; i < n; i++) { v = num(idx[i]); if (v !== null) iv.push(v); }
+    var imin = iv.length ? Math.min.apply(null, iv) : 0;
+    var imax = iv.length ? Math.max.apply(null, iv) : 1;
+    if (imax - imin < 0.5) { imin -= 1; imax += 1; }
+    var ipad = (imax - imin) * 0.12;
+    imin -= ipad; imax += ipad;
+
+    var W = Math.max(300, host.clientWidth || 640), H = 198;
+    var L = 46, R = 48, T = 10, B = 24;
+    var pw = Math.max(80, W - L - R), ph = H - T - B;
+    var sx = pw / n, bw = Math.max(1, Math.min(9, sx * 0.7));
+
+    function yA(x) { return T + ph - (x / amax) * ph; }
+    function yI(x) { return T + ph - ((x - imin) / (imax - imin)) * ph; }
+
+    var g = '';
+    for (var k = 0; k <= 4; k++) {
+      var lv = amax * k / 4, ly = yA(lv);
+      g += '<line x1="' + L + '" y1="' + ly.toFixed(1) + '" x2="' + (L + pw) + '" y2="' + ly.toFixed(1) +
+        '" style="stroke:var(--border);stroke-width:1"/>' +
+        '<text x="' + (L - 6) + '" y="' + (ly + 3.5).toFixed(1) + '" text-anchor="end" ' +
+        'style="fill:var(--muted);font-size:10px">' + (lv >= 10 ? lv.toFixed(0) : lv.toFixed(1)) + '</text>';
+      var rv = imin + (imax - imin) * k / 4, ry = yI(rv);
+      g += '<text x="' + (L + pw + 6) + '" y="' + (ry + 3.5).toFixed(1) +
+        '" style="fill:var(--up);font-size:10px">' + rv.toFixed(0) + '</text>';
+    }
+    // 柱
+    var bars = '';
+    for (i = 0; i < n; i++) {
+      v = num(amt[i]) || 0;
+      if (v <= 0) continue;
+      var hgt = T + ph - yA(v);
+      bars += '<rect x="' + (L + i * sx + (sx - bw) / 2).toFixed(1) + '" y="' + yA(v).toFixed(1) +
+        '" width="' + bw.toFixed(1) + '" height="' + hgt.toFixed(1) + '" rx="' + Math.min(1.5, bw / 2) +
+        '" style="fill:#5b8def;opacity:.82"/>';
+    }
+    // 上证综指折线
+    var d = '', started = false;
+    for (i = 0; i < n; i++) {
+      v = num(idx[i]);
+      var px = L + i * sx + sx / 2;
+      if (v === null) { started = false; continue; }
+      d += (started ? 'L' : 'M') + px.toFixed(1) + ' ' + yI(v).toFixed(1) + ' ';
+      started = true;
+    }
+    // 时间刻度：整点/半点
+    var xt = '';
+    for (i = 0; i < n; i++) {
+      if (!/:(00|30)$/.test(M.t[i])) continue;
+      var tx = L + i * sx + sx / 2;
+      var anchor = (i < 3) ? 'start' : (i > n - 4 ? 'end' : 'middle');
+      xt += '<text x="' + tx.toFixed(1) + '" y="' + (T + ph + 15) + '" text-anchor="' + anchor +
+        '" style="fill:var(--muted);font-size:10px">' + M.t[i] + '</text>';
+    }
+
+    host.innerHTML =
+      '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">' +
+        g + bars +
+        '<path d="' + d + '" fill="none" style="stroke:var(--up);stroke-width:1.6" ' +
+          'stroke-linejoin="round" stroke-linecap="round"/>' +
+        '<line id="mGuide" x1="0" y1="' + T + '" x2="0" y2="' + (T + ph) +
+          '" style="stroke:var(--muted);stroke-width:1;opacity:0"/>' +
+        xt +
+      '</svg><div class="mtip" id="mTip"></div>';
+
+    if (sub) {
+      sub.textContent = (M.date || '') + ' · ' + (M.codes || 0) + ' 只合计 ' +
+        fmt(M.total, 2) + ' 亿 · 峰值 ' + fmt(amax, 2) + ' 亿/分';
+    }
+
+    var svg = host.querySelector('svg'), tip = host.querySelector('#mTip'),
+        guide = host.querySelector('#mGuide');
+    svg.addEventListener('mousemove', function (ev) {
+      var box = svg.getBoundingClientRect();
+      var x = (ev.clientX - box.left) * (W / box.width);
+      var i2 = Math.round((x - L - sx / 2) / sx);
+      if (i2 < 0 || i2 >= n) { tip.style.opacity = '0'; guide.style.opacity = '0'; return; }
+      var gx = L + i2 * sx + sx / 2;
+      guide.setAttribute('x1', gx); guide.setAttribute('x2', gx);
+      guide.style.opacity = '.55';
+      var a2 = num(amt[i2]), p2 = num(idx[i2]);
+      tip.innerHTML = '<div class="k">' + M.t[i2] + '</div>' +
+        '<div>成交额 <b>' + (a2 === null ? '—' : a2.toFixed(2)) + '</b> 亿</div>' +
+        '<div>上证 <b style="color:var(--up)">' + (p2 === null ? '—' : p2.toFixed(2)) + '</b></div>';
+      tip.style.opacity = '1';
+      var left = gx / W * box.width + 14;
+      if (left + 110 > box.width) left = gx / W * box.width - 118;
+      tip.style.left = Math.max(2, left) + 'px';
+      tip.style.top = '6px';
+    });
+    svg.addEventListener('mouseleave', function () {
+      tip.style.opacity = '0'; guide.style.opacity = '0';
+    });
+  }
+
+  // 只在「汪汪队」页签下展示分钟图
+  function syncMinute() {
+    var box = $('#huiMinute');
+    if (!box) return;
+    var on = state.etfFilter === 'hui';
+    box.classList.toggle('on', on);
+    if (on) renderMinute();
   }
 
   // ============ 调度 ============
@@ -1024,6 +1183,13 @@ footer b{color:var(--sub); font-weight:500}
   setInterval(tickClock, 1000);
   paintSortArrows();
   buildTabs();
+  var _mResize = 0;
+  window.addEventListener('resize', function () {
+    clearTimeout(_mResize);
+    _mResize = setTimeout(function () {
+      if (state.etfFilter === 'hui') renderMinute();
+    }, 180);
+  });
   loadSnapshot(true).then(schedule);
 })();
 </script>

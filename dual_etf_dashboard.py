@@ -1968,8 +1968,15 @@ __DUAL_THEME_JS__
 
   /* ---------- crosshair / readout ---------- */
   .etf-cross{position:absolute;inset:0;pointer-events:none;z-index:4;opacity:0}
-  .etf-cross .v{position:absolute;width:1px;background:var(--muted);opacity:.55}
-  .etf-cross .h{position:absolute;height:1px;background:var(--muted);opacity:.35}
+  .etf-cross .v{position:absolute;width:1px;background:var(--muted);opacity:.6}
+  .etf-cross .h{position:absolute;height:1px;background:var(--muted);opacity:.3}
+  .etf-cross .dot{position:absolute;width:7px;height:7px;border-radius:50%;box-sizing:border-box;
+    border:1.5px solid var(--surface);box-shadow:0 0 0 .5px rgba(0,0,0,.28)}
+  /* 份额截至日期：与交易日不一致时提示交易所尚未发布 */
+  .pwait{display:inline-block;margin-left:8px;padding:1px 7px;border-radius:999px;
+    font-size:10.5px;font-weight:600;letter-spacing:0;vertical-align:middle;
+    background:var(--surface-soft);border:1px solid var(--border);color:var(--muted)}
+  .pwait.lag{background:rgba(217,119,6,.14);border-color:rgba(217,119,6,.5);color:var(--amber)}
   .etf-cross .dt{position:absolute;transform:translate(-50%,0);padding:2px 7px;border-radius:5px;
     background:var(--text);color:var(--surface);font-size:10.5px;white-space:nowrap}
   .etf-cross .vv{position:absolute;padding:2px 6px;border-radius:5px;background:var(--text);color:var(--surface);
@@ -1989,6 +1996,16 @@ __DUAL_THEME_JS__
   .readout.wide{max-width:352px;min-width:300px}
   .readout .rgrid{display:flex;gap:12px;align-items:flex-start}
   .readout .rcol{flex:1;min-width:0}
+
+  /* ---------- 相关站点 ---------- */
+  .sites{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:10px;
+    padding:7px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-soft)}
+  .sites .slab{font-size:11px;color:var(--muted);font-weight:600;margin-right:2px}
+  .sites .sp{flex:1 1 0;min-width:4px}
+  .sites a{font-size:11.5px;color:var(--blue);text-decoration:none;padding:3px 9px;border-radius:999px;
+    border:1px solid var(--border);background:var(--surface);white-space:nowrap;transition:.15s}
+  .sites a:hover{border-color:var(--blue);background:var(--surface);text-decoration:none}
+  @media(max-width:720px){.sites .sp{display:none}}
 
   /* ---------- table ---------- */
   .tblwrap{overflow-x:auto;margin-top:10px;border:1px solid var(--border);border-radius:8px}
@@ -2181,7 +2198,7 @@ __DUAL_THEME_CSS__
 <section class="panel">
   <div class="phead">
     <div>
-      <h3>份额走势</h3>
+      <h3>份额走势<span class="pwait" id="shareAsOf"></span></h3>
       <p id="chartNote">左轴：亿份 · 右轴：上证指数点位</p>
     </div>
     <div class="ctrls">
@@ -2220,6 +2237,16 @@ __DUAL_THEME_CSS__
       </select>
       <input type="text" id="q" placeholder="搜代码 / 名称 / 指数">
     </div>
+  </div>
+  <div class="sites">
+    <span class="slab">🔗 相关站点</span>
+    <a href="https://etf.maomaoci-a.com/" target="_blank" rel="noopener">毛毛刺 ETF</a>
+    <a href="https://brfg.github.io/etf-tracker/" target="_blank" rel="noopener">BRFG ETF Tracker</a>
+    <a href="https://hongligu.com/national-team/etf" target="_blank" rel="noopener">红利谷 · 国家队 ETF</a>
+    <span class="sp"></span>
+    <a href="https://quant.aohan.net/market-observe" target="_blank" rel="noopener">量化 · 市场观察</a>
+    <a href="https://etf-turnover-tracker.app.workbuddy.host/?sharecode=2V35TELSL4" target="_blank" rel="noopener">ETF 换手追踪</a>
+    <a href="https://jinke.app.workbuddy.host/" target="_blank" rel="noopener">金科 ETF</a>
   </div>
   <div class="tblwrap">
     <table>
@@ -3165,7 +3192,8 @@ var SNAP = __SNAP_JSON__;
     gd.querySelectorAll('.etf-cross').forEach(function(n){ n.remove(); });
     var l = document.createElement('div');
     l.className = 'etf-cross';
-    l.innerHTML = '<div class="v"></div><div class="h"></div><div class="dt"></div><div class="vv"></div>';
+    l.innerHTML = '<div class="v"></div><div class="h"></div><div class="dots"></div>'+
+                  '<div class="dt"></div><div class="vv"></div>';
     gd.appendChild(l);
     _layer = l;
     return l;
@@ -3177,14 +3205,33 @@ var SNAP = __SNAP_JSON__;
     if(ro) ro.style.display = 'none';
   }
 
+  // 一律用 Plotly 自己的坐标变换换算：category 轴的实际 range 未必是 [-0.5, n-0.5]
+  // （实测是 [0, n-1]，手算 (i+0.5)/n 会在两端各偏 2px），且用户拖拽平移后
+  // 手算「全区间线性映射」会整段错位，只有 p2l/l2p 才跟着当前 range 走。
   function nearestIdx(gd, px){
-    var fl = gd._fullLayout;
-    if(!fl || !fl._size) return -1;
-    var size = fl._size, n = SNAP.dates.length - startIdx();
-    if(n <= 0) return -1;
-    var t = (px - size.l) / size.w;
-    var i = Math.floor(t * n);
+    var fl = gd._fullLayout, ax = fl && fl.xaxis;
+    var n = SNAP.dates.length - startIdx();
+    if(!ax || n <= 0) return -1;
+    var i = Math.round(ax.p2l(px - ax._offset));
+    if(!isFinite(i)) return -1;
     return Math.max(0, Math.min(n-1, i));
+  }
+
+  // 在各条线对应的日期上打点，让「十字线落点」和「实际数据点」一眼对得上
+  function crossDots(gd, xPix, i){
+    var html = '';
+    (gd._fullData || []).forEach(function(t){
+      if(!t || t.type !== 'scatter' || !t.y) return;
+      var v = t.y[i];
+      if(v === null || v === undefined) return;
+      var ay = (t.yaxis === 'y2') ? gd._fullLayout.yaxis2 : gd._fullLayout.yaxis;
+      if(!ay || !ay._length) return;
+      var yp = ay._offset + ay.d2p(v);
+      if(!isFinite(yp) || yp < ay._offset - 1 || yp > ay._offset + ay._length + 1) return;
+      var col = (t.line && t.line.color) || (t.marker && t.marker.color) || '#888';
+      html += '<i class="dot" style="left:'+(xPix-3.5)+'px;top:'+(yp-3.5)+'px;background:'+col+'"></i>';
+    });
+    return html;
   }
 
   function showCross(gd, px, py){
@@ -3194,12 +3241,15 @@ var SNAP = __SNAP_JSON__;
     if(px < size.l-2 || px > size.l+size.w+2 || py < size.t-2 || py > size.t+size.h+2){ hideCross(); return; }
     var i = nearestIdx(gd, px);
     if(i < 0){ hideCross(); return; }
-    var xPix = size.l + (i + 0.5) / n * size.w;
+    var ax = fl.xaxis;
+    var xPix = ax._offset + ax.l2p(i);
     var layer = ensureLayer(gd);
     var v = layer.querySelector('.v'), h = layer.querySelector('.h'),
-        dt = layer.querySelector('.dt'), vv = layer.querySelector('.vv');
-    v.style.cssText = 'position:absolute;width:1px;left:'+Math.round(xPix)+'px;top:'+size.t+'px;height:'+size.h+'px;background:var(--muted);opacity:.45';
-    h.style.cssText = 'position:absolute;height:1px;top:'+Math.round(py)+'px;left:'+size.l+'px;width:'+size.w+'px;background:var(--muted);opacity:.28';
+        dt = layer.querySelector('.dt'), vv = layer.querySelector('.vv'),
+        dd = layer.querySelector('.dots');
+    v.style.cssText = 'position:absolute;width:1px;left:'+Math.round(xPix)+'px;top:'+size.t+'px;height:'+size.h+'px;background:var(--muted);opacity:.6';
+    h.style.cssText = 'position:absolute;height:1px;top:'+Math.round(py)+'px;left:'+size.l+'px;width:'+size.w+'px;background:var(--muted);opacity:.3';
+    if(dd) dd.innerHTML = crossDots(gd, xPix, i);
 
     var dateStr = SNAP.dates[startIdx()+i];
     dt.textContent = dateStr + ' ' + weekday(dateStr);
@@ -3207,14 +3257,10 @@ var SNAP = __SNAP_JSON__;
     dt.style.cssText = 'position:absolute;transform:translate(-50%,0);top:'+(size.t+size.h+22)+'px;left:'+tx+'px;'+
       'padding:2px 7px;border-radius:5px;background:var(--text);color:var(--surface);font-size:10.5px;white-space:nowrap';
 
-    // 右轴（或左轴）光标高度读数
+    // 右轴（或左轴）光标高度读数：同样交给 Plotly 的 p2d，对数轴也自动正确
     var ya = (st.mode==='ABS' && fl.yaxis2 && fl.yaxis2.visible) ? fl.yaxis2 : fl.yaxis;
-    var r0 = Number(ya.range[0]), r1 = Number(ya.range[1]);
-    var t = (py - (ya._offset||0)) / (ya._length||1);
-    // 对数轴的 range 是 log10，直接线性插值会得到错误的读数
-    var val = (ya.type === 'log')
-      ? Math.pow(10, Math.log10(r1) + (Math.log10(r0) - Math.log10(r1)) * t)
-      : r1 + (r0 - r1) * t;
+    var val = ya.p2d(py - (ya._offset || 0));
+    if(!isFinite(val)) val = 0;
     vv.textContent = (ya === fl.yaxis2) ? fmt(val,0) : fmt(val, st.mode==='ABS'?1:1);
     var right = (ya === fl.yaxis2);
     vv.style.cssText = 'position:absolute;top:'+Math.round(py-9)+'px;right:2px;padding:2px 6px;border-radius:5px;'+
@@ -3283,6 +3329,19 @@ var SNAP = __SNAP_JSON__;
     if(idxBox){
       idxBox.disabled = (st.mode==='LOG');
       idxBox.parentNode.style.opacity = (st.mode==='LOG') ? '.45' : '1';
+    }
+    // 份额日期与行情日期不一致 = 交易所当日份额还没发布，明确标出来，
+    // 否则用户只会看到「线画到昨天」，误以为是抓取坏了
+    var asof = el('shareAsOf');
+    if(asof){
+      var sd = SNAP.shares_date || '', td = SNAP.trade_date || '';
+      var lag = !!(sd && td && sd < td);
+      asof.className = 'pwait' + (lag ? ' lag' : '');
+      asof.textContent = sd ? ('截至 ' + sd + (lag ? ' · 今日待发布' : '')) : '';
+      asof.title = lag
+        ? ('行情已更新到 ' + td + '，但交易所当日份额数据尚未发布（通常在收盘后 21:00 前后），'+
+           '线暂时画到 ' + sd + '；数据一发布，下次构建会自动补上。')
+        : ('份额数据日期 ' + sd);
     }
     el('chartNote').textContent = st.focus
       ? '聚焦 '+byCode[st.focus].name+'（'+st.focus+'）· 仅显示该只与上证指数 · 下拉可切回全部标的'
