@@ -2024,8 +2024,24 @@ __DUAL_THEME_JS__
   .crypto .cflag{font-size:9.5px;font-weight:700;letter-spacing:.3px;padding:2px 6px;border-radius:4px;
     background:rgba(247,147,26,.13);color:#f7931a;border:1px solid rgba(247,147,26,.34)}
   .crypto .csub{font-size:11px;color:#828d9e;margin:5px 0 0;line-height:1.5}
-  .crypto .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:13px}
-  .ccard{background:rgba(255,255,255,.035);border:1px solid #272d39;border-radius:10px;padding:12px 14px 10px}
+  /* 子标签页：仿 QDII 监控的「现有监控 / 基金对比」形式，后续加密条目在此追加 */
+  .crypto .ctabs{display:flex;gap:6px;flex-wrap:wrap;margin:13px 0 0;border-bottom:1px solid #272d39}
+  .crypto .ctab{background:transparent;border:1px solid transparent;border-bottom:none;color:#8b96a6;
+    font-size:11.5px;font-weight:700;font-family:inherit;padding:6px 13px;border-radius:8px 8px 0 0;
+    cursor:pointer;transition:color .16s ease,background .16s ease;position:relative;top:1px;white-space:nowrap}
+  .crypto .ctab:hover{color:#c9d1dd}
+  .crypto .ctab.on{background:rgba(255,255,255,.06);border-color:#333b49;color:#f2f5f9}
+  .crypto .ctab.on::after{content:'';position:absolute;left:10px;right:10px;bottom:-1px;height:2px;
+    background:#f7931a;border-radius:2px}
+  .crypto .cpane{display:none}
+  .crypto .cpane.on{display:block}
+  .crypto .cbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:11px}
+  .crypto .cbar .clabel{font-size:10.5px;color:#6f7a8b}
+  /* 一个币种占一行：左侧读数、右侧图表 */
+  .crypto .cgrid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:11px}
+  .ccard{background:rgba(255,255,255,.035);border:1px solid #272d39;border-radius:10px;padding:12px 14px 10px;
+    display:grid;grid-template-columns:minmax(220px,282px) minmax(0,1fr);gap:16px;align-items:center}
+  .ccard .cbody{min-width:0}
   .ccard .ch{display:flex;align-items:center;gap:7px;margin-bottom:7px}
   .ccard .cdot{width:8px;height:8px;border-radius:50%;flex:none}
   .ccard .cn{font-size:12.5px;font-weight:700;color:#eef2f7}
@@ -2038,9 +2054,15 @@ __DUAL_THEME_JS__
   .ccard .cstats div{background:rgba(255,255,255,.045);border-radius:6px;padding:5px 8px;min-width:0}
   .ccard .cstats span{display:block;font-size:9.5px;color:#828d9e;margin-bottom:1px;white-space:nowrap;
     overflow:hidden;text-overflow:ellipsis}
-  .ccard .cstats b{font-size:12px;font-variant-numeric:tabular-nums;font-weight:700}
-  .ccard .cchart{position:relative}
+  .ccard .cstats b{font-size:12px;font-variant-numeric:tabular-nums;font-weight:700;color:#e8edf5}
+  .ccard .cchart{position:relative;min-width:0}
   .ccard svg{display:block;width:100%}
+  .ccard .cfoot{font-size:10px;color:#828d9e;margin-top:7px}
+  .ccard .cside{min-width:0;border-left:1px dashed #272d39;padding-left:15px}
+  .ccard .clab{font-size:9.5px;color:#6f7a8b;margin-bottom:6px;letter-spacing:.2px}
+  .ccard .ctks{display:flex;flex-wrap:wrap;gap:4px}
+  .ccard .ctk{font-size:9.5px;font-family:Consolas,monospace;color:#a9b4c4;
+    background:rgba(255,255,255,.05);border:1px solid #2b3240;border-radius:4px;padding:1px 5px}
   .crypto .cnote{font-size:10.5px;color:#828d9e;line-height:1.7;margin-top:11px;
     border-top:1px dashed #272d39;padding-top:9px}
   .crypto .cnote b{color:#c9d1dd}
@@ -2052,7 +2074,10 @@ __DUAL_THEME_JS__
   .ccard .ctip{position:absolute;pointer-events:none;background:rgba(10,13,18,.95);border:1px solid #333b49;
     border-radius:6px;padding:5px 8px;font-size:10.5px;color:#dfe4ec;white-space:nowrap;z-index:5;
     opacity:0;transition:opacity .1s;box-shadow:0 4px 14px rgba(0,0,0,.4)}
-  @media(max-width:900px){.crypto .cgrid{grid-template-columns:1fr}}
+  @media(max-width:820px){
+    .ccard{grid-template-columns:1fr;gap:9px}
+    .ccard .cside{border-left:none;border-top:1px dashed #272d39;padding:9px 0 0}
+  }
 
   @media(max-width:1100px){.charts{grid-template-columns:1fr}.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:720px){
@@ -2206,19 +2231,32 @@ __DUAL_THEME_CSS__
 <section class="crypto" id="crypto">
   <div class="chead">
     <div>
-      <h3>加密资产 · 现货 ETF 净流量 <span class="cflag">境外 · 美元 · 非 A 股</span></h3>
+      <h3>加密资产 <span class="cflag">境外 · 美元 · 非 A 股</span></h3>
       <p class="csub" id="cryptoMeta">—</p>
     </div>
-    <div class="crange" id="crRange">
-      <button data-n="30">近1月</button>
-      <button data-n="90" class="on">近3月</button>
-      <button data-n="180">近6月</button>
-      <button data-n="365">近1年</button>
-      <button data-n="0">全部</button>
-    </div>
   </div>
-  <div class="cgrid" id="cryptoGrid"></div>
-  <div class="cnote" id="cryptoNote">—</div>
+  <div class="ctabs" id="cryptoTabs">
+    <button type="button" class="ctab on" data-ctab="flows">📊 现货 ETF 净流量</button>
+    <button type="button" class="ctab" data-ctab="scale">🏦 规模与持仓</button>
+  </div>
+  <div class="cpane on" data-cpane="flows">
+    <div class="cbar">
+      <span class="clabel">区间</span>
+      <div class="crange" id="crRange">
+        <button data-n="30">近1月</button>
+        <button data-n="90" class="on">近3月</button>
+        <button data-n="180">近6月</button>
+        <button data-n="365">近1年</button>
+        <button data-n="0">全部</button>
+      </div>
+    </div>
+    <div class="cgrid" id="cryptoGrid"></div>
+    <div class="cnote" id="cryptoNote">—</div>
+  </div>
+  <div class="cpane" data-cpane="scale">
+    <div class="cgrid" id="cryptoScale"></div>
+    <div class="cnote" id="cryptoScaleNote">—</div>
+  </div>
 </section>
 
 <footer class="ft">
@@ -2764,7 +2802,7 @@ var SNAP = __SNAP_JSON__;
     var cum = 0;
     var series = rows.map(function(r){ cum += r[1]; return {d:r[0], v:r[1], c:cum}; });
     var total = 0;
-    all.forEach(function(r){ total += r[1]; });
+    rows.forEach(function(r){ total += r[1]; });   // 区间累计，与白线口径一致
     return {meta:o, rows:series, total:total, all:all};
   }
 
@@ -2778,29 +2816,64 @@ var SNAP = __SNAP_JSON__;
     var yi  = function(v){ return sgn(v/100, 2); };   // 百万美元 → 亿美元
     var cnt = o.all.length;
     return '<div class="ccard" data-a="'+key+'">'+
-      '<div class="ch"><span class="cdot" style="background:'+M.color+'"></span>'+
-        '<span class="cn">'+M.label+'</span><span class="ctick">'+M.tick+'</span>'+
-        '<span class="cdate">'+last[0]+'</span></div>'+
-      '<div class="cmain"><span class="cv" style="color:'+col(last[1])+'">'+yi(last[1])+'</span>'+
-        '<span class="cu">亿美元 · 最新单日净流</span></div>'+
-      '<div class="cstats">'+
-        '<div><span>区间累计</span><b style="color:'+col(o.total)+'">'+yi(o.total)+'</b></div>'+
-        '<div><span>近 5 日</span><b style="color:'+col(w5)+'">'+yi(w5)+'</b></div>'+
-        '<div><span>近 20 日</span><b style="color:'+col(w20)+'">'+yi(w20)+'</b></div>'+
+      '<div class="cbody">'+
+        '<div class="ch"><span class="cdot" style="background:'+M.color+'"></span>'+
+          '<span class="cn">'+M.label+'</span><span class="ctick">'+M.tick+'</span>'+
+          '<span class="cdate">'+last[0]+'</span></div>'+
+        '<div class="cmain"><span class="cv" style="color:'+col(last[1])+'">'+yi(last[1])+'</span>'+
+          '<span class="cu">亿美元 · 最新单日净流</span></div>'+
+        '<div class="cstats">'+
+          '<div><span>区间累计</span><b style="color:'+col(o.total)+'">'+yi(o.total)+'</b></div>'+
+          '<div><span>近 5 日</span><b style="color:'+col(w5)+'">'+yi(w5)+'</b></div>'+
+          '<div><span>近 20 日</span><b style="color:'+col(w20)+'">'+yi(w20)+'</b></div>'+
+        '</div>'+
+        '<div class="cfoot">单位亿美元 · '+cnt+' 个交易日 · '+(o.meta.tickers ? o.meta.tickers.length : 0)+' 只成分基金</div>'+
       '</div>'+
       '<div class="cchart"><div class="ctip"></div></div>'+
-      '<div class="csub" style="font-size:10px;color:#828d9e;margin-top:6px">'+
-        '单位亿美元 · '+cnt+' 个交易日 · '+(o.meta.tickers ? o.meta.tickers.length : 0)+' 只成分基金</div>'+
+    '</div>';
+  }
+
+  function crScaleCard(key){
+    var m = (SNAP.crypto || {})[key];
+    if(!m) return '';
+    var M = CR_META[key];
+    var aum = m.aum_musd ? m.aum_musd / 100 : null;       // 百万美元 → 亿美元
+    var n = (m.tickers || []).length;
+    var avg = (aum && n) ? aum / n : null;
+    var hold = m.holdings ? m.holdings / 10000 : null;    // 枚 → 万枚
+    var chips = (m.tickers || []).map(function(t){ return '<span class="ctk">'+t+'</span>'; }).join('');
+    return '<div class="ccard" data-a="'+key+'">'+
+      '<div class="cbody">'+
+        '<div class="ch"><span class="cdot" style="background:'+M.color+'"></span>'+
+          '<span class="cn">'+M.label+'</span><span class="ctick">'+M.tick+'</span>'+
+          '<span class="cdate">'+m.as_of+'</span></div>'+
+        '<div class="cmain"><span class="cv" style="color:'+M.color+'">'+
+          (aum==null?'—':fmt(aum, aum>=100?0:1))+'</span>'+
+          '<span class="cu">亿美元 · 现货 ETF 合计规模</span></div>'+
+        '<div class="cstats">'+
+          '<div><span>成分基金</span><b>'+n+' 只</b></div>'+
+          '<div><span>平均单只</span><b>'+(avg==null?'—':fmt(avg,1)+' 亿')+'</b></div>'+
+          '<div><span>'+(key==='btc'?'ETF 合计持仓':'成立日')+'</span><b>'+
+            (key==='btc'
+              ? (hold==null?'—':fmt(hold,2)+' 万枚')
+              : (m.launch || '—'))+'</b></div>'+
+        '</div>'+
+        '<div class="cfoot">成立 '+(m.launch||'—')+' · 数据源 '+(m.provider||'—')+'</div>'+
+      '</div>'+
+      '<div class="cside">'+
+        '<div class="clab">成分基金代码（'+(m.provider||'—')+'）</div>'+
+        '<div class="ctks">'+(chips || '<span class="ctk">—</span>')+'</div>'+
+      '</div>'+
     '</div>';
   }
 
   function crChart(host, o, M){
-    var W = Math.max(260, Math.round(host.clientWidth || 420)), H = 158;
+    var W = Math.max(260, Math.round(host.clientWidth || 420)), H = W < 520 ? 158 : 176;
     var pl = 40, pr = 34, pt = 18, pb = 19, pw = W-pl-pr, ph = H-pt-pb;
     var rows = o.rows, n = rows.length;
     if(!n){ host.innerHTML = '<div class="chart-empty">无数据</div>'; return; }
     var m = niceMax(Math.max.apply(null, rows.map(function(r){ return Math.abs(r.v); })) || 1);
-    var y0 = pt + ph/2, sx = pw/n, bw = Math.max(1, Math.min(16, sx*0.66)), g = '';
+    var y0 = pt + ph/2, sx = pw/n, bw = Math.max(1, Math.min(20, sx*0.66)), g = '';
     var yt = function(v){ var x = v/100; return Math.abs(x-Math.round(x))<0.05 ? String(Math.round(x)) : x.toFixed(1); };
     [m, m/2, 0, -m/2, -m].forEach(function(v){
       var y = y0 - v/m*(ph/2);
@@ -2852,10 +2925,28 @@ var SNAP = __SNAP_JSON__;
     });
   }
 
+  function renderCryptoScale(C){
+    var box = el('cryptoScale');
+    if(!box) return;
+    var note = el('cryptoScaleNote');
+    if(!C.btc && !C.eth){
+      box.innerHTML = '<div style="color:#828d9e;font-size:12px;padding:12px 2px">加密 ETF 规模数据暂不可用</div>';
+      if(note) note.textContent = '';
+      return;
+    }
+    box.innerHTML = crScaleCard('btc') + crScaleCard('eth');
+    if(note) note.innerHTML =
+      '<b>口径：</b>规模 = 该币种全部在美上市现货 ETF 的合计净资产（AUM），持仓 = 这批 ETF 合计持有的币数；'+
+      '两项均取自 Farside Investors 经 kzgflow 发布的统计快照，更新频率低于每日净流量，可能滞后于最新交易日。'+
+      '<b>与上方 A 股 ETF 规模不可直接比较</b>：币本位资产没有「份额」概念，AUM 随币价波动，'+
+      'A 股 ETF 规模是「交易所份额 × 收盘价」的行情口径。仅作公开数据汇总，不构成投资建议。';
+  }
+
   function renderCrypto(){
     var box = el('cryptoGrid');
-    if(!box) return;
     var C = SNAP.crypto || {};
+    renderCryptoScale(C);
+    if(!box) return;
     if(!C.btc && !C.eth){
       box.innerHTML = '<div style="color:#828d9e;font-size:12px;padding:12px 2px">加密 ETF 数据暂不可用（抓取失败且无本地缓存，下轮生成会重试）</div>';
       el('cryptoMeta').textContent = '数据暂不可用';
@@ -3348,6 +3439,19 @@ var SNAP = __SNAP_JSON__;
     window.addEventListener('resize', function(){
       clearTimeout(timer);
       timer = setTimeout(function(){ renderCharts(); renderCrypto(); }, 180);
+    });
+    // 加密区块子标签页（后续加密条目在此追加 pane）
+    var ctBox = el('cryptoTabs');
+    if(ctBox) ctBox.querySelectorAll('.ctab').forEach(function(b){
+      b.addEventListener('click', function(){
+        var k = b.getAttribute('data-ctab');
+        ctBox.querySelectorAll('.ctab').forEach(function(x){ x.classList.toggle('on', x === b); });
+        document.querySelectorAll('.crypto .cpane').forEach(function(p){
+          p.classList.toggle('on', p.getAttribute('data-cpane') === k);
+        });
+        // 隐藏的 pane 宽度为 0，切回来必须重算 SVG 尺寸
+        if(k === 'flows') renderCrypto();
+      });
     });
     // 加密区块区间切换
     var crBox = el('crRange');
