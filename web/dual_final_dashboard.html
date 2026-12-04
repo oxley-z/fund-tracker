@@ -67,6 +67,20 @@
   .badge i{width:6px;height:6px;border-radius:50%;background:var(--down)}
   .badge.hot i{background:var(--up)}.badge.hot{color:var(--up);border-color:rgba(217,58,43,.28)}
   .stamp{font-size:11px;color:var(--muted)}
+  /* 更新按钮 */
+  .btnupd{border:1px solid var(--border);background:var(--surface);color:var(--text);
+    font:inherit;font-size:11.5px;padding:5px 11px;border-radius:7px;cursor:pointer;
+    display:inline-flex;align-items:center;gap:6px;transition:background .15s,border-color .15s}
+  .btnupd:hover{background:var(--chip-on);border-color:var(--blue)}
+  .btnupd[disabled]{opacity:.62;cursor:default;border-color:var(--border)}
+  .btnupd .sp{width:9px;height:9px;border-radius:50%;flex:none;display:none;
+    border:1.5px solid var(--muted);border-top-color:transparent;animation:spin .7s linear infinite}
+  .btnupd.busy .sp{display:inline-block}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .localtag{font-size:10.5px;color:var(--muted);border:1px dashed var(--border);border-radius:6px;
+    padding:3px 7px;cursor:pointer;max-width:280px;line-height:1.5}
+  .localtag b{color:var(--amber);font-weight:600}
+  .localtag:hover{border-color:var(--blue);color:var(--text)}
 
   /* ---------- verdict ---------- */
   .verdict{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
@@ -138,6 +152,12 @@
   .chip.off{opacity:.45}
   .chip.off .cd{background:var(--muted)!important}
   .chipall{font-size:11px;color:var(--blue);cursor:pointer;border:0;background:transparent;padding:3px 4px}
+  /* 聚焦单只：下拉 + chips 联动 */
+  .fsel{font:inherit;font-size:11.5px;color:var(--text);background:var(--surface);
+    border:1px solid var(--border);border-radius:7px;padding:4px 7px;max-width:190px;cursor:pointer}
+  .fsel:focus{outline:2px solid var(--blue);outline-offset:-1px}
+  .chip.dim{opacity:.3}
+  .chip.focus{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue) inset;color:var(--text);font-weight:600}
 
   /* ---------- crosshair / readout ---------- */
   .etf-cross{position:absolute;inset:0;pointer-events:none;z-index:4;opacity:0}
@@ -203,7 +223,7 @@
   @media(max-width:1100px){.charts{grid-template-columns:1fr}.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:720px){
     .page{padding:14px 12px 30px}
-    .hd{flex-direction:column;gap:8px}.hstate{align-items:flex-start}
+    .hd{flex-direction:column;gap:8px}.hstate{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px}
     .verdict{padding:14px}.vtitle{font-size:20px}.vstamp b{font-size:22px}
     .mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
     #chart{height:420px}
@@ -244,6 +264,9 @@
   <div class="hstate">
     <span class="badge" id="vbadge"><i></i><span id="vbadgeText">收盘复盘</span></span>
     <span class="stamp" id="stamp">—</span>
+    <button class="btnupd" id="btnUpdate" title="从行情源取当日收盘数据，保存在本机浏览器">
+      <span class="sp"></span><span id="btnUpdateTxt">更新今日数据</span></button>
+    <span class="localtag" id="localTag" style="display:none"></span>
   </div>
 </header>
 
@@ -296,6 +319,7 @@
       <p id="chartNote">左轴：亿份 · 右轴：上证指数点位</p>
     </div>
     <div class="ctrls">
+      <select class="fsel" id="focusSel" title="只看某一只 ETF（与上证指数叠加）"></select>
       <div class="segmented" id="rangeCtrl">
         <button data-v="M1">1月</button><button data-v="M3">3月</button>
         <button data-v="M6">6月</button><button data-v="Y1" class="active">1年</button>
@@ -446,6 +470,261 @@ var SNAP = {"dates":["2024-09-30","2024-10-08","2024-10-09","2024-10-10","2024-1
     el('hjPeriod').textContent = SNAP.huijin_period || '—';
     el('sign').textContent = '数据来源：上交所 / 深交所份额 · 东方财富日 K · 腾讯行情外盘内盘 · 证券之星十大持有人（' +
       (SNAP.huijin_period||'—') + '）· 生成 ' + (SNAP.generated_at||'—');
+  }
+
+  // ============ 当日行情更新（浏览器端抓取 + 本机保存） ============
+  // 静态页没有服务端可写，所以「更新」= 直接从行情源取当日收盘数据，存进本机
+  // localStorage；下次打开同一浏览器时自动叠加在快照上。份额只能等 CI 同步。
+  var UPD_KEY = 'etf.quote.patch.v1';
+  var BASE_ITEMS = JSON.parse(JSON.stringify(SNAP.items || []));
+  var BASE_META = {
+    trade_date: SNAP.trade_date || '',
+    flow_date: SNAP.flow_date || '',
+    verdict: JSON.parse(JSON.stringify(SNAP.verdict || {}))
+  };
+
+  function meanLast(arr, n){
+    if(!arr || !arr.length) return null;
+    var a = arr.slice(-n).filter(function(v){ return typeof v === 'number' && isFinite(v); });
+    if(!a.length) return null;
+    return a.reduce(function(x,y){ return x+y; }, 0) / a.length;
+  }
+
+  function jsonp(url, cbName){
+    return new Promise(function(res, rej){
+      var s = document.createElement('script');
+      var settled = false;
+      var timer = setTimeout(function(){ done(new Error('timeout')); }, 12000);
+      function done(err, data){
+        if(settled) return;
+        settled = true;
+        clearTimeout(timer);
+        try{ delete window[cbName]; }catch(e){ window[cbName] = undefined; }
+        if(s.parentNode) s.parentNode.removeChild(s);
+        if(err) rej(err); else res(data);
+      }
+      window[cbName] = function(d){ done(null, d); };
+      s.onerror = function(){ done(new Error('script error')); };
+      s.src = url;
+      document.head.appendChild(s);
+    });
+  }
+
+  function fetchQuotesEast(){
+    var ids = ITEMS.map(function(it){ return (it.market==='SSE' ? '1.' : '0.') + it.code; }).join(',');
+    var cb = '__etfQ' + Date.now();
+    var url = 'https://push2.eastmoney.com/api/qt/ulist.np/get?cb=' + cb +
+      '&fltt=2&invt=2&secids=' + encodeURIComponent(ids) +
+      '&fields=f2,f3,f6,f12,f18&_=' + Date.now();
+    return jsonp(url, cb).then(function(d){
+      var out = {}, diff = (d && d.data && d.data.diff) || [];
+      diff.forEach(function(x){
+        out[x.f12] = {
+          price: (typeof x.f2 === 'number') ? x.f2 : null,
+          pct: (typeof x.f3 === 'number') ? x.f3 : null,
+          amount: (typeof x.f6 === 'number') ? x.f6 / 1e8 : null
+        };
+      });
+      return out;
+    });
+  }
+
+  function fetchQuotesTencent(){
+    var q = ITEMS.map(function(it){ return (it.market==='SSE' ? 'sh' : 'sz') + it.code; }).join(',');
+    return fetch('https://qt.gtimg.cn/q=' + q, {mode:'cors', cache:'no-store'})
+      .then(function(r){ return r.text(); })
+      .then(function(txt){
+        var out = {}, date = null;
+        txt.split(';').forEach(function(seg){
+          var m = seg.match(/v_(\w+)="([^"]*)"/);
+          if(!m) return;
+          var code = m[1].slice(2), f = m[2].split('~');
+          var ts = f[30] || '';
+          var d = (/^\d{8}/.test(ts)) ? (ts.slice(0,4)+'-'+ts.slice(4,6)+'-'+ts.slice(6,8)) : null;
+          if(d && !date) date = d;
+          var o = parseFloat(f[7]), i = parseFloat(f[8]);
+          var amtWan = parseFloat(f[37]);
+          out[code] = {
+            price: parseFloat(f[3]),
+            pct: parseFloat(f[32]),
+            amount: isFinite(amtWan) ? amtWan / 1e4 : null,
+            out: isFinite(o) ? o : null,
+            in: isFinite(i) ? i : null
+          };
+        });
+        return {quotes: out, date: date};
+      });
+  }
+
+  function recomputeVerdict(){
+    var amt_i = ITEMS.filter(function(i){ return i.amount; });
+    var sum_amt = amt_i.reduce(function(a,b){ return a + b.amount; }, 0);
+    var sum_base = amt_i.reduce(function(a,b){ return a + (b.avg20 || 0); }, 0);
+    var ratio = sum_base ? sum_amt / sum_base : 0;
+    var net_i = ITEMS.filter(function(i){ return i.net !== null && i.net !== undefined; });
+    var sum_net = net_i.length ? net_i.reduce(function(a,b){ return a + b.net; }, 0) : null;
+    var cap_i = ITEMS.filter(function(i){ return i.mktcap && i.pct !== null; });
+    var capw = cap_i.reduce(function(a,b){ return a + b.mktcap; }, 0);
+    var wpct = capw ? cap_i.reduce(function(a,b){ return a + b.pct * b.mktcap; }, 0) / capw : null;
+    var d_i = ITEMS.filter(function(i){ return i.delta !== null && i.delta !== undefined; });
+    var sum_delta = d_i.length ? d_i.reduce(function(a,b){ return a + b.delta; }, 0) : null;
+    var sum_sub = d_i.length ? d_i.reduce(function(a,b){ return a + (b.subscr || 0); }, 0) : null;
+
+    var level, title;
+    if(ratio >= 1.8 && (sum_net || 0) > 0){ level='hot'; title='大概率上班了'; }
+    else if(ratio >= 1.3 && (sum_net || 0) > 0){ level='mid'; title='有护盘迹象'; }
+    else if(ratio >= 1.8){ level='mid'; title='放量了，方向不对'; }
+    else if(ratio >= 1.3){ level='mid'; title='成交活跃，证据不够'; }
+    else { level='cool'; title='没看出上班迹象'; }
+
+    var reason;
+    if(sum_net === null){
+      reason = '池内 '+amt_i.length+' 只有效标的合计成交 '+fmt(sum_amt,1)+' 亿元，为 20 日均额的 '+
+        fmt(ratio,2)+' 倍；主动净买入数据本次未取到，方向无从判断。';
+    } else if(level === 'hot'){
+      reason = '池内成交额放大到 20 日均额的 '+fmt(ratio,2)+' 倍，主动净买入 '+sgn(sum_net,1)+
+        ' 亿元。放量与净买入同向，是典型的护盘量价特征。';
+    } else if(level === 'mid' && (sum_net || 0) > 0){
+      reason = '成交额放大到 20 日均额的 '+fmt(ratio,2)+' 倍，主动净买入 '+sgn(sum_net,1)+
+        ' 亿元，方向偏买但力度还不够构成强信号。';
+    } else if(level === 'mid' && sum_net <= 0){
+      reason = '成交额放大到 20 日均额的 '+fmt(ratio,2)+' 倍，但主动净买入 '+sgn(sum_net,1)+
+        ' 亿元，大额成交未必是买盘，更像换手或出货。';
+    } else {
+      reason = '成交额只有 20 日均额的 '+fmt(ratio,2)+' 倍，主动净买入 '+sgn(sum_net,1)+' 亿元，量价都平静。';
+    }
+    if(wpct !== null && wpct < -0.5 && (level === 'hot' || level === 'mid')){
+      reason += ' 池内规模加权涨跌 '+fmt(wpct,2)+'%，下跌日放量更符合护盘场景。';
+    }
+    if(sum_delta){
+      reason += ' 份额合计 '+sgn(sum_delta,1)+' 亿份（'+(SNAP.shares_date||'—')+'），对应市值约 '+
+        sgn(sum_sub,1)+' 亿元。';
+    }
+    return {
+      level: level, title: title, reason: reason,
+      sum_amt: sum_amt, sum_base: sum_base, ratio: ratio,
+      sum_net: sum_net, wpct: wpct, sum_delta: sum_delta, sum_subscr: sum_sub,
+      count: amt_i.length, flow_ok: net_i.length > 0
+    };
+  }
+
+  function restoreBase(){
+    ITEMS.forEach(function(it, i){
+      var b = BASE_ITEMS[i];
+      if(!b) return;
+      it.price = b.price; it.pct = b.pct; it.amount = b.amount;
+      it.avg20 = b.avg20; it.ratio = b.ratio; it.net = b.net;
+      it.mktcap = b.mktcap; it.delta = b.delta; it.subscr = b.subscr;
+      it.hist = (b.hist || []).slice();
+    });
+    SNAP.trade_date = BASE_META.trade_date;
+    SNAP.flow_date = BASE_META.flow_date;
+    SNAP.verdict = JSON.parse(JSON.stringify(BASE_META.verdict));
+  }
+
+  function applyPatch(p){
+    if(!p || !p.items) return;
+    restoreBase();                       // 连点或重复加载时以快照为基线，避免叠加
+    ITEMS.forEach(function(it){
+      var x = p.items[it.code];
+      if(!x) return;
+      var oldHist = (it.hist || []).slice();
+      var avg = meanLast(oldHist, 20);
+      if(typeof x.price === 'number' && x.price > 0) it.price = x.price;
+      if(typeof x.pct === 'number') it.pct = x.pct;
+      if(typeof x.amount === 'number' && x.amount > 0){
+        it.amount = x.amount;
+        it.avg20 = avg;
+        it.ratio = avg ? x.amount / avg : null;
+        it.hist = oldHist.concat([x.amount]).slice(-30);
+      }
+      if(typeof x.net === 'number') it.net = x.net;
+      if(it.shares && it.price) it.mktcap = it.shares * it.price;
+    });
+    if(p.date){ SNAP.trade_date = p.date; SNAP.flow_date = p.date; }
+    SNAP.verdict = recomputeVerdict();
+  }
+
+  function readPatch(){
+    try{ return JSON.parse(localStorage.getItem(UPD_KEY) || 'null'); }catch(e){ return null; }
+  }
+
+  function updateLocalTag(){
+    var t = el('localTag');
+    if(!t) return;
+    var p = readPatch();
+    // 与快照基线比较，不能与已应用的 SNAP.trade_date 比（apply 后两者相等会误判为过期）
+    if(!p || !p.ts || !(p.date > (BASE_META.trade_date || ''))){ t.style.display = 'none'; return; }
+    var d = new Date(p.ts);
+    var hh = ('0'+d.getHours()).slice(-2), mm = ('0'+d.getMinutes()).slice(-2);
+    t.style.display = 'inline-block';
+    t.innerHTML = '本机已更新 <b>'+p.date+' '+hh+':'+mm+'</b> · 份额仍为 T-1 · 点此还原';
+    t.title = '行情数据只保存在当前浏览器，不会同步给其他人；点击可清除并还原为快照';
+    t.onclick = function(){
+      try{ localStorage.removeItem(UPD_KEY); }catch(e){}
+      restoreBase();
+      renderVerdict(); renderTable(); updateLocalTag();
+    };
+  }
+
+  function runUpdate(){
+    var btn = el('btnUpdate'), txt = el('btnUpdateTxt');
+    if(!btn || btn.disabled) return;
+    btn.disabled = true; btn.classList.add('busy');
+    txt.textContent = '更新中…';
+    Promise.all([
+      fetchQuotesEast().catch(function(){ return null; }),
+      fetchQuotesTencent().catch(function(){ return null; })
+    ]).then(function(r){
+      var em = r[0], tc = r[1];
+      if(!em && !tc) throw new Error('两个行情源都不可用');
+      var date = (tc && tc.date) || null;
+      if(!date){
+        var now = new Date();
+        date = now.getFullYear() + '-' + ('0'+(now.getMonth()+1)).slice(-2) + '-' + ('0'+now.getDate()).slice(-2);
+      }
+      var patch = {date: date, ts: Date.now(), items: {}};
+      // 非交易日（周末/节假日）行情源返回的是上一交易日，与快照相同就没必要存
+      if(BASE_META.trade_date && date <= BASE_META.trade_date){
+        txt.textContent = '已是最新（'+date+'）';
+        setTimeout(function(){ txt.textContent = '更新今日数据'; }, 2600);
+        return null;
+      }
+      ITEMS.forEach(function(it){
+        var a = (em && em[it.code]) || null;
+        var b = (tc && tc.quotes[it.code]) || null;
+        var price = (a && a.price) || (b && b.price) || null;
+        var pct = (a && typeof a.pct === 'number') ? a.pct : (b && typeof b.pct === 'number' ? b.pct : null);
+        var amount = (a && a.amount) || (b && b.amount) || null;
+        var net = null;
+        if(b && b.out > 0 && b.in > 0 && amount) net = (b.out - b.in) / (b.out + b.in) * amount;
+        patch.items[it.code] = {price: price, pct: pct, amount: amount, net: net};
+      });
+      applyPatch(patch);
+      try{ localStorage.setItem(UPD_KEY, JSON.stringify(patch)); }catch(e){}
+      renderVerdict(); renderTable(); updateLocalTag();
+      txt.textContent = '已更新 ' + date;
+      setTimeout(function(){ if(!btn.disabled) txt.textContent = '更新今日数据'; }, 2600);
+    }).catch(function(){
+      txt.textContent = '更新失败，点击重试';
+      setTimeout(function(){ txt.textContent = '更新今日数据'; }, 2600);
+    }).then(function(){
+      btn.disabled = false; btn.classList.remove('busy');
+    });
+  }
+
+  function initUpdate(){
+    var btn = el('btnUpdate');
+    if(btn) btn.addEventListener('click', runUpdate);
+    var p = readPatch();
+    // 快照已经追平（或超过）本地补丁时就丢弃，避免显示过期标记
+    if(p && p.date && SNAP.trade_date && p.date > SNAP.trade_date){
+      applyPatch(p);
+      renderVerdict(); renderTable();
+    }else if(p){
+      try{ localStorage.removeItem(UPD_KEY); }catch(e){}
+    }
+    updateLocalTag();
   }
 
   // ============ 份额序列（前值顺延） ============
@@ -634,7 +913,7 @@ var SNAP = {"dates":["2024-09-30","2024-10-08","2024-10-09","2024-10-10","2024-1
   }
 
   // ============ 份额走势（Plotly） ============
-  var st = {range:'Y1', mode:'ABS', index:true, hidden:{}};
+  var st = {range:'Y1', mode:'ABS', index:true, hidden:{}, focus:null};
   var RLEN = {M1:23, M3:66, M6:130, Y1:250, ALL:1e9};
 
   function startIdx(){
@@ -642,6 +921,8 @@ var SNAP = {"dates":["2024-09-30","2024-10-08","2024-10-09","2024-10-10","2024-1
     return Math.max(0, SNAP.dates.length - n);
   }
   function activeCodes(){
+    // 聚焦单只时只画这一条（上证指数由 chartData 单独叠加）
+    if(st.focus) return [st.focus];
     return CODES.filter(function(c){ return !st.hidden[c]; });
   }
 
@@ -857,10 +1138,12 @@ var SNAP = {"dates":["2024-09-30","2024-10-08","2024-10-09","2024-10-10","2024-1
       idxBox.disabled = (st.mode==='LOG');
       idxBox.parentNode.style.opacity = (st.mode==='LOG') ? '.45' : '1';
     }
-    el('chartNote').textContent = st.mode==='ABS'
-      ? '左轴：亿份 · 右轴：上证指数点位 · 鼠标悬停看当日各只份额'
-      : (st.mode==='LOG' ? '左轴：亿份（对数坐标）· 规模差 100 倍时也能看清小份额标的'
-                         : '所有序列以所选区间首个有效值归一为 100');
+    el('chartNote').textContent = st.focus
+      ? '聚焦 '+byCode[st.focus].name+'（'+st.focus+'）· 仅显示该只与上证指数 · 下拉可切回全部标的'
+      : (st.mode==='ABS'
+          ? '左轴：亿份 · 右轴：上证指数点位 · 悬停看当日各只份额 · 右上角下拉可只看某一只'
+          : (st.mode==='LOG' ? '左轴：亿份（对数坐标）· 规模差 100 倍时也能看清小份额标的'
+                             : '所有序列以所选区间首个有效值归一为 100'));
     var cfg = {responsive:true, displayModeBar:false, scrollZoom:false, doubleClick:'reset'};
     Plotly.react('chart', chartData(), layoutConfig(), cfg).then(function(g){
       bindCross(g);
@@ -885,28 +1168,60 @@ var SNAP = {"dates":["2024-09-30","2024-10-08","2024-10-09","2024-10-10","2024-1
   }
 
   // ============ 标的开关 ============
+  function setFocus(code){
+    st.focus = code || null;
+    try{
+      if(st.focus) localStorage.setItem('etf.focus', st.focus);
+      else localStorage.removeItem('etf.focus');
+    }catch(e){}
+    var s = el('focusSel');
+    if(s) s.value = st.focus || '';
+    renderChips(); drawChart();
+  }
+
+  function initFocusSel(){
+    var s = el('focusSel');
+    if(!s) return;
+    var opts = ['<option value="">全部标的（'+CODES.length+' 只）</option>'];
+    ITEMS.forEach(function(it){
+      opts.push('<option value="'+it.code+'">'+it.name+' · '+it.code+'</option>');
+    });
+    s.innerHTML = opts.join('');
+    var saved = null;
+    try{ saved = localStorage.getItem('etf.focus'); }catch(e){}
+    if(saved && byCode[saved]) st.focus = saved;
+    s.value = st.focus || '';
+    s.addEventListener('change', function(){ setFocus(this.value || null); });
+  }
+
   function renderChips(){
     var box = el('chips');
     var html = ITEMS.map(function(it){
       var off = st.hidden[it.code];
-      return '<button class="chip '+(off?'off':'on')+'" data-c="'+it.code+'">'+
+      var cls = 'chip ' + (off ? 'off' : 'on');
+      if(st.focus) cls += (st.focus===it.code ? ' focus' : ' dim');
+      return '<button class="'+cls+'" data-c="'+it.code+'">'+
         '<span class="cd" style="background:'+COLOR[it.code]+'"></span>'+it.name+'</button>';
     }).join('');
-    html += '<button class="chipall" id="chipAll">全选</button>';
+    html += '<button class="chipall" id="chipAll">'+(st.focus?'返回全部':'全选')+'</button>';
     box.innerHTML = html;
     box.querySelectorAll('.chip').forEach(function(b){
       b.addEventListener('click', function(){
         var c = b.getAttribute('data-c');
+        // 聚焦状态下点别的标的就是换聚焦对象，点自己则退出
+        if(st.focus){ setFocus(st.focus===c ? null : c); return; }
         st.hidden[c] = !st.hidden[c];
         renderChips(); drawChart();
       });
       // 20 条线叠在一起很难对上颜色，悬停某个标的名就把它单独点亮
-      b.addEventListener('mouseenter', function(){ highlight(b.getAttribute('data-c')); });
-      b.addEventListener('mouseleave', function(){ highlight(null); });
+      b.addEventListener('mouseenter', function(){ if(!st.focus) highlight(b.getAttribute('data-c')); });
+      b.addEventListener('mouseleave', function(){ if(!st.focus) highlight(null); });
     });
     var all = el('chipAll');
     if(all) all.addEventListener('click', function(){
-      st.hidden = {}; renderChips(); drawChart();
+      st.hidden = {};
+      if(st.focus){ setFocus(null); return; }
+      renderChips(); drawChart();
     });
   }
 
@@ -1064,9 +1379,11 @@ var SNAP = {"dates":["2024-09-30","2024-10-08","2024-10-09","2024-10-10","2024-1
 
   renderVerdict();
   renderCharts();
+  initFocusSel();
   renderChips();
   renderTable();
   bindAll();
+  initUpdate();
   drawChart();
 
   // 容器宽度变化（隐藏/显示 iframe）后重画，保证 SVG 与 Plotly 都不失真
