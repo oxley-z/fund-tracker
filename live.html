@@ -71,6 +71,8 @@ a:hover{text-decoration:underline}
 @media (min-width:1201px){
   .grid{align-items:stretch}
   .card{display:flex; flex-direction:column; height:calc(100vh - 215px); min-height:420px}
+  /* 展开分钟图时把卡片加高，避免表格被压到只剩十来行 */
+  .card.has-minute{height:calc(100vh - 215px + 170px)}
   .table-wrap{flex:1 1 auto; min-height:0; max-height:none}
 }
 
@@ -107,9 +109,9 @@ a:hover{text-decoration:underline}
 .badge.open .dot{animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 
-/* ── 汪汪队：盘中分钟观测 ── */
-.minute{display:none; padding:10px 14px 8px; border-bottom:1px solid var(--border);
-  background:linear-gradient(180deg, var(--chip-bg), transparent)}
+/* ── 盘中实时：分钟成交额（放在表格下方，表头位置与其它页签一致） ── */
+.minute{display:none; padding:9px 14px 6px; border-top:1px solid var(--border); margin-top:6px;
+  background:linear-gradient(0deg, var(--chip-bg), transparent)}
 .minute.on{display:block}
 .minute .mh{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:4px}
 .minute .mh b{font-size:12.5px; font-weight:600}
@@ -226,18 +228,6 @@ footer b{color:var(--sub); font-weight:500}
         <span class="hint" id="cnHint">—</span>
         <span class="badge halt" id="cnBadge"><span class="dot"></span><span id="cnBadgeTxt">—</span></span>
       </div>
-      <!-- 只在「汪汪队」页签展开：20 只合计的分钟成交额 + 上证综指 -->
-      <div class="minute" id="huiMinute">
-        <div class="mh">
-          <b>汪汪队 · 盘中分钟观测</b>
-          <span class="msub" id="mSub">—</span>
-          <span class="mleg">
-            <span><i class="bar"></i>分钟成交额（亿元）</span>
-            <span><i class="ln"></i>上证综指（点，右轴）</span>
-          </span>
-        </div>
-        <div class="mchart" id="mChart"><div class="mempty">正在加载…</div></div>
-      </div>
       <div class="table-wrap">
         <table id="etfTable">
           <thead>
@@ -254,6 +244,18 @@ footer b{color:var(--sub); font-weight:500}
             <tr><td colspan="11" class="dim" style="text-align:center;padding:22px">正在加载…</td></tr>
           </tbody>
         </table>
+      </div>
+      <!-- 只在「盘中实时」页签展开：20 只合计的分钟成交额 + 上证综指。放在表格下方，保证各页签表头位置一致 -->
+      <div class="minute" id="huiMinute">
+        <div class="mh">
+          <b>盘中实时 · 分钟成交额</b>
+          <span class="msub" id="mSub">—</span>
+          <span class="mleg">
+            <span><i class="bar"></i>分钟成交额（亿元）</span>
+            <span><i class="ln"></i>上证综指（点，右轴）</span>
+          </span>
+        </div>
+        <div class="mchart" id="mChart"><div class="mempty">正在加载…</div></div>
       </div>
       <div class="card-foot">
         数据源：<b>腾讯行情</b>（现价 / 昨收 / 最高最低 / 成交额 / IOPV / 溢价率），
@@ -353,7 +355,7 @@ footer b{color:var(--sub); font-weight:500}
   var ETF_TABS = [
     { key: 'all',    label: '全部' },
     { key: 'cn',     label: 'A股' },
-    { key: 'hui',    label: '汪汪队' },
+    { key: 'hui',    label: '盘中实时' },
     { key: 'ndx',    label: '纳指' },
     { key: 'spx',    label: '标普' },
     { key: 'global', label: '全球' }
@@ -1034,12 +1036,14 @@ footer b{color:var(--sub); font-weight:500}
     });
   }
 
-  // 只在「汪汪队」页签下展示分钟图
+  // 只在「盘中实时」页签下展示分钟图（同时把卡片加高，别把表格压扁）
   function syncMinute() {
     var box = $('#huiMinute');
     if (!box) return;
     var on = state.etfFilter === 'hui';
     box.classList.toggle('on', on);
+    var card = box.closest('.card');
+    if (card) card.classList.toggle('has-minute', on);
     if (on) renderMinute();
   }
 
