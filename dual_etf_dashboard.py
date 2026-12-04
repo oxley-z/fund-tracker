@@ -1006,6 +1006,8 @@ def build_plot_data(results, index_prices=None):
 QUOTE_CACHE  = os.path.join('data', 'etf_quotes.json')
 FLOW_CACHE   = os.path.join('data', 'etf_flow.json')
 HUIJIN_CACHE = os.path.join('data', 'etf_huijin.json')
+CRYPTO_CACHE = os.path.join('data', 'crypto_flow.json')
+KZGFLOW_URL  = 'https://www.kzgflow.com/data.js'   # BTC/ETH 现货 ETF 日度净流量（Farside 口径）
 QUOTE_LOOKBACK_DAYS = 460          # 日 K 回看（自然人日），够一年 + 20 日均额缓冲
 FLOW_KEEP_DAYS      = 90           # 主动净买入只保留最近 90 个自然日
 QUOTE_KEEP_DAYS     = 130          # 日 K 只保留最近 130 个交易日
@@ -1295,8 +1297,105 @@ def fetch_huijin_holdings():
     return period, out
 
 
+def _extract_site_data(text):
+    """从 kzgflow 的 data.js 里取出 window.SITE_DATA = {...} 的 JSON 部分。"""
+    i = text.index('window.SITE_DATA')
+    i = text.index('{', i)
+    depth, j, in_str, esc = 0, i, False, False
+    while j < len(text):
+        ch = text[j]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == '\\':
+                esc = True
+            elif ch == '"':
+                in_str = False
+        else:
+            if ch == '"':
+                in_str = True
+            elif ch == '{':
+                depth += 1
+            elif ch == '}':
+                depth -= 1
+                if depth == 0:
+                    return json.loads(text[i:j + 1])
+        j += 1
+    raise ValueError('SITE_DATA 括号不闭合')
+
+
+def fetch_crypto_flows():
+    """抓 BTC / ETH 现货 ETF 的日度净流量（单位：百万美元，Farside Investors 口径）。
+
+    数据来自 kzgflow.com 的发布快照 data.js，序列格式 [["2024-01-11", 655.3], ...]。
+    与本地缓存按日期做并集合并：站点若临时只回短窗口，不会把已入库的历史缩短。
+    抓不到就沿用缓存，宁可显示旧数据也不让区块整块消失。
+    """
+    cache = _load_json(CRYPTO_CACHE, {}) or {}
+    old = cache.get('data') or {}
+    try:
+        resp = HTTP_SESSION.get(KZGFLOW_URL, headers={
+            'User-Agent': HEADERS['User-Agent'],
+            'Referer': 'https://www.kzgflow.com/',
+        }, timeout=25)
+        resp.raise_for_status()
+        site = _extract_site_data(resp.text)
+    except Exception as e:
+        print(f'   [加密] 抓取失败，沿用缓存（{len(old)} 个资产）: {str(e)[:80]}')
+        return old
+
+    stats = site.get('stats') or {}
+    sources = site.get('flow_sources') or {}
+    by_asset = site.get('as_of_by_asset') or {}
+    out = {}
+    for key in ('btc', 'eth'):
+        fresh = site.get(f'{key}_flows') or []
+        prev = ((old.get(key) or {}).get('flows')) or []
+        merged = {}
+        for d, v in prev:
+            try:
+                merged[str(d)] = float(v)
+            except (TypeError, ValueError):
+                continue
+        added = 0
+        for row in fresh:
+            if not row or len(row) < 2:
+                continue
+            try:
+                d, v = str(row[0]), float(row[1])
+            except (TypeError, ValueError):
+                continue
+            if d not in merged:
+                added += 1
+            merged[d] = v
+        if not merged:
+            continue
+        flows = [[d, round(merged[d], 4)] for d in sorted(merged)]
+        src = sources.get(key) or {}
+        out[key] = {
+            'flows': flows,
+            'as_of': by_asset.get(key) or flows[-1][0],
+            'tickers': src.get('tickers') or [],
+            'provider': src.get('provider') or '',
+            'retrieved_at': src.get('retrieved_at') or '',
+            'launch': stats.get(f'{key}_launch') or '',
+            'aum_musd': stats.get(f'{key}_aum_musd'),
+            'holdings': stats.get('btc_holdings_btc') if key == 'btc' else None,
+        }
+        print(f'   加密 {key.upper()} 净流量：{len(flows)} 个交易日（新增 {added}）至 {out[key]["as_of"]}')
+
+    if not out:
+        return old
+    _save_json(CRYPTO_CACHE, {
+        'saved_at': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+        'data': out,
+    })
+    return out
+
+
 def build_snapshot(results, index_prices=None, quotes=None, flow=None,
-                   flow_date=None, huijin=None, huijin_period='', max_dates=520):
+                   flow_date=None, huijin=None, huijin_period='', max_dates=520,
+                   crypto=None):
     """把份额断点 + 行情 + 主动净买入 + 汇金持仓拼成前端要的单一快照。
 
     返回结构（直接 JSON 内嵌进页面）：
@@ -1309,7 +1408,7 @@ def build_snapshot(results, index_prices=None, quotes=None, flow=None,
         return {'dates': [], 'shares': {}, 'index': {}, 'items': [],
                 'trade_date': '', 'shares_date': '', 'generated_at': '',
                 'huijin_period': huijin_period, 'flow_date': None, 'flow_ok': False,
-                'verdict': {}}
+                'verdict': {}, 'crypto': crypto or {}}
 
     quotes = quotes or {}
     huijin = huijin or {}
@@ -1469,6 +1568,7 @@ def build_snapshot(results, index_prices=None, quotes=None, flow=None,
         'huijin_period': huijin_period,
         'flow_date': flow_date,
         'verdict': verdict,
+        'crypto': crypto or {},
     }
 
 
@@ -1911,6 +2011,49 @@ __DUAL_THEME_JS__
   .ft h4{font-size:11.5px;color:var(--text);margin:10px 0 4px}
   .ft p{margin-top:4px}
 
+  /* ---------- 加密资产现货 ETF 净流量（刻意用深底，与上方 A 股 ETF 分区） ---------- */
+  .crypto{margin-top:18px;border-radius:12px;padding:16px 18px 13px;
+    background:linear-gradient(180deg,#131720 0%,#0d1017 100%);
+    border:1px solid #272d39;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+  /* 深色主题下页面本身是 #14161a，区块要比页面略亮才分得开 */
+  [data-theme="dark"] .crypto{background:linear-gradient(180deg,#1e232d 0%,#181c24 100%);
+    border-color:#343c4a;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+  [data-theme="dark"] .ccard{background:rgba(255,255,255,.045);border-color:#343c4a}
+  .crypto .chead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .crypto h3{font-size:14.5px;margin:0;color:#f2f5f9;display:flex;align-items:center;gap:8px;font-weight:700}
+  .crypto .cflag{font-size:9.5px;font-weight:700;letter-spacing:.3px;padding:2px 6px;border-radius:4px;
+    background:rgba(247,147,26,.13);color:#f7931a;border:1px solid rgba(247,147,26,.34)}
+  .crypto .csub{font-size:11px;color:#828d9e;margin:5px 0 0;line-height:1.5}
+  .crypto .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:13px}
+  .ccard{background:rgba(255,255,255,.035);border:1px solid #272d39;border-radius:10px;padding:12px 14px 10px}
+  .ccard .ch{display:flex;align-items:center;gap:7px;margin-bottom:7px}
+  .ccard .cdot{width:8px;height:8px;border-radius:50%;flex:none}
+  .ccard .cn{font-size:12.5px;font-weight:700;color:#eef2f7}
+  .ccard .ctick{font-size:10px;color:#828d9e;font-family:Consolas,monospace}
+  .ccard .cdate{font-size:10.5px;color:#828d9e;margin-left:auto;font-variant-numeric:tabular-nums}
+  .ccard .cmain{display:flex;align-items:baseline;gap:7px;margin:1px 0 9px}
+  .ccard .cv{font-size:25px;font-weight:800;letter-spacing:-.6px;font-variant-numeric:tabular-nums;line-height:1.1}
+  .ccard .cu{font-size:10.5px;color:#828d9e}
+  .ccard .cstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:9px}
+  .ccard .cstats div{background:rgba(255,255,255,.045);border-radius:6px;padding:5px 8px;min-width:0}
+  .ccard .cstats span{display:block;font-size:9.5px;color:#828d9e;margin-bottom:1px;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis}
+  .ccard .cstats b{font-size:12px;font-variant-numeric:tabular-nums;font-weight:700}
+  .ccard .cchart{position:relative}
+  .ccard svg{display:block;width:100%}
+  .crypto .cnote{font-size:10.5px;color:#828d9e;line-height:1.7;margin-top:11px;
+    border-top:1px dashed #272d39;padding-top:9px}
+  .crypto .cnote b{color:#c9d1dd}
+  .crypto .crange{display:flex;gap:4px;flex-wrap:wrap}
+  .crypto .crange button{background:rgba(255,255,255,.05);border:1px solid #272d39;color:#8b96a6;
+    font-size:10.5px;padding:3px 8px;border-radius:5px;cursor:pointer;font-family:inherit}
+  .crypto .crange button:hover{color:#c9d1dd}
+  .crypto .crange button.on{background:rgba(247,147,26,.16);border-color:rgba(247,147,26,.5);color:#f7931a}
+  .ccard .ctip{position:absolute;pointer-events:none;background:rgba(10,13,18,.95);border:1px solid #333b49;
+    border-radius:6px;padding:5px 8px;font-size:10.5px;color:#dfe4ec;white-space:nowrap;z-index:5;
+    opacity:0;transition:opacity .1s;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+  @media(max-width:900px){.crypto .cgrid{grid-template-columns:1fr}}
+
   @media(max-width:1100px){.charts{grid-template-columns:1fr}.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:720px){
     .page{padding:14px 12px 30px}
@@ -2058,6 +2201,24 @@ __DUAL_THEME_CSS__
     <div><b>③ 汇金持仓</b> = 2025 年报前十大持有人中「中央汇金投资 / 中央汇金资管 / 汇金资管单一资产管理计划」的份额合计，
       报告期 <span id="hjPeriod">—</span>。2026-05-01 起新规不再强制披露前十大持有人，此后无法更新，仅作历史标签。</div>
   </div>
+</section>
+
+<section class="crypto" id="crypto">
+  <div class="chead">
+    <div>
+      <h3>加密资产 · 现货 ETF 净流量 <span class="cflag">境外 · 美元 · 非 A 股</span></h3>
+      <p class="csub" id="cryptoMeta">—</p>
+    </div>
+    <div class="crange" id="crRange">
+      <button data-n="30">近1月</button>
+      <button data-n="90" class="on">近3月</button>
+      <button data-n="180">近6月</button>
+      <button data-n="365">近1年</button>
+      <button data-n="0">全部</button>
+    </div>
+  </div>
+  <div class="cgrid" id="cryptoGrid"></div>
+  <div class="cnote" id="cryptoNote">—</div>
 </section>
 
 <footer class="ft">
@@ -2587,6 +2748,144 @@ var SNAP = __SNAP_JSON__;
       '高于 100 = 这段区间估算净加仓，低于 100 = 净减仓。<b>不等于真实持仓比例</b>：定期报告已停止披露前十名持有人，期初持仓不可验证。';
   }
 
+  // ============ 加密资产现货 ETF 净流量（独立区块，不与 A 股 ETF 混算） ============
+  var CR_META = {
+    btc:{label:'比特币现货 ETF', tick:'BTC', color:'#f7931a'},
+    eth:{label:'以太坊现货 ETF', tick:'ETH', color:'#627eea'}
+  };
+  var CR_NEG = '#3fb950';          // 净赎回：统一绿色，与 A 股「跌绿」一致
+  var crWin = 90;
+
+  function crData(key){
+    var o = (SNAP.crypto || {})[key];
+    if(!o || !o.flows || !o.flows.length) return null;
+    var all = o.flows;
+    var rows = crWin > 0 ? all.slice(-crWin) : all.slice();
+    var cum = 0;
+    var series = rows.map(function(r){ cum += r[1]; return {d:r[0], v:r[1], c:cum}; });
+    var total = 0;
+    all.forEach(function(r){ total += r[1]; });
+    return {meta:o, rows:series, total:total, all:all};
+  }
+
+  function crCard(key){
+    var o = crData(key);
+    if(!o) return '';
+    var M = CR_META[key], last = o.all[o.all.length-1];
+    var sum = function(arr){ var s=0; arr.forEach(function(r){ s += r[1]; }); return s; };
+    var w5 = sum(o.all.slice(-5)), w20 = sum(o.all.slice(-20));
+    var col = function(v){ return v >= 0 ? M.color : CR_NEG; };
+    var yi  = function(v){ return sgn(v/100, 2); };   // 百万美元 → 亿美元
+    var cnt = o.all.length;
+    return '<div class="ccard" data-a="'+key+'">'+
+      '<div class="ch"><span class="cdot" style="background:'+M.color+'"></span>'+
+        '<span class="cn">'+M.label+'</span><span class="ctick">'+M.tick+'</span>'+
+        '<span class="cdate">'+last[0]+'</span></div>'+
+      '<div class="cmain"><span class="cv" style="color:'+col(last[1])+'">'+yi(last[1])+'</span>'+
+        '<span class="cu">亿美元 · 最新单日净流</span></div>'+
+      '<div class="cstats">'+
+        '<div><span>区间累计</span><b style="color:'+col(o.total)+'">'+yi(o.total)+'</b></div>'+
+        '<div><span>近 5 日</span><b style="color:'+col(w5)+'">'+yi(w5)+'</b></div>'+
+        '<div><span>近 20 日</span><b style="color:'+col(w20)+'">'+yi(w20)+'</b></div>'+
+      '</div>'+
+      '<div class="cchart"><div class="ctip"></div></div>'+
+      '<div class="csub" style="font-size:10px;color:#828d9e;margin-top:6px">'+
+        '单位亿美元 · '+cnt+' 个交易日 · '+(o.meta.tickers ? o.meta.tickers.length : 0)+' 只成分基金</div>'+
+    '</div>';
+  }
+
+  function crChart(host, o, M){
+    var W = Math.max(260, Math.round(host.clientWidth || 420)), H = 158;
+    var pl = 40, pr = 34, pt = 18, pb = 19, pw = W-pl-pr, ph = H-pt-pb;
+    var rows = o.rows, n = rows.length;
+    if(!n){ host.innerHTML = '<div class="chart-empty">无数据</div>'; return; }
+    var m = niceMax(Math.max.apply(null, rows.map(function(r){ return Math.abs(r.v); })) || 1);
+    var y0 = pt + ph/2, sx = pw/n, bw = Math.max(1, Math.min(16, sx*0.66)), g = '';
+    var yt = function(v){ var x = v/100; return Math.abs(x-Math.round(x))<0.05 ? String(Math.round(x)) : x.toFixed(1); };
+    [m, m/2, 0, -m/2, -m].forEach(function(v){
+      var y = y0 - v/m*(ph/2);
+      g += '<line x1="'+pl+'" y1="'+y.toFixed(1)+'" x2="'+(W-pr)+'" y2="'+y.toFixed(1)+'" stroke="rgba(255,255,255,.07)"/>'+
+           '<text x="'+(pl-5)+'" y="'+(y+3.2).toFixed(1)+'" text-anchor="end" font-size="9" fill="#7c8698">'+
+           (v===0 ? '0' : yt(v))+'</text>';
+    });
+    var step = Math.max(1, Math.ceil(n/5));
+    rows.forEach(function(r,i){
+      if(i%step!==0 && i!==n-1) return;
+      g += '<text x="'+(pl+sx*(i+0.5)).toFixed(1)+'" y="'+(H-6)+'" text-anchor="middle" font-size="9" fill="#7c8698">'+
+           r.d.slice(5)+'</text>';
+    });
+    rows.forEach(function(r,i){
+      var h = Math.max(1, Math.abs(r.v)/m*(ph/2)), cx = pl + sx*(i+0.5);
+      g += '<rect x="'+(cx-bw/2).toFixed(1)+'" y="'+(r.v>=0?y0-h:y0).toFixed(1)+'" width="'+bw.toFixed(1)+
+           '" height="'+h.toFixed(1)+'" rx="'+(bw>=3?1:0)+'" fill="'+(r.v>=0?M.color:CR_NEG)+'" opacity="'+
+           (r.v>=0?'.92':'.85')+'"/>';
+    });
+    var cmin = Math.min.apply(null, rows.map(function(r){ return r.c; }));
+    var cmax = Math.max.apply(null, rows.map(function(r){ return r.c; }));
+    var span = Math.max(1e-6, cmax-cmin);
+    var pts = rows.map(function(r,i){
+      return (pl+sx*(i+0.5)).toFixed(1)+','+(pt+ph-(r.c-cmin)/span*ph).toFixed(1);
+    }).join(' ');
+    g += '<polyline points="'+pts+'" fill="none" stroke="#e8edf5" stroke-width="1.25" opacity=".5"/>'+
+         '<text x="'+(W-pr+4)+'" y="'+(pt+4)+'" font-size="9" fill="#7c8698">'+fmt(cmax/100,0)+'</text>'+
+         '<text x="'+(W-pr+4)+'" y="'+(pt+ph)+'" font-size="9" fill="#7c8698">'+fmt(cmin/100,0)+'</text>';
+    rows.forEach(function(r,i){
+      g += '<rect class="chit" data-i="'+i+'" x="'+(pl+sx*i).toFixed(1)+'" y="'+pt+'" width="'+
+           sx.toFixed(1)+'" height="'+ph+'" fill="transparent"/>';
+    });
+    var tip = host.querySelector('.ctip');
+    host.innerHTML = '<div class="ctip"></div><svg viewBox="0 0 '+W+' '+H+'" style="height:'+H+'px">'+g+'</svg>';
+    tip = host.querySelector('.ctip');
+    host.querySelectorAll('.chit').forEach(function(h){
+      h.addEventListener('mouseenter', function(){
+        var r = rows[+h.getAttribute('data-i')];
+        tip.innerHTML = '<b>'+r.d+'</b><br>当日 <span style="color:'+(r.v>=0?M.color:CR_NEG)+'">'+
+          sgn(r.v/100,2)+'</span> 亿美元<br>区间累计 <span style="color:#c9d1dd">'+sgn(r.c/100,2)+'</span>';
+        tip.style.opacity = '1';
+        var hr = h.getBoundingClientRect(), br = host.getBoundingClientRect();
+        var left = hr.left - br.left + hr.width/2 - tip.offsetWidth/2;
+        left = Math.max(0, Math.min(left, br.width - tip.offsetWidth));
+        tip.style.left = left+'px';
+        tip.style.top = Math.max(0, hr.top - br.top - tip.offsetHeight - 6)+'px';
+      });
+      h.addEventListener('mouseleave', function(){ tip.style.opacity = '0'; });
+    });
+  }
+
+  function renderCrypto(){
+    var box = el('cryptoGrid');
+    if(!box) return;
+    var C = SNAP.crypto || {};
+    if(!C.btc && !C.eth){
+      box.innerHTML = '<div style="color:#828d9e;font-size:12px;padding:12px 2px">加密 ETF 数据暂不可用（抓取失败且无本地缓存，下轮生成会重试）</div>';
+      el('cryptoMeta').textContent = '数据暂不可用';
+      el('cryptoNote').textContent = '';
+      return;
+    }
+    box.innerHTML = crCard('btc') + crCard('eth');
+    ['btc','eth'].forEach(function(k){
+      var o = crData(k);
+      if(!o) return;
+      var host = box.querySelector('.ccard[data-a="'+k+'"] .cchart');
+      if(host) crChart(host, o, CR_META[k]);
+    });
+    var parts = [], rt = '';
+    ['btc','eth'].forEach(function(k){
+      var m = C[k];
+      if(!m) return;
+      parts.push(k.toUpperCase()+' '+(m.tickers ? m.tickers.length : 0)+' 只 · 至 '+m.as_of);
+      if(!rt && m.retrieved_at) rt = m.retrieved_at;
+    });
+    el('cryptoMeta').textContent = 'Farside Investors 口径 · '+parts.join(' ｜ ')+
+      (rt ? ' · 源核验 '+rt.replace('T',' ').replace('Z',' UTC') : '');
+    el('cryptoNote').innerHTML =
+      '<b>口径：</b>该币种全部在美上市现货 ETF 的「当日净申购 − 净赎回」合计，原始单位百万美元，本页折算为亿美元；'+
+      '数据来自 Farside Investors 公布的基金明细逐日汇总。<b>与上方 A 股 ETF 不可直接比较</b>：'+
+      '一是市场与交易时段不同（美股时段、T+1 结算），二是口径不同——上方 A 股部分是「交易所披露份额差分的市值估算」，'+
+      '这里是基金申赎的官方统计。<b>柱 = 当日净流（正为净申购、负为净赎回），白线 = 所选区间内的累计净流（右轴）。</b>'+
+      '仅作公开数据汇总，不构成投资建议。';
+  }
+
   // ============ 份额走势（Plotly） ============
   var st = {range:'Y1', mode:'ABS', index:true, hidden:{}, focus:null};
   var RLEN = {M1:23, M3:66, M6:130, Y1:250, ALL:1e9};
@@ -3048,7 +3347,17 @@ var SNAP = __SNAP_JSON__;
     var timer = null;
     window.addEventListener('resize', function(){
       clearTimeout(timer);
-      timer = setTimeout(function(){ renderCharts(); }, 180);
+      timer = setTimeout(function(){ renderCharts(); renderCrypto(); }, 180);
+    });
+    // 加密区块区间切换
+    var crBox = el('crRange');
+    if(crBox) crBox.querySelectorAll('button').forEach(function(b){
+      b.addEventListener('click', function(){
+        crWin = parseInt(b.getAttribute('data-n'), 10) || 0;
+        crBox.querySelectorAll('button').forEach(function(x){ x.classList.remove('on'); });
+        b.classList.add('on');
+        renderCrypto();
+      });
     });
   }
 
@@ -3057,6 +3366,7 @@ var SNAP = __SNAP_JSON__;
   initFocusSel();
   renderChips();
   renderTable();
+  renderCrypto();
   bindAll();
   initUpdate();
   drawChart();
@@ -3186,9 +3496,11 @@ def main():
     quotes = fetch_etf_quotes()
     flow_date, flow = fetch_etf_flow()
     huijin_period, huijin = fetch_huijin_holdings()
+    crypto = fetch_crypto_flows()
     snapshot = build_snapshot(
         results, index_prices=index_prices, quotes=quotes,
         flow=flow, flow_date=flow_date, huijin=huijin, huijin_period=huijin_period,
+        crypto=crypto,
     )
 
     # 生成输出文件
