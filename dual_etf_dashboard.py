@@ -1168,12 +1168,16 @@ def _tencent_quote(codes):
 
         outer, inner = num(7), num(8)
         amount_yi = num(37) / 1e4
+        ts = (arr[30] or '').strip()
+        qdate = f'{ts[0:4]}-{ts[4:6]}-{ts[6:8]}' if (len(ts) >= 8 and ts[:8].isdigit()) else None
         out[code] = {
             'price': num(3),
             'pct': num(32),
             'amount_yi': round(amount_yi, 4),
             'outer': outer,
             'inner': inner,
+            # 快照自带日期：凌晨跑 CI 时腾讯返回的是上一交易日收盘，不能用 today 当日期
+            'date': qdate,
             # 主动净买入 = (外盘 − 内盘) ÷ (外盘 + 内盘) × 成交额
             'net_yi': round((outer - inner) / (outer + inner) * amount_yi, 4) if (outer + inner) > 0 else 0.0,
             'mktcap_yi': round(num(45), 2),
@@ -1192,8 +1196,10 @@ def fetch_etf_flow(quote_date=None):
         print(f'   [主动净买入] 腾讯行情不可用，沿用缓存: {str(e)[:80]}')
         snap = {}
     if snap:
-        day = (quote_date or today_str()).replace('-', '-')
-        day_key = day if len(day) == 10 else datetime.now().strftime('%Y-%m-%d')
+        # 日期以行情快照自带的时间戳为准：凌晨/周末跑时 today 会晚一天，
+        # 直接把上一交易日的净买入记到当天，会让「主动净买入」与成交额不同日
+        snap_days = [v.get('date') for v in snap.values() if v.get('date')]
+        day_key = quote_date or (max(snap_days) if snap_days else None) or today_str()
         bucket = data.setdefault(day_key, {})
         for code, item in snap.items():
             bucket[code] = item.get('net_yi', 0.0)
@@ -1309,6 +1315,17 @@ def build_snapshot(results, index_prices=None, quotes=None, flow=None,
     # ── 行情：取最新报价日 ────────────────────────────────────────────────────
     quote_dates = sorted({d for c in quotes for d in quotes.get(c, {})})
     trade_date = quote_dates[-1] if quote_dates else shares_date
+
+    # 主动净买入必须与成交额同日。fetch_etf_flow 返回的是「最新一天」，
+    # 若与 trade_date 不一致（例如凌晨跑出来的隔日键），按日期回查缓存，查不到就留空，
+    # 宁可不显示也不能把别的日子的买卖方向贴到今天
+    if flow_date and trade_date and flow_date != trade_date:
+        cached = (_load_json(FLOW_CACHE, {}) or {}).get('data') or {}
+        alt = cached.get(trade_date)
+        if alt:
+            flow, flow_date = alt, trade_date
+        else:
+            flow, flow_date = {}, None
 
     items = []
     for code, name, index_name, market in ETF_UNIVERSE:
