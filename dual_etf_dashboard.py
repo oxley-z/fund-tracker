@@ -1846,10 +1846,26 @@ __DUAL_THEME_JS__
   .page{max-width:1320px;margin:0 auto;padding:22px 20px 40px}
   .up{color:var(--up)}.down{color:var(--down)}.muted{color:var(--muted)}
 
+  /* ---------- 页面级视图切换：宽基 ETF 份额 / 加密资产 ---------- */
+  .viewtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;
+    border-bottom:1px solid var(--border);padding-bottom:0}
+  .vtab{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid transparent;
+    border-bottom:none;color:var(--muted);font-family:inherit;font-size:13px;font-weight:700;
+    padding:8px 16px;border-radius:9px 9px 0 0;cursor:pointer;position:relative;top:1px;
+    transition:color .16s ease,background .16s ease;white-space:nowrap}
+  .vtab .vi{font-size:13px;line-height:1}
+  .vtab:hover{color:var(--text)}
+  .vtab.on{background:var(--surface);border-color:var(--border);color:var(--text)}
+  .vtab.on::after{content:'';position:absolute;left:12px;right:12px;bottom:-1px;height:2px;
+    background:var(--blue);border-radius:2px}
+  .view{display:none}
+  .view.on{display:block}
+
   /* ---------- header ---------- */
   .hd{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:16px}
   .hd h1{font-size:22px;letter-spacing:-.4px;font-weight:800;display:flex;align-items:center;gap:9px}
   .hd h1 .dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none}
+  .hd h1 .dot.cdot{background:#f7931a;box-shadow:0 0 0 3px rgba(247,147,26,.16)}
   .hd .sub{margin-top:5px;color:var(--muted);font-size:12.5px}
   .hd .sub b{color:var(--text);font-weight:600}
   .hstate{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
@@ -2098,6 +2114,13 @@ __DUAL_THEME_CSS__
 <body>
 <div class="page">
 
+<nav class="viewtabs" id="viewTabs">
+  <button type="button" class="vtab on" data-view="etf"><span class="vi">📊</span>宽基 ETF 份额</button>
+  <button type="button" class="vtab" data-view="crypto"><span class="vi">🪙</span>加密资产</button>
+</nav>
+
+<div class="view on" data-view="etf">
+
 <header class="hd">
   <div>
     <h1><span class="dot"></span>宽基 ETF 份额与资金追踪</h1>
@@ -2228,10 +2251,35 @@ __DUAL_THEME_CSS__
   </div>
 </section>
 
+<footer class="ft">
+  <h4>口径与数据来源</h4>
+  <p><b>成交额 / 涨跌 / 收盘</b>：东方财富日 K 接口；<b>规模</b> = 交易所份额 × 当日收盘价（行情口径，非基金净值口径）；
+    <b>20 日均额</b>：取快照交易日之前 20 个交易日的成交额均值，不含当日。</p>
+  <p><b>每日份额变化 / 加仓指数</b>：池内 20 只 ETF 的当日份额合计逐日差分；加仓指数 = 100 × 当日池内总份额 ÷ 区间首日总份额，
+    刻画净申赎的方向与幅度，<b>不做持仓比例锚定</b>（期初持仓不可验证）。份额缺失的交易日按前值顺延，不产生假跳变。</p>
+  <p><b>合规提示</b>：本页所有结论均基于公开行情的量价特征推测，不能证明任何机构当日是否交易；不构成投资建议。
+    数据来自第三方公开接口，可能存在延迟、缺失或口径差异，请以基金公司公告与交易所披露为准。投资有风险。</p>
+  <p style="margin-top:8px" id="sign">—</p>
+</footer>
+
+</div><!-- /view etf -->
+
+<div class="view" data-view="crypto">
+
+<header class="hd">
+  <div>
+    <h1><span class="dot cdot"></span>加密资产</h1>
+    <p class="sub">BTC / ETH 现货 ETF 净流量与规模 · 境外市场 · 美元计价 · 非 A 股
+      · 数据截至 <b id="cryptoDate">—</b></p>
+  </div>
+  <div class="hstate">
+    <span class="badge" id="cryptoBadge"><i></i><span id="cryptoBadgeText">境外 · 美元</span></span>
+  </div>
+</header>
+
 <section class="crypto" id="crypto">
   <div class="chead">
     <div>
-      <h3>加密资产 <span class="cflag">境外 · 美元 · 非 A 股</span></h3>
       <p class="csub" id="cryptoMeta">—</p>
     </div>
   </div>
@@ -2261,14 +2309,17 @@ __DUAL_THEME_CSS__
 
 <footer class="ft">
   <h4>口径与数据来源</h4>
-  <p><b>成交额 / 涨跌 / 收盘</b>：东方财富日 K 接口；<b>规模</b> = 交易所份额 × 当日收盘价（行情口径，非基金净值口径）；
-    <b>20 日均额</b>：取快照交易日之前 20 个交易日的成交额均值，不含当日。</p>
-  <p><b>每日份额变化 / 加仓指数</b>：池内 20 只 ETF 的当日份额合计逐日差分；加仓指数 = 100 × 当日池内总份额 ÷ 区间首日总份额，
-    刻画净申赎的方向与幅度，<b>不做持仓比例锚定</b>（期初持仓不可验证）。份额缺失的交易日按前值顺延，不产生假跳变。</p>
-  <p><b>合规提示</b>：本页所有结论均基于公开行情的量价特征推测，不能证明任何机构当日是否交易；不构成投资建议。
-    数据来自第三方公开接口，可能存在延迟、缺失或口径差异，请以基金公司公告与交易所披露为准。投资有风险。</p>
-  <p style="margin-top:8px" id="sign">—</p>
+  <p><b>净流量</b>：各币种全部在美上市现货 ETF 的「当日净申购 − 净赎回」合计，原始单位百万美元，本页折算为亿美元；
+    明细来自 <a href="https://farside.co.uk/btc/" target="_blank" rel="noopener">Farside Investors</a>
+    （<a href="https://farside.co.uk/bitcoin-etf-flow-all-data/" target="_blank" rel="noopener">核对完整原始表 ↗</a>）。
+    <b>规模 / 持仓</b>：同一来源的统计快照，更新频率低于每日净流量。</p>
+  <p><b>与宽基 ETF 份额不可直接比较</b>：市场与交易时段不同（美股时段、T+1 结算），口径也不同——
+    宽基页是「交易所披露份额差分的市值估算」，这里是基金申赎的官方统计；币本位资产没有「份额」概念。</p>
+  <p><b>合规提示</b>：本页仅汇总公开数据，不构成投资建议。数据可能存在延迟、缺失或口径差异，请以发行商公告为准。投资有风险。</p>
+  <p style="margin-top:8px" id="csign">—</p>
 </footer>
+
+</div><!-- /view crypto -->
 
 </div>
 
@@ -2937,9 +2988,10 @@ var SNAP = __SNAP_JSON__;
     box.innerHTML = crScaleCard('btc') + crScaleCard('eth');
     if(note) note.innerHTML =
       '<b>口径：</b>规模 = 该币种全部在美上市现货 ETF 的合计净资产（AUM），持仓 = 这批 ETF 合计持有的币数；'+
-      '两项均取自 Farside Investors 经 kzgflow 发布的统计快照，更新频率低于每日净流量，可能滞后于最新交易日。'+
-      '<b>与上方 A 股 ETF 规模不可直接比较</b>：币本位资产没有「份额」概念，AUM 随币价波动，'+
-      'A 股 ETF 规模是「交易所份额 × 收盘价」的行情口径。仅作公开数据汇总，不构成投资建议。';
+      '两项均取自 <a href="https://farside.co.uk/btc/" target="_blank" rel="noopener" style="color:#8ab4f8">Farside Investors</a>'+
+      ' 经 kzgflow 发布的统计快照，更新频率低于每日净流量，可能滞后于最新交易日。'+
+      '<b>与宽基 ETF 份额不可直接比较</b>：币本位资产没有「份额」概念，AUM 随币价波动，'+
+      '宽基页的规模是「交易所份额 × 收盘价」的行情口径。仅作公开数据汇总，不构成投资建议。';
   }
 
   function renderCrypto(){
@@ -2967,14 +3019,43 @@ var SNAP = __SNAP_JSON__;
       parts.push(k.toUpperCase()+' '+(m.tickers ? m.tickers.length : 0)+' 只 · 至 '+m.as_of);
       if(!rt && m.retrieved_at) rt = m.retrieved_at;
     });
-    el('cryptoMeta').textContent = 'Farside Investors 口径 · '+parts.join(' ｜ ')+
-      (rt ? ' · 源核验 '+rt.replace('T',' ').replace('Z',' UTC') : '');
+    el('cryptoMeta').innerHTML = 'Farside Investors 口径 · '+parts.join(' ｜ ')+
+      (rt ? ' · 源核验 '+rt.replace('T',' ').replace('Z',' UTC') : '')+
+      ' · <a href="https://farside.co.uk/bitcoin-etf-flow-all-data/" target="_blank" rel="noopener" '+
+      'style="color:#8ab4f8;text-decoration:none;border-bottom:1px dashed rgba(138,180,248,.5)">核对完整原始表 ↗</a>';
     el('cryptoNote').innerHTML =
       '<b>口径：</b>该币种全部在美上市现货 ETF 的「当日净申购 − 净赎回」合计，原始单位百万美元，本页折算为亿美元；'+
-      '数据来自 Farside Investors 公布的基金明细逐日汇总。<b>与上方 A 股 ETF 不可直接比较</b>：'+
-      '一是市场与交易时段不同（美股时段、T+1 结算），二是口径不同——上方 A 股部分是「交易所披露份额差分的市值估算」，'+
+      '数据来自 <a href="https://farside.co.uk/btc/" target="_blank" rel="noopener" style="color:#8ab4f8">Farside Investors</a>'+
+      ' 公布的基金明细逐日汇总（<a href="https://farside.co.uk/bitcoin-etf-flow-all-data/" target="_blank" rel="noopener" '+
+      'style="color:#8ab4f8">核对完整原始表 ↗</a>）。<b>与宽基 ETF 份额不可直接比较</b>：'+
+      '一是市场与交易时段不同（美股时段、T+1 结算），二是口径不同——宽基页是「交易所披露份额差分的市值估算」，'+
       '这里是基金申赎的官方统计。<b>柱 = 当日净流（正为净申购、负为净赎回），白线 = 所选区间内的累计净流（右轴）。</b>'+
       '仅作公开数据汇总，不构成投资建议。';
+    var dts = ['btc','eth'].map(function(k){ return C[k] && C[k].as_of; }).filter(Boolean).sort();
+    var cd = el('cryptoDate');
+    if(cd) cd.textContent = dts.length ? dts[dts.length-1] : '—';
+    var cs = el('csign');
+    if(cs) cs.textContent = '数据来源：Farside Investors 现货 ETF 净流量与规模（经 kzgflow 发布快照）· 生成 '+
+      (SNAP.generated_at||'—');
+  }
+
+  // ============ 页面级视图：宽基 ETF 份额 / 加密资产 ============
+  function setView(v, silent){
+    var hit = false;
+    document.querySelectorAll('.view').forEach(function(p){
+      var on = p.getAttribute('data-view') === v;
+      p.classList.toggle('on', on);
+      if(on) hit = true;
+    });
+    if(!hit) v = 'etf';
+    var tb = el('viewTabs');
+    if(tb) tb.querySelectorAll('.vtab').forEach(function(b){
+      b.classList.toggle('on', b.getAttribute('data-view') === v);
+    });
+    // 隐藏容器里 clientWidth 为 0，切换后必须重算
+    if(v === 'crypto') renderCrypto();
+    else renderCharts();
+    if(!silent) window.scrollTo(0, 0);
   }
 
   // ============ 份额走势（Plotly） ============
@@ -3440,6 +3521,12 @@ var SNAP = __SNAP_JSON__;
       clearTimeout(timer);
       timer = setTimeout(function(){ renderCharts(); renderCrypto(); }, 180);
     });
+    // 页面级视图切换（宽基 ETF 份额 / 加密资产）
+    var vtBox = el('viewTabs');
+    if(vtBox) vtBox.querySelectorAll('.vtab').forEach(function(b){
+      b.addEventListener('click', function(){ setView(b.getAttribute('data-view')); });
+    });
+    if(location.hash === '#crypto') setView('crypto', true);
     // 加密区块子标签页（后续加密条目在此追加 pane）
     var ctBox = el('cryptoTabs');
     if(ctBox) ctBox.querySelectorAll('.ctab').forEach(function(b){

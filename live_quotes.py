@@ -100,10 +100,28 @@ ETF_GROUPS: dict[str, list[tuple[str, str]]] = {
         # 中概 / 港股科技
         ("513050", "中概互联"), ("159605", "中概互联"), ("513130", "恒生科技"),
     ],
+    # 汇金（汪汪队）2025 年报前十大持有人名单：与 dual_etf_dashboard.py 的
+    # ETF_UNIVERSE 严格同源（20 只宽基）。与上面的「宽基」组有 13 只重叠，
+    # 只作为前端「汪汪队」筛选标签用；抓取时按代码去重，不会重复请求。
+    "汪汪队": [
+        ("510300", ""), ("159915", ""), ("510310", ""), ("510330", ""), ("510500", ""),
+        ("159919", ""), ("512100", ""), ("588080", ""), ("510050", ""), ("159952", ""),
+        ("510180", ""), ("588050", ""), ("159922", ""), ("159845", ""), ("560010", ""),
+        ("512500", ""), ("515800", ""), ("159901", ""), ("159629", ""), ("510230", ""),
+    ],
 }
-ETF_CODES: list[str] = [code for _items in ETF_GROUPS.values() for code, _track in _items]
-ETF_TRACK: dict[str, str] = {code: track for _items in ETF_GROUPS.values() for code, track in _items}
-ETF_GROUP_OF: dict[str, str] = {code: g for g, _items in ETF_GROUPS.items() for code, _t in _items}
+
+# 代码去重：同一只可能同时出现在「宽基」与「汪汪队」，抓取只做一次
+ETF_CODES: list[str] = list(dict.fromkeys(
+    code for _items in ETF_GROUPS.values() for code, _track in _items))
+ETF_TRACK: dict[str, str] = {}
+ETF_GROUP_OF: dict[str, str] = {}
+for _g, _items in ETF_GROUPS.items():
+    for _code, _track in _items:
+        if _track:
+            ETF_TRACK[_code] = _track
+        # 先出现的组优先：重叠代码归「宽基」，避免宽基表被拆散
+        ETF_GROUP_OF.setdefault(_code, _g)
 
 # ── 美股主动 QDII：与 main.py 的 US_ACTIVE_CODES 同一份 51 只 ──
 # 第三列是「参考基准」：QDII 场外基金没有盘中市场价，只能拿美股指数涨幅当参考。

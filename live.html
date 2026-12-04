@@ -228,7 +228,9 @@ footer b{color:var(--sub); font-weight:500}
         失败时退回<b>东财 push2</b>（无 IOPV 与溢价）。溢价率 = (现价 − IOPV) ÷ IOPV，红为溢价、绿为折价。<br>
         <b>全球</b>含芯片半导体、日经、欧洲、印度、中概港股等跨境 QDII 场内品种：涨跌幅是 A 股时段对海外隔夜行情的
         <b>二次定价</b>，与当晚美股走势可能背离；IOPV 含 T-1 净值与汇率折算，<b>溢价率天然比宽基大</b>（限购或额度紧张时走得很夸张）。
-        501225 / 164824 为 LOF，交易所不发布 IOPV，溢价率取腾讯口径。
+        501225 / 164824 为 LOF，交易所不发布 IOPV，溢价率取腾讯口径。<br>
+        <b>汪汪队</b> = 2025 年报前十大持有人中出现中央汇金的 20 只宽基 ETF，与「ETF 份额看板」同一份名单；
+        2026-05 起新规不再强制披露前十大持有人，该名单仅作历史标签，不代表当前持仓。
       </div>
     </section>
 
@@ -298,22 +300,34 @@ footer b{color:var(--sub); font-weight:500}
     ['159687','亚太精选','global'], ['164824','印度','global'],
     ['513050','中概互联','global'], ['159605','中概互联','global'], ['513130','恒生科技','global']
   ];
-  var ETF_GROUP = {};      // code -> '宽基' | '跨境'
+  // 汇金（汪汪队）2025 年报前十大持有人名单：与份额看板的 20 只宽基严格同源
+  // 与 ETF_BROAD 有 13 只重叠，只用于「汪汪队」筛选标签，不重复建表
+  var ETF_HUIJIN = ['510300','159915','510310','510330','510500',
+                    '159919','512100','588080','510050','159952',
+                    '510180','588050','159922','159845','560010',
+                    '512500','515800','159901','159629','510230'];
+  var ETF_GROUP = {};      // code -> '宽基' | '跨境' | '汪汪队'
   var ETF_TRACK = {};      // code -> 跟踪标的
   var ETF_FILTER = {};     // code -> 'cn' | 'ndx' | 'spx' | 'global'
   ETF_BROAD.forEach(function (c) { ETF_GROUP[c] = '宽基'; ETF_FILTER[c] = 'cn'; });
   ETF_CROSS.forEach(function (x) {
     ETF_GROUP[x[0]] = '跨境'; ETF_TRACK[x[0]] = x[1]; ETF_FILTER[x[0]] = x[2];
   });
-  // 筛选标签：key 与 ETF_FILTER 的取值一致
+  // 汪汪队里不在宽基表中的 7 只：仍属 A 股宽基，筛选归 'cn'
+  ETF_HUIJIN.forEach(function (c) {
+    if (!ETF_GROUP[c]) { ETF_GROUP[c] = '汪汪队'; ETF_FILTER[c] = 'cn'; }
+  });
+  // 筛选标签：key 与 ETF_FILTER 的取值一致（hui 为独立名单，不走 ETF_FILTER）
   var ETF_TABS = [
     { key: 'all',    label: '全部' },
     { key: 'cn',     label: 'A股' },
+    { key: 'hui',    label: '汪汪队' },
     { key: 'ndx',    label: '纳指' },
     { key: 'spx',    label: '标普' },
     { key: 'global', label: '全球' }
   ];
   var ETF_CODES = ETF_BROAD.concat(ETF_CROSS.map(function (x) { return x[0]; }));
+  ETF_HUIJIN.forEach(function (c) { if (ETF_CODES.indexOf(c) < 0) ETF_CODES.push(c); });
   var GT_BASE = 'https://qt.gtimg.cn/q=';
   var POLL_MS = 30000;      // 交易时段轮询间隔
   var IDLE_MS = 60000;      // 非交易时段：只重算状态，不发请求
@@ -473,22 +487,27 @@ footer b{color:var(--sub); font-weight:500}
   }
   // 跟踪列文案：宽基统一写「A股宽基」，跨境用快照 / 本地映射里的具体标的
   function trackOf(r) {
-    if (groupOf(r) === '宽基') return 'A股宽基';
+    var g = groupOf(r);
+    if (g === '宽基') return 'A股宽基';
+    if (g === '汪汪队') return '汇金名单';
     return r.track || ETF_TRACK[r.code] || '跨境';
   }
   function filterOf(r) {
-    if (groupOf(r) === '宽基') return 'cn';
+    var g = groupOf(r);
+    if (g === '宽基' || g === '汪汪队') return 'cn';
     return ETF_FILTER[r.code] || 'global';
   }
   function matchFilter(r) {
-    return state.etfFilter === 'all' || filterOf(r) === state.etfFilter;
+    if (state.etfFilter === 'all') return true;
+    if (state.etfFilter === 'hui') return ETF_HUIJIN.indexOf(r.code) >= 0;
+    return filterOf(r) === state.etfFilter;
   }
 
   // 筛选标签：数量由本地配置算，不依赖快照是否已到
   function buildTabs() {
     var box = $('#etfTabs');
     if (!box) return;
-    var counts = { all: ETF_CODES.length };
+    var counts = { all: ETF_CODES.length, hui: ETF_HUIJIN.length };
     ETF_CODES.forEach(function (c) { var k = ETF_FILTER[c] || 'cn'; counts[k] = (counts[k] || 0) + 1; });
     var html = '';
     ETF_TABS.forEach(function (t) {
@@ -543,6 +562,14 @@ footer b{color:var(--sub); font-weight:500}
       frag.appendChild(ref.row);
     });
     body.appendChild(frag);
+    // 「汪汪队」页签下统一显示「汇金名单」，避免与宽基页的「A股宽基」混排
+    var huiTab = state.etfFilter === 'hui';
+    rows.forEach(function (r) {
+      var ref = CN_REF[r.code];
+      if (!ref || !ref.row) return;
+      var cell = ref.row.children[2];
+      if (cell) cell.textContent = (huiTab && ETF_HUIJIN.indexOf(r.code) >= 0) ? '汇金名单' : trackOf(r);
+    });
     var cnt = $('#cnCount');
     if (cnt) {
       cnt.textContent = (state.etfFilter === 'all')
