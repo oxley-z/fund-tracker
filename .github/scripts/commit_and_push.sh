@@ -56,6 +56,10 @@ for attempt in 1 2 3; do
   fi
 
   echo "::warning::push 被拒（第 ${attempt} 次），拉取远端 ${branch} 后重试"
+  # 若为浅克隆（fetch-depth: 1），先补全历史避免 rebase 失败
+  if [ "$(git rev-parse --is-shallow-repository 2>/dev/null || echo false)" = "true" ]; then
+    git fetch --unshallow origin 2>/dev/null || true
+  fi
   # --autostash：本脚本之外的产物（如 data/index_point_history.json）还是脏的，
   #              不带 autostash 就会直接报 cannot pull with rebase。
   if ! git pull --rebase --autostash origin "$branch"; then

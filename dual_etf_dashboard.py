@@ -633,10 +633,15 @@ def fetch_sina_snapshot():
         if pd.isna(date_value) or share_value is None:
             continue
         date_key = date_value.strftime('%Y-%m-%d')
+        exchange = 'SSE' if code in SSE_ETF_MAP else 'SZSE'
+        # 新浪 fund_scale_open_sina「最近总份额」对沪深两市统一为「份」；
+        # 断点口径约定 SSE 为「万份」、SZSE 为「份」（见 SHARES_PER_YI），
+        # 入库前需把上交所份额除以 10_000 对齐口径，避免 10,000 倍错位。
+        tot_vol = (share_value / 10_000.0) if exchange == 'SSE' else share_value
         item = {
             'SEC_CODE': code,
-            'TOT_VOL': share_value,
-            'exchange': 'SSE' if code in SSE_ETF_MAP else 'SZSE',
+            'TOT_VOL': tot_vol,
+            'exchange': exchange,
         }
         bucket = records.setdefault(date_key, {})
         bucket[code] = item
@@ -766,11 +771,10 @@ def collect_history():
 
     new_records, stop_reason, _ = fetch_dates(date_list, existing_dates, '历史')
 
-    # 合并
+    # 合并（批量合并后统一写盘，避免在循环内重复全量序列化 N 次）
     for r in new_records:
         results.append(r)
         existing_dates.add(r['date'])
-        save_checkpoint(results, note='运行中')
 
     completed = (stop_reason == 'completed')
 
@@ -1254,11 +1258,21 @@ def fetch_etf_flow(quote_date=None):
     return latest, data.get(latest, {})
 
 
-def fetch_huijin_holdings():
+def fetch_huijin_holdings(cache_ttl_days=30):
     """从证券之星十大持有人页汇总「汇金系」持有份额（亿份），返回 (报告期, {code: 亿份})。"""
     cached = _load_json(HUIJIN_CACHE, {})
     out = dict(cached.get('data') or {})
     period = cached.get('period') or ''
+    saved_at_str = cached.get('saved_at') or ''
+    if out and saved_at_str and cache_ttl_days > 0:
+        try:
+            saved_dt = datetime.strptime(saved_at_str, '%Y-%m-%d %H:%M:%S')
+            age_days = (datetime.now() - saved_dt).total_seconds() / 86400.0
+            if 0 <= age_days < cache_ttl_days:
+                print(f'   汇金持仓（{period or "缓存"}）：命中缓存（{int(age_days)} 天前，TTL {cache_ttl_days} 天），跳过远程请求')
+                return period, out
+        except ValueError:
+            pass
     headers = {'User-Agent': HEADERS['User-Agent']}
     fetched = 0
     for code in ETF_META:
@@ -4043,7 +4057,10 @@ def generate_html(snapshot, output_path, completed=True):
     """把快照渲染成单文件看板（数据一次性内嵌，双击即可打开）。"""
     import json as _json
 
-    snap_json = _json.dumps(snapshot, ensure_ascii=False, separators=(',', ':'))
+    snap_json = (
+        _json.dumps(snapshot, ensure_ascii=False, separators=(',', ':'))
+        .replace('</', '<\\/')
+    )
     html = (
         HTML_TEMPLATE
         .replace('__SNAP_JSON__', snap_json)
@@ -4054,7 +4071,7 @@ def generate_html(snapshot, output_path, completed=True):
     out_dir = os.path.dirname(output_path)
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
-    with open(output_path, 'w', encoding='utf-8') as f:
+    with open(output_path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(html)
     items = snapshot.get('items') or []
     print(f'✅ 看板已生成：{output_path}（{len(html):,} 字符 · {len(items)} 只 ETF · '

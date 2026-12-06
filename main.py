@@ -26,8 +26,6 @@ from http.cookiejar import CookieJar
 import threading
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from concurrent.futures import TimeoutError as FuturesTimeoutError
-import requests
-from datetime import datetime
 import logging
 
 # 公告 PDF 里常带残缺的交叉引用表，pypdf 会把 startxref / Object Streams 这类
@@ -35,17 +33,24 @@ import logging
 for _noisy_logger in ("pypdf", "pdfminer", "pdfminer.pdfparser", "pdfminer.psparser"):
     logging.getLogger(_noisy_logger).setLevel(logging.ERROR)
 
-# 强制清空代理环境变量
-for env_var in ["HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy"]:
-    os.environ.pop(env_var, None)
 
-# ★ 全局 socket 超时（2026-11-21/22 两次 CI 卡死事故的直接防护）
-#   akshare、requests 内部大量请求不传 timeout，命中「对端丢包」时会无限阻塞在 recv 上：
-#   - 本文件里自己写的 urllib 调用都带了 timeout，但第三方库没有；
-#   - 一个工作线程永久阻塞，ThreadPoolExecutor 在解释器退出时仍会 join 它，
-#     于是整个构建挂到 GitHub 默认的 360 分钟作业上限才被取消。
-#   设一个全局兜底后，任何阻塞式 socket 操作最多等这么久（显式 timeout 仍然优先）。
-socket.setdefaulttimeout(20)
+def _init_runtime():
+    """初始化运行环境（清空代理、设置全局 socket 超时、确保缓存目录存在）。
+    收进函数而非模块顶层执行，避免 import main 时产生副作用。
+    """
+    for env_var in ["HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY", "http_proxy", "https_proxy", "all_proxy"]:
+        os.environ.pop(env_var, None)
+
+    # ★ 全局 socket 超时（2026-11-21/22 两次 CI 卡死事故的直接防护）
+    #   akshare、requests 内部大量请求不传 timeout，命中「对端丢包」时会无限阻塞在 recv 上；
+    #   设一个全局兜底后，任何阻塞式 socket 操作最多等这么久（显式 timeout 仍然优先）。
+    socket.setdefaulttimeout(20)
+
+    for d in (
+        CACHE_DIR, HOLDINGS_CACHE_DIR, FUND_NAV_FULL_DIR, ASSET_ALLOC_CACHE_DIR,
+        NAV_CACHE_DIR, HOLDER_CACHE_DIR, COUNTRY_CACHE_DIR, FEE_CACHE_DIR,
+    ):
+        os.makedirs(d, exist_ok=True)
 
 # ==============================================================================
 # 北京时间工具（所有网页展示时间统一使用北京时间 UTC+8）
@@ -277,21 +282,11 @@ try:
 except Exception:
     pass
 
-os.makedirs(CACHE_DIR, exist_ok=True)
-os.makedirs(HOLDINGS_CACHE_DIR, exist_ok=True)
-os.makedirs(FUND_NAV_FULL_DIR, exist_ok=True)
-os.makedirs(ASSET_ALLOC_CACHE_DIR, exist_ok=True)
-os.makedirs(NAV_CACHE_DIR, exist_ok=True)
-os.makedirs(HOLDER_CACHE_DIR, exist_ok=True)
-os.makedirs(COUNTRY_CACHE_DIR, exist_ok=True)
-os.makedirs(FEE_CACHE_DIR, exist_ok=True)
-
 _THREAD_LOCAL = threading.local()
 
 # ==============================================================================
 # F10 专用：线程级 Session + 全局限速器 + 重试/514 退避 + 本地缓存
 # ==============================================================================
-import threading as _threading
 
 # --- 1. 线程级 Session（连接池复用） ---
 def _get_f10_session():
@@ -317,7 +312,7 @@ class _RateLimiter:
         self.rate = rate
         self.capacity = burst
         self.tokens = float(burst)
-        self.lock = _threading.Lock()
+        self.lock = threading.Lock()
         self.last = time.monotonic()
 
     def acquire(self, timeout=60):
@@ -425,6 +420,7 @@ class RequestsOpener:
         url = req.full_url if hasattr(req, "full_url") else req
         headers = dict(req.headers) if hasattr(req, "headers") else {}
         r = self.session.get(url, headers=headers, timeout=timeout, stream=False)
+        r.raise_for_status()
         return _RespWrapper(r)
 
 
@@ -472,7 +468,7 @@ def _resolve_month_day(raw, today=None):
         try:
             candidate = datetime(year, month, day).date()
         except ValueError:
-            return ""
+            continue
         if candidate <= today:
             return candidate.strftime("%Y-%m-%d")
     return ""
@@ -1500,23 +1496,21 @@ def get_btc_price(opener) -> tuple[float, str, str]:
             pass
         return None
 
-    with ThreadPoolExecutor(max_workers=len(sources)) as ex:
-        futs = [ex.submit(_try, u, h, t, p) for u, h, t, p in sources]
-        try:
-            for f in as_completed(futs, timeout=8):
-                r = f.result()
-                if r:
-                    # 取消其余任务
-                    for x in futs:
-                        x.cancel()
-                    return r
-        except Exception:
-            # 所有源都超时/失败时 as_completed 会抛 "N (of M) futures unfinished"，
-            # 属于正常的"全都不可用"，直接走下面的兜底返回值，不向主流程抛异常。
-            pass
-        finally:
-            for x in futs:
-                x.cancel()
+    ex = ThreadPoolExecutor(max_workers=len(sources))
+    futs = [ex.submit(_try, u, h, t, p) for u, h, t, p in sources]
+    try:
+        for f in as_completed(futs, timeout=8):
+            r = f.result()
+            if r:
+                return r
+    except Exception:
+        # 所有源都超时/失败时 as_completed 会抛 "N (of M) futures unfinished"，
+        # 属于正常的"全都不可用"，直接走下面的兜底返回值，不向主流程抛异常。
+        pass
+    finally:
+        for x in futs:
+            x.cancel()
+        ex.shutdown(wait=False, cancel_futures=True)
 
     return 0.0, "获取失败", "https://www.tradingview.com/symbols/BTCUSD/"
 
@@ -19673,6 +19667,7 @@ def fetch_us_etf_data(symbol, start_date, end_date):
             "DIA":  "DIA",
             "XLK":  "XLK",
             "SOXL": "SOXL",
+            "SOXQ": "SOXQ",
         }
         ysym = yahoo_syms.get(symbol)
         if ysym:
@@ -19746,6 +19741,7 @@ def compute_annual_returns_from_nav(nav_data):
     return returns
 
 def _test_macro_metrics():
+    _init_runtime()
     import time
     o = get_direct_opener()
     t0 = time.time()
@@ -19758,6 +19754,7 @@ def _test_macro_metrics():
 
 def main():
     global REFRESH_HISTORY
+    _init_runtime()
     today_str = now_beijing().strftime("%Y-%m-%d")
     # ★ 统计区间默认从 2000 年起：净值本身已是全历史快照，起点只影响区间裁剪，
     #   不再触发额外的网络请求（成立晚于 2000 的标的自动从成立日开始）。
@@ -19808,7 +19805,9 @@ def main():
     print("⏳ 正在并行抓取：核心宏观指标 / 指数估值 / 指数年度数据 / 年内回撤 / 美联储利率观测器...")
 
     # 每个并行任务用自己独立的 opener（RequestsOpener.session 非线程安全）
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    # 不使用 with 块，避免某个子任务超时后 shutdown(wait=True) 阻塞主流程
+    ex = ThreadPoolExecutor(max_workers=6)
+    try:
         fut_metrics    = ex.submit(lambda: fetch_home_market_metrics(get_direct_opener()))
         fut_valuations = ex.submit(lambda: fetch_index_valuations(get_direct_opener()))
         fut_annual     = ex.submit(fetch_index_annual_data, REFRESH_HISTORY)
@@ -19876,6 +19875,8 @@ def main():
         except Exception as e:
             print(f"⚠️ 宏观历史序列抓取失败，本轮沿用本地缓存: {_brief_error(e)}")
             macro_history = _read_macro_history_cache()
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
 
     # ★ CNN 实时值单独抓一次（get_cnn_fear_greed），它一旦被限流/断连，卡片就会显示
     #   「0.0 · 暂无数据 · 获取失败」，而展开图里其实有完整曲线 —— 两者自相矛盾。
@@ -20015,7 +20016,6 @@ def main():
                 "annual_returns": annual_returns,    # ★ 新增
                 "te_data": te_data,                  # ★ 新增
             })
-            results.append(res)
             return code, meta["name"], res
         return code, meta["name"], None
 
@@ -20051,6 +20051,7 @@ def main():
                 print(f"[{done_count}/{len(target_funds)}] 处理异常: {exc}", flush=True)
                 continue
             if res:
+                results.append(res)
                 ok_count += 1
                 c_date = res["countries_info"].get("date", "--")
                 print(f"[{done_count}/{len(target_funds)}] {code} - {name} ... ✅ 完成 (国家披露期: {c_date})", flush=True)

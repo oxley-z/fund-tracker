@@ -16,10 +16,11 @@ CFTC Positioning Replicator
 import pandas as pd
 import numpy as np
 import requests
-import yfinance as yf
 from datetime import datetime, timedelta
 from html import escape
+import json
 import sys
+import urllib.request
 import warnings
 import time
 import os
@@ -150,7 +151,7 @@ def match_cftc(df, search_pattern):
     if not mask.any():
         mask = names_upper.str.startswith(pattern_upper, na=False)
     if not mask.any():
-        mask = df['market_and_exchange_names'].str.contains(search_pattern, case=False, na=False)
+        mask = df['market_and_exchange_names'].str.contains(search_pattern, case=False, na=False, regex=False)
 
     matched = df[mask].copy()
     if matched.empty:
@@ -266,10 +267,6 @@ def _flow_state(z_dlong, z_dshort):
         return '多头平仓'
     return ''
 
-import json
-import urllib.request
-import urllib.parse
-
 def fetch_sina_market_kline(symbol, channel="us"):
     """
     通用免密行情直连引擎：
@@ -313,7 +310,7 @@ def fetch_sina_market_kline(symbol, channel="us"):
     return None
 
 
-def fetch_tue_tue_returns(contracts, cftc_date):
+def fetch_tue_tue_returns(contracts, cftc_date, kline_cache=None):
     """
     获取 CFTC 同期 Tue→Tue 价格变动
     全品种免密路由分发，彻底杜绝 429 Rate limited 报错
@@ -364,24 +361,31 @@ def fetch_tue_tue_returns(contracts, cftc_date):
         if not route:
             continue
 
-        close_series = fetch_sina_market_kline(route['sym'], route['channel'])
+        cache_key = (route['sym'], route['channel'])
+        if kline_cache is not None and cache_key in kline_cache:
+            close_series = kline_cache[cache_key]
+        else:
+            close_series = fetch_sina_market_kline(route['sym'], route['channel'])
+            if kline_cache is not None:
+                kline_cache[cache_key] = close_series
         if close_series is not None and not close_series.empty:
             px_end = close_series[close_series.index <= tue_end]
             px_start = close_series[close_series.index <= tue_start]
             if len(px_end) > 0 and len(px_start) > 0:
                 p1 = float(px_start.iloc[-1])
                 p2 = float(px_end.iloc[-1])
-                d1 = px_start.index[-1].strftime('%m/%d')
-                d2 = px_end.index[-1].strftime('%m/%d')
-                ret = (p2 / p1 - 1) * 100
-                results[name] = {
-                    'ret': round(ret, 2),
-                    'ticker': yf_ticker,
-                    'date_start': d1,
-                    'date_end': d2,
-                    'px_start': p1,
-                    'px_end': p2,
-                }
+                if p1 > 0:
+                    d1 = px_start.index[-1].strftime('%m/%d')
+                    d2 = px_end.index[-1].strftime('%m/%d')
+                    ret = (p2 / p1 - 1) * 100
+                    results[name] = {
+                        'ret': round(ret, 2),
+                        'ticker': yf_ticker,
+                        'date_start': d1,
+                        'date_end': d2,
+                        'px_start': p1,
+                        'px_end': p2,
+                    }
 
     return results
 
@@ -733,7 +737,7 @@ def _price_detail_table(price_data):
         </tr></thead>
         <tbody>{''.join(rows)}</tbody>
     </table>
-    <div class="source">数据来源: yfinance API | 取每个日期当天或之前最近交易日的收盘价</div>"""
+    <div class="source">数据来源: 新浪财经日 K 行情接口 | 取每个日期当天或之前最近交易日的收盘价</div>"""
 
 
 def generate_html(df_tff, df_disagg, report_date, price_data=None):
@@ -779,7 +783,7 @@ def generate_html(df_tff, df_disagg, report_date, price_data=None):
             <a class="back-btn" href="{DASHBOARD_BACK_URL}" title="返回 CFTC 交互式深度分析面板">返回分析面板</a>
             <h1>CFTC 期货持仓分析</h1>
         </div>
-        <div class="meta">数据截止 {escape(report_date)}<br>生成时间 {escape(now)}<br>数据来源: CFTC Socrata API + yfinance</div>
+        <div class="meta">数据截止 {escape(report_date)}<br>生成时间 {escape(now)}<br>数据来源: CFTC Socrata API + 新浪财经</div>
     </header>
 
     <h3 style="color:var(--orange);margin-bottom:8px">杠杆基金 Leveraged Funds（TFF 报告）</h3>
@@ -829,7 +833,7 @@ def generate_html(df_tff, df_disagg, report_date, price_data=None):
             <li>动作: 多头建仓/平仓、空头建仓/回补、多头挤压/空头施压、多空双增/双减</li>
             <li>拥挤度: net/long/short z 任一 ≥ 2.0 → 拥挤 | ≥ 2.75 → 极端</li>
             <li><span class="divergence" style="padding:1px 6px;font-size:10px">黄色高亮</span> = 动作与同期价格背离（如看多资金+价格下跌，或看空资金+价格上涨）</li>
-            <li>MSCI新兴/发达市场同期涨跌使用EEM/EFA (ETF代理†)，MSCI指数本身在yfinance不可用</li>
+            <li>MSCI新兴/发达市场同期涨跌使用EEM/EFA (ETF代理†)</li>
         </ul>
     </div>
 
@@ -856,7 +860,7 @@ def get_tuesdays(start_str, end_str):
 
 
 def process_single_date(df_tff, df_disagg, target_date, output_dir,
-                        strict_date=False, quiet=False):
+                        strict_date=False, quiet=False, kline_cache=None):
     """处理单个目标日期，生成一份 HTML 报告。
 
     参数:
@@ -893,16 +897,36 @@ def process_single_date(df_tff, df_disagg, target_date, output_dir,
 
         # 抓取该周的 Tue→Tue 价格变动
         all_contracts = TFF_CONTRACTS + DISAGG_CONTRACTS
-        price_data = fetch_tue_tue_returns(all_contracts, report_date)
+        price_data = fetch_tue_tue_returns(all_contracts, report_date, kline_cache=kline_cache)
 
         # 构建表格
         df_t12_tff = build_table12_tff(tff_cut, TFF_CONTRACTS, price_data)
         df_t12_disagg = build_table12_disagg(disagg_cut, DISAGG_CONTRACTS, price_data)
 
-        # 生成 HTML
+        # 生成 HTML（统一 LF 换行）
         html = generate_html(df_t12_tff, df_t12_disagg, report_date, price_data)
-        with open(expected_file, 'w', encoding='utf-8') as f:
+        with open(expected_file, 'w', encoding='utf-8', newline='\n') as f:
             f.write(html)
+
+        # 同步落盘结构化 JSON 伴随文件，供 cftc_generate_dashboard.py 直接读取，
+        # 避免仅靠 BeautifulSoup 按硬编码列下标反向解析 HTML。
+        records = []
+        for sub_df in (df_t12_tff, df_t12_disagg):
+            if sub_df is None or sub_df.empty:
+                continue
+            for _, row in sub_df.iterrows():
+                records.append({
+                    'Date': report_date,
+                    'Asset': str(row['Instrument']),
+                    'Net': int(row['net']),
+                    'Long': int(row['long']),
+                    'Short': int(row['short']),
+                })
+        json_file = os.path.splitext(expected_file)[0] + '.json'
+        json_tmp = json_file + '.tmp'
+        with open(json_tmp, 'w', encoding='utf-8', newline='\n') as jf:
+            json.dump({'date': report_date, 'records': records}, jf, ensure_ascii=False, indent=2)
+        os.replace(json_tmp, json_file)
 
         return 'created', report_date
 
@@ -1044,7 +1068,7 @@ def main():
 
     if df_tff.empty:
         print("\n❌ CFTC 数据为空，无法继续。")
-        return
+        sys.exit(1)
 
     latest_report_date = df_tff['report_date'].max().strftime('%Y-%m-%d')
     print(f"  最新可用的 report_date = {latest_report_date}")
@@ -1068,13 +1092,14 @@ def main():
 
         stats = {'created': 0, 'skipped': 0, 'no_match': 0,
                  'no_data': 0, 'failed': 0}
+        kline_cache = {}
 
         try:
             for idx, d in enumerate(tuesdays, 1):
                 print(f"[{idx}/{len(tuesdays)}] {d} ...", end=' ', flush=True)
                 status, rd = process_single_date(
                     df_tff, df_disagg, d, output_dir,
-                    strict_date=True, quiet=True
+                    strict_date=True, quiet=True, kline_cache=kline_cache
                 )
                 if status == 'created':
                     print(f"✅ 生成 {rd}")
@@ -1118,10 +1143,12 @@ def main():
             print(f"⏭️ 文件已存在: {os.path.join(output_dir, f'cftc_持仓报告_{rd}.html')}")
         elif status == 'no_data':
             print("❌ 该日期之前没有可用的 CFTC 数据")
+            sys.exit(1)
         elif status == 'no_match':
             print(f"⚠️ 目标日期 {target_date} 无对应报告，最近一期为 {rd}")
         else:
             print("❌ 处理失败")
+            sys.exit(1)
 
 
 if __name__ == '__main__':

@@ -290,12 +290,42 @@ def _text(session, url, encoding: str = "utf-8", **kw) -> str:
     return resp.text
 
 
-def _to_float(val: Any) -> Optional[float]:
+_tls = threading.local()
+_sessions_lock = threading.Lock()
+_created_sessions: list[requests.Session] = []
+
+
+def _get_thread_session() -> requests.Session:
+    """返回当前线程专属的 requests.Session，避免多线程共享非线程安全的 Session。"""
+    s = getattr(_tls, "session", None)
+    if s is None:
+        s = requests.Session()
+        _tls.session = s
+        with _sessions_lock:
+            _created_sessions.append(s)
+    return s
+
+
+def _close_thread_sessions() -> None:
+    """关闭所有线程已创建的 Session 并清理登记列表。"""
+    with _sessions_lock:
+        sessions = list(_created_sessions)
+        _created_sessions.clear()
+    for s in sessions:
+        try:
+            s.close()
+        except Exception:
+            pass
+    if hasattr(_tls, "session"):
+        delattr(_tls, "session")
+
+
+def _to_float(val: Any, allow_zero: bool = False) -> Optional[float]:
     try:
         f = float(val)
     except (TypeError, ValueError):
         return None
-    return f if f != 0 else None
+    return f if (allow_zero or f != 0) else None
 
 
 def _gt_time_str(raw: Any) -> Optional[str]:
@@ -384,7 +414,7 @@ def get_fng(session) -> Optional[float]:
         },
         timeout=6,
     )
-    return _to_float((data.get("fear_and_greed") or {}).get("score"))
+    return _to_float((data.get("fear_and_greed") or {}).get("score"), allow_zero=True)
 
 
 def get_vix(session) -> Optional[float]:
@@ -680,7 +710,7 @@ def fetch_etf_iopv(session: requests.Session) -> dict[str, dict]:
             continue
         price = _to_float(fields[3])
         iopv = _to_float(fields[78])
-        reported = _to_float(fields[77])
+        reported = _to_float(fields[77], allow_zero=True)
         premium: Optional[float] = None
         if price is not None and iopv:
             calc = (price - iopv) / iopv * 100
@@ -694,7 +724,7 @@ def fetch_etf_iopv(session: requests.Session) -> dict[str, dict]:
         out[code] = {
             "name": fields[1].strip(),
             "price": price,
-            "change_pct": _to_float(fields[32]),
+            "change_pct": _to_float(fields[32], allow_zero=True),
             "prev_close": _to_float(fields[4]),
             "open": _to_float(fields[5]),
             "high": _to_float(fields[33]),
@@ -741,7 +771,7 @@ def _em_etf_rows(session: requests.Session) -> tuple[list[dict], str]:
             "code": code,
             "name": str(row.get("f14") or "").strip(),
             "price": _to_float(row.get("f2")),
-            "change_pct": _to_float(row.get("f3")),
+            "change_pct": _to_float(row.get("f3"), allow_zero=True),
             "open": _to_float(row.get("f17")),
             "high": _to_float(row.get("f15")),
             "low": _to_float(row.get("f16")),
@@ -879,7 +909,7 @@ def fetch_us_bench(session: requests.Session) -> dict[str, dict]:
             "gt_code": US_BENCH_SOURCES[bench][0],
             "price": _to_float(fields[3]),
             "prev_close": _to_float(fields[4]),
-            "change_pct": _to_float(fields[32]),
+            "change_pct": _to_float(fields[32], allow_zero=True),
             "time": (fields[30] or "").strip() or None,
         }
     return out
@@ -905,10 +935,7 @@ def fetch_us_fund_nav(session: requests.Session, code: str) -> Optional[dict]:
     nav_date = str(cur.get("FSRQ") or "").strip()
     if nav is None or not nav_date:
         return None
-    try:
-        day_pct: Optional[float] = float(cur.get("JZZZL"))
-    except (TypeError, ValueError):
-        day_pct = None
+    day_pct = _to_float(cur.get("JZZZL"), allow_zero=True)
     prev_nav = _to_float(rows[1].get("DWJZ")) if len(rows) > 1 else None
     return {"nav": nav, "nav_date": nav_date, "day_pct": day_pct, "prev_nav": prev_nav}
 
@@ -948,7 +975,7 @@ def fetch_us_active(session: requests.Session,
                     quiet: bool = False,
                     prev_us: Optional[dict] = None,
                     ttl: int = NAV_TTL_SECONDS) -> tuple[dict, list[dict], list[str], dict]:
-    """51 只美股主动：官方净值 + 基准指数实时涨幅。
+    """美股主动 QDII：官方净值 + 基准指数实时涨幅。
 
     返回 (基准字典, 基金行, 失败项, 元信息)。元信息里 cached=True 表示净值走了 TTL 缓存，
     调用方据此决定要不要沿用旧的 nav_checked_ts——缓存如果写成「现在」，这个 TTL 就永远
@@ -974,7 +1001,7 @@ def fetch_us_active(session: requests.Session,
     def _one(item: tuple[str, str, Optional[str]]):
         code, name, bkey = item
         try:
-            nav = fetch_us_fund_nav(session, code)
+            nav = fetch_us_fund_nav(_get_thread_session(), code)
         except Exception as e:  # noqa: BLE001
             log(f"  [warn] 净值 {code}: {type(e).__name__}: {e}", quiet)
             nav = None
@@ -1017,48 +1044,52 @@ def fetch_all(quiet: bool = False,
               prev_us: Optional[dict] = None,
               nav_ttl: int = NAV_TTL_SECONDS) -> tuple[dict, dict, list[str], str]:
     """返回 (quotes, etf 元信息, 失败键列表, ETF 数据日期)。"""
-    session = requests.Session()
+    session = _get_thread_session()
     quotes: dict[str, Optional[float]] = {}
     failed: list[str] = []
 
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        futures = {
-            ex.submit(fn, session): key for key, fn in MACRO_GETTERS.items()
-        }
-        for fut in as_completed(futures):
-            key = futures[fut]
-            try:
-                val = fut.result(timeout=TIMEOUT * (RETRIES + 1) + 10)
-            except Exception as e:  # noqa: BLE001
-                log(f"  [warn] 宏观 {key}: {type(e).__name__}: {e}", quiet)
-                val = None
-            if val is None:
-                failed.append(key)
-            quotes[key] = val
-
     try:
-        etf_rows, trade_date, etf_failed = fetch_etf_quotes(session, quiet=quiet)
-    except Exception as e:  # noqa: BLE001
-        log(f"  [warn] ETF 批量行情失败: {type(e).__name__}: {e}", quiet)
-        etf_rows, trade_date, etf_failed = [], "", ["etf"]
-    if not etf_rows:
-        failed.append("etf")
-    else:
-        failed.extend(etf_failed)
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            futures = {
+                ex.submit(lambda f=fn: f(_get_thread_session())): key
+                for key, fn in MACRO_GETTERS.items()
+            }
+            for fut in as_completed(futures):
+                key = futures[fut]
+                try:
+                    val = fut.result(timeout=TIMEOUT * (RETRIES + 1) + 10)
+                except Exception as e:  # noqa: BLE001
+                    log(f"  [warn] 宏观 {key}: {type(e).__name__}: {e}", quiet)
+                    val = None
+                if val is None:
+                    failed.append(key)
+                quotes[key] = val
 
-    try:
-        us_bench, us_funds, us_failed, us_meta = fetch_us_active(
-            session, quiet=quiet, prev_us=prev_us, ttl=nav_ttl)
-    except Exception as e:  # noqa: BLE001
-        log(f"  [warn] 美股主动失败: {type(e).__name__}: {e}", quiet)
-        us_bench, us_funds, us_failed, us_meta = {}, [], ["us"], {"cached": False, "age": 0}
-    failed.extend(us_failed)
+        try:
+            etf_rows, trade_date, etf_failed = fetch_etf_quotes(session, quiet=quiet)
+        except Exception as e:  # noqa: BLE001
+            log(f"  [warn] ETF 批量行情失败: {type(e).__name__}: {e}", quiet)
+            etf_rows, trade_date, etf_failed = [], "", ["etf"]
+        if not etf_rows:
+            failed.append("etf")
+        else:
+            failed.extend(etf_failed)
 
-    try:
-        minute = fetch_minute_flow(session, HUIJIN_CODES, quiet=quiet)
-    except Exception as e:  # noqa: BLE001
-        log(f"  [warn] 分钟观测失败: {type(e).__name__}: {e}", quiet)
-        minute = None
+        try:
+            us_bench, us_funds, us_failed, us_meta = fetch_us_active(
+                session, quiet=quiet, prev_us=prev_us, ttl=nav_ttl)
+        except Exception as e:  # noqa: BLE001
+            log(f"  [warn] 美股主动失败: {type(e).__name__}: {e}", quiet)
+            us_bench, us_funds, us_failed, us_meta = {}, [], ["us"], {"cached": False, "age": 0}
+        failed.extend(us_failed)
+
+        try:
+            minute = fetch_minute_flow(session, HUIJIN_CODES, quiet=quiet)
+        except Exception as e:  # noqa: BLE001
+            log(f"  [warn] 分钟观测失败: {type(e).__name__}: {e}", quiet)
+            minute = None
+    finally:
+        _close_thread_sessions()
 
     # 保持 MACRO_KEYS 的固定顺序，方便人眼 diff
     quotes = {k: quotes.get(k) for k in MACRO_KEYS}

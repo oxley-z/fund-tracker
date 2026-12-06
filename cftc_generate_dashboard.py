@@ -220,13 +220,19 @@ def load_cache():
     return {}
 
 def save_cache(cache):
+    tmp_path = PRICE_CACHE_FILE + '.tmp'
     try:
-        # ★ newline='\n'：Windows 本地跑和 Linux CI 跑必须产出同样的字节，
-        #   否则每次本地重建都会把整个 JSON/HTML 标成改动（CRLF vs LF）。
-        with open(PRICE_CACHE_FILE, 'w', encoding='utf-8', newline='\n') as f:
+        # ★ newline='\n' + 原子写入：Windows 与 Linux CI 产出一致且避免中断写坏缓存。
+        with open(tmp_path, 'w', encoding='utf-8', newline='\n') as f:
             json.dump(cache, f, ensure_ascii=False, indent=2)
+        os.replace(tmp_path, PRICE_CACHE_FILE)
     except Exception as e:
         print(f"⚠️ 保存缓存文件失败: {e}")
+        try:
+            if os.path.exists(tmp_path):
+                os.remove(tmp_path)
+        except OSError:
+            pass
 # ==========================================
 
 def clean_number(text):
@@ -238,11 +244,33 @@ def clean_number(text):
         return 0
 
 def parse_html_file(filepath):
-    """解析生成的单期持仓 HTML 报告"""
+    """读取单期持仓数据：优先读结构化 JSON 伴随文件，缺失时回退解析 HTML 报告"""
     match = re.search(r'\d{4}-\d{2}-\d{2}', filepath)
     if not match: return []
     date_str = match.group()
-    
+
+    json_path = os.path.splitext(filepath)[0] + '.json'
+    if os.path.exists(json_path):
+        try:
+            with open(json_path, 'r', encoding='utf-8') as jf:
+                payload = json.load(jf)
+            rows = payload.get('records', []) if isinstance(payload, dict) else []
+            data_list = []
+            for item in rows:
+                asset_name = str(item.get('Asset') or '').strip()
+                if asset_name in ASSET_CONFIG:
+                    data_list.append({
+                        'Date': str(item.get('Date') or date_str),
+                        'Asset': asset_name,
+                        'Net': int(item.get('Net', 0)),
+                        'Long': int(item.get('Long', 0)),
+                        'Short': int(item.get('Short', 0)),
+                    })
+            if data_list:
+                return data_list
+        except Exception as e:
+            print(f"⚠️ 读取结构化报告失败 ({json_path})，回退解析 HTML: {e}")
+
     data_list = []
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
@@ -264,7 +292,7 @@ def parse_html_file(filepath):
                             'Short': clean_number(cols[8].text)
                         })
     except Exception as e:
-        pass
+        print(f"⚠️ 解析持仓 HTML 失败 ({filepath}): {e}")
     return data_list
 
 def enrich_with_prices(df):
@@ -309,9 +337,9 @@ def enrich_with_prices(df):
                 if cfg['type'] == 'custom_api':
                     if cfg['api_source'] == 'crypto_multi':
                         success = False
-                        # 1级火箭: Binance
+                        # 1级火箭: Binance（使用 data-api.binance.vision 避免美国 CI 节点 451）
                         try:
-                            url = "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=1000"
+                            url = "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=1000"
                             resp = requests.get(url, timeout=5).json()
                             if isinstance(resp, list) and len(resp) > 0:
                                 tmp_df = pd.DataFrame(resp, columns=['date', 'open', 'high', 'low', 'close', 'vol', 'close_time', 'qav', 'num_trades', 'tbbav', 'tbqav', 'ignore'])
@@ -404,6 +432,10 @@ def enrich_with_prices(df):
                             close_px = hist['close'].astype(float).dropna()
 
                 # --- 防断连终极降级保护 (支持国债 ETF 降级如 TLT/IEF) ---
+                # 注意：降级 ETF 与主源（收益率 %、指数点数、汇率）量纲不同，
+                # 严禁混入主源 cache[asset]，而是分桶存到 __fallback_etf 键下，
+                # 且仅在主源缓存为空时才回退使用，避免同一条曲线出现量纲跳变。
+                used_fallback = False
                 if (close_px.empty or len(close_px) == 0) and cfg.get('fallback_etf'):
                     sys.stdout.write(f" [降级拉取对应 ETF: {cfg['fallback_etf']}] ")
                     sys.stdout.flush()
@@ -415,6 +447,8 @@ def enrich_with_prices(df):
                                 hist['date'] = pd.to_datetime(hist['date'])
                                 hist.set_index('date', inplace=True)
                                 close_px = hist['close'].astype(float).dropna()
+                                if not close_px.empty:
+                                    used_fallback = True
                     except Exception:
                         pass
 
@@ -424,9 +458,18 @@ def enrich_with_prices(df):
                         close_px.index = close_px.index.tz_localize(None)
                     
                     daily_dict = {d.strftime('%Y-%m-%d'): float(v) for d, v in close_px.items() if pd.notna(v)}
-                    cache[asset] = {**asset_cache, **daily_dict}
-                    save_cache(cache)
-                    asset_cache = cache[asset]
+                    if used_fallback:
+                        fb_key = f"{asset}__fallback_etf"
+                        cache[fb_key] = {**cache.get(fb_key, {}), **daily_dict}
+                        save_cache(cache)
+                        if not asset_cache:
+                            asset_cache = cache[fb_key]
+                        else:
+                            print(f"\nℹ️ {asset} 主源暂不可用，已将降级 ETF 存入独立缓存键 {fb_key}，保留原主源曲线不混入")
+                    else:
+                        cache[asset] = {**asset_cache, **daily_dict}
+                        save_cache(cache)
+                        asset_cache = cache[asset]
                     
                 time.sleep(0.5) 
                 
@@ -520,6 +563,15 @@ def generate_dashboard(df):
 
     # ★ 收集所有报告日期（供前端日历高亮 & 点击跳转）
     report_dates = sorted(df['Date'].dt.strftime('%Y-%m-%d').unique().tolist())
+
+    def _safe_script_json(obj):
+        return json.dumps(obj, ensure_ascii=False).replace('</', '<\\/')
+
+    raw_data_js = _safe_script_json(full_data)
+    report_dates_js = _safe_script_json(report_dates)
+    report_url_prefix_js = _safe_script_json(REPORT_URL_PREFIX)
+    report_file_stem_js = _safe_script_json(REPORT_FILE_STEM)
+    report_file_ext_js = _safe_script_json(REPORT_FILE_EXT)
 
     html_template = f"""
 <!DOCTYPE html>
@@ -895,17 +947,17 @@ def generate_dashboard(df):
     </div>
 
     <script>
-        const rawData = {json.dumps(full_data)};
+        const rawData = {raw_data_js};
         const assetList = Object.keys(rawData);
         let myChart = null;
         let currentAssetName = null;
 
         // ★ 报告日期列表（由 Python 侧注入）
-        const reportDates = {json.dumps(report_dates)};
+        const reportDates = {report_dates_js};
         // ★ 报告 HTML 的 URL 前缀与命名模板（由 Python 侧注入）
-        const REPORT_URL_PREFIX = {json.dumps(REPORT_URL_PREFIX)};
-        const REPORT_FILE_STEM  = {json.dumps(REPORT_FILE_STEM)};
-        const REPORT_FILE_EXT   = {json.dumps(REPORT_FILE_EXT)};
+        const REPORT_URL_PREFIX = {report_url_prefix_js};
+        const REPORT_FILE_STEM  = {report_file_stem_js};
+        const REPORT_FILE_EXT   = {report_file_ext_js};
         const reportDateSet = new Set(reportDates);
 
         // ============ 日历组件 ============

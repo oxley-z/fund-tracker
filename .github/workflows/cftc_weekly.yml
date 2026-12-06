@@ -29,7 +29,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -69,15 +69,13 @@ jobs:
         run: |
           python -u main.py --out index.html
 
-      # 5. 部署至 GitHub Pages
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
+      # 5. 生成一份盘中快照兜底，避免覆盖 gh-pages 时丢失 data/live_quotes.json
+      - name: Snapshot Live Quotes
+        continue-on-error: true
+        run: python live_quotes.py --no-proxy
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      # 6. 统一发布至 gh-pages 分支（与 fund_daily.yml / fund_live.yml 保持一致）
+      - name: Publish to gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash .github/scripts/publish_gh_pages.sh "weekly cftc snapshot"

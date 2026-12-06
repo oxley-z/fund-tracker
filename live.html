@@ -855,8 +855,9 @@ footer b{color:var(--sub); font-weight:500}
           if (!q) return;
           n++;
           // 保留上一轮自己算出来的 IOPV：东财备源没有这一列，别把好数据抹掉
-          if (q.iopv === null && r.iopv !== null && num(q.price) !== null) {
-            q.iopv = r.iopv;
+          var prevIopv = num(r.iopv);
+          if (q.iopv === null && prevIopv !== null && prevIopv > 0 && num(q.price) !== null) {
+            q.iopv = prevIopv;
             q.premium_pct = Math.round((q.price - q.iopv) / q.iopv * 100000) / 1000;
           }
           updateCN(q, true);
@@ -899,14 +900,16 @@ footer b{color:var(--sub); font-weight:500}
     return timeoutFetch('data/live_quotes.json?v=' + now, 8000, false).then(function (j) {
       state.snapAt = j.updated_at_beijing || null;
       $('#snapTime').textContent = state.snapAt || '—';
-      var etf = Array.isArray(j.etf) ? j.etf.slice() : [];
-      // 快照里可能缺几只，按固定顺序补齐
-      var byCode = {};
-      etf.forEach(function (r) { byCode[r.code] = r; });
-      state.etf = ETF_CODES.map(function (c) { return byCode[c] || { code: c, name: c }; });
-      // 盘中不重建左栏：一重建就把刚拿到的实时价打回十几分钟前的快照值
-      if (!Object.keys(CN_REF).length || rerender) renderCN(state.etf);
-      else state.etf.forEach(function (r) { updateCN(r, false); });
+      // 仅在首次渲染或手动刷新（rerender=true）时用快照覆盖左栏；
+      // 盘中自动轮询时保留 30 秒直连的实时价，避免被十几分钟前的快照回退覆盖。
+      if (!Object.keys(CN_REF).length || rerender) {
+        var etf = Array.isArray(j.etf) ? j.etf.slice() : [];
+        // 快照里可能缺几只，按固定顺序补齐
+        var byCode = {};
+        etf.forEach(function (r) { byCode[r.code] = r; });
+        state.etf = ETF_CODES.map(function (c) { return byCode[c] || { code: c, name: c }; });
+        renderCN(state.etf);
+      }
 
       if (j.minute && j.minute.t && j.minute.t.length) state.minute = j.minute;
       syncMinute();
@@ -1053,8 +1056,11 @@ footer b{color:var(--sub); font-weight:500}
     $('#clock').textContent = pad2(b.h) + ':' + pad2(b.mi) + ':' + pad2(b.s);
   }
 
+  var pollToken = 0;
+
   function schedule() {
     clearTimeout(state.timer);
+    var myToken = ++pollToken;
     var cn = cnPhase();
     var us = usState();
     paintBadges(cn, us);
@@ -1074,6 +1080,7 @@ footer b{color:var(--sub); font-weight:500}
     var wait = active ? POLL_MS : IDLE_MS;
     Promise.all(jobs.map(function (p) { return p.catch(function () { return null; }); }))
       .then(function () {
+        if (myToken !== pollToken) return;
         tickClock();
         paintUS();
         state.timer = setTimeout(schedule, wait);
