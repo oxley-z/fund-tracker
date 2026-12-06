@@ -1444,60 +1444,67 @@ def get_copper_lme(opener) -> tuple[float, str, str]:
 
     return 0.0, "获取失败", "https://cn.investing.com/commodities/copper"
 
-def get_btc_price(opener) -> tuple[float, str, str]:
-    """获取比特币最新现货价格（多个源并行竞速，谁先返回用谁）。"""
-    sources = [
-        (
-            "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
-            {**DEFAULT_HEADERS, "Accept": "application/json"},
-            6,
-            lambda j: (float(j.get("price", 0)),
-                       "Binance (BTC/USDT)", "https://www.binance.com/zh-CN/trade/BTC_USDT"),
-        ),
-        (
-            "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",
-            {**DEFAULT_HEADERS, "Accept": "application/json"},
-            5,
-            lambda j: (float(j.get("bitcoin", {}).get("usd", 0)),
-                       "CoinGecko (BTC/USD)", "https://www.coingecko.com/zh/coins/bitcoin"),
-        ),
-        (
-            "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-            DEFAULT_HEADERS,
-            5,
-            lambda j: (float(j.get("data", {}).get("amount", 0)),
-                       "Coinbase (BTC/USD)", "https://www.coinbase.com/price/bitcoin"),
-        ),
-        (
-            "https://bian.4url.cn/api/v3/ticker/price?symbol=BTCUSDT",
-            {**DEFAULT_HEADERS, "Accept": "application/json"},
-            4,
-            lambda j: (float(j.get("price", 0)),
-                       "Binance镜像 (BTC/USDT)", "https://www.binance.com/zh-CN/trade/BTC_USDT"),
-        ),
-        (
-            "https://okx.4url.cn/api/v5/market/ticker?instId=BTC-USDT",
-            DEFAULT_HEADERS,
-            4,
-            lambda j: (float((j.get("data") or [{}])[0].get("last", 0)),
-                       "OKX镜像 (BTC/USDT)", "https://www.okx.com/zh-hans/trade-spot/btc-usdt"),
-        ),
-    ]
+# 加密现货价格：每个币种配多源并行竞速，谁先返回用谁。
+# BTC / ETH 走同一套逻辑，只有 URL 与解析路径不同，避免两处实现漂移。
+_CRYPTO_PRICE_SOURCES = {
+    "btc": [
+        ("https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
+         lambda j: float(j.get("price", 0)),
+         "Binance (BTC/USDT)", "https://www.binance.com/zh-CN/trade/BTC_USDT"),
+        ("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd",
+         lambda j: float(j.get("bitcoin", {}).get("usd", 0)),
+         "CoinGecko (BTC/USD)", "https://www.coingecko.com/zh/coins/bitcoin"),
+        ("https://api.coinbase.com/v2/prices/BTC-USD/spot",
+         lambda j: float(j.get("data", {}).get("amount", 0)),
+         "Coinbase (BTC/USD)", "https://www.coinbase.com/price/bitcoin"),
+        ("https://bian.4url.cn/api/v3/ticker/price?symbol=BTCUSDT",
+         lambda j: float(j.get("price", 0)),
+         "Binance镜像 (BTC/USDT)", "https://www.binance.com/zh-CN/trade/BTC_USDT"),
+        ("https://okx.4url.cn/api/v5/market/ticker?instId=BTC-USDT",
+         lambda j: float((j.get("data") or [{}])[0].get("last", 0)),
+         "OKX镜像 (BTC/USDT)", "https://www.okx.com/zh-hans/trade-spot/btc-usdt"),
+    ],
+    "eth": [
+        ("https://data-api.binance.vision/api/v3/ticker/price?symbol=ETHUSDT",
+         lambda j: float(j.get("price", 0)),
+         "Binance (ETH/USDT)", "https://www.binance.com/zh-CN/trade/ETH_USDT"),
+        ("https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd",
+         lambda j: float(j.get("ethereum", {}).get("usd", 0)),
+         "CoinGecko (ETH/USD)", "https://www.coingecko.com/zh/coins/ethereum"),
+        ("https://api.coinbase.com/v2/prices/ETH-USD/spot",
+         lambda j: float(j.get("data", {}).get("amount", 0)),
+         "Coinbase (ETH/USD)", "https://www.coinbase.com/price/ethereum"),
+        ("https://bian.4url.cn/api/v3/ticker/price?symbol=ETHUSDT",
+         lambda j: float(j.get("price", 0)),
+         "Binance镜像 (ETH/USDT)", "https://www.binance.com/zh-CN/trade/ETH_USDT"),
+        ("https://okx.4url.cn/api/v5/market/ticker?instId=ETH-USDT",
+         lambda j: float((j.get("data") or [{}])[0].get("last", 0)),
+         "OKX镜像 (ETH/USDT)", "https://www.okx.com/zh-hans/trade-spot/eth-usdt"),
+    ],
+}
 
-    def _try(url, headers, timeout, parser):
+_CRYPTO_PRICE_TIMEOUTS = (6, 5, 5, 4, 4)
+
+
+def _get_crypto_price(key: str) -> tuple[float, str, str]:
+    """并行竞速抓某个币种的现货价，返回 (价格, 数据源, 跳转链接)。"""
+    specs = _CRYPTO_PRICE_SOURCES[key]
+
+    def _try(url, parser, src, link, timeout):
         try:
-            req = urllib.request.Request(url, headers=headers)
+            req = urllib.request.Request(url, headers={**DEFAULT_HEADERS, "Accept": "application/json"})
             with get_thread_opener().open(req, timeout=timeout) as resp:
                 j = json.loads(resp.read().decode("utf-8"))
-                v, src, u = parser(j)
+                v = parser(j)
                 if v > 0:
-                    return round(v, 2), src, u
+                    return round(v, 2), src, link
         except Exception:
             pass
         return None
 
-    ex = ThreadPoolExecutor(max_workers=len(sources))
-    futs = [ex.submit(_try, u, h, t, p) for u, h, t, p in sources]
+    ex = ThreadPoolExecutor(max_workers=len(specs))
+    futs = [ex.submit(_try, u, p, s, l, t)
+            for (u, p, s, l), t in zip(specs, _CRYPTO_PRICE_TIMEOUTS)]
     try:
         for f in as_completed(futs, timeout=8):
             r = f.result()
@@ -1512,7 +1519,17 @@ def get_btc_price(opener) -> tuple[float, str, str]:
             x.cancel()
         ex.shutdown(wait=False, cancel_futures=True)
 
-    return 0.0, "获取失败", "https://www.tradingview.com/symbols/BTCUSD/"
+    return 0.0, "获取失败", f"https://www.tradingview.com/symbols/{key.upper()}USD/"
+
+
+def get_btc_price(opener) -> tuple[float, str, str]:
+    """获取比特币最新现货价格（多个源并行竞速，谁先返回用谁）。"""
+    return _get_crypto_price("btc")
+
+
+def get_eth_price(opener) -> tuple[float, str, str]:
+    """获取以太坊最新现货价格（多个源并行竞速，谁先返回用谁）。"""
+    return _get_crypto_price("eth")
 
 def fetch_home_market_metrics(opener):
     """并行抓取所有宏观指标（11 个任务并发），总耗时 ≈ 最慢的单个指标。"""
@@ -1533,6 +1550,7 @@ def fetch_home_market_metrics(opener):
         ("silver_london", get_silver_london,   (0.0, "获取失败", "#")),
         ("copper_lme",    get_copper_lme,      (0.0, "获取失败", "#")),
         ("btc",           get_btc_price,       (0.0, "获取失败", "#")),
+        ("eth",           get_eth_price,       (0.0, "获取失败", "#")),
     ]
     default_map = {k: d for k, _, d in indicator_specs}
 
@@ -1570,6 +1588,7 @@ def fetch_home_market_metrics(opener):
     silver_val, silver_src, silver_url            = out["silver_london"]
     copper_val, copper_src, copper_url            = out["copper_lme"]
     btc_val, btc_src, btc_url                     = out["btc"]
+    eth_val, eth_src, eth_url                     = out["eth"]
     # ===============================================
 
     # ============ 以下为原有状态计算逻辑，不变 ============
@@ -1585,6 +1604,8 @@ def fetch_home_market_metrics(opener):
     silver_status = "数据暂缺" if silver_val <= 0 else ("极度高企" if silver_val >= 35 else ("高位震荡" if silver_val >= 28 else ("温和中性" if silver_val >= 20 else "低位盘整")))
     copper_status = "数据暂缺" if copper_val <= 0 else ("极度高企" if copper_val >= 5.5 else ("高位震荡" if copper_val >= 4.5 else ("温和中性" if copper_val >= 3.5 else "需求疲软")))
     btc_status = "数据暂缺" if btc_val <= 0 else ("极度高企" if btc_val >= 100000 else ("高位震荡" if btc_val >= 70000 else ("温和中性" if btc_val >= 40000 else "低位盘整")))
+    # ETH 分档按自身价格结构设定（历史高点约 4900 美元），与 BTC 的 10万/7万/4万 大致同比例
+    eth_status = "数据暂缺" if eth_val <= 0 else ("极度高企" if eth_val >= 4000 else ("高位震荡" if eth_val >= 2800 else ("温和中性" if eth_val >= 1600 else "低位盘整")))
 
     return {
         "fng": {"score": fng_score, "rating": fng_rating, "time": now_str, "source": fng_src, "url": fng_url},
@@ -1598,7 +1619,8 @@ def fetch_home_market_metrics(opener):
         "gold_shfe": {"val": shfe_gold_val, "status": shfe_gold_status, "time": now_str, "source": shfe_gold_src, "url": shfe_gold_url, "desc": "上海期货交易所黄金主连（元/克），国内实物金与人民币金价风向标"},
         "silver_london": {"val": silver_val, "status": silver_status, "time": now_str, "source": silver_src, "url": silver_url, "desc": "伦敦现货白银（美元/盎司），兼具贵金属避险与光伏新能源工业需求属性"},
         "copper_lme": {"val": copper_val, "status": copper_status, "time": now_str, "source": copper_src, "url": copper_url, "desc": "COMEX 铜连续合约（美元/磅），'铜博士' 全球工业周期与经济景气核心温度计"},
-        "btc": {"val": btc_val, "status": btc_status, "time": now_str, "source": btc_src, "url": btc_url, "desc": "比特币现货价格（USDT），加密市场风险偏好与全球流动性的核心风向标"}
+        "btc": {"val": btc_val, "status": btc_status, "time": now_str, "source": btc_src, "url": btc_url, "desc": "比特币现货价格（USDT），加密市场风险偏好与全球流动性的核心风向标"},
+        "eth": {"val": eth_val, "status": eth_status, "time": now_str, "source": eth_src, "url": eth_url, "desc": "以太坊现货价格（USDT），衡量链上生态与风险资产偏好的第二极，与 BTC 常呈轮动"}
     }
 
 
@@ -1660,12 +1682,16 @@ LIVE_MACRO_RULES = {
         (100000, "极度高企", "#d93025"), (70000, "高位震荡", "#e67e22"),
         (40000, "温和中性", "#188038"), (0, "低位盘整", "#1a73e8"),
     ]},
+    "eth": {"digits": 2, "buckets": [
+        (4000, "极度高企", "#d93025"), (2800, "高位震荡", "#e67e22"),
+        (1600, "温和中性", "#188038"), (0, "低位盘整", "#1a73e8"),
+    ]},
 }
 
 
 # 前端脚本用普通字符串写（不是 f-string），注入时只替换占位符，
 # 免去在模板里对每个 JS 花括号都写两遍的麻烦。
-# 只负责「宏观 12 项」的 60 秒快照刷新：场内宽基 ETF 的盘中价已经搬到独立页 live.html，
+# 只负责「宏观 13 项」的 60 秒快照刷新：场内宽基 ETF 的盘中价已经搬到独立页 live.html，
 # 首页不再直连行情源，也不再渲染 ETF 卡片。
 _LIVE_JS_SRC = r"""
 (function () {
@@ -2638,6 +2664,7 @@ def fetch_macro_history():
         # 现货（RBRTE，1987 年起）按重叠期基差校正后拼接，整体回溯到 2000 年。
         "brent": _fetch_brent_macro_history,
         "btc": _fetch_binance_macro_history,
+        "eth": lambda: _fetch_binance_macro_history("ETHUSDT"),
         "pe_ndx": lambda: _fetch_danjuan_pe_history("NDX"),
         "pe_sp500": lambda: _fetch_danjuan_pe_history("SP500"),
         "pe_hs300": lambda: _fetch_danjuan_pe_history("SH000300"),
@@ -2713,6 +2740,7 @@ def fetch_macro_history():
         "copper_lme": ("COMEX 铜", "美元/磅", "东方财富 COMEX 铜历史日线"),
         "brent": ("布伦特原油 (BZ=F)", "美元/桶", "新浪 Brent 期货 + EIA 布伦特现货（2000 年起，接缝按基差校正）"),
         "btc": ("比特币 (BTC/USDT)", "USDT", "Binance 日线"),
+        "eth": ("以太坊 (ETH/USDT)", "USDT", "Binance 日线"),
         "pe_ndx": ("纳指100历史 PE", "倍", "蛋卷指数估值"),
         "pe_sp500": ("标普500历史 PE", "倍", "蛋卷指数估值"),
         "pe_hs300": ("沪深300历史 PE", "倍", "蛋卷指数估值"),
@@ -6983,7 +7011,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     _fng = dict(_missing, score=0.0, rating="暂无数据")
     _fng.update(metrics.get("fng") or {})
     metrics["fng"] = _fng
-    for _key in ("gold_london", "gold_shfe", "silver_london", "copper_lme", "btc"):
+    for _key in ("gold_london", "gold_shfe", "silver_london", "copper_lme", "btc", "eth"):
         _metric = dict(_missing, val=0.0)
         _metric.update(metrics.get(_key) or {})
         metrics[_key] = _metric
@@ -8938,6 +8966,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
     core_history_panel_html = _macro_history_panel("macroHistoryPanelCore")
     commodity_history_panel_html = _macro_history_panel("macroHistoryPanelCommodity")
+    crypto_history_panel_html = _macro_history_panel("macroHistoryPanelCrypto")
     index_history_panel_html = _macro_history_panel("macroHistoryPanelIndex")
 
     # ===== 计算指数历年回报数据的更新时间（优先取缓存文件 mtime）=====
@@ -9320,6 +9349,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     silver_london = metrics.get("silver_london", {"val": 0.0, "status": "数据暂缺", "source": "获取失败", "url": "#", "desc": ""})
     copper_lme = metrics.get("copper_lme", {"val": 0.0, "status": "数据暂缺", "source": "获取失败", "url": "#", "desc": ""})
     btc = metrics.get("btc", {"val": 0.0, "status": "数据暂缺", "source": "获取失败", "url": "#", "desc": ""})
+    eth = metrics.get("eth", {"val": 0.0, "status": "数据暂缺", "source": "获取失败", "url": "#", "desc": ""})
 
     brent_tag_color = "#70757a" if brent['val'] <= 0 else ("#d93025" if brent['val'] >= 95 else ("#e67e22" if brent['val'] >= 80 else ("#188038" if brent['val'] >= 65 else "#1a73e8")))
     gold_tag_color = "#70757a" if gold_london['val'] <= 0 else ("#d93025" if gold_london['val'] >= 2500 else ("#e67e22" if gold_london['val'] >= 2000 else ("#188038" if gold_london['val'] >= 1500 else "#1a73e8")))
@@ -9327,6 +9357,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     silver_tag_color = "#70757a" if silver_london['val'] <= 0 else ("#d93025" if silver_london['val'] >= 35 else ("#e67e22" if silver_london['val'] >= 28 else ("#188038" if silver_london['val'] >= 20 else "#1a73e8")))
     copper_tag_color = "#70757a" if copper_lme['val'] <= 0 else ("#d93025" if copper_lme['val'] >= 5.5 else ("#e67e22" if copper_lme['val'] >= 4.5 else ("#188038" if copper_lme['val'] >= 3.5 else "#1a73e8")))
     btc_tag_color = "#70757a" if btc['val'] <= 0 else ("#d93025" if btc['val'] >= 100000 else ("#e67e22" if btc['val'] >= 70000 else ("#188038" if btc['val'] >= 40000 else "#1a73e8")))
+    eth_tag_color = "#70757a" if eth['val'] <= 0 else ("#d93025" if eth['val'] >= 4000 else ("#e67e22" if eth['val'] >= 2800 else ("#188038" if eth['val'] >= 1600 else "#1a73e8")))
 
     macro_history = macro_history or {}
     index_valuation_history = index_valuation_history or {}
@@ -9385,6 +9416,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         "copper_lme": (copper_lme.get("val"), "COMEX 铜", "美元/磅", "东方财富 COMEX 铜历史日线"),
         "brent": (brent.get("val"), "布伦特原油 (BZ=F)", "美元/桶", "新浪 Brent 期货 + EIA 布伦特现货"),
         "btc": (btc.get("val"), "比特币 (BTC/USDT)", "USDT", "Binance 日线"),
+        "eth": (eth.get("val"), "以太坊 (ETH/USDT)", "USDT", "Binance 日线"),
     }
     for _history_key, (_value, _title, _unit, _source) in current_history_sources.items():
         _append_current_history_value(_history_key, _value, _title, _unit, _source)
@@ -9766,6 +9798,23 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 { value: 100000, label: '10万 高企', color: '#d93025' }
             ]
         },
+        eth: {
+            lineColor: '#627eea',
+            yStart: 0,
+            suggestedMax: 6000,
+            sourceUrl: 'https://www.binance.com/zh-CN/trade/ETH_USDT',
+            bands: [
+                { min: 0,    max: 1600, label: '低位盘整', color: 'rgba(26,115,232,0.07)',  swatch: '#1a73e8' },
+                { min: 1600, max: 2800, label: '温和中性', color: 'rgba(24,128,56,0.08)',   swatch: '#188038' },
+                { min: 2800, max: 4000, label: '高位震荡', color: 'rgba(230,126,34,0.10)', swatch: '#e67e22' },
+                { min: 4000, max: 60000, label: '极度高企', color: 'rgba(217,48,37,0.10)', swatch: '#d93025' }
+            ],
+            lines: [
+                { value: 1600, label: '1600 低位', color: '#1a73e8' },
+                { value: 2800, label: '2800 中位', color: '#188038' },
+                { value: 4000, label: '4000 高企', color: '#d93025' }
+            ]
+        },
         pe_ndx: {
             lineColor: '#1a73e8',
             yStart: 10,
@@ -9872,6 +9921,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     const PANEL_IDS = [
         'macroHistoryPanelCore',
         'macroHistoryPanelCommodity',
+        'macroHistoryPanelCrypto',
         'macroHistoryPanelIndex'
     ];
 
@@ -10957,6 +11007,16 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 12px;
+        }}
+
+        /* 加密资产风向标只有 BTC / ETH 两张卡：两列铺满，避免右边空出两格 */
+        .macro-metrics-grid.is-crypto {{
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }}
+
+        /* BTC 拆出后大宗商品剩 5 张卡：五列铺满一行，避免第二行只挂一张卡 */
+        .macro-metrics-grid.is-commodity {{
+            grid-template-columns: repeat(5, minmax(0, 1fr));
         }}
 
         /* 止盈信号面板专用样式 */
@@ -13161,6 +13221,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
             .home-container {{ padding: 10px 16px; gap: 10px; }}
             .macro-metrics-grid {{ grid-template-columns: repeat(2, 1fr); gap: 8px; }}
+            .macro-metrics-grid.is-crypto {{ grid-template-columns: repeat(2, 1fr); gap: 8px; }}
+            .macro-metrics-grid.is-commodity {{ grid-template-columns: repeat(3, 1fr); gap: 8px; }}
             .index-metrics-grid, .friend-links-grid {{ grid-template-columns: repeat(2, 1fr); gap: 8px; }}
 
             /* 移动端留白沿用桌面端 32px（与 #fundView 一致，那边窄屏也是 32px） */
@@ -13590,6 +13652,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         @media (max-width: 480px) {{
             .macro-metrics-grid {{ grid-template-columns: 1fr; }}
+            .macro-metrics-grid.is-crypto {{ grid-template-columns: 1fr; }}
+            .macro-metrics-grid.is-commodity {{ grid-template-columns: 1fr; }}
             .index-metrics-grid, .friend-links-grid {{ grid-template-columns: 1fr; }}
             .qdii-cards-grid {{ grid-template-columns: 1fr; }}
         }}
@@ -14512,7 +14576,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         <span class="live-badge" data-live-badge hidden></span>
                     </span>
                 </div>
-                <div class="macro-metrics-grid">
+                <div class="macro-metrics-grid is-commodity">
                     <div{_macro_history_attrs('gold_london', 'macroHistoryPanelCommodity')}>
                         <div class="metric-header">
                             <span>伦敦金 (XAU/USD)</span>
@@ -14598,7 +14662,19 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         </a>
                     </div>
 
-                    <div{_macro_history_attrs('btc', 'macroHistoryPanelCommodity')}>
+                </div>
+                {commodity_history_panel_html}
+
+                <!-- ===== 加密资产风向标（BTC / ETH 自大宗商品拆出，独立分区） ===== -->
+                <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 6px;">
+                    <h3 style="margin: 0; font-size: 16px; color: var(--header-text); border-left: 4px solid #f7931a; padding-left: 8px;">🪙 加密资产风向标</h3>
+                    <span class="live-meta">
+                        <span style="font-size: 12px; color: var(--footer-text);">更新时间: {update_time_str}</span>
+                        <span class="live-badge" data-live-badge hidden></span>
+                    </span>
+                </div>
+                <div class="macro-metrics-grid is-crypto">
+                    <div{_macro_history_attrs('btc', 'macroHistoryPanelCrypto')}>
                         <div class="metric-header">
                             <span>比特币 (BTC/USDT)</span>
                             {_macro_history_hint('btc')}
@@ -14614,8 +14690,25 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                             🔗 来源: {btc['source']} ↗
                         </a>
                     </div>
+
+                    <div{_macro_history_attrs('eth', 'macroHistoryPanelCrypto')}>
+                        <div class="metric-header">
+                            <span>以太坊 (ETH/USDT)</span>
+                            {_macro_history_hint('eth')}
+                        </div>
+                        <div class="metric-body">
+                            <span class="metric-value" style="color:#627eea;" data-live-key="eth">{eth['val']}</span>
+                            <span class="metric-tag" style="background:rgba(98,126,234,0.12); color:{eth_tag_color};" data-live-tag="eth">{eth['status']}</span>
+                        </div>
+                        <div class="metric-desc">
+                            {eth['desc']}
+                        </div>
+                        <a href="{eth['url']}" target="_blank" class="metric-source-link" title="点击跳转至源数据官方网页">
+                            🔗 来源: {eth['source']} ↗
+                        </a>
+                    </div>
                 </div>
-                {commodity_history_panel_html}
+                {crypto_history_panel_html}
 
                 <!-- ===== 宽基指数估值 ===== -->
                 <div style="display: flex; justify-content: space-between; align-items: flex-end;">
@@ -19829,6 +19922,7 @@ def main():
             "silver_london": {"val": 0.0, "status": "数据暂缺", "time": "", "source": "获取失败", "url": "#", "desc": ""},
             "copper_lme": {"val": 0.0, "status": "数据暂缺", "time": "", "source": "获取失败", "url": "#", "desc": ""},
             "btc": {"val": 0.0, "status": "数据暂缺", "time": "", "source": "获取失败", "url": "#", "desc": ""},
+            "eth": {"val": 0.0, "status": "数据暂缺", "time": "", "source": "获取失败", "url": "#", "desc": ""},
         }
 
         try:
@@ -19903,41 +19997,49 @@ def main():
                 }
                 print(f"    [warn] CNN 实时值获取失败，卡片沿用历史最后一点: {_last_date} {_last_score}")
 
-    # 同一类问题：BTC 实时价（多源并发）全挂时卡片也是「0.0 · 数据暂缺」，
+    # 同一类问题：加密实时价（多源并发）全挂时卡片也是「0.0 · 数据暂缺」，
     # 但宏观历史里明明有 Binance 的日线，同样用最后一点兜底并标日期。
-    _btc_now = home_metrics.get('btc') or {}
-    try:
-        _btc_val_now = float(_btc_now.get('val') or 0)
-    except (TypeError, ValueError):
-        _btc_val_now = 0.0
-    if _btc_val_now <= 0:
-        _btc_points = (macro_history.get('btc') or {}).get('points') or []
-        if _btc_points:
-            try:
-                _btc_date = str(_btc_points[-1][0])
-                _btc_last = round(float(_btc_points[-1][1]), 2)
-            except (IndexError, TypeError, ValueError):
-                _btc_date, _btc_last = "", None
-            if _btc_last and _btc_last > 0:
-                _btc_status = ("极度高企" if _btc_last >= 100000 else
-                               ("高位震荡" if _btc_last >= 70000 else
-                                ("温和中性" if _btc_last >= 40000 else "低位盘整")))
-                home_metrics['btc'] = {
-                    **_btc_now,
-                    'val': _btc_last,
-                    'status': _btc_status,
-                    'source': f"Binance（{_btc_date} 收盘）",
-                }
-                print(f"    [warn] BTC 实时价获取失败，卡片沿用历史最后一点: {_btc_date} {_btc_last}")
+    # BTC / ETH 共用一套逻辑，分档阈值直接复用 LIVE_MACRO_RULES，避免两处口径漂移。
+    for _ck in ("btc", "eth"):
+        _now = home_metrics.get(_ck) or {}
+        try:
+            _val_now = float(_now.get('val') or 0)
+        except (TypeError, ValueError):
+            _val_now = 0.0
+        if _val_now > 0:
+            continue
+        _points = (macro_history.get(_ck) or {}).get('points') or []
+        if not _points:
+            continue
+        try:
+            _hist_date = str(_points[-1][0])
+            _hist_last = round(float(_points[-1][1]), 2)
+        except (IndexError, TypeError, ValueError):
+            continue
+        if not _hist_last or _hist_last <= 0:
+            continue
+        _hist_status = next(
+            (label for _min, label, _c in LIVE_MACRO_RULES.get(_ck, {}).get('buckets', [])
+             if _hist_last >= _min),
+            "数据暂缺",
+        )
+        home_metrics[_ck] = {
+            **_now,
+            'val': _hist_last,
+            'status': _hist_status,
+            'source': f"Binance（{_hist_date} 收盘）",
+        }
+        print(f"    [warn] {_ck.upper()} 实时价获取失败，卡片沿用历史最后一点: {_hist_date} {_hist_last}")
     _fng_disp = home_metrics['fng']['score'] if home_metrics['fng']['score'] > 0 else "暂无"
     print(f"📊 核心宏观指标获取成功: 恐慌贪婪 {_fng_disp} | VIX {home_metrics['vix']['val']} | VXSMH {home_metrics.get('vxsmh', {}).get('val', 0.0)} | USD/CNY {home_metrics['usdcny']['val']} | VXN {home_metrics['vxn']['val']} | SKEW {home_metrics['skew']['val']}")
-    print(f"🛢️ 大宗商品指标获取成功: 布伦特原油 {home_metrics['brent']['val']} | 伦敦金 {home_metrics['gold_london']['val']} | 沪金主连 {home_metrics['gold_shfe']['val']} | 伦敦银 {home_metrics['silver_london']['val']} | COMEX铜 {home_metrics['copper_lme']['val']} | BTC {home_metrics.get('btc', {}).get('val', 0.0)}")
+    print(f"🛢️ 大宗商品指标获取成功: 布伦特原油 {home_metrics['brent']['val']} | 伦敦金 {home_metrics['gold_london']['val']} | 沪金主连 {home_metrics['gold_shfe']['val']} | 伦敦银 {home_metrics['silver_london']['val']} | COMEX铜 {home_metrics['copper_lme']['val']}")
+    print(f"🪙 加密资产指标获取成功: BTC {home_metrics.get('btc', {}).get('val', 0.0)} | ETH {home_metrics.get('eth', {}).get('val', 0.0)}")
     macro_history_point_counts = " | ".join(
         f"{key.upper()} {len(macro_history.get(key, {}).get('points', []))}"
         for key in (
             "vix", "vxn", "vxsmh", "cnn", "usdcny", "skew",
             "gold_london", "gold_shfe", "silver_london",
-            "copper_lme", "brent", "btc",
+            "copper_lme", "brent", "btc", "eth",
             "pe_ndx", "pe_sp500", "pe_hs300", "pe_kc50", "pe_hstech",
         )
     )

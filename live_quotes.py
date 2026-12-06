@@ -233,7 +233,7 @@ US_BENCH_SOURCES = {
 MACRO_KEYS = [
     "fng", "vix", "vxn", "vxsmh", "skew", "usdcny",
     "gold_london", "gold_shfe", "silver_london",
-    "copper_lme", "brent", "btc",
+    "copper_lme", "brent", "btc", "eth",
 ]
 
 _lock = threading.Lock()
@@ -568,6 +568,25 @@ def get_btc(session) -> Optional[float]:
     return None
 
 
+def get_eth(session) -> Optional[float]:
+    sources = [
+        ("https://data-api.binance.vision/api/v3/ticker/price?symbol=ETHUSDT",
+         lambda j: j.get("price")),
+        ("https://api.coinbase.com/v2/prices/ETH-USD/spot",
+         lambda j: (j.get("data") or {}).get("amount")),
+        ("https://api.coingecko.com/api/v3/simple/price?ids=ethereum&vs_currencies=usd",
+         lambda j: (j.get("ethereum") or {}).get("usd")),
+    ]
+    for url, parser in sources:
+        try:
+            v = _to_float(parser(_json(session, url, timeout=6)))
+            if v:
+                return round(v, 2)
+        except Exception:
+            continue
+    return None
+
+
 MACRO_GETTERS: dict[str, Callable[[requests.Session], Optional[float]]] = {
     "fng": get_fng,
     "vix": get_vix,
@@ -581,6 +600,7 @@ MACRO_GETTERS: dict[str, Callable[[requests.Session], Optional[float]]] = {
     "copper_lme": get_copper_lme,
     "brent": get_brent,
     "btc": get_btc,
+    "eth": get_eth,
 }
 
 
