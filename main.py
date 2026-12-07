@@ -629,6 +629,492 @@ def fetch_sina_us_kline(symbol_code, start_date_str="2000-01-01"):
     return records
 
 # ==============================================================================
+# 全球主要股市年度涨跌幅（YTD）获取模块（首页核心宏观风向标下方展示）
+# ==============================================================================
+GLOBAL_MARKET_YTD_CACHE = os.path.join("data", "global_market_ytd.json")
+
+GLOBAL_MARKET_INDICES = [
+    # key, market, index_name, yahoo_syms (tuple), em_secid, prefer_em
+    ("twii",    "中国台湾", "台湾加权",     ("^TWII",),            "100.TWII",    True),
+    ("obx",     "挪威",     "挪威OSEBX",    ("OSEBX.OL", "OBX.OL"), "100.OSEBX",  True),
+    ("ks11",    "韩国",     "韩国KOSPI",    ("^KS11",),            "100.KS11",    True),
+    ("bfx",     "比利时",   "比利时BEL20",  ("^BFX",),             "100.BFX",     True),
+    ("n225",    "日本",     "日经225",      ("^N225",),            "100.N225",    True),
+    ("atx",     "奥地利",   "奥地利ATX",    ("^ATX",),             "100.ATX",     True),
+    ("aex",     "荷兰",     "荷兰AEX",      ("^AEX",),             "100.AEX",     True),
+    ("omx",     "瑞典",     "瑞典OMXSPI",   ("^OMXSPI", "^OMX"),   "100.OMXSPI",  True),
+    ("ssmi",    "瑞士",     "瑞士SMI",      ("^SSMI",),            "100.SSMI",    True),
+    ("ibex",    "西班牙",   "西班牙IBEX35", ("^IBEX",),            "100.IBEX",    True),
+    ("tsx",     "加拿大",   "加拿大TSX",    ("^GSPTSE",),          "100.TSX",     True),
+    ("mxx",     "墨西哥",   "墨西哥IPC",    ("^MXX",),             "100.MXX",     True),
+    ("mib",     "意大利",   "富时意大利MIB", ("FTSEMIB.MI",),      "100.MIB",     True),
+    ("ftse",    "英国",     "富时100",      ("^FTSE",),            "100.FTSE",    True),
+    ("sti",     "新加坡",   "海峡时报",     ("^STI",),             "100.STI",     True),
+    ("spx",     "美国",     "标普500",      ("^GSPC",),            "100.SPX",     True),
+    ("dax",     "德国",     "德国DAX",      ("^GDAXI",),           "100.GDAXI",   True),
+    ("bvsp",    "巴西",     "巴西IBOV",     ("^BVSP",),            "100.BVSP",    True),
+    ("dji",     "美国",     "道琼斯",       ("^DJI",),             "100.DJIA",    True),
+    ("ixic",    "美国",     "纳斯达克",     ("^IXIC",),            "100.NDX",     True),
+    ("fchi",    "法国",     "法国CAC40",    ("^FCHI",),            "100.FCHI",    True),
+    ("bsesn",   "印度",     "印度SENSEX",   ("^BSESN",),           "100.SENSEX",  True),
+    ("kc50",    "中国内地", "科创50",       ("000688.SS",),        "1.000688",    True),
+    ("ssec",    "中国内地", "上证指数",     ("000001.SS",),        "1.000001",    True),
+    ("hsi",     "中国香港", "恒生指数",     ("^HSI",),             "100.HSI",     True),
+    ("szse",    "中国内地", "深证成指",     ("399001.SZ",),        "0.399001",    True),
+    ("cyb",     "中国内地", "创业板指",     ("399006.SZ",),        "0.399006",    True),
+    ("hstech",  "中国香港", "恒生科技",     ("HSTECH.HK",),        "124.HSTECH",  True),
+    ("bj50",    "中国内地", "北证50",       ("899050.BJ",),        "0.899050",    True),
+]
+
+
+def _compute_ytd_from_bars(bars, year):
+    """从 [(YYYY-MM-DD, close), ...] 计算指定自然年的 YTD 涨跌幅。"""
+    if not bars:
+        return None
+    bars = sorted(bars, key=lambda x: x[0])
+    year_prefix = f"{year}-"
+    cutoff = f"{year}-01-01"
+    prev_bars = [b for b in bars if b[0] < cutoff and b[1] > 0]
+    cur_bars = [b for b in bars if b[0].startswith(year_prefix) and b[1] > 0]
+    if not prev_bars or not cur_bars:
+        return None
+    prev_date, prev_close = prev_bars[-1]
+    latest_date, latest_close = cur_bars[-1]
+    ytd_pct = round((latest_close / prev_close - 1.0) * 100.0, 2)
+    return {
+        "ytd_pct": ytd_pct,
+        "latest_close": round(latest_close, 2),
+        "prev_close": round(prev_close, 2),
+        "latest_date": latest_date,
+        "prev_date": prev_date,
+    }
+
+
+def _fetch_yahoo_ytd_bars(sym, timeout=8):
+    """通过 Yahoo Finance v8 chart 接口获取近 2 年日收盘序列。"""
+    url = (
+        f"https://query1.finance.yahoo.com/v8/finance/chart/"
+        f"{urllib.parse.quote(sym)}?range=2y&interval=1d"
+    )
+    req = urllib.request.Request(url, headers=DEFAULT_HEADERS)
+    with get_thread_opener().open(req, timeout=timeout) as resp:
+        data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+    result = ((data.get("chart") or {}).get("result") or [None])[0]
+    if not result:
+        return []
+    meta = result.get("meta") or {}
+    gmtoffset = int(meta.get("gmtoffset") or 0)
+    timestamps = result.get("timestamp") or []
+    closes = ((result.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+    by_date = {}
+    for ts, c in zip(timestamps, closes):
+        if ts is None or c is None:
+            continue
+        try:
+            cv = float(c)
+            if cv <= 0:
+                continue
+            dt_str = datetime.fromtimestamp(int(ts) + gmtoffset, timezone.utc).strftime("%Y-%m-%d")
+            by_date[dt_str] = cv
+        except (TypeError, ValueError):
+            continue
+    return sorted(by_date.items())
+
+
+def _fetch_em_ytd_bars(secid, year, timeout=8):
+    """通过东方财富日 K 接口获取上年 12 月至今的收盘序列。"""
+    if not secid:
+        return []
+    qs = urllib.parse.urlencode({
+        "secid": secid,
+        "fields1": "f1,f2,f3,f4,f5,f6",
+        "fields2": "f51,f53",
+        "klt": 101,
+        "fqt": 0,
+        "beg": f"{year - 1}1215",
+        "end": "20500101",
+        "ut": "fa5fd1943c7b386f172d6893dbfba10b",
+    })
+    url = f"https://push2his.eastmoney.com/api/qt/stock/kline/get?{qs}"
+    req = urllib.request.Request(url, headers={
+        **DEFAULT_HEADERS,
+        "Referer": "https://quote.eastmoney.com/",
+    })
+    with get_thread_opener().open(req, timeout=timeout) as resp:
+        data = json.loads(resp.read().decode("utf-8", errors="ignore"))
+    klines = ((data.get("data") or {}).get("klines") or [])
+    by_date = {}
+    for row in klines:
+        parts = str(row).split(",")
+        if len(parts) < 2:
+            continue
+        try:
+            cv = float(parts[1])
+            if cv > 0:
+                by_date[parts[0].strip()] = cv
+        except (TypeError, ValueError):
+            continue
+    return sorted(by_date.items())
+
+
+def _read_global_market_ytd_cache():
+    if not os.path.exists(GLOBAL_MARKET_YTD_CACHE):
+        return {}
+    try:
+        with open(GLOBAL_MARKET_YTD_CACHE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def fetch_global_market_ytd(force=False):
+    """并行获取全球主要市场指数年度涨跌幅（YTD），并做当日快照缓存与逐项兜底。"""
+    now_dt = now_beijing()
+    year = now_dt.year
+    today_str = now_dt.strftime("%Y-%m-%d")
+
+    cached = _read_global_market_ytd_cache()
+    cached_items = cached.get("items") or []
+    cached_by_key = {
+        it.get("key"): it for it in cached_items
+        if isinstance(it, dict) and it.get("key")
+    }
+    if (
+        not force
+        and cached.get("year") == year
+        and cached.get("saved_date") == today_str
+        and len(cached_items) >= len(GLOBAL_MARKET_INDICES) - 2
+    ):
+        print(f"🌍 全球市场年度涨幅命中当日快照 ({len(cached_items)}/{len(GLOBAL_MARKET_INDICES)})，跳过网络请求")
+        return cached
+
+    def _fetch_one(spec):
+        key, market, index_name, yahoo_syms, em_secid, prefer_em = spec
+        sources = []
+        if prefer_em and em_secid:
+            sources.append(("eastmoney", lambda: _fetch_em_ytd_bars(em_secid, year)))
+        for ysym in yahoo_syms:
+            sources.append((f"yahoo:{ysym}", lambda s=ysym: _fetch_yahoo_ytd_bars(s)))
+        if not prefer_em and em_secid:
+            sources.append(("eastmoney", lambda: _fetch_em_ytd_bars(em_secid, year)))
+
+        for src_name, fn in sources:
+            try:
+                bars = fn()
+                calc = _compute_ytd_from_bars(bars, year)
+                if calc:
+                    return {
+                        "key": key,
+                        "market": market,
+                        "index_name": index_name,
+                        "source": src_name,
+                        **calc,
+                    }
+            except Exception:
+                continue
+        return None
+
+    fetched_by_key = {}
+    ex = ThreadPoolExecutor(max_workers=8)
+    try:
+        futs = {ex.submit(_fetch_one, spec): spec[0] for spec in GLOBAL_MARKET_INDICES}
+        for fut in as_completed(futs, timeout=45):
+            key = futs[fut]
+            try:
+                res = fut.result(timeout=1)
+                if res:
+                    fetched_by_key[key] = res
+            except Exception:
+                continue
+    except Exception:
+        pass
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
+
+    items = []
+    fresh_cnt = 0
+    for spec in GLOBAL_MARKET_INDICES:
+        key, market, index_name = spec[0], spec[1], spec[2]
+        if key in fetched_by_key:
+            items.append(fetched_by_key[key])
+            fresh_cnt += 1
+        elif cached.get("year") == year and key in cached_by_key:
+            old = dict(cached_by_key[key])
+            old["market"] = market
+            old["index_name"] = index_name
+            items.append(old)
+
+    items.sort(key=lambda x: x.get("ytd_pct", 0.0), reverse=True)
+    latest_date = max((it.get("latest_date", "") for it in items), default="")
+
+    payload = {
+        "year": year,
+        "saved_date": today_str,
+        "updated_at": now_dt.strftime("%Y-%m-%d %H:%M:%S"),
+        "latest_date": latest_date,
+        "items": items,
+    }
+
+    if items:
+        try:
+            os.makedirs(os.path.dirname(GLOBAL_MARKET_YTD_CACHE), exist_ok=True)
+            tmp_path = GLOBAL_MARKET_YTD_CACHE + ".tmp"
+            with open(tmp_path, "w", encoding="utf-8", newline="\n") as f:
+                json.dump(payload, f, ensure_ascii=False, indent=2)
+            os.replace(tmp_path, GLOBAL_MARKET_YTD_CACHE)
+        except Exception as e:
+            print(f"⚠️ 保存全球市场年度涨幅缓存失败: {e}")
+
+    print(f"🌍 全球市场年度涨幅获取完成: {len(items)}/{len(GLOBAL_MARKET_INDICES)}（新拉 {fresh_cnt}）")
+    return payload
+
+
+def _build_global_market_ytd_html(global_market_ytd):
+    """生成首页「全球股市年度涨跌幅」竖向柱状图区块（横轴指数、纵轴涨跌幅、红涨绿跌）。"""
+    if not isinstance(global_market_ytd, dict):
+        return ""
+    items = global_market_ytd.get("items") or []
+    if not items:
+        return ""
+
+    year = global_market_ytd.get("year") or now_beijing().year
+    latest_date = str(global_market_ytd.get("latest_date") or "")
+    up_cnt = sum(1 for it in items if float(it.get("ytd_pct") or 0) >= 0)
+    down_cnt = len(items) - up_cnt
+
+    chart_items = []
+    for it in items:
+        market = str(it.get("market") or "")
+        index_name = str(it.get("index_name") or "")
+        if index_name.startswith(market):
+            x_label = index_name
+        elif market == "意大利" and "MIB" in index_name:
+            x_label = "意大利MIB"
+        elif market in ("中国内地", "中国香港", "中国台湾"):
+            x_label = index_name
+        else:
+            x_label = f"{market}·{index_name}"
+        chart_items.append({
+            "market": market,
+            "index_name": index_name,
+            "label": x_label,
+            "ytd_pct": float(it.get("ytd_pct") or 0.0),
+            "latest_close": it.get("latest_close"),
+            "prev_close": it.get("prev_close"),
+            "latest_date": str(it.get("latest_date") or ""),
+            "prev_date": str(it.get("prev_date") or ""),
+        })
+
+    items_json = json.dumps(chart_items, ensure_ascii=False).replace("</", "<\\/")
+    date_note = f"数据截止: {html.escape(latest_date)}" if latest_date else ""
+
+    return f"""
+                <!-- ===== 全球市场年度涨跌幅 ===== -->
+                <div class="gm-ytd-section">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+                        <h3 style="margin: 0; font-size: 16px; color: var(--header-text); border-left: 4px solid var(--link-color); padding-left: 8px;">🌍 {year}年全球股市年度涨跌幅</h3>
+                        <div class="gm-ytd-meta">
+                            <span class="gm-ytd-pill is-up">上涨 {up_cnt}</span>
+                            <span class="gm-ytd-pill is-down">下跌 {down_cnt}</span>
+                            <span style="font-size: 12px; color: var(--footer-text);">{date_note}</span>
+                        </div>
+                    </div>
+                    <div class="gm-ytd-card">
+                        <div class="gm-ytd-scroll">
+                            <div id="globalMarketYtdChart" class="gm-ytd-chart"></div>
+                        </div>
+                        <div id="globalMarketYtdTip" class="gm-ytd-tip"></div>
+                    </div>
+                </div>
+                <style>
+                    .gm-ytd-section {{ display: flex; flex-direction: column; }}
+                    .gm-ytd-meta {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
+                    .gm-ytd-pill {{
+                        font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+                        line-height: 1.4;
+                    }}
+                    .gm-ytd-pill.is-up {{ background: rgba(239, 68, 68, 0.14); color: #ef4444; }}
+                    .gm-ytd-pill.is-down {{ background: rgba(16, 185, 129, 0.14); color: #10b981; }}
+                    .gm-ytd-card {{
+                        position: relative;
+                        background: var(--table-bg, #ffffff);
+                        border: 1px solid var(--border, #e5e7eb);
+                        border-radius: 12px;
+                        padding: 14px 16px 10px;
+                        box-shadow: var(--card-shadow, 0 1px 3px rgba(0, 0, 0, 0.04));
+                    }}
+                    .gm-ytd-scroll {{
+                        width: 100%;
+                        overflow-x: auto;
+                        overflow-y: hidden;
+                        -webkit-overflow-scrolling: touch;
+                    }}
+                    .gm-ytd-chart {{ width: 100%; min-width: 1060px; }}
+                    .gm-ytd-chart svg {{ display: block; width: 100%; height: auto; user-select: none; }}
+                    .gm-ytd-col {{ cursor: pointer; }}
+                    .gm-ytd-col .gm-ytd-hi {{ opacity: 0; transition: opacity 0.12s ease; }}
+                    .gm-ytd-col:hover .gm-ytd-hi {{ opacity: 1; }}
+                    .gm-ytd-tip {{
+                        position: absolute;
+                        pointer-events: none;
+                        opacity: 0;
+                        transition: opacity 0.12s ease;
+                        z-index: 25;
+                        background: var(--table-bg, #ffffff);
+                        color: var(--text, #333333);
+                        border: 1px solid var(--border, #d1d5db);
+                        border-radius: 8px;
+                        padding: 8px 11px;
+                        font-size: 12px;
+                        line-height: 1.55;
+                        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+                        min-width: 185px;
+                        white-space: nowrap;
+                    }}
+                    .gm-ytd-tip .t-head {{ font-weight: 700; margin-bottom: 3px; color: var(--header-text, inherit); }}
+                    .gm-ytd-tip .t-val {{ font-size: 15px; font-weight: 700; margin-bottom: 3px; }}
+                    .gm-ytd-tip .t-sub {{ font-size: 11px; color: var(--footer-text, #6b7280); }}
+                </style>
+                <script>
+                (function () {{
+                    var DATA = {items_json};
+                    var host = document.getElementById('globalMarketYtdChart');
+                    var tip = document.getElementById('globalMarketYtdTip');
+                    var card = host ? host.closest('.gm-ytd-card') : null;
+                    if (!host || !DATA.length) return;
+
+                    function esc(s) {{
+                        return String(s == null ? '' : s)
+                            .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+                    }}
+
+                    function fmtNum(v) {{
+                        if (v == null || isNaN(v)) return '--';
+                        return Number(v).toLocaleString('en-US', {{ minimumFractionDigits: 2, maximumFractionDigits: 2 }});
+                    }}
+
+                    function render() {{
+                        var n = DATA.length;
+                        var W = Math.max(1060, Math.floor(host.clientWidth || 1200));
+                        var H = 370;
+                        var padL = 52, padR = 20, padT = 28, padB = 96;
+                        var plotW = W - padL - padR;
+                        var plotH = H - padT - padB;
+
+                        var rawMax = 0, rawMin = 0;
+                        for (var i = 0; i < n; i++) {{
+                            if (DATA[i].ytd_pct > rawMax) rawMax = DATA[i].ytd_pct;
+                            if (DATA[i].ytd_pct < rawMin) rawMin = DATA[i].ytd_pct;
+                        }}
+                        var step = (Math.max(rawMax, Math.abs(rawMin)) > 35) ? 10 : 5;
+                        var yMax = Math.max(step, Math.ceil((rawMax + 4) / step) * step);
+                        var yMin = Math.min(-step, Math.floor((rawMin - 4) / step) * step);
+                        var span = yMax - yMin || 1;
+
+                        function yOf(v) {{ return padT + ((yMax - v) / span) * plotH; }}
+                        var y0 = yOf(0);
+
+                        var gridStep = span > 70 ? 20 : 10;
+                        var grid = '';
+                        var tStart = Math.ceil(yMin / gridStep) * gridStep;
+                        for (var tv = tStart; tv <= yMax; tv += gridStep) {{
+                            var gy = yOf(tv);
+                            var isZero = (tv === 0);
+                            grid += '<line x1="' + padL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + gy.toFixed(1) + '" ' +
+                                'stroke="' + (isZero ? 'var(--footer-text, #9ca3af)' : 'var(--border, #e5e7eb)') + '" ' +
+                                'stroke-width="' + (isZero ? '1.3' : '1') + '" ' +
+                                (isZero ? '' : 'stroke-dasharray="3,3" opacity="0.7"') + '/>';
+                            grid += '<text x="' + (padL - 8) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" ' +
+                                'fill="var(--footer-text, #6b7280)" font-size="11">' + (tv > 0 ? '+' + tv : tv) + '%</text>';
+                        }}
+
+                        var slotW = plotW / n;
+                        var barW = Math.max(12, Math.min(28, slotW * 0.62));
+                        var cols = '';
+
+                        for (var j = 0; j < n; j++) {{
+                            var d = DATA[j];
+                            var v = d.ytd_pct;
+                            var isUp = v >= 0;
+                            var cx = padL + j * slotW + slotW / 2;
+                            var bx = cx - barW / 2;
+                            var yVal = yOf(v);
+                            var by = isUp ? yVal : y0;
+                            var bh = Math.max(2, Math.abs(yVal - y0));
+                            var txtY = isUp ? (by - 6) : (by + bh + 12);
+                            var signTxt = (v > 0 ? '+' : '') + v.toFixed(2) + '%';
+                            var valColor = isUp ? '#ef4444' : '#10b981';
+                            var lblY = H - padB + 14;
+
+                            cols += '<g class="gm-ytd-col" data-idx="' + j + '">' +
+                                '<rect class="gm-ytd-hi" x="' + (padL + j * slotW).toFixed(1) + '" y="' + padT + '" width="' + slotW.toFixed(1) + '" height="' + plotH + '" fill="var(--hover-bg, rgba(128,128,128,0.08))"/>' +
+                                '<rect x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="3" fill="url(#' + (isUp ? 'gmRedGrad' : 'gmGreenGrad') + ')"/>' +
+                                '<text x="' + cx.toFixed(1) + '" y="' + txtY.toFixed(1) + '" text-anchor="middle" fill="' + valColor + '" font-size="10" font-weight="600">' + signTxt + '</text>' +
+                                '<text x="' + cx.toFixed(1) + '" y="' + lblY + '" text-anchor="end" fill="var(--text, #333333)" font-size="11" font-weight="500" transform="rotate(-42 ' + cx.toFixed(1) + ' ' + lblY + ')">' + esc(d.label) + '</text>' +
+                                '</g>';
+                        }}
+
+                        host.innerHTML =
+                            '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">' +
+                                '<defs>' +
+                                    '<linearGradient id="gmRedGrad" x1="0" y1="0" x2="0" y2="1">' +
+                                        '<stop offset="0%" stop-color="#f87171"/>' +
+                                        '<stop offset="100%" stop-color="#dc2626"/>' +
+                                    '</linearGradient>' +
+                                    '<linearGradient id="gmGreenGrad" x1="0" y1="0" x2="0" y2="1">' +
+                                        '<stop offset="0%" stop-color="#059669"/>' +
+                                        '<stop offset="100%" stop-color="#34d399"/>' +
+                                    '</linearGradient>' +
+                                '</defs>' +
+                                grid + cols +
+                            '</svg>';
+
+                        var svg = host.querySelector('svg');
+                        if (!svg || !tip || !card) return;
+                        svg.addEventListener('mousemove', function (ev) {{
+                            var g = ev.target && ev.target.closest ? ev.target.closest('.gm-ytd-col') : null;
+                            if (!g) {{ tip.style.opacity = '0'; return; }}
+                            var idx = parseInt(g.getAttribute('data-idx'), 10);
+                            var item = DATA[idx];
+                            if (!item) {{ tip.style.opacity = '0'; return; }}
+                            var isUp = item.ytd_pct >= 0;
+                            var col = isUp ? '#ef4444' : '#10b981';
+                            var sgn = (item.ytd_pct > 0 ? '+' : '') + item.ytd_pct.toFixed(2) + '%';
+                            tip.innerHTML =
+                                '<div class="t-head">' + esc(item.market) + ' · ' + esc(item.index_name) + '</div>' +
+                                '<div class="t-val" style="color:' + col + '">' + sgn + '</div>' +
+                                '<div class="t-sub">最新收盘: ' + fmtNum(item.latest_close) + ' (' + esc(item.latest_date) + ')</div>' +
+                                '<div class="t-sub">上年基准: ' + fmtNum(item.prev_close) + ' (' + esc(item.prev_date) + ')</div>';
+                            tip.style.opacity = '1';
+                            var cBox = card.getBoundingClientRect();
+                            var lx = ev.clientX - cBox.left + 14;
+                            var ly = ev.clientY - cBox.top - 10;
+                            if (lx + 210 > cBox.width) lx = ev.clientX - cBox.left - 215;
+                            if (ly < 8) ly = 8;
+                            if (ly + 95 > cBox.height) ly = cBox.height - 98;
+                            tip.style.left = Math.max(8, lx) + 'px';
+                            tip.style.top = ly + 'px';
+                        }});
+                        svg.addEventListener('mouseleave', function () {{
+                            tip.style.opacity = '0';
+                        }});
+                    }}
+
+                    render();
+                    if (typeof ResizeObserver !== 'undefined') {{
+                        var lastW = host.clientWidth;
+                        new ResizeObserver(function () {{
+                            var curW = host.clientWidth;
+                            if (Math.abs(curW - lastW) > 30) {{ lastW = curW; render(); }}
+                        }}).observe(host);
+                    }}
+                }})();
+                </script>
+"""
+
+
+# ==============================================================================
 # 【保留】2000年后主要指数年度收益率及收盘点位获取模块（仅数据抓取，不再用于页面展示）
 # ==============================================================================
 def fetch_index_annual_data(force=False):
@@ -6971,7 +7457,7 @@ ANNUAL_DD_JS = r'''
         }
 '''
 
-def generate_html_report(results, start_date, end_date, today_str, metrics, index_valuations, fed_monitor=None, is_debug_mode=False, filename="fund_drawdown_dashboard.html", index_annual_data=None, macro_history=None, index_valuation_history=None, index_point_history=None, index_annual_drawdown=None):
+def generate_html_report(results, start_date, end_date, today_str, metrics, index_valuations, fed_monitor=None, is_debug_mode=False, filename="fund_drawdown_dashboard.html", index_annual_data=None, macro_history=None, index_valuation_history=None, index_point_history=None, index_annual_drawdown=None, global_market_ytd=None):
     CPO_CODES = {"022365", "540010", "002112", "011892", "021528", "009645", "011370", "011452", "016371", "001956", "016234", "016173", "006616", "018291", "020661", "017462", "001438", "008984", "180031", "004320", "027063"}
     STORAGE_CODES = {"025500", "025209", "018816", "014320"}
     SEMICONDUCTOR_CODES = {"024418", "024975", "020640", "019633", "024424", "017811", "013841", "007491", "020629", "017747", "026633", "162214", "007343", "018777"}
@@ -10727,6 +11213,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             f'title="名称里没有 A/C/E 等份额标识的基金">无份额 {share_counts["none"]}</button>'
         )
 
+    global_market_ytd_html = _build_global_market_ytd_html(global_market_ytd)
     html_content = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -14567,6 +15054,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
                     {core_history_panel_html}
                 </div>
+
+                {global_market_ytd_html}
 
                 <!-- ===== 大宗商品风向标 ===== -->
                 <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 6px;">
@@ -19899,7 +20388,7 @@ def main():
 
     # 每个并行任务用自己独立的 opener（RequestsOpener.session 非线程安全）
     # 不使用 with 块，避免某个子任务超时后 shutdown(wait=True) 阻塞主流程
-    ex = ThreadPoolExecutor(max_workers=6)
+    ex = ThreadPoolExecutor(max_workers=7)
     try:
         fut_metrics    = ex.submit(lambda: fetch_home_market_metrics(get_direct_opener()))
         fut_valuations = ex.submit(lambda: fetch_index_valuations(get_direct_opener()))
@@ -19907,6 +20396,7 @@ def main():
         fut_annual_dd  = ex.submit(fetch_index_annual_drawdown)
         fut_fed        = ex.submit(lambda: fetch_fed_rate_monitor(get_direct_opener()))
         fut_macro_history = ex.submit(fetch_macro_history)
+        fut_global_ytd = ex.submit(fetch_global_market_ytd, REFRESH_HISTORY)
 
         # 各自的默认值，用于优雅降级
         DEFAULT_METRICS = {
@@ -19969,6 +20459,12 @@ def main():
         except Exception as e:
             print(f"⚠️ 宏观历史序列抓取失败，本轮沿用本地缓存: {_brief_error(e)}")
             macro_history = _read_macro_history_cache()
+
+        try:
+            global_market_ytd = fut_global_ytd.result(timeout=60)
+        except Exception as e:
+            print(f"⚠️ 全球市场年度涨幅抓取失败，本轮沿用本地缓存: {_brief_error(e)}")
+            global_market_ytd = _read_global_market_ytd_cache()
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
@@ -20371,7 +20867,8 @@ def main():
             index_annual_data=index_annual_data,
             macro_history=macro_history,
             index_point_history=index_point_history,
-            index_annual_drawdown=index_annual_drawdown
+            index_annual_drawdown=index_annual_drawdown,
+            global_market_ytd=global_market_ytd
         )
         print(f"\n🎉 升级版网页构建成功！文件路径: {abs_path}")
         # ★ CI 下「构建成功」后必须硬退出（2026-11-22，#77 事故）：
