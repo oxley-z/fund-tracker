@@ -173,6 +173,7 @@ ANNUAL_INDEX_TARGETS = ["纳指100", "标普500", "费城半导体指数", "沪�
 
 CFTC_DASHBOARD_FILE = "web/cftc_dashboard.html"
 DUAL_DASHBOARD_FILE = "web/dual_final_dashboard.html"
+HOUSING_DASHBOARD_FILE = "web/housing_dashboard.html"
 
 INDEX_NAMES = {
     "NDX": "纳斯达克100指数",
@@ -11317,6 +11318,63 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         .nav-tab-btn:hover {{ background: var(--hover-bg); color: var(--link-color); }}
         .nav-tab-btn.active {{ background: var(--btn-active-bg); color: #fff; }}
+        /* ★ 第六页签「其他」悬停下拉菜单（悬停显示「房价」等子入口） */
+        .nav-dropdown {{
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+        }}
+        .nav-dropdown-menu {{
+            position: absolute;
+            top: 100%;
+            left: 0;
+            padding-top: 6px;
+            min-width: 144px;
+            z-index: 300;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(-4px);
+            transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+        }}
+        .nav-dropdown:hover .nav-dropdown-menu,
+        .nav-dropdown:focus-within .nav-dropdown-menu {{
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }}
+        .nav-dropdown-panel {{
+            background: var(--table-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 5px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }}
+        .nav-dropdown-item {{
+            width: 100%;
+            text-align: left;
+            background: transparent;
+            border: none;
+            border-radius: 6px;
+            padding: 7px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: background 0.15s ease, color 0.15s ease;
+        }}
+        .nav-dropdown-item:hover {{
+            background: var(--hover-bg);
+            color: var(--link-color);
+        }}
         /* ★ 新增：外部跳转型导航按钮（<a> 标签与 <button> 视觉一致） */
         a.nav-tab-btn.nav-tab-link {{
             text-decoration: none;
@@ -14923,6 +14981,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             <button class="nav-tab-btn" data-view="qdiiView"><span class="tab-ico">🌐</span>QDII 监控</button>
             <button class="nav-tab-btn" data-view="allAssetView"><span class="tab-ico">📊</span>CFTC资产数据</button>
             <button class="nav-tab-btn" data-view="dualView"><span class="tab-ico">📈</span>ETF份额看板</button>
+            <div class="nav-dropdown">
+                <button class="nav-tab-btn" data-view="housingView" type="button" title="悬停查看子项：房价"><span class="tab-ico">🗂️</span>其他 ▾</button>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-panel">
+                        <button class="nav-dropdown-item" data-view="housingView" type="button">🏠 房价</button>
+                    </div>
+                </div>
+            </div>
         </div>
         <div class="nav-right-tools">
             <a class="nav-live-link" href="live.html"
@@ -15423,6 +15489,25 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             </div>
         </section>
 
+        <!-- ★ 视图 6：其他 → 房价（中/美/日长期房价超级 K 线面板） -->
+        <section id="housingView" class="view-pane">
+            <div class="asset-iframe-wrap">
+                <div class="asset-iframe-bar">
+                    <span>📱 中/美/日房价超级 K 线与周期对比面板</span>
+                    <a href="{HOUSING_DASHBOARD_FILE}" target="_blank" rel="noopener">新窗口打开 ↗</a>
+                </div>
+                <div class="asset-iframe-loading" id="housingIframeLoading">⏳ 正在加载中/美/日房价超级 K 线面板...</div>
+                <iframe
+                    id="housingFrame"
+                    data-src="{HOUSING_DASHBOARD_FILE}"
+                    title="中/美/日长期房价超级 K 线面板"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+                ></iframe>
+            </div>
+        </section>
+
     </main>
 
     <!-- 基金详情浮窗：持仓 / 持有人结构 / 国家地区 / 年度收益 / 走势图 -->
@@ -15669,10 +15754,11 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             return detailMorePromise;
         }}
 
-        // ★ 内嵌面板（CFTC / 沪深宽基ETF）懒加载 + 主题联动
+        // ★ 内嵌面板（CFTC / 沪深宽基ETF / 房价超级K线）懒加载 + 主题联动
         const EMBED_FRAMES = {{
-            allAssetView: {{ frameId: 'cftcFrame', loadingId: 'assetIframeLoading' }},
-            dualView:     {{ frameId: 'dualFrame', loadingId: 'dualIframeLoading' }}
+            allAssetView: {{ frameId: 'cftcFrame',    loadingId: 'assetIframeLoading' }},
+            dualView:     {{ frameId: 'dualFrame',    loadingId: 'dualIframeLoading' }},
+            housingView:  {{ frameId: 'housingFrame', loadingId: 'housingIframeLoading' }}
         }};
         function iframeThemedSrc(frameId) {{
             const frame = document.getElementById(frameId);
@@ -15719,6 +15805,17 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         loadingTip.style.display = 'none';
                     }}
                 }}
+            }});
+        }});
+
+        // ★ 「其他」悬停下拉项点击 → 联动触发对应页签切换
+        document.querySelectorAll('.nav-dropdown-item').forEach(item => {{
+            item.addEventListener('click', function(ev) {{
+                ev.stopPropagation();
+                const viewId = this.getAttribute('data-view');
+                const targetBtn = document.querySelector('.nav-tab-btn[data-view="' + viewId + '"]');
+                if (targetBtn) targetBtn.click();
+                this.blur();
             }});
         }});
 
