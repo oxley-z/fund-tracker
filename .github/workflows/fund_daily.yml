@@ -79,6 +79,12 @@ jobs:
             "chore(dual): auto-update ETF dashboard" \
             data/ web/dual_final_dashboard.html
 
+      # ★ 全球存储周期看板：每日刷新全球原厂实时市值/PE/PB 与历史市值曲线
+      - name: Rebuild Storage Cycle Dashboard
+        id: storage
+        continue-on-error: true
+        run: python -u storage_dashboard.py
+
       # 运行基金主程序，生成 index.html
       - name: Generate Main Fund Dashboard
         run: |
@@ -96,7 +102,7 @@ jobs:
         run: |
           bash .github/scripts/commit_and_push.sh \
             "chore(data): update macro history & holdings cache" \
-            data/
+            data/ web/storage_dashboard.html
 
       # ★ 盘中行情快照：gh-pages 是「全量覆盖」的站点快照，
       #   如果工作区里没有 live_quotes.json，下面的 --delete 同步会把它一起删掉，

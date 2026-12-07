@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>全球存储周期与头部原厂深度面板</title>
+<script>
+(function () {
+  var t = 'light';
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    if (qs.get('theme') === 'dark') t = 'dark';
+    else if (qs.get('theme') === 'light') t = 'light';
+    else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+  } catch (e) {}
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root {
+  --bg: #eef1f5;
+  --card: #ffffff;
+  --card-soft: #f7f9fb;
+  --border: #e2e7ee;
+  --text: #141b24;
+  --sub: #5c6775;
+  --muted: #65707e;
+  --accent: #1a6dd4;
+  --up: #d93a2b;
+  --up-bg: rgba(217, 58, 43, 0.10);
+  --down: #0f8a5f;
+  --down-bg: rgba(15, 138, 95, 0.10);
+  --warn: #b45309;
+  --warn-bg: rgba(180, 83, 9, 0.10);
+  --chip: #f2f5f9;
+  --chip-on: #e7eefb;
+  --grid: #eef2f7;
+  --radius: 10px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14161a;
+  --card: #1b1e24;
+  --card-soft: #20242c;
+  --border: #2c313a;
+  --text: #d7dae0;
+  --sub: #9aa3b2;
+  --muted: #8b93a1;
+  --accent: #69a8ff;
+  --up: #ff6f5f;
+  --up-bg: rgba(255, 111, 95, 0.14);
+  --down: #3ecf8e;
+  --down-bg: rgba(62, 207, 142, 0.14);
+  --warn: #f5a524;
+  --warn-bg: rgba(245, 165, 36, 0.14);
+  --chip: #1e242c;
+  --chip-on: #22303f;
+  --grid: #232932;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+.page {
+  max-width: 1400px; margin: 0 auto;
+  padding: 18px 20px 36px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+/* ---------- 页头（同 ETF 份额看板 .hd） ---------- */
+.hd {
+  display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap;
+  gap: 16px; padding: 2px 2px 0;
+}
+.hd h1 {
+  margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.4px;
+  display: flex; align-items: center; gap: 9px;
+}
+.hd h1 .dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none;
+  box-shadow: 0 0 0 3px rgba(26, 109, 212, 0.14);
+}
+.hd .sub { margin: 5px 0 0; font-size: 12.5px; color: var(--muted); }
+.hd-side { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.badge {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px;
+  background: var(--chip); border: 1px solid var(--border); font-size: 11.5px; color: var(--muted);
+  white-space: nowrap;
+}
+.badge i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); flex: none; }
+
+/* ---------- 页签（同 ETF 份额看板 .viewtabs） ---------- */
+.top-bar {
+  display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding: 0 2px;
+}
+.sub-tabs { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.sub-tab {
+  position: relative; top: 1px;
+  border: 1px solid transparent; border-bottom: none;
+  background: transparent; color: var(--muted);
+  padding: 8px 16px; border-radius: 9px 9px 0 0;
+  font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  transition: color 0.16s ease, background 0.16s ease;
+}
+.sub-tab:hover { color: var(--text); }
+.sub-tab.active {
+  background: var(--card); border-color: var(--border); color: var(--text);
+}
+.sub-tab.active::after {
+  content: ''; position: absolute; left: 12px; right: 12px; bottom: -1px;
+  height: 2px; background: var(--accent); border-radius: 2px;
+}
+.reset-btn {
+  border: 1px solid var(--border); background: var(--card); color: var(--text);
+  font: inherit; font-size: 11.5px; padding: 5px 11px; border-radius: 7px; cursor: pointer;
+  display: none; align-items: center; gap: 5px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.reset-btn.show { display: inline-flex; }
+.reset-btn:hover { background: var(--chip-on); border-color: var(--accent); }
+
+.panel { display: none; flex-direction: column; gap: 14px; }
+.panel.active { display: flex; }
+
+.kpi-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+  background: var(--border); border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden;
+}
+.kpi-card { background: var(--card); padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
+.kpi-label { font-size: 11.5px; color: var(--muted); }
+.kpi-val { font-size: 20px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.3; }
+.kpi-val.up { color: var(--up); }
+.kpi-val.down { color: var(--down); }
+.kpi-val.warn { color: var(--warn); }
+.kpi-sub { font-size: 10.5px; color: var(--muted); line-height: 1.5; }
+
+.card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px 16px; box-shadow: var(--shadow);
+}
+.card-head {
+  display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap;
+  gap: 12px; margin-bottom: 8px;
+}
+.card-head > div { min-width: 0; }
+.card-title {
+  margin: 0; font-size: 13.5px; font-weight: 700; letter-spacing: -0.1px;
+  display: flex; align-items: center; gap: 6px;
+}
+.card-sub { font-size: 11px; color: var(--muted); margin-top: 3px; line-height: 1.6; }
+
+.callout {
+  background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--warn);
+  border-radius: var(--radius); padding: 12px 16px; font-size: 11.5px; color: var(--sub);
+  line-height: 1.85; box-shadow: var(--shadow);
+}
+.callout b { color: var(--warn); }
+
+.chart-box { width: 100%; height: 430px; }
+.chart-box-sm { width: 100%; height: 330px; }
+.two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+
+.toggle-group {
+  display: inline-flex; gap: 2px; flex-wrap: wrap;
+  background: var(--chip); border-radius: 7px; padding: 2px;
+}
+.toggle-btn {
+  border: 0; background: transparent; color: var(--muted); font: inherit;
+  font-size: 11.5px; padding: 4px 10px; border-radius: 5px; cursor: pointer;
+  white-space: nowrap; line-height: 1.5;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.toggle-btn:hover { color: var(--text); }
+.toggle-btn.active {
+  background: var(--card); color: var(--text); font-weight: 600;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.10);
+}
+
+.phases-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.phase-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 11px 12px; box-shadow: var(--shadow); cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+}
+.phase-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.phase-card.active { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.22); }
+.phase-badge {
+  display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--card-soft); color: var(--sub);
+}
+.phase-card.tone-up .phase-badge { background: var(--up-bg); color: var(--up); }
+.phase-card.tone-down .phase-badge { background: var(--down-bg); color: var(--down); }
+.phase-name { font-size: 13.5px; font-weight: 700; margin-top: 3px; }
+.phase-list { margin: 2px 0 0; padding-left: 16px; font-size: 11.5px; color: var(--sub); }
+.phase-foot { font-size: 11px; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 6px; }
+
+.tbl-wrap { overflow-x: auto; }
+table.mkt-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.mkt-table th, table.mkt-table td {
+  padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap;
+}
+table.mkt-table th:first-child, table.mkt-table td:first-child,
+table.mkt-table th:nth-child(2), table.mkt-table td:nth-child(2),
+table.mkt-table th:last-child, table.mkt-table td:last-child { text-align: left; }
+table.mkt-table th {
+  background: var(--card-soft); color: var(--muted); font-weight: 600; font-size: 11.5px;
+  position: sticky; top: 0;
+}
+table.mkt-table tbody tr:last-child td { border-bottom: none; }
+table.mkt-table tbody tr:hover td { background: var(--card-soft); }
+.pill { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+.pill-up { background: var(--up-bg); color: var(--up); }
+.pill-down { background: var(--down-bg); color: var(--down); }
+.pill-warn { background: var(--warn-bg); color: var(--warn); }
+
+.insight-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.insight-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 12px 13px; box-shadow: var(--shadow);
+}
+.insight-card h4 { margin: 0 0 6px; font-size: 13.5px; }
+.insight-card p { margin: 0; font-size: 12px; color: var(--sub); line-height: 1.6; }
+
+.sources-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 12px 16px; font-size: 11.5px; color: var(--sub); line-height: 1.8;
+  box-shadow: var(--shadow);
+}
+.sources-card b { color: var(--text); }
+.sources-card a { color: var(--accent); text-decoration: none; }
+.sources-card a:hover { text-decoration: underline; }
+
+.video-embed-wrap {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 6px 0 2px;
+}
+.video-embed-stage {
+  width: 100%; max-width: 560px; min-height: 120px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px dashed var(--border); border-radius: 10px;
+  background: var(--card-soft); padding: 14px;
+}
+.video-embed-stage.loaded {
+  border: none; background: transparent; padding: 0; min-height: auto;
+}
+.video-btn {
+  border: 1px solid var(--accent); background: var(--accent); color: #fff;
+  padding: 6px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 600;
+  cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+}
+.video-btn.ghost {
+  background: var(--card-soft); color: var(--text); border-color: var(--border);
+}
+.video-btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+.footnote { font-size: 10.5px; color: var(--muted); text-align: right; line-height: 1.6; }
+
+@media (max-width: 1280px) {
+  .phases-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1024px) {
+  .kpi-grid, .phases-grid, .insight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two-col { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .page { padding: 12px 12px 24px; gap: 12px; }
+  .hd h1 { font-size: 19px; }
+  .sub-tab { padding: 7px 11px; font-size: 12px; }
+  /* KPI 带保持两列，与房价面板一致（四行单列过散） */
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .phases-grid, .insight-grid { grid-template-columns: 1fr; }
+  .card { padding: 12px 13px; }
+  .chart-box { height: 360px; }
+  .chart-box-sm { height: 280px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hd">
+    <div>
+      <h1><span class="dot"></span>存储周期面板</h1>
+      <p class="sub">DRAM / NAND 合约价周期、原厂 CapEx 强度与估值定位 · 数据源见文末</p>
+    </div>
+    <div class="hd-side">
+      <span class="badge"><i></i><span id="updatedNote"></span></span>
+      <button class="reset-btn" id="resetPhaseBtn" type="button">🔄 还原全区间</button>
+    </div>
+  </header>
+
+  <div class="top-bar">
+    <div class="sub-tabs" id="subTabs">
+      <button class="sub-tab active" data-tab="cycle" type="button">📉 价格周期 vs 扩产滞后</button>
+      <button class="sub-tab" data-tab="makers" type="button">🏢 头部原厂市值与 PE 陷阱</button>
+      <button class="sub-tab" data-tab="mcap" type="button">📈 头部公司历史市值趋势</button>
+    </div>
+  </div>
+
+  <!-- 子页 1：价格周期 vs 扩产滞后 -->
+  <section class="panel active" id="panel-cycle">
+    <div class="kpi-grid" id="cycleKpis"></div>
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" id="cycleChartTitle">📉 DRAM / NAND 合约价周期 vs 行业 CapEx 强度与扩产/减产里程碑（2016–2026）</h2>
+          <div class="card-sub" id="cycleChartSub">核心规律：高盈利触发大举扩产（CapEx/营收 &gt; 35%）→ 经过 18~24 个月建厂与爬坡后新产能集中投放 → 供给过剩价格回落；低谷联合减产 + 砍 CapEx 逼出周期底部。</div>
+        </div>
+        <div class="toggle-group" id="priceModeGroup">
+          <button class="toggle-btn active" data-mode="index" type="button">合约价指数 (2016=100)</button>
+          <button class="toggle-btn" data-mode="unit" type="button">实际单价：1TB SSD ($) / 1GB DDR ($)</button>
+        </div>
+      </div>
+      <div id="chartCycle" class="chart-box"></div>
+    </div>
+    <div class="phases-grid" id="phasesGrid"></div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title">🎬 存储周期深度解读</h2>
+        </div>
+        <a class="video-btn ghost" href="https://x.com/CryptoSociety42/status/2127640405051388259" target="_blank" rel="noopener">在 X 原帖打开 ↗</a>
+      </div>
+      <div class="video-embed-wrap">
+        <div class="video-embed-stage" id="xVideoStage">
+          <span style="color:var(--sub);font-size:12.5px">⏳ 正在加载视频...</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 子页 2：头部原厂市值与 PE 陷阱 -->
+  <section class="panel" id="panel-makers">
+    <div class="callout">
+      <b>💡 存储股最经典的「PE 周期陷阱」—— 看起来最便宜的时候，往往正是存储最贵的时候：</b><br>
+      存储是典型的强周期重资产行业，切忌用成长股的思维看 PE。当 AI 算力与 HBM 景气度冲向高潮、市场一致高喊“永远缺存储”时，原厂盈利爆发会把 <b>PE 压到极低（如 4.7x~12x）</b>，表面看着极其便宜，实则往往对应 <b>周期利润顶峰 + 高 PB（市净率）+ 新一轮巨额 CapEx 扩产启动</b>——一旦后续 AI 资本开支增速边际放缓，或 18~24 个月后新晶圆产能集中释放，便容易触发“盈利下修 + 杀估值”的双重风险；相反，在行业最绝望的<b>周期底部</b>，原厂大幅亏损导致 PE 极高甚至为负、表面最“贵”，但此时 <b>PB 跌至 1.0x~1.5x</b> 且大厂被迫联合减产、大砍 CapEx，反而往往才是胜率最高的逆向击球区。
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title" id="valHistTitle">📊 2016–2026 三大存储原厂历史 PB (市净率) 走势</h2>
+          <div class="card-sub" id="valHistSub">对照可见：每轮周期底部三大原厂 PB 均回落至 1.0x~1.4x 区间，而在景气高潮期 PB 大幅抬升、PE 反而被压至极低。</div>
+        </div>
+        <div class="toggle-group" id="valHistModeGroup">
+          <button class="toggle-btn active" data-mode="pb" type="button">PB (市净率) 历史走势</button>
+          <button class="toggle-btn" data-mode="pe" type="button">PE (TTM) 历史走势</button>
+        </div>
+      </div>
+      <div id="chartValHist" class="chart-box-sm"></div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">🎯 估值周期定位：PE(TTM) vs PB(市净率) 气泡图</h2>
+            <div class="card-sub">气泡面积代表总市值（亿美元），关注「低 PE + 高 PB」景气高位特征</div>
+          </div>
+        </div>
+        <div id="chartPePb" class="chart-box-sm"></div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 class="card-title">💰 全球头部存储公司总市值对比（亿美元 $B）</h2>
+            <div class="card-sub">按最新实时汇率统一折算为美元口径</div>
+          </div>
+        </div>
+        <div id="chartMcapBar" class="chart-box-sm"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title">🌍 全球核心存储原厂 &amp; 🇨🇳 A 股产业链核心标的实时对照</h2>
+          <div class="card-sub" id="fxNote"></div>
+        </div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="mkt-table">
+          <thead>
+            <tr>
+              <th>公司</th>
+              <th>代码 / 阵营</th>
+              <th>最新价</th>
+              <th>近1年涨跌</th>
+              <th>总市值 ($B)</th>
+              <th>PE (TTM)</th>
+              <th>PB (市净率)</th>
+              <th>核心业务定位</th>
+            </tr>
+          </thead>
+          <tbody id="makersTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 子页 3：头部公司历史市值趋势 -->
+  <section class="panel" id="panel-mcap">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2 class="card-title">📈 前几大存储公司 2016 年以来市值变化趋势（统一美元口径）</h2>
+          <div class="card-sub">覆盖 2016 至今完整三轮存储周期；点击下方图例可单独隐藏/高亮任意公司，对比可见市值通常领先存储器合约价 1~2 个季度见底与启动。</div>
+        </div>
+        <div class="toggle-group" id="mcapModeGroup">
+          <button class="toggle-btn active" data-mode="abs" type="button">绝对市值（十亿美元 $B）</button>
+          <button class="toggle-btn" data-mode="norm" type="button">相对涨幅（起点=100）</button>
+        </div>
+      </div>
+      <div id="chartMcapTrend" class="chart-box"></div>
+    </div>
+  </section>
+
+  <div class="sources-card">
+    <div><b>📎 数据源说明与参考链接：</b></div>
+    <div>• <b>实时市值 / PE(TTM) / PB 与 5 年历史市值曲线</b>：美股与 A 股取自 <a href="https://quote.eastmoney.com/" target="_blank" rel="noopener">东方财富行情中心 ↗</a>；韩股 PE/PB 取自 <a href="https://m.stock.naver.com/" target="_blank" rel="noopener">Naver Finance ↗</a>；日股 PE/PB 取自 <a href="https://stockanalysis.com/quote/tyo/285A/" target="_blank" rel="noopener">StockAnalysis ↗</a>；5 年月度历史收盘价取自 <a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance ↗</a>；汇率折算取自 <a href="https://open.er-api.com/" target="_blank" rel="noopener">ExchangeRate-API ↗</a>。</div>
+    <div>• <b>存储器价格周期（合约价指数 / 1TB SSD / 1GB DDR）</b>：DRAM/NAND 合约价与现货剪刀差参考 <a href="https://www.dramexchange.com/" target="_blank" rel="noopener">TrendForce / DRAMeXchange ↗</a> 公开季度口径；1TB NVMe SSD 均价参考 <a href="https://pcpartpicker.com/trends/price/internal-hard-drive/" target="_blank" rel="noopener">PCPartPicker 零售价格趋势 ↗</a>（含长期 3D NAND 工艺通缩）；1GB DDR 均价按主流颗粒折算（2016–2023Q3 为 DDR4 8Gb，2023Q4 起切换为 DDR5 16Gb 折算每 GB）。</div>
+    <div>• <b>CapEx 强度 / 库存天数 (DIO) / 扩产里程碑</b>：汇总自 <a href="https://investors.micron.com/" target="_blank" rel="noopener">Micron IR ↗</a>、<a href="https://www.skhynix.com/eng/ir/" target="_blank" rel="noopener">SK hynix IR ↗</a>、<a href="https://www.samsung.com/global/ir/" target="_blank" rel="noopener">Samsung IR ↗</a> 季度财报与公开行业研报。</div>
+  </div>
+  <div class="footnote" id="footnote"></div>
+</div>
+
+<script>
+(function () {
+  var SNAP = {"updated_at":"2026-12-07 21:57:27","fx_rates":{"USD":1.0,"KRW":1317.6352,"JPY":160.7234,"CNY":6.674},"companies":[{"key":"samsung","name":"三星电子","ticker":"005930.KS","group":"global","currency":"KRW","price":185500.0,"change_pct":null,"mcap_usd_b":840.44,"pe_ttm":5.85,"pb":2.0,"yoy_pct":54.71,"business":"DRAM #1 · NAND #1 · HBM"},{"key":"skhynix","name":"SK海力士","ticker":"000660.KS","group":"global","currency":"KRW","price":1234000.0,"change_pct":null,"mcap_usd_b":681.79,"pe_ttm":4.69,"pb":2.83,"yoy_pct":89.55,"business":"HBM #1 · DRAM #2 · NAND"},{"key":"mu","name":"美光科技","ticker":"MU","group":"global","currency":"USD","price":727.08,"change_pct":-4.47,"mcap_usd_b":807.06,"pe_ttm":10.96,"pb":6.73,"yoy_pct":207.46,"business":"DRAM #3 · HBM3E · NAND"},{"key":"sndk","name":"闪迪","ticker":"SNDK","group":"global","currency":"USD","price":102.46,"change_pct":1.33,"mcap_usd_b":14.86,"pe_ttm":6.01,"pb":6.43,"yoy_pct":267.11,"business":"NAND 闪存原厂（西数拆分）"},{"key":"kioxia","name":"铠侠","ticker":"285A.T","group":"global","currency":"JPY","price":10140.0,"change_pct":null,"mcap_usd_b":34.01,"pe_ttm":6.23,"pb":null,"yoy_pct":191.52,"business":"NAND 全球前三（原东芝存储）"},{"key":"wdc","name":"西部数据","ticker":"WDC","group":"global","currency":"USD","price":315.64,"change_pct":-4.24,"mcap_usd_b":108.9,"pe_ttm":11.79,"pb":12.64,"yoy_pct":93.25,"business":"企业级 HDD · 存储系统"},{"key":"stx","name":"希捷科技","ticker":"STX","group":"global","currency":"USD","price":543.12,"change_pct":-6.63,"mcap_usd_b":115.14,"pe_ttm":28.36,"pb":36.11,"yoy_pct":96.29,"business":"AI 数据中心近线 HDD"},{"key":"gd","name":"兆易创新","ticker":"603986.SS","group":"cn","currency":"CNY","price":218.5,"change_pct":-5.77,"mcap_usd_b":21.74,"pe_ttm":13.23,"pb":2.0,"yoy_pct":1.98,"business":"NOR Flash #2 · 利基 DRAM"},{"key":"montage","name":"澜起科技","ticker":"688008.SS","group":"cn","currency":"CNY","price":138.83,"change_pct":-5.77,"mcap_usd_b":23.8,"pe_ttm":44.12,"pb":7.73,"yoy_pct":17.85,"business":"DDR5 内存接口芯片全球龙头"},{"key":"longsys","name":"江波龙","ticker":"301308.SZ","group":"cn","currency":"CNY","price":197.44,"change_pct":-4.43,"mcap_usd_b":12.31,"pe_ttm":6.04,"pb":3.01,"yoy_pct":-19.36,"business":"存储模组龙头 · 企业级 SSD"},{"key":"biwin","name":"佰维存储","ticker":"688525.SS","group":"cn","currency":"CNY","price":134.03,"change_pct":-3.59,"mcap_usd_b":8.66,"pe_ttm":6.65,"pb":4.54,"yoy_pct":16.76,"business":"存储封测一体化 · AI 端侧存储"}],"mcap_history":{"months":["2016-01","2016-02","2016-03","2016-04","2016-05","2016-06","2016-07","2016-08","2016-09","2016-10","2016-11","2016-12","2017-01","2017-02","2017-03","2017-04","2017-05","2017-06","2017-07","2017-08","2017-09","2017-10","2017-11","2017-12","2018-01","2018-02","2018-03","2018-04","2018-05","2018-06","2018-07","2018-08","2018-09","2018-10","2018-11","2018-12","2019-01","2019-02","2019-03","2019-04","2019-05","2019-06","2019-07","2019-08","2019-09","2019-10","2019-11","2019-12","2020-01","2020-02","2020-03","2020-04","2020-05","2020-06","2020-07","2020-08","2020-09","2020-10","2020-11","2020-12","2021-01","2021-02","2021-03","2021-04","2021-05","2021-06","2021-07","2021-08","2021-09","2021-10","2021-11","2021-12","2022-01","2022-02","2022-03","2022-04","2022-05","2022-06","2022-07","2022-08","2022-09","2022-10","2022-11","2022-12","2023-01","2023-02","2023-03","2023-04","2023-05","2023-06","2023-07","2023-08","2023-09","2023-10","2023-11","2023-12","2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11","2026-12"],"series":{"samsung":[104.21,106.74,118.88,112.81,117.07,129.12,139.45,146.79,144.8,148.52,158.21,163.29,178.78,174.16,186.66,202.16,202.52,215.39,218.38,209.86,232.33,249.55,230.16,230.88,226.08,213.21,223.0,240.13,229.71,211.36,209.54,219.51,210.45,192.1,189.61,175.34,209.09,204.33,202.29,207.73,192.55,212.94,205.47,199.35,222.23,228.35,227.89,252.81,255.53,245.56,216.34,226.53,229.71,239.22,262.33,244.66,263.69,256.44,302.2,366.98,371.52,373.78,368.8,369.25,364.72,365.63,355.66,347.5,335.72,316.24,323.04,354.75,332.1,325.76,315.33,305.37,305.37,258.25,278.18,270.48,240.58,269.12,281.81,250.55,278.18,274.56,289.96,296.76,323.49,327.11,316.24,303.1,309.9,303.1,329.83,355.66,329.38,332.55,373.33,351.13,333.0,369.25,380.12,336.63,278.64,268.22,245.56,241.03,237.41,246.92,261.87,251.45,254.62,270.93,323.49,315.79,380.12,487.05,455.33,543.23,727.17,980.89,757.53,999.01,1436.22,1513.25,1189.3,1177.98,1216.49,1019.4,868.53,840.44],"skhynix":[15.08,16.58,15.55,15.55,15.86,17.9,19.01,20.14,22.21,22.65,23.7,24.7,29.67,25.8,27.9,29.84,31.49,37.24,36.47,37.9,45.8,45.42,42.43,42.27,40.61,42.43,44.92,46.69,51.6,47.35,47.68,45.86,40.39,37.68,38.45,33.43,40.83,38.68,41.0,43.65,36.08,38.4,42.49,42.76,45.42,45.31,44.7,51.99,51.66,48.57,46.02,46.24,45.03,47.02,45.75,41.49,46.41,44.15,53.87,65.47,67.68,78.18,73.21,70.72,70.17,70.44,62.16,58.84,56.91,56.91,62.99,72.38,66.58,67.96,65.2,62.16,59.67,50.28,54.09,52.6,45.91,45.69,46.96,41.44,48.9,49.39,48.95,49.45,60.0,63.65,68.18,67.29,63.37,64.26,73.98,78.18,74.42,86.3,101.11,96.25,104.53,130.67,107.52,95.97,96.47,102.93,88.35,96.08,110.06,105.09,105.36,98.07,112.99,161.33,151.11,148.62,192.0,308.85,292.83,359.68,502.23,586.21,445.87,710.52,1288.99,1464.14,949.2,924.89,981.25,783.45,683.45,681.79],"mu":[14.13,13.62,13.77,16.29,17.63,17.6,21.12,22.77,21.98,25.02,null,28.08,30.88,30.03,35.44,39.41,38.25,36.02,40.95,50.38,56.76,54.3,null,52.67,56.0,62.52,58.9,73.77,67.17,67.62,67.27,57.94,48.32,49.39,null,40.64,48.96,52.36,53.88,41.77,49.43,57.5,57.99,54.89,60.91,60.86,null,68.89,68.0,67.33,61.34,61.37,65.99,64.12,58.3,60.15,64.48,82.09,null,96.3,100.26,117.24,110.25,107.78,108.85,99.37,94.4,90.92,88.51,107.6,null,119.32,105.38,113.82,87.35,94.58,70.81,79.24,72.41,64.17,69.3,73.85,null,64.02,77.24,74.06,82.44,87.36,80.84,91.45,89.59,87.14,85.66,97.5,null,109.31,109.84,116.07,144.69,160.12,168.48,140.67,123.28,132.85,127.64,125.47,null,107.8,116.87,119.93,98.57,121.0,157.87,139.8,152.44,214.33,286.63,302.91,null,365.59,531.43,528.22,662.45,1243.78,1478.57,1054.25,1228.07,1364.33,1133.29,884.43,null,931.34],"sndk":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,6.67,4.57,5.36,6.45,6.11,7.47,15.96,28.36,31.77,null,33.78,81.99,90.4,156.02,241.17,323.52,172.85,222.92,247.56,163.76,102.25,null,116.63],"kioxia":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,1.83,2.02,2.99,2.67,2.07,2.35,2.8,2.77,2.9,5.45,12.1,10.52,11.67,23.88,23.71,21.33,41.99,73.62,100.26,51.99,55.89,60.69,45.18,31.85,34.01],"wdc":[13.58,12.32,11.56,13.17,13.37,13.44,13.2,16.54,16.53,18.01,null,19.23,22.56,21.75,25.2,25.48,25.07,24.08,24.97,24.45,25.26,22.31,null,22.5,25.18,24.63,22.29,23.63,21.9,19.85,17.89,16.56,12.19,12.84,null,10.46,12.73,14.23,14.46,10.53,13.45,15.25,16.2,16.87,14.61,14.24,null,17.96,18.53,15.72,13.04,12.55,12.49,12.19,10.87,10.34,10.68,12.7,null,15.67,15.97,19.39,19.98,21.28,20.14,18.37,17.88,15.97,14.79,16.36,null,18.45,14.64,14.41,15.02,17.17,12.68,13.89,11.96,9.21,9.72,10.4,null,8.93,12.43,10.89,9.74,10.96,10.73,12.04,12.73,12.91,11.36,13.67,null,14.82,16.2,16.83,20.04,21.3,21.44,18.97,18.56,19.32,18.48,20.65,null,16.87,18.43,18.32,16.42,19.3,23.95,29.46,30.07,44.94,56.23,61.14,null,64.48,93.67,104.7,162.65,198.84,239.08,203.94,168.65,170.11,137.04,120.39,null,118.15],"gd":[null,null,null,null,null,null,null,1.52,3.42,3.42,3.42,3.42,3.42,3.42,4.04,3.81,3.37,2.99,2.73,3.68,5.01,6.27,6.27,6.27,6.27,6.27,7.57,6.71,5.84,5.84,6.19,5.88,4.78,3.71,4.05,3.35,3.64,4.95,5.47,4.47,4.14,4.67,5.26,7.08,7.82,8.28,8.9,11.03,15.23,19.54,13.03,14.95,14.57,17.78,17.44,15.03,13.04,14.67,15.57,14.88,13.71,14.51,12.88,14.56,14.27,19.82,24.27,16.15,15.3,17.88,15.89,18.55,14.67,16.17,14.88,13.17,15.15,15.0,12.48,12.23,9.89,8.68,10.63,10.81,12.08,11.07,12.87,11.44,11.69,11.21,12.11,9.91,10.4,11.29,9.93,9.75,6.59,7.73,7.58,8.31,8.77,10.09,9.07,7.64,9.32,9.51,9.05,11.27,13.44,13.91,12.33,13.58,11.85,13.35,12.78,16.77,22.5,23.21,21.41,22.6,33.22,31.65,25.12,33.02,49.27,85.98,39.94,42.83,37.33,27.2,25.22,23.05]}}};
+  var HIST = {"updated_at":"2026-12-07","note":"全球存储周期季度核心指标库（2016Q1–2026Q4）：包含 DRAM/NAND 合约价指数（2016Q1=100）、现货-合约剪刀差、三大原厂 CapEx/营收占比、行业库存周转天数(DIO)、HBM 晶圆占比及扩产/减产里程碑。","quarters":["2016Q1","2016Q2","2016Q3","2016Q4","2017Q1","2017Q2","2017Q3","2017Q4","2018Q1","2018Q2","2018Q3","2018Q4","2019Q1","2019Q2","2019Q3","2019Q4","2020Q1","2020Q2","2020Q3","2020Q4","2021Q1","2021Q2","2021Q3","2021Q4","2022Q1","2022Q2","2022Q3","2022Q4","2023Q1","2023Q2","2023Q3","2023Q4","2024Q1","2024Q2","2024Q3","2024Q4","2025Q1","2025Q2","2025Q3","2025Q4","2026Q1","2026Q2","2026Q3","2026Q4"],"dram_contract":[100,96,104,122,144,158,168,178,185,190,192,174,142,118,102,95,100,108,102,98,112,138,162,148,134,122,104,88,78,74,76,86,100,114,124,128,134,142,152,160,166,172,176,180],"nand_contract":[100,102,112,126,138,145,150,152,142,128,114,98,86,78,82,88,96,102,95,92,98,112,128,122,116,110,94,78,68,62,58,66,82,96,104,100,104,112,122,130,136,140,144,148],"spot_contract_spread":[-3.5,4.2,11.5,16.0,14.5,10.2,8.0,4.5,1.2,-4.0,-9.5,-14.2,-16.0,-11.5,-5.0,2.8,7.5,5.0,-3.2,6.4,15.8,12.0,4.5,-6.8,-11.0,-14.5,-18.2,-16.5,-10.2,-2.5,5.8,12.4,14.0,11.2,6.5,3.8,7.2,10.5,12.8,11.0,9.5,8.4,7.6,6.2],"capex_to_rev":[24,23,22,21,24,27,30,34,37,39,41,38,34,30,27,24,23,25,27,29,31,33,35,36,38,37,34,29,24,20,18,19,21,23,26,28,30,32,34,36,37,38,39,40],"dio_days":[102,98,92,86,82,79,77,78,82,88,98,112,126,134,128,116,108,104,106,102,94,88,86,92,104,118,136,152,162,156,142,126,114,104,98,94,90,88,86,84,83,84,85,86],"hbm_wafer_share":[0.4,0.4,0.5,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.2,1.3,1.4,1.5,1.6,1.8,1.9,2.1,2.3,2.5,2.7,2.9,3.1,3.4,3.7,4.0,4.4,5.0,5.8,7.0,8.5,10.2,12.0,14.0,16.0,17.8,19.5,21.2,22.8,24.2,25.5,26.8,28.0],"ssd_1tb_usd":[325,305,295,290,285,280,272,260,235,205,178,152,132,115,108,112,118,120,110,104,108,116,122,112,102,92,78,62,50,44,42,49,58,65,68,64,66,70,74,77,79,81,83,85],"ddr_1gb_usd":[3.4,3.3,3.7,4.5,5.4,6.2,6.8,7.5,8.1,8.4,8.5,7.2,5.6,4.3,3.5,3.1,3.4,3.8,3.4,3.2,4.0,4.9,5.4,4.5,3.9,3.4,2.7,2.1,1.7,1.5,1.6,2.2,2.6,2.9,3.2,3.3,3.5,3.8,4.1,4.3,4.5,4.7,4.8,5.0],"ddr_gen_switch_quarter":"2023Q4","valuation_history":{"mu":{"name":"美光科技 (MU)","pb":[0.95,1.05,1.35,1.85,2.1,2.35,2.55,2.4,2.25,2.15,1.75,1.25,1.3,1.28,1.45,1.65,1.55,1.62,1.5,2.05,2.45,2.25,1.95,2.2,1.9,1.45,1.25,1.2,1.35,1.55,1.7,2.1,2.65,3.2,2.55,2.4,2.6,3.1,3.85,4.5,5.1,5.65,6.2,6.73],"pe":[null,null,null,28.0,16.5,11.2,8.5,6.8,5.8,5.2,4.6,4.2,6.5,9.8,15.5,24.0,22.0,20.5,18.0,24.5,22.0,14.5,11.0,10.5,9.2,7.8,7.5,14.0,null,null,null,null,null,42.0,28.0,22.0,18.5,16.0,14.2,13.0,12.2,11.6,11.2,10.96]},"skhynix":{"name":"SK海力士","pb":[0.92,0.98,1.15,1.35,1.48,1.62,1.78,1.65,1.58,1.5,1.28,1.05,1.12,1.1,1.24,1.4,1.25,1.28,1.2,1.65,1.85,1.72,1.45,1.58,1.38,1.12,0.98,0.92,1.05,1.32,1.45,1.75,2.05,2.45,1.95,1.88,2.05,2.25,2.4,2.52,2.62,2.7,2.78,2.83],"pe":[8.5,10.2,13.5,12.0,9.8,7.6,6.2,5.2,4.8,4.4,3.9,3.6,5.5,9.5,18.0,32.0,24.0,19.0,16.5,18.0,16.0,12.5,9.5,9.0,7.8,6.5,6.2,15.0,null,null,null,null,null,26.0,16.5,11.5,9.2,7.8,6.8,6.0,5.5,5.2,4.9,4.69]},"samsung":{"name":"三星电子","pb":[1.08,1.15,1.28,1.45,1.62,1.75,1.85,1.78,1.68,1.58,1.42,1.18,1.24,1.26,1.32,1.48,1.32,1.38,1.46,1.95,2.02,1.92,1.75,1.78,1.58,1.35,1.18,1.15,1.25,1.4,1.36,1.48,1.56,1.52,1.24,1.12,1.22,1.36,1.52,1.65,1.75,1.84,1.92,2.0],"pe":[10.5,11.2,12.0,12.5,11.8,10.4,9.2,8.4,7.8,7.2,6.6,6.2,8.2,10.8,13.5,16.8,15.2,16.0,17.5,20.5,19.0,16.5,13.8,13.2,11.5,9.5,8.8,9.8,14.5,22.0,28.0,32.0,24.0,17.5,12.8,10.5,9.4,8.5,7.8,7.2,6.7,6.4,6.1,5.85]}},"events":[{"quarter":"2016Q3","type":"demand","company":"全球云厂商","title":"2016Q3 云基建爆发","lag_note":"需求启动，现货价率先翻红","desc":"云计算与智能手机大容量升级共振，前期低 CapEx 导致供需快速偏紧。"},{"quarter":"2017Q4","type":"expand","company":"三星 / 海力士","title":"2017Q4 三大厂激进扩产","lag_note":"扩产→投产滞后约 18 个月","desc":"三星平泽 P1 满产并启动 P2、海力士启动清州 M15，行业 CapEx/营收冲破 35% 红线。"},{"quarter":"2018Q3","type":"expand","company":"全行业","title":"2018Q3 价格见顶、新产能集中释放","lag_note":"CapEx 达 41% 峰值，随后价格腰斩","desc":"前期扩产晶圆集中爬坡叠加云厂商去库，DRAM 合约价在随后 5 个季度暴跌约 50%。"},{"quarter":"2020Q4","type":"demand","company":"全行业","title":"2020Q4 疫情缺芯与居家红利","lag_note":"PC/服务器补库开启新一轮涨价","desc":"远程办公与云端算力拉动 PC/服务器 DRAM 需求，三大厂重启扩产计划。"},{"quarter":"2022Q4","type":"cut","company":"美光 / 海力士 / 铠侠","title":"2022Q4 史诗级减产潮启动","lag_note":"库存 DIO 飙至 152 天，大砍 CapEx 40%+","desc":"消费电子雪崩、库存积压至历史极值，美光与海力士率先宣布减产 20%+ 并大幅削减资本开支。"},{"quarter":"2023Q2","type":"cut","company":"三星电子","title":"2023Q2 三星正式加入减产 · 价格探底","lag_note":"DIO 达 162 天历史极值，行业全面出清","desc":"三星罕见承认实质性减产，全行业供给收缩叠加 AI 服务器 HBM 爆发，确立周期大底。"},{"quarter":"2024Q2","type":"expand","company":"SK 海力士 / 美光","title":"2024Q2 HBM 挤出效应 + 新厂动工","lag_note":"M15X / 博伊西新厂预计 2026–2027 放量","desc":"HBM 晶圆消耗量约为 DDR5 的 3 倍，结构性挤占传统产能；海力士 M15X 与美光美国新厂加速建设。"},{"quarter":"2026Q2","type":"expand","company":"三大原厂","title":"2026 新一轮 CapEx 逼近 40% 警戒线","lag_note":"关注 2027–2028 新增晶圆投放节奏","desc":"AI 算力与 HBM4 推动盈利创新高，行业 CapEx/营收重返 38%~40%，需密切跟踪未来 18~24 个月产能释放与库存变化。"}],"phases":[{"index":1,"range":["2016Q1","2018Q3"],"name":"云数据中心超级周期","tone":"up","points":["云厂商资本开支爆发","DRAM 价格近乎翻倍"],"summary":"低 CapEx 引发缺货 → 高利润刺激扩产"},{"index":2,"range":["2018Q3","2020Q2"],"name":"扩产过剩与去库周期","tone":"down","points":["2017 扩产产能集中落地","DRAM 合约价腰斩"],"summary":"典型 18–24 个月扩产滞后反噬"},{"index":3,"range":["2020Q3","2023Q2"],"name":"疫情牛熊与史诗减产","tone":"down","points":["先缺芯补库，后消费电子雪崩","DIO 飙升至 162 天触发联合减产"],"summary":"三大厂全面砍 CapEx 逼出周期大底"},{"index":4,"range":["2023Q3","2026Q4"],"name":"AI / HBM 结构性超级周期","tone":"up","points":["HBM 消耗 3x 晶圆挤占常规产能","原厂盈利爆发但 CapEx 重回高位"],"summary":"低 PE + 高 PB 特征凸显，紧盯新厂投产节奏"}]};
+  var activeTab = 'cycle';
+  var activePhaseIdx = null;
+  var priceMode = 'index';
+  var valHistMode = 'pb';
+  var mcapMode = 'abs';
+
+  var charts = {};
+  function getChart(id) {
+    if (!charts[id]) {
+      var el = document.getElementById(id);
+      if (el) charts[id] = echarts.init(el);
+    }
+    return charts[id];
+  }
+
+  function isDark() { return document.documentElement.getAttribute('data-theme') === 'dark'; }
+  function tc() {
+    var d = isDark();
+    return {
+      text: d ? '#d7dae0' : '#141b24',
+      sub: d ? '#9aa3b2' : '#5c6775',
+      grid: d ? '#232932' : '#eef2f7',
+      axis: d ? '#3b4354' : '#d9e0e9',
+      up: d ? '#ff6f5f' : '#d93a2b',
+      down: d ? '#3ecf8e' : '#0f8a5f',
+      blue: d ? '#69a8ff' : '#1a6dd4',
+      purple: d ? '#c084fc' : '#7c3aed',
+      amber: d ? '#f5a524' : '#b45309',
+      cyan: d ? '#22d3ee' : '#0891b2',
+      pink: d ? '#f472b6' : '#db2777',
+      tipBg: d ? '#20242c' : '#ffffff',
+      tipBorder: d ? '#2c313a' : '#e2e7ee',
+      evBg: d ? 'rgba(30,34,42,0.92)' : 'rgba(255,255,255,0.95)',
+      areaHi: d ? 'rgba(105,168,255,0.14)' : 'rgba(26,109,212,0.10)'
+    };
+  }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  function fmt(v, d) { return (v == null || isNaN(v)) ? '--' : Number(v).toFixed(d == null ? 2 : d); }
+
+  function renderCycleTab() {
+    var c = tc();
+    var q = HIST.quarters;
+    var dram = HIST.dram_contract;
+    var nand = HIST.nand_contract;
+    var ssd1tb = HIST.ssd_1tb_usd || [];
+    var ddr1gb = HIST.ddr_1gb_usd || [];
+    var capex = HIST.capex_to_rev;
+    var dio = HIST.dio_days;
+    var hbm = HIST.hbm_wafer_share;
+    var last = q.length - 1;
+
+    document.getElementById('cycleKpis').innerHTML = [
+      { l: '最新 1TB SSD / 1GB DDR 均价', v: '$' + (ssd1tb[last] || '--') + ' / $' + fmt(ddr1gb[last], 1), s: '1TB SSD 较 2023 低谷($42) +' + (ssd1tb[last] ? ((ssd1tb[last]/42 - 1)*100).toFixed(0) : '--') + '% · DDR5 口径', cls: 'up' },
+      { l: '最新行业 CapEx / 营收', v: capex[last] + '%', s: capex[last] >= 35 ? '⚠️ 突破 35% 警戒线，关注 18~24 月新产能' : '处于合理扩张区间', cls: capex[last] >= 35 ? 'warn' : '' },
+      { l: '最新行业库存天数 (DIO)', v: dio[last] + ' 天', s: '正常 90~110 天（2023Q1 峰值 162 天）', cls: dio[last] < 90 ? 'up' : '' },
+      { l: 'HBM 晶圆产能占比', v: hbm[last] + '%', s: '1x HBM ≈ 3x DDR5 晶圆，结构性挤占供给', cls: '' }
+    ].map(function (k) {
+      return '<div class="kpi-card"><div class="kpi-label">' + k.l + '</div><div class="kpi-val ' + k.cls + '">' + k.v + '</div><div class="kpi-sub">' + k.s + '</div></div>';
+    }).join('');
+
+    // 阶段卡片
+    var pHost = document.getElementById('phasesGrid');
+    pHost.innerHTML = (HIST.phases || []).map(function (p, idx) {
+      var act = activePhaseIdx === idx ? ' active' : '';
+      var pts = (p.points || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+      return '<div class="phase-card tone-' + (p.tone || 'up') + act + '" data-pidx="' + idx + '">' +
+        '<div><span class="phase-badge">' + esc(p.range[0]) + ' – ' + esc(p.range[1]) + '</span>' +
+        '<div class="phase-name">' + esc(p.name) + '</div>' +
+        '<ul class="phase-list">' + pts + '</ul></div>' +
+        '<div class="phase-foot">' + esc(p.summary) + '</div></div>';
+    }).join('');
+    pHost.querySelectorAll('.phase-card').forEach(function (el) {
+      el.addEventListener('click', function () {
+        var idx = parseInt(this.getAttribute('data-pidx'), 10);
+        activePhaseIdx = (activePhaseIdx === idx) ? null : idx;
+        renderCycleTab();
+      });
+    });
+    document.getElementById('resetPhaseBtn').classList.toggle('show', activePhaseIdx !== null);
+
+    var markPoints = [];
+    var markLines = [];
+    (HIST.events || []).forEach(function (ev, i) {
+      var qi = q.indexOf(ev.quarter);
+      if (qi < 0) return;
+      var col = ev.type === 'expand' ? c.amber : (ev.type === 'cut' ? c.down : c.up);
+      markPoints.push({
+        name: ev.title,
+        coord: [ev.quarter, dram[qi]],
+        symbol: 'pin',
+        symbolSize: 28,
+        itemStyle: { color: col },
+        label: {
+          show: true,
+          position: (i % 2 === 0) ? 'top' : 'bottom',
+          distance: 6,
+          formatter: ev.title,
+          fontSize: 10.5,
+          fontWeight: 600,
+          color: c.text,
+          backgroundColor: c.evBg,
+          borderColor: col,
+          borderWidth: 1,
+          borderRadius: 4,
+          padding: [2, 5]
+        }
+      });
+      markLines.push({ xAxis: ev.quarter, lineStyle: { type: 'dashed', color: col, opacity: 0.45 }, label: { show: false } });
+    });
+
+    var markAreas = [], dzStart = 0, dzEnd = 100;
+    if (activePhaseIdx !== null && HIST.phases[activePhaseIdx]) {
+      var ph = HIST.phases[activePhaseIdx];
+      var i0 = Math.max(0, q.indexOf(ph.range[0]));
+      var i1 = q.indexOf(ph.range[1]);
+      if (i1 < 0) i1 = q.length - 1;
+      markAreas.push([{ xAxis: q[i0], itemStyle: { color: c.areaHi } }, { xAxis: q[i1] }]);
+      dzStart = Math.max(0, (i0 - 2) / (q.length - 1) * 100);
+      dzEnd = Math.min(100, (i1 + 2) / (q.length - 1) * 100);
+    }
+
+    var evByQ = {};
+    (HIST.events || []).forEach(function (e) { evByQ[e.quarter] = e; });
+
+    var ch = getChart('chartCycle');
+    if (priceMode === 'unit') {
+      document.getElementById('cycleChartTitle').textContent = '💲 1TB NVMe SSD（美元/块）与 1GB DDR 颗粒（美元/GB）历史单价走势（2016–2026）';
+      document.getElementById('cycleChartSub').textContent = '口径说明：1TB SSD 兼具 3D NAND 长期工艺通缩与供需周期波动；1GB DDR 于 2016–2023Q3 按 DDR4 8Gb 折算，2023Q4 起切换为 DDR5 16Gb 折算每 GB。';
+      var unitMarkPoints = [];
+      (HIST.events || []).forEach(function (ev, i) {
+        var qi = q.indexOf(ev.quarter);
+        if (qi < 0 || !ddr1gb[qi]) return;
+        var col = ev.type === 'expand' ? c.amber : (ev.type === 'cut' ? c.down : c.up);
+        unitMarkPoints.push({
+          name: ev.title,
+          coord: [ev.quarter, ddr1gb[qi]],
+          symbol: 'pin',
+          symbolSize: 26,
+          itemStyle: { color: col },
+          label: {
+            show: true,
+            position: (i % 2 === 0) ? 'top' : 'bottom',
+            distance: 6,
+            formatter: ev.title,
+            fontSize: 10.5,
+            fontWeight: 600,
+            color: c.text,
+            backgroundColor: c.evBg,
+            borderColor: col,
+            borderWidth: 1,
+            borderRadius: 4,
+            padding: [2, 5]
+          }
+        });
+      });
+      ch.setOption({
+        backgroundColor: 'transparent',
+        legend: { top: 4, textStyle: { color: c.sub, fontSize: 12 } },
+        grid: { left: 56, right: 56, top: 56, bottom: 56 },
+        tooltip: {
+          trigger: 'axis',
+          backgroundColor: c.tipBg, borderColor: c.tipBorder, borderWidth: 1,
+          textStyle: { color: c.text, fontSize: 12 },
+          formatter: function (ps) {
+            if (!ps || !ps.length) return '';
+            var qk = ps[0].axisValue;
+            var qi = q.indexOf(qk);
+            var ev = evByQ[qk];
+            var gen = qk >= (HIST.ddr_gen_switch_quarter || '2023Q4') ? 'DDR5 16Gb 折算' : 'DDR4 8Gb 折算';
+            var html = '<div style="font-weight:700;margin-bottom:4px">' + qk + '</div>' +
+              '<div>1TB SSD 均价：<b style="color:' + c.blue + '">$' + fmt(ssd1tb[qi], 0) + ' / 块</b></div>' +
+              '<div>1GB DDR 均价：<b style="color:' + c.up + '">$' + fmt(ddr1gb[qi], 2) + ' / GB</b> <span style="color:' + c.sub + '">(' + gen + ')</span></div>' +
+              '<div style="color:' + c.sub + '">同期 CapEx/营收：' + capex[qi] + '%</div>';
+            if (ev) {
+              html += '<div style="margin-top:6px;padding-top:5px;border-top:1px dashed ' + c.tipBorder + ';max-width:260px;white-space:normal">' +
+                '<b>📌 ' + esc(ev.title) + '</b><br><span style="color:' + c.sub + '">' + esc(ev.desc) + '</span></div>';
+            }
+            return html;
+          }
+        },
+        xAxis: { type: 'category', data: q, axisLine: { lineStyle: { color: c.axis } }, axisLabel: { color: c.sub, fontSize: 11 } },
+        yAxis: [
+          {
+            type: 'value', name: '1TB SSD ($/块)', nameTextStyle: { color: c.sub, fontSize: 11 },
+            axisLabel: { color: c.sub, formatter: '${value}' }, splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } }
+          },
+          {
+            type: 'value', name: '1GB DDR ($/GB)', min: 0, max: 10, nameTextStyle: { color: c.sub, fontSize: 11 },
+            axisLabel: { color: c.sub, formatter: '${value}' }, splitLine: { show: false }
+          }
+        ],
+        dataZoom: [
+          { type: 'inside', start: dzStart, end: dzEnd },
+          { type: 'slider', height: 20, bottom: 10, start: dzStart, end: dzEnd, borderColor: c.grid, textStyle: { color: c.sub } }
+        ],
+        series: [
+          {
+            name: '1TB NVMe SSD 均价（左轴 $）',
+            type: 'line',
+            data: ssd1tb,
+            smooth: 0.25,
+            symbolSize: 5,
+            lineStyle: { color: c.blue, width: 2.6 },
+            itemStyle: { color: c.blue },
+            areaStyle: { color: 'rgba(26, 115, 232, 0.08)' },
+            markArea: { silent: true, data: markAreas, animation: false }
+          },
+          {
+            name: '1GB DDR 主流颗粒均价（右轴 $/GB）',
+            type: 'line',
+            yAxisIndex: 1,
+            data: ddr1gb,
+            smooth: 0.25,
+            symbolSize: 5,
+            lineStyle: { color: c.up, width: 2.8 },
+            itemStyle: { color: c.up },
+            markPoint: { data: unitMarkPoints, animation: false },
+            markLine: {
+              silent: true, symbol: 'none',
+              data: [{ xAxis: HIST.ddr_gen_switch_quarter || '2023Q4', lineStyle: { type: 'dashed', color: c.purple, width: 1.5 }, label: { formatter: 'DDR4 → DDR5 切换', color: c.purple, fontSize: 10.5 } }]
+            }
+          }
+        ]
+      }, true);
+      return;
+    }
+
+    document.getElementById('cycleChartTitle').textContent = '📉 DRAM / NAND 合约价周期 vs 行业 CapEx 强度与扩产/减产里程碑（2016–2026）';
+    document.getElementById('cycleChartSub').textContent = '核心规律：高盈利触发大举扩产（CapEx/营收 > 35%）→ 经过 18~24 个月建厂与爬坡后新产能集中投放 → 供给过剩价格回落；低谷联合减产 + 砍 CapEx 逼出周期底部。';
+    ch.setOption({
+      backgroundColor: 'transparent',
+      legend: { top: 4, textStyle: { color: c.sub, fontSize: 12 } },
+      grid: { left: 54, right: 54, top: 56, bottom: 56 },
+      tooltip: {
+        trigger: 'axis',
+        backgroundColor: c.tipBg, borderColor: c.tipBorder, borderWidth: 1,
+        textStyle: { color: c.text, fontSize: 12 },
+        formatter: function (ps) {
+          if (!ps || !ps.length) return '';
+          var qk = ps[0].axisValue;
+          var qi = q.indexOf(qk);
+          var ev = evByQ[qk];
+          var html = '<div style="font-weight:700;margin-bottom:4px">' + qk + '</div>' +
+            '<div>DRAM 合约价指数：<b style="color:' + c.up + '">' + dram[qi] + '</b></div>' +
+            '<div>NAND 合约价指数：<b style="color:' + c.blue + '">' + nand[qi] + '</b></div>' +
+            '<div>行业 CapEx/营收：<b style="color:' + c.amber + '">' + capex[qi] + '%</b></div>';
+          if (ev) {
+            html += '<div style="margin-top:6px;padding-top:5px;border-top:1px dashed ' + c.tipBorder + ';max-width:260px;white-space:normal">' +
+              '<b>📌 ' + esc(ev.title) + '</b><br>' +
+              '<span style="color:' + c.amber + '">' + esc(ev.lag_note) + '</span><br>' +
+              '<span style="color:' + c.sub + '">' + esc(ev.desc) + '</span></div>';
+          }
+          return html;
+        }
+      },
+      xAxis: { type: 'category', data: q, axisLine: { lineStyle: { color: c.axis } }, axisLabel: { color: c.sub, fontSize: 11 } },
+      yAxis: [
+        {
+          type: 'value', name: '价格指数 (2016Q1=100)', nameTextStyle: { color: c.sub, fontSize: 11 },
+          axisLabel: { color: c.sub }, splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } }
+        },
+        {
+          type: 'value', name: 'CapEx/营收 (%)', min: 0, max: 55, nameTextStyle: { color: c.sub, fontSize: 11 },
+          axisLabel: { color: c.sub, formatter: '{value}%' }, splitLine: { show: false }
+        }
+      ],
+      dataZoom: [
+        { type: 'inside', start: dzStart, end: dzEnd },
+        { type: 'slider', height: 20, bottom: 10, start: dzStart, end: dzEnd, borderColor: c.grid, textStyle: { color: c.sub } }
+      ],
+      series: [
+        {
+          name: '行业 CapEx / 营收 (%)',
+          type: 'bar',
+          yAxisIndex: 1,
+          data: capex,
+          barMaxWidth: 16,
+          itemStyle: {
+            color: function (p) { return p.value >= 35 ? 'rgba(217,119,6,0.36)' : 'rgba(148,163,184,0.24)'; },
+            borderRadius: [3, 3, 0, 0]
+          },
+          markLine: {
+            silent: true, symbol: 'none',
+            data: [{ yAxis: 35, lineStyle: { type: 'dotted', color: c.amber }, label: { formatter: '35% 过度扩产警戒线', color: c.amber, fontSize: 10 } }]
+          }
+        },
+        {
+          name: 'DRAM 合约价指数',
+          type: 'line',
+          data: dram,
+          smooth: 0.25,
+          symbolSize: 5,
+          lineStyle: { color: c.up, width: 2.8 },
+          itemStyle: { color: c.up },
+          markPoint: { data: markPoints, animation: false },
+          markLine: { silent: true, symbol: 'none', data: markLines, animation: false },
+          markArea: { silent: true, data: markAreas, animation: false }
+        },
+        {
+          name: 'NAND 合约价指数',
+          type: 'line',
+          data: nand,
+          smooth: 0.25,
+          symbolSize: 4,
+          lineStyle: { color: c.blue, width: 2.2 },
+          itemStyle: { color: c.blue }
+        }
+      ]
+    }, true);
+  }
+
+  function renderMakersTab() {
+    var c = tc();
+    var list = (SNAP.companies || []).slice().sort(function (a, b) {
+      return (b.mcap_usd_b || 0) - (a.mcap_usd_b || 0);
+    });
+    var fx = SNAP.fx_rates || {};
+    document.getElementById('fxNote').textContent =
+      '实时折算汇率：1 USD ≈ ' + fmt(fx.KRW, 1) + ' KRW · ' + fmt(fx.JPY, 1) + ' JPY · ' + fmt(fx.CNY, 2) + ' CNY';
+
+    document.getElementById('makersTableBody').innerHTML = list.map(function (co) {
+      var yoyCls = (co.yoy_pct || 0) >= 0 ? 'pill-up' : 'pill-down';
+      var peHtml = co.pe_ttm == null ? '--' : (
+        (co.pe_ttm > 0 && co.pe_ttm < 14 && (co.pb || 0) >= 2.5)
+          ? '<span class="pill pill-warn" title="低PE+较高PB：警惕周期景气高位估值陷阱">' + fmt(co.pe_ttm, 2) + 'x ⚠️</span>'
+          : fmt(co.pe_ttm, 2) + 'x'
+      );
+      var curSym = { USD: '$', KRW: '₩', JPY: '¥', CNY: '¥' }[co.currency] || '';
+      return '<tr>' +
+        '<td><b>' + esc(co.name) + '</b></td>' +
+        '<td>' + esc(co.ticker) + ' <span style="color:var(--muted)">(' + (co.group === 'global' ? '全球原厂' : 'A股链') + ')</span></td>' +
+        '<td>' + curSym + (co.price != null ? Number(co.price).toLocaleString() : '--') + '</td>' +
+        '<td>' + (co.yoy_pct != null ? '<span class="pill ' + yoyCls + '">' + (co.yoy_pct >= 0 ? '+' : '') + fmt(co.yoy_pct, 1) + '%</span>' : '--') + '</td>' +
+        '<td><b>$' + fmt(co.mcap_usd_b, 1) + 'B</b></td>' +
+        '<td>' + peHtml + '</td>' +
+        '<td>' + (co.pb != null ? fmt(co.pb, 2) + 'x' : '--') + '</td>' +
+        '<td style="color:var(--sub)">' + esc(co.business) + '</td>' +
+      '</tr>';
+    }).join('');
+
+    // 2016–2026 三大原厂历史 PE / PB 走势（最新季度自动对齐实时抓取估值）
+    var vh = HIST.valuation_history || {};
+    var byKey = {};
+    list.forEach(function (co) { byKey[co.key] = co; });
+    var vhKeys = ['mu', 'skhynix', 'samsung'];
+    var vhColors = { mu: c.up, skhynix: c.blue, samsung: c.amber };
+    var vhSeries = vhKeys.filter(function (k) { return vh[k]; }).map(function (k) {
+      var arr = (vh[k][valHistMode] || []).slice();
+      var liveCo = byKey[k];
+      var liveVal = liveCo ? (valHistMode === 'pb' ? liveCo.pb : liveCo.pe_ttm) : null;
+      if (arr.length && liveVal != null && liveVal > 0) arr[arr.length - 1] = liveVal;
+      return {
+        name: vh[k].name,
+        type: 'line',
+        data: arr,
+        smooth: 0.2,
+        connectNulls: false,
+        symbolSize: 4,
+        lineStyle: { width: 2.5, color: vhColors[k] },
+        itemStyle: { color: vhColors[k] }
+      };
+    });
+    document.getElementById('valHistTitle').textContent = valHistMode === 'pb'
+      ? '📊 2016–2026 三大存储原厂历史 PB (市净率) 走势'
+      : '📊 2016–2026 三大存储原厂历史 PE (TTM) 走势（亏损季自动断开）';
+    document.getElementById('valHistSub').textContent = valHistMode === 'pb'
+      ? '对照可见：每轮周期底部三大原厂 PB 均回落至 1.0x~1.4x 区间，而在景气高潮期 PB 大幅抬升。'
+      : '对照可见：2018Q3、2022Q2 及 2026 景气高位 PE 均被压至 4x~11x 极低区间；2023 周期底部则因亏损出现断点。';
+    var chVh = getChart('chartValHist');
+    chVh.setOption({
+      backgroundColor: 'transparent',
+      legend: { top: 2, textStyle: { color: c.sub, fontSize: 12 } },
+      grid: { left: 50, right: 24, top: 42, bottom: 48 },
+      tooltip: {
+        trigger: 'axis',
+        backgroundColor: c.tipBg, borderColor: c.tipBorder, borderWidth: 1,
+        textStyle: { color: c.text, fontSize: 12 },
+        valueFormatter: function (v) { return v == null ? '亏损/无PE' : (Number(v).toFixed(2) + 'x'); }
+      },
+      xAxis: { type: 'category', data: HIST.quarters, axisLine: { lineStyle: { color: c.axis } }, axisLabel: { color: c.sub, fontSize: 11 } },
+      yAxis: {
+        type: 'value',
+        name: valHistMode === 'pb' ? 'PB (倍)' : 'PE (TTM 倍)',
+        nameTextStyle: { color: c.sub, fontSize: 11 },
+        axisLabel: { color: c.sub, formatter: '{value}x' },
+        splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } }
+      },
+      dataZoom: [
+        { type: 'inside', start: 0, end: 100 },
+        { type: 'slider', height: 18, bottom: 8, borderColor: c.grid, textStyle: { color: c.sub } }
+      ],
+      series: vhSeries.map(function (s, idx) {
+        if (idx === 0) {
+          var boomBg = isDark() ? 'rgba(248, 113, 113, 0.13)' : 'rgba(217, 48, 37, 0.08)';
+          var botBg  = isDark() ? 'rgba(52, 211, 153, 0.13)'  : 'rgba(24, 128, 56, 0.08)';
+          s.markArea = {
+            silent: true,
+            label: { show: true, position: 'insideTop', fontSize: 10, fontWeight: 600, distance: 4 },
+            data: [
+              [{ name: '周期底', xAxis: '2016Q1', itemStyle: { color: botBg }, label: { color: c.down } }, { xAxis: '2016Q2' }],
+              [{ name: '高景气', xAxis: '2017Q2', itemStyle: { color: boomBg }, label: { color: c.up } }, { xAxis: '2018Q3' }],
+              [{ name: '周期底', xAxis: '2019Q1', itemStyle: { color: botBg }, label: { color: c.down } }, { xAxis: '2019Q4' }],
+              [{ name: '高景气', xAxis: '2021Q1', itemStyle: { color: boomBg }, label: { color: c.up } }, { xAxis: '2022Q1' }],
+              [{ name: '史诗大底', xAxis: '2022Q4', itemStyle: { color: botBg }, label: { color: c.down } }, { xAxis: '2023Q3' }],
+              [{ name: 'AI高景气', xAxis: '2025Q2', itemStyle: { color: boomBg }, label: { color: c.up } }, { xAxis: '2026Q4' }]
+            ]
+          };
+        }
+        if (idx === 0 && valHistMode === 'pb') {
+          s.markLine = {
+            silent: true, symbol: 'none',
+            data: [{ yAxis: 1.2, lineStyle: { type: 'dotted', color: c.down }, label: { formatter: '1.2x 历史底部参考', color: c.down, fontSize: 10 } }]
+          };
+        } else if (idx === 0 && valHistMode === 'pe') {
+          s.markLine = {
+            silent: true, symbol: 'none',
+            data: [{ yAxis: 10, lineStyle: { type: 'dotted', color: c.amber }, label: { formatter: '10x 低PE警示线', color: c.amber, fontSize: 10 } }]
+          };
+        }
+        return s;
+      })
+    }, true);
+
+    // PE vs PB 气泡图
+    var pts = list.filter(function (x) { return x.pe_ttm != null && x.pe_ttm > 0 && x.pe_ttm < 80 && x.pb != null && x.pb > 0 && x.pb < 25; });
+    var ch1 = getChart('chartPePb');
+    ch1.setOption({
+      backgroundColor: 'transparent',
+      grid: { left: 50, right: 24, top: 34, bottom: 42 },
+      tooltip: {
+        backgroundColor: c.tipBg, borderColor: c.tipBorder, borderWidth: 1, textStyle: { color: c.text, fontSize: 12 },
+        formatter: function (p) {
+          var co = p.data.co;
+          return '<b>' + esc(co.name) + ' (' + esc(co.ticker) + ')</b><br>' +
+            'PE(TTM): <b>' + fmt(co.pe_ttm, 2) + 'x</b> · PB: <b>' + fmt(co.pb, 2) + 'x</b><br>' +
+            '总市值: <b>$' + fmt(co.mcap_usd_b, 1) + 'B</b>';
+        }
+      },
+      xAxis: { name: 'PE (TTM)', nameLocation: 'middle', nameGap: 24, nameTextStyle: { color: c.sub }, axisLabel: { color: c.sub }, splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } } },
+      yAxis: { name: 'PB (市净率)', nameTextStyle: { color: c.sub }, axisLabel: { color: c.sub }, splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } } },
+      series: [{
+        type: 'scatter',
+        data: pts.map(function (co) {
+          var sz = Math.max(14, Math.min(54, Math.sqrt(co.mcap_usd_b || 10) * 1.9));
+          return {
+            value: [co.pe_ttm, co.pb],
+            symbolSize: sz,
+            co: co,
+            itemStyle: { color: co.group === 'global' ? c.up : c.blue, opacity: 0.78 }
+          };
+        }),
+        label: { show: true, position: 'top', formatter: function (p) { return p.data.co.name; }, color: c.text, fontSize: 11 }
+      }]
+    }, true);
+
+    // 市值柱状图
+    var ch2 = getChart('chartMcapBar');
+    var top8 = list.slice(0, 9).reverse();
+    ch2.setOption({
+      backgroundColor: 'transparent',
+      grid: { left: 76, right: 54, top: 18, bottom: 28 },
+      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, backgroundColor: c.tipBg, borderColor: c.tipBorder, textStyle: { color: c.text } },
+      xAxis: { type: 'value', name: '$B', nameTextStyle: { color: c.sub }, axisLabel: { color: c.sub }, splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } } },
+      yAxis: { type: 'category', data: top8.map(function (x) { return x.name; }), axisLabel: { color: c.text, fontSize: 11.5 }, axisLine: { lineStyle: { color: c.axis } } },
+      series: [{
+        type: 'bar',
+        data: top8.map(function (x) {
+          return { value: x.mcap_usd_b, itemStyle: { color: x.group === 'global' ? c.blue : c.amber, borderRadius: [0, 4, 4, 0] } };
+        }),
+        barMaxWidth: 20,
+        label: { show: true, position: 'right', formatter: '${c}B', color: c.text, fontSize: 11 }
+      }]
+    }, true);
+  }
+
+  function renderMcapTrendTab() {
+    var c = tc();
+    var mh = SNAP.mcap_history || {};
+    var months = mh.months || [];
+    var sObj = mh.series || {};
+    var nameMap = {};
+    (SNAP.companies || []).forEach(function (co) { nameMap[co.key] = co.name; });
+    var palette = [c.up, c.blue, c.amber, c.down, c.purple, c.cyan, c.pink];
+    var keys = Object.keys(sObj);
+
+    var series = keys.map(function (k, idx) {
+      var arr = sObj[k] || [];
+      var data = arr;
+      if (mcapMode === 'norm') {
+        var base = null;
+        for (var i = 0; i < arr.length; i++) {
+          if (arr[i] != null && arr[i] > 0) { base = arr[i]; break; }
+        }
+        data = arr.map(function (v) { return (v != null && base) ? Number((v / base * 100).toFixed(1)) : null; });
+      }
+      return {
+        name: nameMap[k] || k,
+        type: 'line',
+        data: data,
+        smooth: 0.2,
+        showSymbol: false,
+        lineStyle: { width: 2.4, color: palette[idx % palette.length] },
+        itemStyle: { color: palette[idx % palette.length] }
+      };
+    });
+
+    var ch = getChart('chartMcapTrend');
+    ch.setOption({
+      backgroundColor: 'transparent',
+      legend: { top: 4, textStyle: { color: c.sub, fontSize: 12 } },
+      grid: { left: 60, right: 24, top: 44, bottom: 54 },
+      tooltip: {
+        trigger: 'axis',
+        backgroundColor: c.tipBg, borderColor: c.tipBorder, borderWidth: 1,
+        textStyle: { color: c.text, fontSize: 12 },
+        valueFormatter: function (v) {
+          if (v == null) return '--';
+          return mcapMode === 'abs' ? ('$' + Number(v).toFixed(1) + 'B') : (Number(v).toFixed(1));
+        }
+      },
+      xAxis: { type: 'category', data: months, axisLine: { lineStyle: { color: c.axis } }, axisLabel: { color: c.sub, fontSize: 11 } },
+      yAxis: {
+        type: 'value',
+        name: mcapMode === 'abs' ? '总市值（十亿美元 $B）' : '相对走势（起点=100）',
+        nameTextStyle: { color: c.sub, fontSize: 11 },
+        axisLabel: { color: c.sub, formatter: mcapMode === 'abs' ? '${value}B' : '{value}' },
+        splitLine: { lineStyle: { color: c.grid, type: 'solid', width: 1 } }
+      },
+      dataZoom: [
+        { type: 'inside', start: 0, end: 100 },
+        { type: 'slider', height: 20, bottom: 10, borderColor: c.grid, textStyle: { color: c.sub } }
+      ],
+      series: series
+    }, true);
+  }
+
+  function renderActive() {
+    document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('active'); });
+    var target = document.getElementById('panel-' + activeTab);
+    if (target) target.classList.add('active');
+    if (activeTab === 'cycle') renderCycleTab();
+    else if (activeTab === 'makers') renderMakersTab();
+    else if (activeTab === 'mcap') renderMcapTrendTab();
+    setTimeout(function () {
+      Object.values(charts).forEach(function (ch) { if (ch) ch.resize(); });
+    }, 30);
+  }
+
+  document.getElementById('subTabs').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('.sub-tab') : null;
+    if (!btn) return;
+    var tab = btn.getAttribute('data-tab');
+    if (!tab || tab === activeTab) return;
+    activeTab = tab;
+    document.querySelectorAll('.sub-tab').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-tab') === tab);
+    });
+    if (tab !== 'cycle') {
+      document.getElementById('resetPhaseBtn').classList.remove('show');
+      unmountXVideo();
+    } else if (pageVisible && !document.hidden) {
+      setTimeout(mountXVideo, 120);
+    }
+    renderActive();
+  });
+
+  document.getElementById('priceModeGroup').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('.toggle-btn') : null;
+    if (!btn) return;
+    var mode = btn.getAttribute('data-mode');
+    if (!mode || mode === priceMode) return;
+    priceMode = mode;
+    document.querySelectorAll('#priceModeGroup .toggle-btn').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-mode') === mode);
+    });
+    renderCycleTab();
+  });
+
+  document.getElementById('valHistModeGroup').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('.toggle-btn') : null;
+    if (!btn) return;
+    var mode = btn.getAttribute('data-mode');
+    if (!mode || mode === valHistMode) return;
+    valHistMode = mode;
+    document.querySelectorAll('#valHistModeGroup .toggle-btn').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-mode') === mode);
+    });
+    renderMakersTab();
+  });
+
+  document.getElementById('mcapModeGroup').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('.toggle-btn') : null;
+    if (!btn) return;
+    var mode = btn.getAttribute('data-mode');
+    if (!mode || mode === mcapMode) return;
+    mcapMode = mode;
+    document.querySelectorAll('#mcapModeGroup .toggle-btn').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-mode') === mode);
+    });
+    renderMcapTrendTab();
+  });
+
+  document.getElementById('resetPhaseBtn').addEventListener('click', function () {
+    activePhaseIdx = null;
+    renderCycleTab();
+  });
+
+  var pageVisible = true;
+  window.addEventListener('message', function (ev) {
+    var d = ev && ev.data;
+    if (!d) return;
+    if (d.type === 'cftc-theme' && (d.theme === 'dark' || d.theme === 'light')) {
+      document.documentElement.setAttribute('data-theme', d.theme);
+      renderActive();
+      if (xVideoLoaded && pageVisible && activeTab === 'cycle') mountXVideo();
+    } else if (d.type === 'page-visibility') {
+      pageVisible = !!d.active;
+      if (!pageVisible) {
+        unmountXVideo();
+      } else if (activeTab === 'cycle' && !document.hidden) {
+        setTimeout(mountXVideo, 120);
+      }
+    }
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      unmountXVideo();
+    } else if (pageVisible && activeTab === 'cycle') {
+      setTimeout(mountXVideo, 120);
+    }
+  });
+
+  // X (Twitter) 官方视频嵌入（仅在存储页激活时挂载，切离页面或标签时立即卸载停播）
+  var X_TWEET_ID = '2127640405051388259';
+  var X_TWEET_URL = 'https://twitter.com/CryptoSociety42/status/2127640405051388259';
+  var xVideoLoaded = false;
+  var xMountSeq = 0;
+
+  function unmountXVideo() {
+    xMountSeq++;
+    xVideoLoaded = false;
+    var st = document.getElementById('xVideoStage');
+    if (st) {
+      st.classList.remove('loaded');
+      st.innerHTML = '<span style="color:var(--muted);font-size:12px">已暂停（返回存储页自动恢复）</span>';
+    }
+  }
+
+  function ensureTwitterWidgets(cb) {
+    if (window.twttr && window.twttr.widgets) { cb(); return; }
+    var existing = document.getElementById('twttr-widgets-js');
+    if (existing) {
+      existing.addEventListener('load', cb, { once: true });
+      return;
+    }
+    var s = document.createElement('script');
+    s.id = 'twttr-widgets-js';
+    s.async = true;
+    s.src = 'https://platform.twitter.com/widgets.js';
+    s.charset = 'utf-8';
+    s.onload = cb;
+    s.onerror = function () {
+      var st = document.getElementById('xVideoStage');
+      if (st) {
+        st.classList.remove('loaded');
+        st.innerHTML = '<span style="color:var(--sub)">当前网络无法加载 X 嵌入组件，请点击右上角「在 X 原帖打开 ↗」观看。</span>';
+      }
+    };
+    document.body.appendChild(s);
+  }
+
+  function mountXVideo() {
+    var st = document.getElementById('xVideoStage');
+    if (!st || !pageVisible || activeTab !== 'cycle' || document.hidden) return;
+    var seq = ++xMountSeq;
+    xVideoLoaded = true;
+    st.classList.remove('loaded');
+    st.innerHTML = '<span style="color:var(--sub)">⏳ 正在加载视频...</span>';
+    ensureTwitterWidgets(function () {
+      if (seq !== xMountSeq || !pageVisible || activeTab !== 'cycle' || document.hidden) return;
+      if (!window.twttr || !window.twttr.widgets) return;
+      st.innerHTML = '';
+      var theme = isDark() ? 'dark' : 'light';
+      window.twttr.widgets.createTweet(X_TWEET_ID, st, {
+        theme: theme,
+        align: 'center',
+        dnt: true,
+        lang: 'zh-cn'
+      }).then(function (el) {
+        if (seq !== xMountSeq || !pageVisible || activeTab !== 'cycle' || document.hidden) {
+          unmountXVideo();
+          return;
+        }
+        if (el) {
+          st.classList.add('loaded');
+        } else {
+          st.innerHTML = '<blockquote class="twitter-tweet" data-theme="' + theme + '"><a href="' + X_TWEET_URL + '">在 X 查看原帖视频 ↗</a></blockquote>';
+        }
+      });
+    });
+  }
+
+  window.addEventListener('resize', function () {
+    Object.values(charts).forEach(function (ch) { if (ch) ch.resize(); });
+  });
+
+  document.getElementById('updatedNote').textContent = '行情更新: ' + (SNAP.updated_at || '');
+  document.getElementById('footnote').textContent = HIST.note || '';
+  renderActive();
+  // 图表渲染完成后异步挂载 X 播放器，不影响上方图表首屏展示
+  setTimeout(mountXVideo, 150);
+})();
+</script>
+</body>
+</html>

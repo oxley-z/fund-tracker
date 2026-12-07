@@ -19,38 +19,47 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root {
-  --bg: #f6f8fa;
+  /* 与 ETF 份额 / CFTC 看板同一套设计变量 */
+  --bg: #eef1f5;
   --card: #ffffff;
-  --card-soft: #f1f4f8;
-  --border: #e2e6ec;
-  --text: #1f2328;
-  --sub: #59636e;
-  --muted: #848d97;
-  --accent: #1a73e8;
-  --up: #d93025;
-  --up-bg: rgba(217, 48, 37, 0.10);
-  --down: #188038;
-  --down-bg: rgba(24, 128, 56, 0.10);
+  --card-soft: #f7f9fb;
+  --chip: #f2f5f9;
+  --chip-on: #e7eefb;
+  --border: #e2e7ee;
+  --text: #141b24;
+  --sub: #5c6775;
+  --muted: #65707e;
+  --accent: #1a6dd4;
+  --up: #d93a2b;
+  --up-bg: rgba(217, 58, 43, 0.10);
+  --down: #0f8a5f;
+  --down-bg: rgba(15, 138, 95, 0.10);
   --warm: #b45309;
-  --warm-bg: rgba(217, 119, 6, 0.11);
-  --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  --warm-bg: rgba(180, 83, 9, 0.10);
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --radius: 10px;
+  --grid: #eef2f7;
 }
 [data-theme="dark"] {
-  --bg: #16181d;
-  --card: #1e222a;
-  --card-soft: #262b35;
-  --border: #323846;
-  --text: #e6edf3;
-  --sub: #a9b4c2;
-  --muted: #7d8795;
-  --accent: #4a9eff;
-  --up: #f87171;
-  --up-bg: rgba(248, 113, 113, 0.15);
-  --down: #34d399;
-  --down-bg: rgba(52, 211, 153, 0.15);
-  --warm: #fbbf24;
-  --warm-bg: rgba(251, 191, 36, 0.15);
-  --shadow: 0 2px 12px rgba(0, 0, 0, 0.32);
+  color-scheme: dark;
+  --bg: #14161a;
+  --card: #1b1e24;
+  --card-soft: #20242c;
+  --chip: #1e242c;
+  --chip-on: #22303f;
+  --border: #2c313a;
+  --text: #d7dae0;
+  --sub: #9aa3b2;
+  --muted: #8b93a1;
+  --accent: #69a8ff;
+  --up: #ff6f5f;
+  --up-bg: rgba(255, 111, 95, 0.14);
+  --down: #3ecf8e;
+  --down-bg: rgba(62, 207, 142, 0.14);
+  --warm: #f5a524;
+  --warm-bg: rgba(245, 165, 36, 0.14);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --grid: #232932;
 }
 * { box-sizing: border-box; }
 html, body {
@@ -58,151 +67,214 @@ html, body {
   padding: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 13px;
-  line-height: 1.5;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
 }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
 .page {
-  max-width: 1680px;
+  max-width: 1400px;
   margin: 0 auto;
-  padding: 16px 20px 28px;
+  padding: 18px 20px 36px;
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
-/* 顶栏与子标签 */
-.top-bar {
+
+/* ---------- 页头：标题 + 副标题 + 右侧状态/按钮（同 ETF 份额看板 .hd） ---------- */
+.hd {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 2px 2px 0;
+}
+.hd h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 10px 14px;
-  box-shadow: var(--shadow);
+  gap: 9px;
 }
-.sub-tabs {
+.hd h1 .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+  box-shadow: 0 0 0 3px rgba(26, 109, 212, 0.14);
+}
+.hd .sub {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.hd-side {
   display: flex;
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
 }
-.sub-tab {
-  border: 1px solid var(--border);
-  background: var(--card-soft);
-  color: var(--text);
-  padding: 7px 14px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.15s ease;
+.badge {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-}
-.sub-tab:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-.sub-tab.active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
-  box-shadow: 0 2px 8px rgba(26, 115, 232, 0.25);
-}
-.top-meta {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 12px;
-  color: var(--sub);
-}
-.reset-btn {
-  border: 1px solid var(--border);
-  background: var(--card-soft);
-  color: var(--text);
   padding: 4px 10px;
-  border-radius: 6px;
-  font-size: 12px;
+  border-radius: 999px;
+  background: var(--chip);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.badge i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+.btn-ghost, .reset-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 11.5px;
+  padding: 5px 11px;
+  border-radius: 7px;
   cursor: pointer;
   display: none;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
-.reset-btn.show { display: inline-flex; align-items: center; gap: 4px; }
-.reset-btn:hover { border-color: var(--accent); color: var(--accent); }
+.reset-btn.show { display: inline-flex; }
+.btn-ghost:hover, .reset-btn:hover { background: var(--chip-on); border-color: var(--accent); }
 
-/* 标题 + KPI */
-.hero-header {
+/* ---------- 页签（同 ETF 份额看板 .viewtabs / .vtab） ---------- */
+.top-bar {
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
-  padding: 2px 2px 0;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding: 0 2px;
 }
-.hero-title {
-  margin: 0;
-  font-size: 20px;
+.sub-tabs { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.sub-tab {
+  position: relative;
+  top: 1px;
+  border: 1px solid transparent;
+  border-bottom: none;
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 16px;
+  border-radius: 9px 9px 0 0;
+  font-family: inherit;
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.2px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: color 0.16s ease, background 0.16s ease;
 }
-.hero-sub {
-  font-size: 12.5px;
-  color: var(--sub);
+.sub-tab:hover { color: var(--text); }
+.sub-tab.active { background: var(--card); border-color: var(--border); color: var(--text); }
+.sub-tab.active::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: -1px;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
 }
+
+/* ---------- 卡片 ---------- */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+}
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.card-head > div { min-width: 0; }
+.card-head h3 {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.card-sub {
+  margin: 3px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- KPI 带（同 ETF 份额看板 .mgrid：1px 分隔的整条） ---------- */
 .kpi-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
 }
 .kpi-card {
   background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 10px;
   padding: 12px 14px;
-  box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
 }
-.kpi-label {
-  font-size: 12px;
-  color: var(--sub);
-}
+.kpi-label { font-size: 11.5px; color: var(--muted); }
 .kpi-val {
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: -0.3px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  line-height: 1.3;
 }
 .kpi-val.up { color: var(--up); }
 .kpi-val.down { color: var(--down); }
-.kpi-sub {
-  font-size: 11.5px;
-  color: var(--muted);
-}
+.kpi-sub { font-size: 10.5px; color: var(--muted); line-height: 1.5; }
 
-/* 主图卡片 */
-.chart-card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 14px 14px 10px;
-  box-shadow: var(--shadow);
-}
+/* ---------- 主图 ---------- */
+.chart-card { padding: 14px 16px 10px; }
 .chart-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 .chart-legend-note {
-  font-size: 12px;
-  color: var(--sub);
+  font-size: 11px;
+  color: var(--muted);
   display: flex;
   align-items: center;
   gap: 14px;
@@ -210,47 +282,57 @@ html, body {
 }
 .lg-dot {
   display: inline-block;
-  width: 10px;
-  height: 10px;
+  width: 9px;
+  height: 9px;
   border-radius: 2px;
   margin-right: 4px;
   vertical-align: -1px;
 }
 .cmp-mode-group {
   display: none;
-  gap: 6px;
+  gap: 2px;
   flex-wrap: wrap;
+  background: var(--chip);
+  border-radius: 7px;
+  padding: 2px;
 }
 .cmp-mode-group.show { display: inline-flex; }
 .cmp-mode-btn {
-  border: 1px solid var(--border);
-  background: var(--card-soft);
-  color: var(--text);
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 11.5px;
   padding: 4px 10px;
-  border-radius: 6px;
-  font-size: 12px;
+  border-radius: 5px;
   cursor: pointer;
+  white-space: nowrap;
+  line-height: 1.5;
+  transition: background 0.15s ease, color 0.15s ease;
 }
+.cmp-mode-btn:hover { color: var(--text); }
 .cmp-mode-btn.active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
+  background: var(--card);
+  color: var(--text);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.10);
 }
-#mainChart {
-  width: 100%;
-  height: 490px;
-}
+#mainChart { width: 100%; height: 490px; }
 
-/* 阶段卡片网格 */
+/* ---------- 阶段卡片 ---------- */
 .phases-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  /* 默认视图下六个阶段卡必须同处一行（窄屏再逐级降列） */
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 10px;
 }
+@media (max-width: 1280px) { .phases-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px)  { .phases-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px)  { .phases-grid { grid-template-columns: 1fr; } }
 .phase-card {
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: var(--radius);
   padding: 11px 12px;
   box-shadow: var(--shadow);
   cursor: pointer;
@@ -260,14 +342,8 @@ html, body {
   justify-content: space-between;
   gap: 8px;
 }
-.phase-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
-}
-.phase-card.active {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.22);
-}
+.phase-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.phase-card.active { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(26, 109, 212, 0.22); }
 .phase-top {
   display: flex;
   align-items: center;
@@ -275,89 +351,103 @@ html, body {
   gap: 6px;
 }
 .phase-badge {
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 999px;
   background: var(--card-soft);
   color: var(--sub);
+  border: 1px solid var(--border);
 }
-.phase-card.tone-up .phase-badge { background: var(--up-bg); color: var(--up); }
-.phase-card.tone-down .phase-badge { background: var(--down-bg); color: var(--down); }
-.phase-card.tone-warm .phase-badge { background: var(--warm-bg); color: var(--warm); }
-.phase-name {
-  font-size: 14px;
-  font-weight: 700;
-  margin-top: 2px;
-}
-.phase-list {
-  margin: 0;
-  padding-left: 16px;
-  font-size: 12px;
-  color: var(--sub);
-}
+.phase-card.tone-up .phase-badge { background: var(--up-bg); color: var(--up); border-color: transparent; }
+.phase-card.tone-down .phase-badge { background: var(--down-bg); color: var(--down); border-color: transparent; }
+.phase-card.tone-warm .phase-badge { background: var(--warm-bg); color: var(--warm); border-color: transparent; }
+.phase-name { font-size: 13.5px; font-weight: 700; margin-top: 2px; }
+.phase-list { margin: 0; padding-left: 16px; font-size: 11.5px; color: var(--sub); }
 .phase-list li { margin: 2px 0; }
 .phase-stats {
   display: flex;
   justify-content: space-between;
   border-top: 1px dashed var(--border);
   padding-top: 7px;
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--sub);
 }
-.phase-stats b {
-  display: block;
-  font-size: 13.5px;
-  color: var(--text);
-  margin-top: 1px;
-}
+.phase-stats b { display: block; font-size: 13.5px; color: var(--text); margin-top: 1px; }
 .phase-card.tone-up .phase-stats b { color: var(--up); }
 .phase-card.tone-down .phase-stats b { color: var(--down); }
 
-/* 三国对比摘要表 */
+/* ---------- 三国对比表 ---------- */
 .cmp-table-wrap {
   display: none;
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 12px 14px;
+  border-radius: var(--radius);
+  padding: 4px 0 0;
   box-shadow: var(--shadow);
   overflow-x: auto;
 }
 .cmp-table-wrap.show { display: block; }
-.cmp-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 12.5px;
-}
-.cmp-table th, .cmp-table td {
-  padding: 9px 10px;
+.cmp-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.cmp-table th,
+.cmp-table td {
+  padding: 9px 14px;
   text-align: left;
   border-bottom: 1px solid var(--border);
   white-space: nowrap;
 }
 .cmp-table th {
-  color: var(--sub);
+  font-size: 11.5px;
   font-weight: 600;
+  color: var(--muted);
   background: var(--card-soft);
 }
-.cmp-table tr:last-child td { border-bottom: none; }
-.footnote {
+.cmp-table tbody tr:last-child td { border-bottom: none; }
+.cmp-table tbody tr:hover td { background: var(--card-soft); }
+
+/* ---------- 数据源 + 脚注 ---------- */
+.sources-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
   font-size: 11.5px;
+  color: var(--sub);
+  line-height: 1.8;
+  box-shadow: var(--shadow);
+}
+.sources-card b { color: var(--text); }
+.footnote {
+  font-size: 10.5px;
   color: var(--muted);
   text-align: right;
   padding: 0 2px;
+  line-height: 1.6;
 }
 
 @media (max-width: 900px) {
-  .page { padding: 10px 10px 22px; }
+  .page { padding: 12px 12px 24px; gap: 12px; }
+  .hd h1 { font-size: 19px; }
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #mainChart { height: 390px; }
+  .sub-tab { padding: 7px 11px; font-size: 12px; }
+  #mainChart { height: 380px; }
+  .card { padding: 12px 13px; }
 }
 </style>
 </head>
 <body>
 <div class="page">
+  <header class="hd">
+    <div>
+      <h1><span class="dot"></span>房价周期面板</h1>
+      <p class="sub">中国 40 年 / 美国 50 年 / 日本 70 年长期房价超级 K 线 · 口径与数据源见文末</p>
+    </div>
+    <div class="hd-side">
+      <span class="badge"><i></i><span id="updatedNote"></span></span>
+      <button class="reset-btn" id="resetZoomBtn" type="button">🔄 还原全区间</button>
+    </div>
+  </header>
+
   <div class="top-bar">
     <div class="sub-tabs" id="subTabs">
       <button class="sub-tab active" data-market="cn" type="button">🇨🇳 中国房价 40 年</button>
@@ -365,26 +455,23 @@ html, body {
       <button class="sub-tab" data-market="jp" type="button">🇯🇵 日本房价 70 年</button>
       <button class="sub-tab" data-market="compare" type="button">🌐 三国周期对比</button>
     </div>
-    <div class="top-meta">
-      <button class="reset-btn" id="resetZoomBtn" type="button">🔄 还原全区间</button>
-      <span id="updatedNote"></span>
-    </div>
-  </div>
-
-  <div class="hero-header">
-    <h1 class="hero-title" id="heroTitle"></h1>
-    <div class="hero-sub" id="heroSub"></div>
   </div>
 
   <div class="kpi-grid" id="kpiGrid"></div>
 
-  <div class="chart-card">
-    <div class="chart-toolbar">
-      <div class="chart-legend-note" id="legendNote"></div>
+  <div class="card chart-card">
+    <div class="card-head">
+      <div>
+        <h3 id="heroTitle"></h3>
+        <p class="card-sub" id="heroSub"></p>
+      </div>
       <div class="cmp-mode-group" id="cmpModeGroup">
         <button class="cmp-mode-btn active" data-mode="peak" type="button">以周期顶峰对齐（峰值=100）</button>
         <button class="cmp-mode-btn" data-mode="calendar" type="button">1988–2026 同步时间轴（1988=100）</button>
       </div>
+    </div>
+    <div class="chart-toolbar">
+      <div class="chart-legend-note" id="legendNote"></div>
     </div>
     <div id="mainChart"></div>
   </div>
@@ -408,6 +495,12 @@ html, body {
     </table>
   </div>
 
+  <div class="sources-card">
+    <div><b>📎 数据源说明与权威口径链接：</b></div>
+    <div>• <b>🇨🇳 中国房价 40 年（1988–2026，1998=100）</b>：参考 <a href="https://data.stats.gov.cn/" target="_blank" rel="noopener">国家统计局 · 商品住宅销售价格指数 ↗</a> 与历年全国商品房平均销售价格，按 1998 年房改市场化起点归一化整理。</div>
+    <div>• <b>🇺🇸 美国房价 50 年（1975–2026，1980年3月=100）</b>：对应 <a href="https://fred.stlouisfed.org/series/USSTHPI" target="_blank" rel="noopener">FRED · FHFA 全交易住宅价格指数 (USSTHPI) ↗</a>（美国联邦住房金融局官方口径，2026 年 3 月指数 713.09）。</div>
+    <div>• <b>🇯🇵 日本房价 70 年（1955–2026，1955=100）</b>：参考 <a href="https://www.reinet.or.jp/" target="_blank" rel="noopener">日本不动产研究所 (JREI) 市街地价格指数 ↗</a>、<a href="https://www.mlit.go.jp/totikensangyo/totikensangyo_fr4_000234.html" target="_blank" rel="noopener">日本国土交通省 (MLIT) 不动产价格指数 ↗</a> 及 <a href="https://data.bis.org/topics/SPP" target="_blank" rel="noopener">BIS 国际清算银行住宅价格数据库 ↗</a>。</div>
+  </div>
   <div class="footnote" id="footnote"></div>
 </div>
 
@@ -418,6 +511,7 @@ html, body {
   var compareMode = 'peak';
   var activePhaseIdx = null;
   var chart = echarts.init(document.getElementById('mainChart'));
+  var lastWide = chart.getWidth() >= 720;
 
   function isDark() {
     return document.documentElement.getAttribute('data-theme') === 'dark';
@@ -426,19 +520,19 @@ html, body {
   function themeColors() {
     var dark = isDark();
     return {
-      text: dark ? '#e6edf3' : '#1f2328',
-      sub: dark ? '#a9b4c2' : '#59636e',
-      grid: dark ? '#2f3542' : '#e6eaf0',
-      axis: dark ? '#454e5e' : '#cbd5e1',
-      up: dark ? '#f87171' : '#d93025',
-      down: dark ? '#34d399' : '#188038',
-      ma: dark ? '#fbbf24' : '#78350f',
-      tipBg: dark ? '#222733' : '#ffffff',
-      tipBorder: dark ? '#3b4354' : '#d8dee6',
+      text: dark ? '#d7dae0' : '#141b24',
+      sub: dark ? '#9aa3b2' : '#5c6775',
+      grid: dark ? '#232932' : '#eef2f7',
+      axis: dark ? '#3b4354' : '#d9e0e9',
+      up: dark ? '#ff6f5f' : '#d93a2b',
+      down: dark ? '#3ecf8e' : '#0f8a5f',
+      ma: dark ? '#f5a524' : '#b45309',
+      tipBg: dark ? '#20242c' : '#ffffff',
+      tipBorder: dark ? '#2c313a' : '#e2e7ee',
       evLine: dark ? 'rgba(148,163,184,0.42)' : 'rgba(100,116,139,0.45)',
       evBg: dark ? 'rgba(30,34,42,0.92)' : 'rgba(255,255,255,0.94)',
-      evBorder: dark ? '#475569' : '#cbd5e1',
-      areaHi: dark ? 'rgba(74,158,255,0.14)' : 'rgba(26,115,232,0.10)'
+      evBorder: dark ? '#3b4354' : '#d9e0e9',
+      areaHi: dark ? 'rgba(105,168,255,0.14)' : 'rgba(26,109,212,0.10)'
     };
   }
 
@@ -546,6 +640,8 @@ html, body {
     series.forEach(function (r) { if (r[4] > maxHigh) maxHigh = r[4]; });
     var markPoints = [];
     var markLines = [];
+    // 窄屏下 12 个事件标签必然互相压盖：只保留定位点，标签交给 tooltip
+    var showEvLabel = (chart.getWidth() || 900) >= 720;
     (m.events || []).forEach(function (ev, i) {
       var idx = years.indexOf(ev.year);
       if (idx < 0) return;
@@ -558,7 +654,7 @@ html, body {
         symbolSize: 7,
         itemStyle: { color: tc.text, borderColor: tc.tipBg, borderWidth: 1.5 },
         label: {
-          show: true,
+          show: showEvLabel,
           position: 'top',
           distance: Math.abs(offsetY) - 18,
           formatter: ev.title,
@@ -650,7 +746,7 @@ html, body {
         scale: true,
         max: function (v) { return Math.ceil(v.max * 1.16); },
         axisLabel: { color: tc.sub, fontSize: 11 },
-        splitLine: { lineStyle: { color: tc.grid, type: 'dashed' } }
+        splitLine: { lineStyle: { color: tc.grid, type: 'solid', width: 1 } }
       },
       dataZoom: [
         { type: 'inside', start: dzStart, end: dzEnd },
@@ -782,7 +878,7 @@ html, body {
         name: compareMode === 'peak' ? '指数（顶峰年=100）' : '指数（1988年=100）',
         nameTextStyle: { color: tc.sub, fontSize: 11, padding: [0, 0, 0, 10] },
         axisLabel: { color: tc.sub, fontSize: 11 },
-        splitLine: { lineStyle: { color: tc.grid, type: 'dashed' } }
+        splitLine: { lineStyle: { color: tc.grid, type: 'solid', width: 1 } }
       },
       dataZoom: [
         { type: 'inside', start: 0, end: 100 },
@@ -885,6 +981,9 @@ html, body {
 
   window.addEventListener('resize', function () {
     chart.resize();
+    // 跨过 720px 阈值时重建，让事件标签显隐跟随宽度
+    var wide = chart.getWidth() >= 720;
+    if (wide !== lastWide) { lastWide = wide; renderCurrent(); }
   });
 
   document.getElementById('updatedNote').textContent = '数据基准: ' + (RAW.updated_at || '');

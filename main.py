@@ -174,6 +174,7 @@ ANNUAL_INDEX_TARGETS = ["纳指100", "标普500", "费城半导体指数", "沪�
 CFTC_DASHBOARD_FILE = "web/cftc_dashboard.html"
 DUAL_DASHBOARD_FILE = "web/dual_final_dashboard.html"
 HOUSING_DASHBOARD_FILE = "web/housing_dashboard.html"
+STORAGE_DASHBOARD_FILE = "web/storage_dashboard.html"
 
 INDEX_NAMES = {
     "NDX": "纳斯达克100指数",
@@ -913,76 +914,111 @@ def _build_global_market_ytd_html(global_market_ytd):
     return f"""
                 <!-- ===== 全球市场年度涨跌幅 ===== -->
                 <div class="gm-ytd-section">
-                    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+                    <div class="gm-head">
                         <h3 style="margin: 0; font-size: 16px; color: var(--header-text); border-left: 4px solid var(--link-color); padding-left: 8px;">🌍 {year}年全球股市年度涨跌幅</h3>
-                        <div class="gm-ytd-meta">
-                            <span class="gm-ytd-pill is-up">上涨 {up_cnt}</span>
-                            <span class="gm-ytd-pill is-down">下跌 {down_cnt}</span>
-                            <span style="font-size: 12px; color: var(--footer-text);">{date_note}</span>
+                        <div class="gm-meta">
+                            <span class="gm-chip is-up">上涨 {up_cnt}</span>
+                            <span class="gm-chip is-down">下跌 {down_cnt}</span>
+                            <span class="gm-stamp">{date_note}</span>
                         </div>
                     </div>
-                    <div class="gm-ytd-card">
-                        <div class="gm-ytd-scroll">
-                            <div id="globalMarketYtdChart" class="gm-ytd-chart"></div>
+                    <div class="gm-card">
+                        <div class="gm-scroll">
+                            <div id="globalMarketYtdChart" class="gm-chart"></div>
                         </div>
-                        <div id="globalMarketYtdTip" class="gm-ytd-tip"></div>
+                        <div class="gm-swipe">← 左右滑动查看全部指数 →</div>
+                        <div class="gm-foot">
+                            📎 数据源：主源 <a href="https://quote.eastmoney.com/center/qqzs.html" target="_blank" rel="noopener">东方财富全球指数日K ↗</a> · 兜底 <a href="https://finance.yahoo.com/markets/world-indices/" target="_blank" rel="noopener">Yahoo Finance ↗</a>　|　口径：最新收盘价相对上年最后一个交易日收盘价的涨跌幅，红涨绿跌
+                        </div>
+                        <div id="globalMarketYtdTip" class="gm-tip"></div>
                     </div>
                 </div>
                 <style>
+                    /* 与首页 .metric-card 同一套几何：radius 10 / padding 12 14 / 同一阴影与描边 */
                     .gm-ytd-section {{ display: flex; flex-direction: column; }}
-                    .gm-ytd-meta {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
-                    .gm-ytd-pill {{
-                        font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
-                        line-height: 1.4;
+                    .gm-head {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }}
+                    .gm-meta {{ display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
+                    .gm-chip {{
+                        display: inline-flex; align-items: center;
+                        font-size: 11px; font-weight: 600; line-height: 1.6;
+                        padding: 2px 8px; border-radius: 999px; border: 1px solid transparent;
+                        font-variant-numeric: tabular-nums;
                     }}
-                    .gm-ytd-pill.is-up {{ background: rgba(239, 68, 68, 0.14); color: #ef4444; }}
-                    .gm-ytd-pill.is-down {{ background: rgba(16, 185, 129, 0.14); color: #10b981; }}
-                    .gm-ytd-card {{
+                    .gm-chip.is-up {{ background: rgba(217, 48, 37, 0.10); color: #d93025; border-color: rgba(217, 48, 37, 0.22); }}
+                    .gm-chip.is-down {{ background: rgba(24, 128, 56, 0.10); color: #188038; border-color: rgba(24, 128, 56, 0.22); }}
+                    [data-theme="dark"] .gm-chip.is-up {{ background: rgba(242, 139, 130, 0.14); color: #f28b82; border-color: rgba(242, 139, 130, 0.30); }}
+                    [data-theme="dark"] .gm-chip.is-down {{ background: rgba(111, 207, 151, 0.14); color: #6fcf97; border-color: rgba(111, 207, 151, 0.30); }}
+                    .gm-stamp {{ font-size: 11.5px; color: var(--footer-text); }}
+                    .gm-card {{
                         position: relative;
                         background: var(--table-bg, #ffffff);
-                        border: 1px solid var(--border, #e5e7eb);
-                        border-radius: 12px;
-                        padding: 14px 16px 10px;
-                        box-shadow: var(--card-shadow, 0 1px 3px rgba(0, 0, 0, 0.04));
+                        border: 1px solid var(--border, #e0e0e0);
+                        border-radius: 10px;
+                        padding: 12px 14px 8px;
+                        box-shadow: var(--card-shadow, 0 1px 3px rgba(0, 0, 0, 0.1));
                     }}
-                    .gm-ytd-scroll {{
-                        width: 100%;
-                        overflow-x: auto;
-                        overflow-y: hidden;
-                        -webkit-overflow-scrolling: touch;
+                    .gm-scroll {{ width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }}
+                    .gm-chart {{ width: 100%; min-width: 1060px; }}
+                    .gm-chart svg {{ display: block; width: 100%; height: auto; user-select: none; }}
+                    /* 窄屏时图表横向滚动，给一条滑动提示；宽屏无溢出则不显示 */
+                    .gm-swipe {{
+                        display: none;
+                        margin-top: 6px;
+                        font-size: 10.5px;
+                        color: var(--footer-text, #70757a);
+                        text-align: center;
+                        letter-spacing: 0.3px;
                     }}
-                    .gm-ytd-chart {{ width: 100%; min-width: 1060px; }}
-                    .gm-ytd-chart svg {{ display: block; width: 100%; height: auto; user-select: none; }}
-                    .gm-ytd-col {{ cursor: pointer; }}
-                    .gm-ytd-col .gm-ytd-hi {{ opacity: 0; transition: opacity 0.12s ease; }}
-                    .gm-ytd-col:hover .gm-ytd-hi {{ opacity: 1; }}
-                    .gm-ytd-tip {{
-                        position: absolute;
-                        pointer-events: none;
-                        opacity: 0;
-                        transition: opacity 0.12s ease;
-                        z-index: 25;
+                    .gm-col {{ cursor: pointer; }}
+                    .gm-col .gm-hi {{ opacity: 0; transition: opacity 0.12s ease; fill: var(--hover-bg, rgba(128, 128, 128, 0.08)); }}
+                    .gm-col:hover .gm-hi {{ opacity: 1; }}
+                    .gm-col .gm-bar {{ transition: opacity 0.12s ease; }}
+                    .gm-col:hover .gm-bar {{ opacity: 0.82; }}
+                    /* 柱体与数值统一走「红涨绿跌」的页面主色，不再用渐变 */
+                    .gm-bar.is-up {{ fill: #d93025; }}
+                    .gm-bar.is-down {{ fill: #188038; }}
+                    .gm-val.is-up {{ fill: #d93025; }}
+                    .gm-val.is-down {{ fill: #188038; }}
+                    [data-theme="dark"] .gm-bar.is-up, [data-theme="dark"] .gm-val.is-up {{ fill: #f28b82; }}
+                    [data-theme="dark"] .gm-bar.is-down, [data-theme="dark"] .gm-val.is-down {{ fill: #6fcf97; }}
+                    .gm-cat {{ fill: var(--footer-text, #70757a); }}
+                    .gm-axis {{ fill: var(--footer-text, #70757a); }}
+                    .gm-foot {{
+                        margin-top: 8px; padding-top: 7px;
+                        border-top: 1px dashed var(--border, #e0e0e0);
+                        font-size: 11px; line-height: 1.6; color: var(--footer-text, #70757a);
+                        text-align: right;
+                    }}
+                    .gm-foot a {{ color: var(--link-color, #1a73e8); text-decoration: none; }}
+                    .gm-foot a:hover {{ text-decoration: underline; }}
+                    .gm-tip {{
+                        position: absolute; pointer-events: none; opacity: 0;
+                        transition: opacity 0.12s ease; z-index: 25;
                         background: var(--table-bg, #ffffff);
                         color: var(--text, #333333);
-                        border: 1px solid var(--border, #d1d5db);
+                        border: 1px solid var(--border, #e0e0e0);
                         border-radius: 8px;
-                        padding: 8px 11px;
-                        font-size: 12px;
-                        line-height: 1.55;
-                        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
-                        min-width: 185px;
-                        white-space: nowrap;
+                        padding: 7px 10px;
+                        font-size: 11.5px; line-height: 1.55;
+                        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+                        min-width: 180px; white-space: nowrap;
                     }}
-                    .gm-ytd-tip .t-head {{ font-weight: 700; margin-bottom: 3px; color: var(--header-text, inherit); }}
-                    .gm-ytd-tip .t-val {{ font-size: 15px; font-weight: 700; margin-bottom: 3px; }}
-                    .gm-ytd-tip .t-sub {{ font-size: 11px; color: var(--footer-text, #6b7280); }}
+                    .gm-tip .t-head {{ font-weight: 700; margin-bottom: 2px; color: var(--header-text, inherit); }}
+                    .gm-tip .t-val {{ font-size: 14px; font-weight: 800; margin-bottom: 2px; font-variant-numeric: tabular-nums; }}
+                    .gm-tip .t-sub {{ font-size: 11px; color: var(--footer-text, #70757a); }}
+                    .gm-tip .t-row {{ display: flex; justify-content: space-between; gap: 14px; }}
+                    @media (max-width: 900px) {{
+                        .gm-swipe {{ display: block; }}
+                        .gm-foot {{ text-align: left; font-size: 10.5px; }}
+                        .gm-card {{ padding: 10px 10px 6px; }}
+                    }}
                 </style>
                 <script>
                 (function () {{
                     var DATA = {items_json};
                     var host = document.getElementById('globalMarketYtdChart');
                     var tip = document.getElementById('globalMarketYtdTip');
-                    var card = host ? host.closest('.gm-ytd-card') : null;
+                    var card = host ? host.closest('.gm-card') : null;
                     if (!host || !DATA.length) return;
 
                     function esc(s) {{
@@ -998,8 +1034,8 @@ def _build_global_market_ytd_html(global_market_ytd):
                     function render() {{
                         var n = DATA.length;
                         var W = Math.max(1060, Math.floor(host.clientWidth || 1200));
-                        var H = 370;
-                        var padL = 52, padR = 20, padT = 28, padB = 96;
+                        var H = 352;
+                        var padL = 48, padR = 16, padT = 26, padB = 98;
                         var plotW = W - padL - padR;
                         var plotH = H - padT - padB;
 
@@ -1023,77 +1059,73 @@ def _build_global_market_ytd_html(global_market_ytd):
                             var gy = yOf(tv);
                             var isZero = (tv === 0);
                             grid += '<line x1="' + padL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + gy.toFixed(1) + '" ' +
-                                'stroke="' + (isZero ? 'var(--footer-text, #9ca3af)' : 'var(--border, #e5e7eb)') + '" ' +
-                                'stroke-width="' + (isZero ? '1.3' : '1') + '" ' +
-                                (isZero ? '' : 'stroke-dasharray="3,3" opacity="0.7"') + '/>';
-                            grid += '<text x="' + (padL - 8) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" ' +
-                                'fill="var(--footer-text, #6b7280)" font-size="11">' + (tv > 0 ? '+' + tv : tv) + '%</text>';
+                                'stroke="' + (isZero ? 'var(--footer-text, #70757a)' : 'var(--progress-track, #e5e7eb)') + '" ' +
+                                'stroke-width="' + (isZero ? '1' : '1') + '"' +
+                                (isZero ? ' opacity="0.55"' : ' opacity="0.85"') + '/>';
+                            grid += '<text class="gm-axis" x="' + (padL - 10) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" ' +
+                                'font-size="11" font-variant-numeric="tabular-nums">' + (tv > 0 ? '+' + tv : tv) + '%</text>';
                         }}
 
                         var slotW = plotW / n;
-                        var barW = Math.max(12, Math.min(28, slotW * 0.62));
+                        var barW = Math.max(12, Math.min(30, slotW * 0.60));
                         var cols = '';
 
                         for (var j = 0; j < n; j++) {{
                             var d = DATA[j];
                             var v = d.ytd_pct;
                             var isUp = v >= 0;
+                            var tone = isUp ? ' is-up' : ' is-down';
                             var cx = padL + j * slotW + slotW / 2;
                             var bx = cx - barW / 2;
                             var yVal = yOf(v);
                             var by = isUp ? yVal : y0;
                             var bh = Math.max(2, Math.abs(yVal - y0));
-                            var txtY = isUp ? (by - 6) : (by + bh + 12);
+                            var txtY = isUp ? (by - 6) : (by + bh + 13);
                             var signTxt = (v > 0 ? '+' : '') + v.toFixed(2) + '%';
-                            var valColor = isUp ? '#ef4444' : '#10b981';
                             var lblY = H - padB + 14;
 
-                            cols += '<g class="gm-ytd-col" data-idx="' + j + '">' +
-                                '<rect class="gm-ytd-hi" x="' + (padL + j * slotW).toFixed(1) + '" y="' + padT + '" width="' + slotW.toFixed(1) + '" height="' + plotH + '" fill="var(--hover-bg, rgba(128,128,128,0.08))"/>' +
-                                '<rect x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="3" fill="url(#' + (isUp ? 'gmRedGrad' : 'gmGreenGrad') + ')"/>' +
-                                '<text x="' + cx.toFixed(1) + '" y="' + txtY.toFixed(1) + '" text-anchor="middle" fill="' + valColor + '" font-size="10" font-weight="600">' + signTxt + '</text>' +
-                                '<text x="' + cx.toFixed(1) + '" y="' + lblY + '" text-anchor="end" fill="var(--text, #333333)" font-size="11" font-weight="500" transform="rotate(-42 ' + cx.toFixed(1) + ' ' + lblY + ')">' + esc(d.label) + '</text>' +
+                            cols += '<g class="gm-col" data-idx="' + j + '">' +
+                                '<rect class="gm-hi" x="' + (padL + j * slotW).toFixed(1) + '" y="' + padT + '" width="' + slotW.toFixed(1) + '" height="' + plotH + '"/>' +
+                                '<rect class="gm-bar' + tone + '" x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="2"/>' +
+                                '<text class="gm-val' + tone + '" x="' + cx.toFixed(1) + '" y="' + txtY.toFixed(1) + '" text-anchor="middle" font-size="10.5" font-weight="600" ' +
+                                    'font-variant-numeric="tabular-nums">' + signTxt + '</text>' +
+                                '<text class="gm-cat" x="' + cx.toFixed(1) + '" y="' + lblY + '" text-anchor="end" font-size="11" ' +
+                                    'transform="rotate(-42 ' + cx.toFixed(1) + ' ' + lblY + ')">' + esc(d.label) + '</text>' +
                                 '</g>';
                         }}
 
                         host.innerHTML =
                             '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">' +
-                                '<defs>' +
-                                    '<linearGradient id="gmRedGrad" x1="0" y1="0" x2="0" y2="1">' +
-                                        '<stop offset="0%" stop-color="#f87171"/>' +
-                                        '<stop offset="100%" stop-color="#dc2626"/>' +
-                                    '</linearGradient>' +
-                                    '<linearGradient id="gmGreenGrad" x1="0" y1="0" x2="0" y2="1">' +
-                                        '<stop offset="0%" stop-color="#059669"/>' +
-                                        '<stop offset="100%" stop-color="#34d399"/>' +
-                                    '</linearGradient>' +
-                                '</defs>' +
                                 grid + cols +
                             '</svg>';
 
                         var svg = host.querySelector('svg');
                         if (!svg || !tip || !card) return;
                         svg.addEventListener('mousemove', function (ev) {{
-                            var g = ev.target && ev.target.closest ? ev.target.closest('.gm-ytd-col') : null;
+                            var g = ev.target && ev.target.closest ? ev.target.closest('.gm-col') : null;
                             if (!g) {{ tip.style.opacity = '0'; return; }}
                             var idx = parseInt(g.getAttribute('data-idx'), 10);
                             var item = DATA[idx];
                             if (!item) {{ tip.style.opacity = '0'; return; }}
                             var isUp = item.ytd_pct >= 0;
-                            var col = isUp ? '#ef4444' : '#10b981';
+                            var themeDark = document.documentElement.getAttribute('data-theme') === 'dark';
+                            var color = isUp ? (themeDark ? '#f28b82' : '#d93025')
+                                             : (themeDark ? '#6fcf97' : '#188038');
                             var sgn = (item.ytd_pct > 0 ? '+' : '') + item.ytd_pct.toFixed(2) + '%';
                             tip.innerHTML =
                                 '<div class="t-head">' + esc(item.market) + ' · ' + esc(item.index_name) + '</div>' +
-                                '<div class="t-val" style="color:' + col + '">' + sgn + '</div>' +
-                                '<div class="t-sub">最新收盘: ' + fmtNum(item.latest_close) + ' (' + esc(item.latest_date) + ')</div>' +
-                                '<div class="t-sub">上年基准: ' + fmtNum(item.prev_close) + ' (' + esc(item.prev_date) + ')</div>';
+                                '<div class="t-val" style="color:' + color + '">' + sgn + '</div>' +
+                                '<div class="t-sub t-row"><span>最新收盘</span><b>' + fmtNum(item.latest_close) + '</b></div>' +
+                                '<div class="t-sub t-row"><span>' + esc(item.latest_date) + '</span></div>' +
+                                '<div class="t-sub t-row"><span>上年基准</span><b>' + fmtNum(item.prev_close) + '</b></div>' +
+                                '<div class="t-sub t-row"><span>' + esc(item.prev_date) + '</span></div>';
                             tip.style.opacity = '1';
                             var cBox = card.getBoundingClientRect();
                             var lx = ev.clientX - cBox.left + 14;
                             var ly = ev.clientY - cBox.top - 10;
                             if (lx + 210 > cBox.width) lx = ev.clientX - cBox.left - 215;
                             if (ly < 8) ly = 8;
-                            if (ly + 95 > cBox.height) ly = cBox.height - 98;
+                            if (ly + 120 > cBox.height) ly = cBox.height - 124;
                             tip.style.left = Math.max(8, lx) + 'px';
                             tip.style.top = ly + 'px';
                         }});
@@ -11375,6 +11407,10 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             background: var(--hover-bg);
             color: var(--link-color);
         }}
+        .nav-dropdown-item.active {{
+            background: var(--btn-active-bg);
+            color: #fff;
+        }}
         /* ★ 新增：外部跳转型导航按钮（<a> 标签与 <button> 视觉一致） */
         a.nav-tab-btn.nav-tab-link {{
             text-decoration: none;
@@ -14982,10 +15018,11 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             <button class="nav-tab-btn" data-view="allAssetView"><span class="tab-ico">📊</span>CFTC资产数据</button>
             <button class="nav-tab-btn" data-view="dualView"><span class="tab-ico">📈</span>ETF份额看板</button>
             <div class="nav-dropdown">
-                <button class="nav-tab-btn" data-view="housingView" type="button" title="悬停查看子项：房价"><span class="tab-ico">🗂️</span>其他 ▾</button>
+                <button class="nav-tab-btn" id="otherNavTab" data-view="housingView" type="button" title="悬停查看子项：房价 / 存储"><span class="tab-ico">🗂️</span>其他 ▾</button>
                 <div class="nav-dropdown-menu">
                     <div class="nav-dropdown-panel">
                         <button class="nav-dropdown-item" data-view="housingView" type="button">🏠 房价</button>
+                        <button class="nav-dropdown-item" data-view="storageView" type="button">💾 存储</button>
                     </div>
                 </div>
             </div>
@@ -15508,6 +15545,25 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             </div>
         </section>
 
+        <!-- ★ 视图 6b：其他 → 存储（全球存储周期与头部原厂深度面板） -->
+        <section id="storageView" class="view-pane">
+            <div class="asset-iframe-wrap">
+                <div class="asset-iframe-bar">
+                    <span>📱 全球存储周期、原厂市值/PE与领先指标面板</span>
+                    <a href="{STORAGE_DASHBOARD_FILE}" target="_blank" rel="noopener">新窗口打开 ↗</a>
+                </div>
+                <div class="asset-iframe-loading" id="storageIframeLoading">⏳ 正在加载全球存储周期面板...</div>
+                <iframe
+                    id="storageFrame"
+                    data-src="{STORAGE_DASHBOARD_FILE}"
+                    title="全球存储周期与头部原厂深度面板"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+                ></iframe>
+            </div>
+        </section>
+
     </main>
 
     <!-- 基金详情浮窗：持仓 / 持有人结构 / 国家地区 / 年度收益 / 走势图 -->
@@ -15754,11 +15810,12 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             return detailMorePromise;
         }}
 
-        // ★ 内嵌面板（CFTC / 沪深宽基ETF / 房价超级K线）懒加载 + 主题联动
+        // ★ 内嵌面板（CFTC / 沪深宽基ETF / 房价超级K线 / 存储周期）懒加载 + 主题联动
         const EMBED_FRAMES = {{
             allAssetView: {{ frameId: 'cftcFrame',    loadingId: 'assetIframeLoading' }},
             dualView:     {{ frameId: 'dualFrame',    loadingId: 'dualIframeLoading' }},
-            housingView:  {{ frameId: 'housingFrame', loadingId: 'housingIframeLoading' }}
+            housingView:  {{ frameId: 'housingFrame', loadingId: 'housingIframeLoading' }},
+            storageView:  {{ frameId: 'storageFrame', loadingId: 'storageIframeLoading' }}
         }};
         function iframeThemedSrc(frameId) {{
             const frame = document.getElementById(frameId);
@@ -15778,43 +15835,63 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             Object.values(EMBED_FRAMES).forEach(cfg => syncIframeTheme(cfg.frameId, theme));
         }}
 
+        const OTHER_SUB_VIEWS = new Set(['housingView', 'storageView']);
+        function activateView(viewId, directBtn) {{
+            document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.nav-dropdown-item').forEach(i => {{
+                i.classList.toggle('active', i.getAttribute('data-view') === viewId);
+            }});
+            document.querySelectorAll('.view-pane').forEach(p => p.classList.remove('active'));
+            if (OTHER_SUB_VIEWS.has(viewId)) {{
+                const otherBtn = document.getElementById('otherNavTab');
+                if (otherBtn) otherBtn.classList.add('active');
+            }} else if (directBtn) {{
+                directBtn.classList.add('active');
+            }}
+            const targetView = document.getElementById(viewId);
+            if (targetView) targetView.classList.add('active');
+
+            // 通知存储页当前是否处于可见状态，切离时立即停止嵌入式 X 视频后台播放
+            const stFrame = document.getElementById('storageFrame');
+            if (stFrame && stFrame.dataset.loaded === '1' && stFrame.contentWindow) {{
+                try {{
+                    stFrame.contentWindow.postMessage({{ type: 'page-visibility', active: viewId === 'storageView' }}, '*');
+                }} catch (e) {{}}
+            }}
+
+            // ★ 懒加载内嵌 iframe（仅首次进入该视图时真正加载外部 HTML）
+            const embed = EMBED_FRAMES[viewId];
+            if (embed) {{
+                const frame = document.getElementById(embed.frameId);
+                const loadingTip = document.getElementById(embed.loadingId);
+                if (frame && !frame.dataset.loaded) {{
+                    frame.dataset.loaded = '1';
+                    if (loadingTip) loadingTip.style.display = 'flex';
+                    frame.addEventListener('load', function() {{
+                        if (loadingTip) loadingTip.style.display = 'none';
+                        // 双保险：加载完成后再同步一次主题（防止 query 参数被浏览器丢弃）
+                        syncIframeTheme(embed.frameId, document.documentElement.getAttribute('data-theme'));
+                    }}, {{ once: true }});
+                    frame.src = iframeThemedSrc(embed.frameId);
+                }} else if (loadingTip) {{
+                    loadingTip.style.display = 'none';
+                }}
+            }}
+        }}
+
         // Tab 切换
         document.querySelectorAll('.nav-tab-btn').forEach(btn => {{
             btn.addEventListener('click', function() {{
-                document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
-                document.querySelectorAll('.view-pane').forEach(p => p.classList.remove('active'));
-                this.classList.add('active');
-                const targetView = document.getElementById(this.dataset.view);
-                if (targetView) targetView.classList.add('active');
-
-                // ★ 懒加载内嵌 iframe（仅首次进入该视图时真正加载外部 HTML）
-                const embed = EMBED_FRAMES[this.dataset.view];
-                if (embed) {{
-                    const frame = document.getElementById(embed.frameId);
-                    const loadingTip = document.getElementById(embed.loadingId);
-                    if (frame && !frame.dataset.loaded) {{
-                        frame.dataset.loaded = '1';
-                        if (loadingTip) loadingTip.style.display = 'flex';
-                        frame.addEventListener('load', function() {{
-                            if (loadingTip) loadingTip.style.display = 'none';
-                            // 双保险：加载完成后再同步一次主题（防止 query 参数被浏览器丢弃）
-                            syncIframeTheme(embed.frameId, document.documentElement.getAttribute('data-theme'));
-                        }}, {{ once: true }});
-                        frame.src = iframeThemedSrc(embed.frameId);
-                    }} else if (loadingTip) {{
-                        loadingTip.style.display = 'none';
-                    }}
-                }}
+                activateView(this.dataset.view, this);
             }});
         }});
 
-        // ★ 「其他」悬停下拉项点击 → 联动触发对应页签切换
+        // ★ 「其他」悬停下拉项点击 → 切换对应子视图（房价 / 存储）
         document.querySelectorAll('.nav-dropdown-item').forEach(item => {{
             item.addEventListener('click', function(ev) {{
                 ev.stopPropagation();
                 const viewId = this.getAttribute('data-view');
-                const targetBtn = document.querySelector('.nav-tab-btn[data-view="' + viewId + '"]');
-                if (targetBtn) targetBtn.click();
+                if (viewId) activateView(viewId, null);
                 this.blur();
             }});
         }});
