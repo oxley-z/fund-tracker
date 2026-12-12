@@ -1,0 +1,93 @@
+name: Dual ETF & Crypto Update
+
+# 轻量更新宽基 ETF 份额 + BTC/ETH 现货 ETF 净流量看板（web/dual_final_dashboard.html）
+#
+# 为什么单独拆出来：
+#   1. 美股收盘后，Farside Investors 的 BTC/ETH 现货 ETF 净流量通常在北京时间次日上午
+#      08:30-09:30 左右才全部出齐；每晚 22:30 的 fund_daily.yml 只能拿到前一日数据。
+#   2. 平时想临时刷新宽基 ETF 或加密资产时，直接跑 fund_daily.yml 会连带重跑整套基金主程序
+#      （40+ 分钟）；本工作流只跑 dual_etf_dashboard.py 并单文件更新 gh-pages，几十秒上线。
+
+on:
+  schedule:
+    # 北京时间每周二至周六 09:30（UTC 周一至周五 01:30），覆盖前一晚美股交易日 ETF 净流量
+    - cron: '30 1 * * 2-6'
+  workflow_dispatch: # 支持在 Actions 页面一键手动刷新
+
+permissions:
+  contents: write
+
+# 与 fund_daily.yml / fund_live.yml 共用同一把锁，避免并发写 gh-pages 冲突
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  update-dual-etf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --quiet --upgrade pip
+          pip install --quiet -r requirements.txt
+
+      - name: Rebuild Dual ETF & Crypto Dashboard
+        env:
+          BROWSER: "true"
+        run: python -u dual_etf_dashboard.py
+
+      # 1. 将最新数据断点与 HTML 持久化回 main 分支，避免下次 fund_daily.yml 回退
+      - name: Commit Dual ETF & Crypto Data to main
+        continue-on-error: true
+        run: |
+          bash .github/scripts/commit_and_push.sh \
+            "chore(dual): auto-update ETF & crypto dashboard" \
+            data/ web/dual_final_dashboard.html
+
+      # 2. 轻量单文件热更新 gh-pages 上的 web/dual_final_dashboard.html（不重建整站）
+      - name: Publish web/dual_final_dashboard.html to gh-pages
+        run: |
+          set -e
+          SITE=/tmp/gh-pages-site
+          rm -rf "$SITE"
+          if ! git clone --depth=1 --branch gh-pages \
+               "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" "$SITE" 2>/dev/null; then
+            echo "::warning::gh-pages 分支不存在，跳过发布（请先跑一次 fund_daily.yml 初始化分支）"
+            exit 0
+          fi
+
+          mkdir -p "$SITE/web"
+          cp -a web/dual_final_dashboard.html "$SITE/web/dual_final_dashboard.html"
+
+          cd "$SITE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/dual_final_dashboard.html
+          if git diff --cached --quiet; then
+            echo "web/dual_final_dashboard.html 无变化，跳过推送"
+            exit 0
+          fi
+
+          git commit -q -m "deploy(dual): update ETF & crypto dashboard $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            if git push -q origin gh-pages; then
+              echo "✅ 已单文件更新 gh-pages/web/dual_final_dashboard.html"
+              exit 0
+            fi
+            echo "push 失败，第 $i 次重试…"
+            git fetch -q --unshallow origin 2>/dev/null || true
+            git pull -q --rebase origin gh-pages || true
+            sleep 3
+          done
+          echo "::error::连续 3 次 push gh-pages 失败"
+          exit 1
