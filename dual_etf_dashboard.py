@@ -559,8 +559,13 @@ def refresh_szse_history(results):
     return merged
 
 
-def fetch_combined_day(date_str, szse_records=None, snapshot_items=None):
-    """获取双交易所合并数据"""
+def fetch_combined_day(date_str, szse_records=None):
+    """获取双交易所合并数据（仅接受上交所 + 深交所官方日频口径）。
+
+    注意：严禁回退到新浪开放式基金规模快照（ak.fund_scale_open_sina），
+    该接口对场内 ETF 返回的是严重滞后的历史/季报份额，但更新日期标为当天，
+    一旦入库会造成 60%~80% 的假暴跌与净流入失真。
+    """
     LAST_NETWORK_ERRORS.clear()
     sse_items, sse_status = fetch_sse_day(date_str)
     if szse_records is None:
@@ -569,38 +574,21 @@ def fetch_combined_day(date_str, szse_records=None, snapshot_items=None):
         szse_items = szse_records.get(date_str, [])
         szse_status = 'ok' if szse_items else 'nodata'
 
-    if snapshot_items:
-        if sse_status in ('neterr', 'transient', 'apierr', 'nodata'):
-            fallback_sse = [
-                dict(item) for item in snapshot_items
-                if item.get('exchange') == 'SSE'
-            ]
-            if fallback_sse:
-                sse_items, sse_status = fallback_sse, 'ok'
-                print('\n   [上交所] 官方数据缺失，改用新浪份额快照')
-        if szse_status in ('neterr', 'transient', 'apierr', 'nodata'):
-            fallback_szse = [
-                dict(item) for item in snapshot_items
-                if item.get('exchange') == 'SZSE'
-            ]
-            if fallback_szse:
-                szse_items, szse_status = fallback_szse, 'ok'
-                print('   [深交所] 官方数据缺失，改用新浪份额快照')
-
-    all_items = []
-    if sse_status == 'ok' and sse_items:
-        all_items.extend(sse_items)
-    if szse_status == 'ok' and szse_items:
-        all_items.extend(szse_items)
-
     if sse_status == 'transient' or szse_status == 'transient':
         return (None, 'transient')
-    elif sse_status == 'neterr' or szse_status == 'neterr':
+    if sse_status == 'neterr' or szse_status == 'neterr':
         return (None, 'neterr')
-    elif sse_status == 'apierr' or szse_status == 'apierr':
+    if sse_status == 'apierr' or szse_status == 'apierr':
         return (None, 'apierr')
-    else:
-        return (all_items, 'ok') if all_items else (None, 'nodata')
+
+    # 要求沪深两市当日官方数据同时齐备才落盘，避免写入缺半边交易所的残缺日记录
+    if sse_status == 'ok' and szse_status == 'ok' and sse_items and szse_items:
+        return (list(sse_items) + list(szse_items), 'ok')
+    if sse_status == 'ok' and szse_status == 'nodata':
+        print('\n   [深交所] 官方日频数据未发布，跳过写入待下次补齐', end='  ')
+    elif szse_status == 'ok' and sse_status == 'nodata':
+        print('\n   [上交所] 官方日频数据未发布，跳过写入待下次补齐', end='  ')
+    return (None, 'nodata')
 
 
 def fetch_sina_snapshot():
@@ -663,13 +651,9 @@ def fetch_dates(date_list, existing_dates, mode_label, is_recent=False):
     ]
 
     try:
-        # 官方接口的单边异常可由新浪份额快照局部补齐；正常时仍用官方数据。
-        # 历史补全不使用快照，保证历史口径完整可追溯。
-        snapshot_records = {}
+        # 仅采用上交所 / 深交所官方日频份额，不再使用新浪旧份额快照兜底。
         szse_records = None
-        if is_recent:
-            snapshot_records = fetch_sina_snapshot() or {}
-        elif len(pending_dates) > 3:
+        if len(pending_dates) > 1:
             try:
                 szse_records = fetch_szse_range(min(pending_dates), max(pending_dates))
             except KeyboardInterrupt:
@@ -685,7 +669,6 @@ def fetch_dates(date_list, existing_dates, mode_label, is_recent=False):
                 items, status = fetch_combined_day(
                     date_str,
                     szse_records=szse_records,
-                    snapshot_items=snapshot_records.get(date_str),
                 )
 
                 if status == 'ok':
@@ -4206,12 +4189,12 @@ def main():
         proxy_url = read_exchange_proxy()
     except ValueError as e:
         print(f'❌ 代理配置错误：{e}')
-        print('⚠  将忽略无效代理，优先使用新浪份额快照。')
+        print('⚠  将忽略无效代理，直接请求上交所/深交所官方接口。')
         proxy_url = ''
     if proxy_url:
         print(f'🌐 大陆代理已启用: {proxy_display_name(proxy_url)}')
     else:
-        print('🌐 未配置大陆代理，将优先使用新浪份额快照。')
+        print('🌐 未配置大陆代理，直接请求上交所/深交所官方接口。')
     # v1 断点混入了周末数据和不可靠的深交所备用字段，先做一次性修复。
     if read_checkpoint_version() < CHECKPOINT_VERSION:
         old_results = read_all_results()
