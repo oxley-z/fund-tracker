@@ -1342,65 +1342,168 @@ def _extract_site_data(text):
     raise ValueError('SITE_DATA 括号不闭合')
 
 
+_FARSIDE_URLS = {
+    'btc': 'https://farside.co.uk/bitcoin-etf-flow-all-data/',
+    'eth': 'https://farside.co.uk/ethereum-etf-flow-all-data/',
+}
+_FARSIDE_DATE_RE = re.compile(r'^\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{4}$')
+
+
+def _parse_farside_num(text):
+    """解析 Farside 表格数值：'(121.4)' -> -121.4，'1,234.5' -> 1234.5，'-' -> None。"""
+    s = str(text or '').strip().replace(',', '')
+    if not s or s in ('-', '—', '–'):
+        return None
+    neg = False
+    if s.startswith('(') and s.endswith(')'):
+        neg = True
+        s = s[1:-1].strip()
+    try:
+        val = float(s)
+        return -val if neg else val
+    except ValueError:
+        return None
+
+
+def _fetch_farside_flows(key):
+    """直连 Farside Investors 官方页解析日度净流量（百万美元），返回 ([[YYYY-MM-DD, float], ...], tickers)。
+
+    注意：Farside 页面部分 <tr> 存在未闭合标签，直接按扁平 <td> 流扫描日期单元格 + 固定列宽定位 Total，
+    比依赖 DOM 层级更稳健。
+    """
+    url = _FARSIDE_URLS.get(key)
+    if not url:
+        return [], []
+    resp = HTTP_SESSION.get(url, headers={
+        'User-Agent': HEADERS['User-Agent'],
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    }, timeout=20)
+    resp.raise_for_status()
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(resp.text, 'html.parser')
+
+    best_flows = []
+    best_tickers = []
+    for table in soup.find_all('table'):
+        # 找包含 'Total' 的表头行确定列数与 ticker 列表
+        ncols = 0
+        tickers = []
+        for tr in table.find_all('tr')[:4]:
+            cells = [c.get_text(' ', strip=True) for c in tr.find_all(['th', 'td'], recursive=False)]
+            if cells and cells[-1].lower() == 'total' and len(cells) >= 4:
+                ncols = len(cells)
+                tickers = [x for x in cells[1:-1] if x]
+                break
+        if not ncols:
+            continue
+        # 扁平扫描表格内所有 <td>，匹配日期单元格并按列宽取对应的 Total 列
+        tds = [td.get_text(' ', strip=True) for td in table.find_all('td')]
+        flows = []
+        i = 0
+        n = len(tds)
+        while i + ncols <= n:
+            cell = tds[i]
+            if _FARSIDE_DATE_RE.match(cell):
+                try:
+                    dt = datetime.strptime(cell, '%d %b %Y').strftime('%Y-%m-%d')
+                except ValueError:
+                    i += 1
+                    continue
+                total_val = _parse_farside_num(tds[i + ncols - 1])
+                if total_val is not None:
+                    flows.append([dt, round(total_val, 4)])
+                i += ncols
+            else:
+                i += 1
+        if len(flows) > len(best_flows):
+            best_flows = flows
+            best_tickers = tickers
+    return best_flows, best_tickers
+
+
 def fetch_crypto_flows():
     """抓 BTC / ETH 现货 ETF 的日度净流量（单位：百万美元，Farside Investors 口径）。
 
-    数据来自 kzgflow.com 的发布快照 data.js，序列格式 [["2024-01-11", 655.3], ...]。
-    与本地缓存按日期做并集合并：站点若临时只回短窗口，不会把已入库的历史缩短。
-    抓不到就沿用缓存，宁可显示旧数据也不让区块整块消失。
+    双源策略：
+      1. 优先直连 Farside Investors 官方原站（实时性最高，避免第三方中转站停更/滞后）；
+      2. 同步拉取 kzgflow.com/data.js 补充 AUM / 持仓量等元数据，并在 Farside 不可用时兜底；
+      3. 与本地缓存按日期并集合并，单源失败不丢历史数据。
     """
     cache = _load_json(CRYPTO_CACHE, {}) or {}
     old = cache.get('data') or {}
+
+    site = {}
     try:
         resp = HTTP_SESSION.get(KZGFLOW_URL, headers={
             'User-Agent': HEADERS['User-Agent'],
             'Referer': 'https://www.kzgflow.com/',
-        }, timeout=25)
+        }, timeout=20)
         resp.raise_for_status()
         site = _extract_site_data(resp.text)
     except Exception as e:
-        print(f'   [加密] 抓取失败，沿用缓存（{len(old)} 个资产）: {str(e)[:80]}')
+        print(f'   [加密] kzgflow 元数据抓取失败（不影响 Farside 直连）: {str(e)[:80]}')
+
+    farside_data = {}
+    for key in ('btc', 'eth'):
+        try:
+            f_flows, f_tickers = _fetch_farside_flows(key)
+            if f_flows:
+                farside_data[key] = (f_flows, f_tickers)
+        except Exception as e:
+            print(f'   [加密] Farside {key.upper()} 直连失败，将回退 kzgflow/缓存: {str(e)[:80]}')
+
+    if not site and not farside_data:
+        print(f'   [加密] 双源均失败，沿用缓存（{len(old)} 个资产）')
         return old
 
     stats = site.get('stats') or {}
     sources = site.get('flow_sources') or {}
     by_asset = site.get('as_of_by_asset') or {}
+    now_iso = datetime.now(BEIJING_TZ).strftime('%Y-%m-%dT%H:%M:%S+08:00')
     out = {}
     for key in ('btc', 'eth'):
-        fresh = site.get(f'{key}_flows') or []
-        prev = ((old.get(key) or {}).get('flows')) or []
+        prev_node = old.get(key) or {}
+        prev = prev_node.get('flows') or []
+        kzg_fresh = site.get(f'{key}_flows') or []
+        fs_flows, fs_tickers = farside_data.get(key, ([], []))
+
         merged = {}
         for d, v in prev:
             try:
                 merged[str(d)] = float(v)
             except (TypeError, ValueError):
                 continue
-        added = 0
-        for row in fresh:
-            if not row or len(row) < 2:
-                continue
-            try:
-                d, v = str(row[0]), float(row[1])
-            except (TypeError, ValueError):
-                continue
-            if d not in merged:
-                added += 1
-            merged[d] = v
+        before_dates = set(merged.keys())
+
+        # 先合 kzgflow，再用 Farside 官方直连覆盖（官方原站优先级最高）
+        for source_rows in (kzg_fresh, fs_flows):
+            for row in source_rows:
+                if not row or len(row) < 2:
+                    continue
+                try:
+                    d, v = str(row[0]), float(row[1])
+                except (TypeError, ValueError):
+                    continue
+                merged[d] = v
+
         if not merged:
             continue
         flows = [[d, round(merged[d], 4)] for d in sorted(merged)]
+        added = len(set(merged.keys()) - before_dates)
         src = sources.get(key) or {}
+        latest_date = flows[-1][0]
+        src_tag = 'Farside 直连' if fs_flows else 'kzgflow 镜像'
         out[key] = {
             'flows': flows,
-            'as_of': by_asset.get(key) or flows[-1][0],
-            'tickers': src.get('tickers') or [],
-            'provider': src.get('provider') or '',
-            'retrieved_at': src.get('retrieved_at') or '',
-            'launch': stats.get(f'{key}_launch') or '',
-            'aum_musd': stats.get(f'{key}_aum_musd'),
-            'holdings': stats.get('btc_holdings_btc') if key == 'btc' else None,
+            'as_of': latest_date,
+            'tickers': fs_tickers or src.get('tickers') or prev_node.get('tickers') or [],
+            'provider': 'Farside Investors',
+            'retrieved_at': now_iso if fs_flows else (src.get('retrieved_at') or prev_node.get('retrieved_at') or ''),
+            'launch': stats.get(f'{key}_launch') or prev_node.get('launch') or '',
+            'aum_musd': stats.get(f'{key}_aum_musd') if stats.get(f'{key}_aum_musd') is not None else prev_node.get('aum_musd'),
+            'holdings': stats.get('btc_holdings_btc') if key == 'btc' and stats.get('btc_holdings_btc') is not None else prev_node.get('holdings'),
         }
-        print(f'   加密 {key.upper()} 净流量：{len(flows)} 个交易日（新增 {added}）至 {out[key]["as_of"]}')
+        print(f'   加密 {key.upper()} 净流量：{len(flows)} 个交易日（新增 {added}，{src_tag}）至 {latest_date}')
 
     if not out:
         return old
