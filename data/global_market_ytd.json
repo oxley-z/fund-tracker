@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "saved_date": "2026-12-11",
-  "updated_at": "2026-12-11 15:13:09",
+  "saved_date": "2026-12-12",
+  "updated_at": "2026-12-12 15:09:02",
   "latest_date": "2026-12-11",
   "items": [
     {
@@ -20,10 +20,10 @@
       "market": "挪威",
       "index_name": "挪威OSEBX",
       "source": "eastmoney",
-      "ytd_pct": 26.36,
-      "latest_close": 2132.67,
+      "ytd_pct": 22.67,
+      "latest_close": 2070.37,
       "prev_close": 1687.77,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-30"
     },
     {
@@ -31,10 +31,10 @@
       "market": "比利时",
       "index_name": "比利时BEL20",
       "source": "eastmoney",
-      "ytd_pct": 21.9,
-      "latest_close": 6190.53,
+      "ytd_pct": 21.48,
+      "latest_close": 6169.2,
       "prev_close": 5078.43,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -53,10 +53,10 @@
       "market": "奥地利",
       "index_name": "奥地利ATX",
       "source": "eastmoney",
-      "ytd_pct": 19.37,
-      "latest_close": 6357.87,
+      "ytd_pct": 16.37,
+      "latest_close": 6198.49,
       "prev_close": 5326.33,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-30"
     },
     {
@@ -64,22 +64,11 @@
       "market": "荷兰",
       "index_name": "荷兰AEX",
       "source": "eastmoney",
-      "ytd_pct": 16.56,
-      "latest_close": 1108.78,
+      "ytd_pct": 15.84,
+      "latest_close": 1101.97,
       "prev_close": 951.29,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
-    },
-    {
-      "key": "omx",
-      "market": "瑞典",
-      "index_name": "瑞典OMXSPI",
-      "source": "eastmoney",
-      "ytd_pct": 15.03,
-      "latest_close": 3316.4,
-      "prev_close": 2882.97,
-      "latest_date": "2026-12-10",
-      "prev_date": "2025-12-30"
     },
     {
       "key": "n225",
@@ -93,14 +82,25 @@
       "prev_date": "2025-12-30"
     },
     {
+      "key": "omx",
+      "market": "瑞典",
+      "index_name": "瑞典OMXSPI",
+      "source": "eastmoney",
+      "ytd_pct": 14.05,
+      "latest_close": 3287.94,
+      "prev_close": 2882.97,
+      "latest_date": "2026-12-11",
+      "prev_date": "2025-12-30"
+    },
+    {
       "key": "ssmi",
       "market": "瑞士",
       "index_name": "瑞士SMI",
       "source": "eastmoney",
-      "ytd_pct": 12.44,
-      "latest_close": 14918.22,
+      "ytd_pct": 12.07,
+      "latest_close": 14868.78,
       "prev_close": 13267.48,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-30"
     },
     {
@@ -108,10 +108,10 @@
       "market": "西班牙",
       "index_name": "西班牙IBEX35",
       "source": "eastmoney",
-      "ytd_pct": 11.18,
-      "latest_close": 19242.7,
+      "ytd_pct": 10.02,
+      "latest_close": 19042.4,
       "prev_close": 17307.8,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -119,10 +119,10 @@
       "market": "意大利",
       "index_name": "富时意大利MIB",
       "source": "eastmoney",
-      "ytd_pct": 10.78,
-      "latest_close": 49787.82,
+      "ytd_pct": 9.55,
+      "latest_close": 49236.11,
       "prev_close": 44944.54,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-30"
     },
     {
@@ -130,10 +130,10 @@
       "market": "加拿大",
       "index_name": "加拿大TSX",
       "source": "eastmoney",
-      "ytd_pct": 9.88,
-      "latest_close": 34845.65,
+      "ytd_pct": 9.46,
+      "latest_close": 34711.97,
       "prev_close": 31712.76,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -141,10 +141,10 @@
       "market": "英国",
       "index_name": "富时100",
       "source": "eastmoney",
-      "ytd_pct": 9.52,
-      "latest_close": 10877.32,
+      "ytd_pct": 8.65,
+      "latest_close": 10790.92,
       "prev_close": 9931.38,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -152,10 +152,10 @@
       "market": "墨西哥",
       "index_name": "墨西哥IPC",
       "source": "eastmoney",
-      "ytd_pct": 8.08,
-      "latest_close": 69502.22,
+      "ytd_pct": 7.5,
+      "latest_close": 69131.93,
       "prev_close": 64308.29,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -163,32 +163,32 @@
       "market": "德国",
       "index_name": "德国DAX",
       "source": "eastmoney",
-      "ytd_pct": 4.55,
-      "latest_close": 25605.05,
+      "ytd_pct": 3.37,
+      "latest_close": 25315.6,
       "prev_close": 24490.41,
-      "latest_date": "2026-12-10",
-      "prev_date": "2025-12-30"
-    },
-    {
-      "key": "sti",
-      "market": "新加坡",
-      "index_name": "海峡时报",
-      "source": "eastmoney",
-      "ytd_pct": 3.12,
-      "latest_close": 4791.22,
-      "prev_close": 4646.21,
       "latest_date": "2026-12-11",
-      "prev_date": "2025-12-31"
+      "prev_date": "2025-12-30"
     },
     {
       "key": "spx",
       "market": "美国",
       "index_name": "标普500",
       "source": "eastmoney",
-      "ytd_pct": 2.94,
-      "latest_close": 7046.57,
+      "ytd_pct": 3.22,
+      "latest_close": 7066.17,
       "prev_close": 6845.5,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
+      "prev_date": "2025-12-31"
+    },
+    {
+      "key": "sti",
+      "market": "新加坡",
+      "index_name": "海峡时报",
+      "source": "eastmoney",
+      "ytd_pct": 2.82,
+      "latest_close": 4777.29,
+      "prev_close": 4646.21,
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -196,10 +196,10 @@
       "market": "巴西",
       "index_name": "巴西IBOV",
       "source": "eastmoney",
-      "ytd_pct": 2.76,
-      "latest_close": 165566.0,
+      "ytd_pct": 2.51,
+      "latest_close": 165174.38,
       "prev_close": 161125.0,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-30"
     },
     {
@@ -207,21 +207,10 @@
       "market": "美国",
       "index_name": "道琼斯",
       "source": "eastmoney",
-      "ytd_pct": 2.26,
-      "latest_close": 49148.59,
+      "ytd_pct": 1.94,
+      "latest_close": 48993.88,
       "prev_close": 48063.29,
-      "latest_date": "2026-12-10",
-      "prev_date": "2025-12-31"
-    },
-    {
-      "key": "fchi",
-      "market": "法国",
-      "index_name": "法国CAC40",
-      "source": "eastmoney",
-      "ytd_pct": 1.37,
-      "latest_close": 8260.81,
-      "prev_close": 8149.5,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -229,10 +218,21 @@
       "market": "美国",
       "index_name": "纳斯达克",
       "source": "eastmoney",
-      "ytd_pct": 0.4,
-      "latest_close": 23334.34,
+      "ytd_pct": 1.49,
+      "latest_close": 23587.96,
       "prev_close": 23241.99,
-      "latest_date": "2026-12-10",
+      "latest_date": "2026-12-11",
+      "prev_date": "2025-12-31"
+    },
+    {
+      "key": "fchi",
+      "market": "法国",
+      "index_name": "法国CAC40",
+      "source": "eastmoney",
+      "ytd_pct": 0.99,
+      "latest_close": 8230.29,
+      "prev_close": 8149.5,
+      "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
     },
     {
@@ -251,8 +251,8 @@
       "market": "印度",
       "index_name": "印度SENSEX",
       "source": "eastmoney",
-      "ytd_pct": -1.42,
-      "latest_close": 84010.3,
+      "ytd_pct": -0.72,
+      "latest_close": 84605.19,
       "prev_close": 85220.6,
       "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
@@ -273,8 +273,8 @@
       "market": "中国香港",
       "index_name": "恒生指数",
       "source": "eastmoney",
-      "ytd_pct": -13.37,
-      "latest_close": 22203.79,
+      "ytd_pct": -13.28,
+      "latest_close": 22227.41,
       "prev_close": 25630.54,
       "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
@@ -306,8 +306,8 @@
       "market": "中国香港",
       "index_name": "恒生科技",
       "source": "eastmoney",
-      "ytd_pct": -35.59,
-      "latest_close": 3552.69,
+      "ytd_pct": -35.46,
+      "latest_close": 3560.25,
       "prev_close": 5515.98,
       "latest_date": "2026-12-11",
       "prev_date": "2025-12-31"
