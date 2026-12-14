@@ -873,8 +873,110 @@ def fetch_global_market_ytd(force=False):
     return payload
 
 
-def _build_global_market_ytd_html(global_market_ytd):
-    """生成首页「全球股市年度涨跌幅」竖向柱状图区块（横轴指数、纵轴涨跌幅、红涨绿跌）。"""
+CN_SECTOR_YTD_CACHE = os.path.join("data", "cn_sector_ytd.json")
+
+
+def _read_cn_sector_ytd_cache():
+    if not os.path.exists(CN_SECTOR_YTD_CACHE):
+        return {}
+    try:
+        with open(CN_SECTOR_YTD_CACHE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def fetch_cn_sector_ytd(force=False, top_n=29):
+    """获取 A 股总市值前 top_n 大核心行业板块的当年涨跌幅（YTD %），与全球股市 29 指数 1:1 对称。
+
+    数据源：东方财富行业板块实时排行（m:90+s:4，f25=今年以来涨跌幅、f20=总市值）。
+    """
+    today_str = now_beijing().strftime("%Y-%m-%d")
+    year = now_beijing().year
+    cached = _read_cn_sector_ytd_cache()
+    if (
+        not force
+        and cached
+        and cached.get("year") == year
+        and cached.get("updated_date") == today_str
+        and len(cached.get("items") or []) >= 20
+    ):
+        print(f"📦 [A股行业年度涨跌] 命中今日快照（{len(cached['items'])} 个行业，{today_str}）")
+        return cached
+
+    url = "https://push2.eastmoney.com/api/qt/clist/get"
+    params = {
+        "pn": "1",
+        "pz": str(max(40, top_n + 10)),
+        "po": "1",
+        "np": "1",
+        "fltt": "2",
+        "invt": "2",
+        "fid": "f20",
+        "fs": "m:90+s:4",
+        "fields": "f12,f14,f2,f3,f25,f20",
+    }
+    try:
+        headers = {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+            "Referer": "https://quote.eastmoney.com/center/boardlist.html#industry_board",
+        }
+        req = urllib.request.Request(
+            f"{url}?{urllib.parse.urlencode(params)}", headers=headers
+        )
+        with get_direct_opener().open(req, timeout=12) as resp:
+            payload = json.loads(resp.read().decode("utf-8", errors="ignore"))
+        diff = ((payload.get("data") or {}).get("diff")) or []
+        items = []
+        for row in diff:
+            ytd = row.get("f25")
+            if not isinstance(ytd, (int, float)):
+                continue
+            raw_name = str(row.get("f14") or "").strip()
+            clean_name = raw_name.rstrip("ⅡⅠ") or raw_name
+            mcap_raw = row.get("f20")
+            mcap_yi = round(float(mcap_raw) / 1e8, 0) if isinstance(mcap_raw, (int, float)) else None
+            today_pct = float(row["f3"]) if isinstance(row.get("f3"), (int, float)) else None
+            close_val = float(row["f2"]) if isinstance(row.get("f2"), (int, float)) else None
+            items.append({
+                "code": str(row.get("f12") or ""),
+                "name": clean_name,
+                "raw_name": raw_name,
+                "ytd_pct": round(float(ytd), 2),
+                "today_pct": round(today_pct, 2) if today_pct is not None else None,
+                "latest_close": round(close_val, 2) if close_val is not None else None,
+                "mcap_yi": mcap_yi,
+            })
+            if len(items) >= top_n:
+                break
+
+        if not items:
+            return cached
+
+        items.sort(key=lambda x: x["ytd_pct"], reverse=True)
+        result = {
+            "year": year,
+            "updated_date": today_str,
+            "updated_at": now_beijing().strftime("%Y-%m-%d %H:%M"),
+            "source": "东方财富行业板块",
+            "items": items,
+        }
+        os.makedirs(os.path.dirname(CN_SECTOR_YTD_CACHE), exist_ok=True)
+        with open(CN_SECTOR_YTD_CACHE, "w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+        print(f"✅ [A股行业年度涨跌] 拉取完成：{len(items)} 个核心行业（按总市值前 {top_n}）")
+        return result
+    except Exception as e:
+        print(f"⚠️ [A股行业年度涨跌] 抓取失败，沿用缓存: {_brief_error(e)}")
+        return cached
+
+
+def _build_global_market_ytd_html(global_market_ytd, cn_sector_ytd=None):
+    """生成首页左右双栏竖向年度涨跌幅排行区块：
+    左半部分：全球主要股市年度涨跌幅（29 个指数，竖向双向水平条形图，红右绿左）
+    右半部分：A 股核心行业板块年度涨跌幅（总市值前 29 大行业，1:1 对称）
+    """
     if not isinstance(global_market_ytd, dict):
         return ""
     items = global_market_ytd.get("items") or []
@@ -891,17 +993,17 @@ def _build_global_market_ytd_html(global_market_ytd):
         market = str(it.get("market") or "")
         index_name = str(it.get("index_name") or "")
         if index_name.startswith(market):
-            x_label = index_name
+            y_label = index_name
         elif market == "意大利" and "MIB" in index_name:
-            x_label = "意大利MIB"
+            y_label = "意大利MIB"
         elif market in ("中国内地", "中国香港", "中国台湾"):
-            x_label = index_name
+            y_label = index_name
         else:
-            x_label = f"{market}·{index_name}"
+            y_label = f"{market}·{index_name}"
         chart_items.append({
             "market": market,
             "index_name": index_name,
-            "label": x_label,
+            "label": y_label,
             "ytd_pct": float(it.get("ytd_pct") or 0.0),
             "latest_close": it.get("latest_close"),
             "prev_close": it.get("prev_close"),
@@ -909,35 +1011,86 @@ def _build_global_market_ytd_html(global_market_ytd):
             "prev_date": str(it.get("prev_date") or ""),
         })
 
-    items_json = json.dumps(chart_items, ensure_ascii=False).replace("</", "<\\/")
-    date_note = f"数据截止: {html.escape(latest_date)}" if latest_date else ""
+    sec_items_raw = (cn_sector_ytd or {}).get("items") or [] if isinstance(cn_sector_ytd, dict) else []
+    sec_up = sum(1 for it in sec_items_raw if float(it.get("ytd_pct") or 0) >= 0)
+    sec_down = len(sec_items_raw) - sec_up
+    sec_date = str((cn_sector_ytd or {}).get("updated_date") or "") if isinstance(cn_sector_ytd, dict) else ""
+    sec_chart_items = [
+        {
+            "code": str(it.get("code") or ""),
+            "label": str(it.get("name") or ""),
+            "raw_name": str(it.get("raw_name") or it.get("name") or ""),
+            "ytd_pct": float(it.get("ytd_pct") or 0.0),
+            "today_pct": it.get("today_pct"),
+            "latest_close": it.get("latest_close"),
+            "mcap_yi": it.get("mcap_yi"),
+        }
+        for it in sec_items_raw
+    ]
 
-    return f"""
-                <!-- ===== 全球市场年度涨跌幅 ===== -->
+    items_json = json.dumps(chart_items, ensure_ascii=False).replace("</", "<\\/")
+    sec_json = json.dumps(sec_chart_items, ensure_ascii=False).replace("</", "<\\/")
+    date_note = f"数据截止: {html.escape(latest_date)}" if latest_date else ""
+    sec_date_note = f"更新: {html.escape(sec_date)}" if sec_date else ""
+
+    right_col_html = ""
+    if sec_chart_items:
+        right_col_html = f"""
+                <!-- ===== 右半部分：A 股核心行业年度涨跌幅 ===== -->
                 <div class="gm-ytd-section">
                     <div class="gm-head">
-                        <h3 style="margin: 0; font-size: 16px; color: var(--header-text); border-left: 4px solid var(--link-color); padding-left: 8px;">🌍 {year}年全球股市年度涨跌幅</h3>
+                        <h3 style="margin: 0; font-size: 16px; color: var(--header-text); border-left: 4px solid var(--link-color); padding-left: 8px;">🏭 {year}年A股核心行业年度涨跌幅</h3>
                         <div class="gm-meta">
-                            <span class="gm-chip is-up">上涨 {up_cnt}</span>
-                            <span class="gm-chip is-down">下跌 {down_cnt}</span>
-                            <span class="gm-stamp">{date_note}</span>
+                            <span class="gm-chip is-up">上涨 {sec_up}</span>
+                            <span class="gm-chip is-down">下跌 {sec_down}</span>
+                            <span class="gm-stamp">{sec_date_note}</span>
                         </div>
                     </div>
                     <div class="gm-card">
-                        <div class="gm-scroll">
-                            <div id="globalMarketYtdChart" class="gm-chart"></div>
-                        </div>
-                        <div class="gm-swipe">← 左右滑动查看全部指数 →</div>
+                        <div id="cnSectorYtdChart" class="gm-hbar-chart"></div>
                         <div class="gm-foot">
-                            📎 数据源：主源 <a href="https://quote.eastmoney.com/center/qqzs.html" target="_blank" rel="noopener">东方财富全球指数日K ↗</a> · 兜底 <a href="https://finance.yahoo.com/markets/world-indices/" target="_blank" rel="noopener">Yahoo Finance ↗</a>　|　口径：最新收盘价相对上年最后一个交易日收盘价的涨跌幅，红涨绿跌
+                            📎 数据源：<a href="https://quote.eastmoney.com/center/boardlist.html#industry_board" target="_blank" rel="noopener">东方财富行业板块 ↗</a>　|　口径：A股总市值前{len(sec_chart_items)}大核心行业当年涨跌幅，红涨绿跌
                         </div>
-                        <div id="globalMarketYtdTip" class="gm-tip"></div>
+                        <div id="cnSectorYtdTip" class="gm-tip"></div>
                     </div>
+                </div>"""
+
+    grid_cls = "gm-split-grid" if sec_chart_items else "gm-split-grid is-single"
+
+    return f"""
+                <!-- ===== 全球股市 + A股核心行业年度涨跌幅（左右双栏竖向排行） ===== -->
+                <div class="{grid_cls}">
+                    <div class="gm-ytd-section">
+                        <div class="gm-head">
+                            <h3 style="margin: 0; font-size: 16px; color: var(--header-text); border-left: 4px solid var(--link-color); padding-left: 8px;">🌍 {year}年全球股市年度涨跌幅</h3>
+                            <div class="gm-meta">
+                                <span class="gm-chip is-up">上涨 {up_cnt}</span>
+                                <span class="gm-chip is-down">下跌 {down_cnt}</span>
+                                <span class="gm-stamp">{date_note}</span>
+                            </div>
+                        </div>
+                        <div class="gm-card">
+                            <div id="globalMarketYtdChart" class="gm-hbar-chart"></div>
+                            <div class="gm-foot">
+                                📎 数据源：<a href="https://quote.eastmoney.com/center/qqzs.html" target="_blank" rel="noopener">东方财富全球指数 ↗</a> · <a href="https://finance.yahoo.com/markets/world-indices/" target="_blank" rel="noopener">Yahoo Finance ↗</a>　|　相对上年收盘涨跌幅
+                            </div>
+                            <div id="globalMarketYtdTip" class="gm-tip"></div>
+                        </div>
+                    </div>
+                    {right_col_html}
                 </div>
                 <style>
-                    /* 与首页 .metric-card 同一套几何：radius 10 / padding 12 14 / 同一阴影与描边 */
-                    .gm-ytd-section {{ display: flex; flex-direction: column; }}
-                    .gm-head {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }}
+                    .gm-split-grid {{
+                        display: grid;
+                        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+                        gap: 16px;
+                        align-items: stretch;
+                    }}
+                    .gm-split-grid.is-single {{
+                        grid-template-columns: minmax(0, 1fr);
+                    }}
+                    .gm-ytd-section {{ display: flex; flex-direction: column; min-width: 0; }}
+                    .gm-head {{ display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }}
                     .gm-meta {{ display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
                     .gm-chip {{
                         display: inline-flex; align-items: center;
@@ -952,37 +1105,29 @@ def _build_global_market_ytd_html(global_market_ytd):
                     .gm-stamp {{ font-size: 11.5px; color: var(--footer-text); }}
                     .gm-card {{
                         position: relative;
+                        flex: 1;
+                        display: flex;
+                        flex-direction: column;
                         background: var(--table-bg, #ffffff);
                         border: 1px solid var(--border, #e0e0e0);
                         border-radius: 10px;
                         padding: 12px 14px 8px;
                         box-shadow: var(--card-shadow, 0 1px 3px rgba(0, 0, 0, 0.1));
                     }}
-                    .gm-scroll {{ width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }}
-                    .gm-chart {{ width: 100%; min-width: 1060px; }}
-                    .gm-chart svg {{ display: block; width: 100%; height: auto; user-select: none; }}
-                    /* 窄屏时图表横向滚动，给一条滑动提示；宽屏无溢出则不显示 */
-                    .gm-swipe {{
-                        display: none;
-                        margin-top: 6px;
-                        font-size: 10.5px;
-                        color: var(--footer-text, #70757a);
-                        text-align: center;
-                        letter-spacing: 0.3px;
-                    }}
-                    .gm-col {{ cursor: pointer; }}
-                    .gm-col .gm-hi {{ opacity: 0; transition: opacity 0.12s ease; fill: var(--hover-bg, rgba(128, 128, 128, 0.08)); }}
-                    .gm-col:hover .gm-hi {{ opacity: 1; }}
-                    .gm-col .gm-bar {{ transition: opacity 0.12s ease; }}
-                    .gm-col:hover .gm-bar {{ opacity: 0.82; }}
-                    /* 柱体与数值统一走「红涨绿跌」的页面主色，不再用渐变 */
+                    .gm-hbar-chart {{ width: 100%; flex: 1; }}
+                    .gm-hbar-chart svg {{ display: block; width: 100%; height: auto; user-select: none; }}
+                    .gm-row {{ cursor: pointer; }}
+                    .gm-row .gm-hi {{ opacity: 0; transition: opacity 0.12s ease; fill: var(--hover-bg, rgba(128, 128, 128, 0.08)); }}
+                    .gm-row:hover .gm-hi {{ opacity: 1; }}
+                    .gm-row .gm-bar {{ transition: opacity 0.12s ease; }}
+                    .gm-row:hover .gm-bar {{ opacity: 0.82; }}
                     .gm-bar.is-up {{ fill: #d93025; }}
                     .gm-bar.is-down {{ fill: #188038; }}
                     .gm-val.is-up {{ fill: #d93025; }}
                     .gm-val.is-down {{ fill: #188038; }}
                     [data-theme="dark"] .gm-bar.is-up, [data-theme="dark"] .gm-val.is-up {{ fill: #f28b82; }}
                     [data-theme="dark"] .gm-bar.is-down, [data-theme="dark"] .gm-val.is-down {{ fill: #6fcf97; }}
-                    .gm-cat {{ fill: var(--footer-text, #70757a); }}
+                    .gm-cat {{ fill: var(--text, #333333); }}
                     .gm-axis {{ fill: var(--footer-text, #70757a); }}
                     .gm-foot {{
                         margin-top: 8px; padding-top: 7px;
@@ -1002,146 +1147,174 @@ def _build_global_market_ytd_html(global_market_ytd):
                         padding: 7px 10px;
                         font-size: 11.5px; line-height: 1.55;
                         box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
-                        min-width: 180px; white-space: nowrap;
+                        min-width: 185px; white-space: nowrap;
                     }}
                     .gm-tip .t-head {{ font-weight: 700; margin-bottom: 2px; color: var(--header-text, inherit); }}
                     .gm-tip .t-val {{ font-size: 14px; font-weight: 800; margin-bottom: 2px; font-variant-numeric: tabular-nums; }}
                     .gm-tip .t-sub {{ font-size: 11px; color: var(--footer-text, #70757a); }}
                     .gm-tip .t-row {{ display: flex; justify-content: space-between; gap: 14px; }}
-                    @media (max-width: 900px) {{
-                        .gm-swipe {{ display: block; }}
+                    @media (max-width: 1024px) {{
+                        .gm-split-grid {{ grid-template-columns: minmax(0, 1fr); }}
+                    }}
+                    @media (max-width: 640px) {{
                         .gm-foot {{ text-align: left; font-size: 10.5px; }}
                         .gm-card {{ padding: 10px 10px 6px; }}
                     }}
                 </style>
                 <script>
                 (function () {{
-                    var DATA = {items_json};
-                    var host = document.getElementById('globalMarketYtdChart');
-                    var tip = document.getElementById('globalMarketYtdTip');
-                    var card = host ? host.closest('.gm-card') : null;
-                    if (!host || !DATA.length) return;
+                    var GLOBAL_DATA = {items_json};
+                    var SECTOR_DATA = {sec_json};
 
                     function esc(s) {{
                         return String(s == null ? '' : s)
                             .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
                     }}
 
-                    function fmtNum(v) {{
+                    function fmtNum(v, d) {{
                         if (v == null || isNaN(v)) return '--';
-                        return Number(v).toLocaleString('en-US', {{ minimumFractionDigits: 2, maximumFractionDigits: 2 }});
+                        var dec = d == null ? 2 : d;
+                        return Number(v).toLocaleString('en-US', {{ minimumFractionDigits: dec, maximumFractionDigits: dec }});
                     }}
 
-                    function render() {{
-                        var n = DATA.length;
-                        var W = Math.max(1060, Math.floor(host.clientWidth || 1200));
-                        var H = 352;
-                        var padL = 48, padR = 16, padT = 26, padB = 98;
-                        var plotW = W - padL - padR;
-                        var plotH = H - padT - padB;
+                    function mountHBar(hostId, tipId, data, mode) {{
+                        var host = document.getElementById(hostId);
+                        var tip = document.getElementById(tipId);
+                        var card = host ? host.closest('.gm-card') : null;
+                        if (!host || !data || !data.length) return;
 
-                        var rawMax = 0, rawMin = 0;
-                        for (var i = 0; i < n; i++) {{
-                            if (DATA[i].ytd_pct > rawMax) rawMax = DATA[i].ytd_pct;
-                            if (DATA[i].ytd_pct < rawMin) rawMin = DATA[i].ytd_pct;
+                        function render() {{
+                            var n = data.length;
+                            var W = Math.max(360, Math.floor(host.clientWidth || 560));
+                            var rowH = 22;
+                            var barH = 13;
+                            var padT = 8, padB = 24;
+                            var labelW = mode === 'global' ? 116 : 86;
+                            var valPadL = 56, valPadR = 56;
+                            var plotL = labelW + 10;
+                            var plotR = W - 10;
+                            var H = padT + n * rowH + padB;
+
+                            var rawMax = 0, rawMin = 0;
+                            for (var i = 0; i < n; i++) {{
+                                if (data[i].ytd_pct > rawMax) rawMax = data[i].ytd_pct;
+                                if (data[i].ytd_pct < rawMin) rawMin = data[i].ytd_pct;
+                            }}
+                            var maxAbs = Math.max(rawMax, Math.abs(rawMin), 5);
+                            var step = maxAbs > 40 ? 20 : (maxAbs > 20 ? 10 : 5);
+                            var xMax = rawMax > 0 ? Math.ceil(rawMax / step) * step : 0;
+                            var xMin = rawMin < 0 ? Math.floor(rawMin / step) * step : 0;
+                            if (xMax === 0 && xMin === 0) xMax = 10;
+
+                            var barAreaL = plotL + (xMin < 0 ? valPadL : 6);
+                            var barAreaR = plotR - (xMax > 0 ? valPadR : 6);
+                            var barAreaW = Math.max(80, barAreaR - barAreaL);
+                            var span = (xMax - xMin) || 1;
+                            function xOf(v) {{ return barAreaL + ((v - xMin) / span) * barAreaW; }}
+                            var x0 = xOf(0);
+
+                            var grid = '';
+                            var tStart = Math.ceil(xMin / step) * step;
+                            for (var tv = tStart; tv <= xMax; tv += step) {{
+                                var gx = xOf(tv);
+                                var isZero = (tv === 0);
+                                grid += '<line x1="' + gx.toFixed(1) + '" y1="' + padT + '" x2="' + gx.toFixed(1) + '" y2="' + (H - padB) + '" ' +
+                                    'stroke="' + (isZero ? 'var(--footer-text, #70757a)' : 'var(--progress-track, #e5e7eb)') + '" ' +
+                                    'stroke-width="' + (isZero ? '1.2' : '1') + '"' +
+                                    (isZero ? ' opacity="0.65"' : ' opacity="0.75" stroke-dasharray="2,2"') + '/>';
+                                grid += '<text class="gm-axis" x="' + gx.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" ' +
+                                    'font-size="10.5" font-variant-numeric="tabular-nums">' + (tv > 0 ? '+' + tv : tv) + '%</text>';
+                            }}
+
+                            var rows = '';
+                            for (var j = 0; j < n; j++) {{
+                                var d = data[j];
+                                var v = d.ytd_pct;
+                                var isUp = v >= 0;
+                                var tone = isUp ? ' is-up' : ' is-down';
+                                var ry = padT + j * rowH;
+                                var by = ry + (rowH - barH) / 2;
+                                var xVal = xOf(v);
+                                var bx = isUp ? x0 : xVal;
+                                var bw = Math.max(2, Math.abs(xVal - x0));
+                                var signTxt = (v > 0 ? '+' : '') + v.toFixed(2) + '%';
+                                var txtX = isUp ? (bx + bw + 5) : (bx - 5);
+                                var txtAnchor = isUp ? 'start' : 'end';
+                                var cy = ry + rowH / 2 + 4;
+
+                                rows += '<g class="gm-row" data-idx="' + j + '">' +
+                                    '<rect class="gm-hi" x="0" y="' + ry.toFixed(1) + '" width="' + W + '" height="' + rowH + '" rx="3"/>' +
+                                    '<text class="gm-cat" x="' + labelW + '" y="' + cy.toFixed(1) + '" text-anchor="end" font-size="11.5" font-weight="500">' + esc(d.label) + '</text>' +
+                                    '<rect class="gm-bar' + tone + '" x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + barH + '" rx="2.5"/>' +
+                                    '<text class="gm-val' + tone + '" x="' + txtX.toFixed(1) + '" y="' + cy.toFixed(1) + '" text-anchor="' + txtAnchor + '" font-size="11" font-weight="600" ' +
+                                        'font-variant-numeric="tabular-nums">' + signTxt + '</text>' +
+                                    '</g>';
+                            }}
+
+                            host.innerHTML =
+                                '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">' +
+                                    grid + rows +
+                                '</svg>';
+
+                            var svg = host.querySelector('svg');
+                            if (!svg || !tip || !card) return;
+                            svg.addEventListener('mousemove', function (ev) {{
+                                var g = ev.target && ev.target.closest ? ev.target.closest('.gm-row') : null;
+                                if (!g) {{ tip.style.opacity = '0'; return; }}
+                                var idx = parseInt(g.getAttribute('data-idx'), 10);
+                                var item = data[idx];
+                                if (!item) {{ tip.style.opacity = '0'; return; }}
+                                var isUp = item.ytd_pct >= 0;
+                                var themeDark = document.documentElement.getAttribute('data-theme') === 'dark';
+                                var color = isUp ? (themeDark ? '#f28b82' : '#d93025')
+                                                 : (themeDark ? '#6fcf97' : '#188038');
+                                var sgn = (item.ytd_pct > 0 ? '+' : '') + item.ytd_pct.toFixed(2) + '%';
+                                if (mode === 'global') {{
+                                    tip.innerHTML =
+                                        '<div class="t-head">' + esc(item.market) + ' · ' + esc(item.index_name) + '</div>' +
+                                        '<div class="t-val" style="color:' + color + '">' + sgn + '</div>' +
+                                        '<div class="t-sub t-row"><span>最新收盘</span><b>' + fmtNum(item.latest_close) + '</b></div>' +
+                                        '<div class="t-sub t-row"><span>' + esc(item.latest_date) + '</span></div>' +
+                                        '<div class="t-sub t-row"><span>上年基准</span><b>' + fmtNum(item.prev_close) + '</b></div>' +
+                                        '<div class="t-sub t-row"><span>' + esc(item.prev_date) + '</span></div>';
+                                }} else {{
+                                    var tPct = item.today_pct == null ? '--' : ((item.today_pct > 0 ? '+' : '') + item.today_pct.toFixed(2) + '%');
+                                    var mcapTxt = item.mcap_yi == null ? '--' : (fmtNum(item.mcap_yi, 0) + ' 亿元');
+                                    tip.innerHTML =
+                                        '<div class="t-head">' + esc(item.label) + ' <span style="font-weight:500;color:var(--footer-text)">(' + esc(item.code) + ')</span></div>' +
+                                        '<div class="t-val" style="color:' + color + '">今年 ' + sgn + '</div>' +
+                                        '<div class="t-sub t-row"><span>当日涨跌</span><b>' + tPct + '</b></div>' +
+                                        '<div class="t-sub t-row"><span>板块点位</span><b>' + fmtNum(item.latest_close) + '</b></div>' +
+                                        '<div class="t-sub t-row"><span>板块总市值</span><b>' + mcapTxt + '</b></div>';
+                                }}
+                                tip.style.opacity = '1';
+                                var cBox = card.getBoundingClientRect();
+                                var lx = ev.clientX - cBox.left + 14;
+                                var ly = ev.clientY - cBox.top - 10;
+                                if (lx + 210 > cBox.width) lx = ev.clientX - cBox.left - 215;
+                                if (ly < 8) ly = 8;
+                                if (ly + 120 > cBox.height) ly = cBox.height - 124;
+                                tip.style.left = Math.max(8, lx) + 'px';
+                                tip.style.top = ly + 'px';
+                            }});
+                            svg.addEventListener('mouseleave', function () {{
+                                tip.style.opacity = '0';
+                            }});
                         }}
-                        var step = (Math.max(rawMax, Math.abs(rawMin)) > 35) ? 10 : 5;
-                        var yMax = Math.max(step, Math.ceil((rawMax + 4) / step) * step);
-                        var yMin = Math.min(-step, Math.floor((rawMin - 4) / step) * step);
-                        var span = yMax - yMin || 1;
 
-                        function yOf(v) {{ return padT + ((yMax - v) / span) * plotH; }}
-                        var y0 = yOf(0);
-
-                        var gridStep = span > 70 ? 20 : 10;
-                        var grid = '';
-                        var tStart = Math.ceil(yMin / gridStep) * gridStep;
-                        for (var tv = tStart; tv <= yMax; tv += gridStep) {{
-                            var gy = yOf(tv);
-                            var isZero = (tv === 0);
-                            grid += '<line x1="' + padL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + gy.toFixed(1) + '" ' +
-                                'stroke="' + (isZero ? 'var(--footer-text, #70757a)' : 'var(--progress-track, #e5e7eb)') + '" ' +
-                                'stroke-width="' + (isZero ? '1' : '1') + '"' +
-                                (isZero ? ' opacity="0.55"' : ' opacity="0.85"') + '/>';
-                            grid += '<text class="gm-axis" x="' + (padL - 10) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" ' +
-                                'font-size="11" font-variant-numeric="tabular-nums">' + (tv > 0 ? '+' + tv : tv) + '%</text>';
+                        render();
+                        if (typeof ResizeObserver !== 'undefined') {{
+                            var lastW = host.clientWidth;
+                            new ResizeObserver(function () {{
+                                var curW = host.clientWidth;
+                                if (Math.abs(curW - lastW) > 24) {{ lastW = curW; render(); }}
+                            }}).observe(host);
                         }}
-
-                        var slotW = plotW / n;
-                        var barW = Math.max(12, Math.min(30, slotW * 0.60));
-                        var cols = '';
-
-                        for (var j = 0; j < n; j++) {{
-                            var d = DATA[j];
-                            var v = d.ytd_pct;
-                            var isUp = v >= 0;
-                            var tone = isUp ? ' is-up' : ' is-down';
-                            var cx = padL + j * slotW + slotW / 2;
-                            var bx = cx - barW / 2;
-                            var yVal = yOf(v);
-                            var by = isUp ? yVal : y0;
-                            var bh = Math.max(2, Math.abs(yVal - y0));
-                            var txtY = isUp ? (by - 6) : (by + bh + 13);
-                            var signTxt = (v > 0 ? '+' : '') + v.toFixed(2) + '%';
-                            var lblY = H - padB + 14;
-
-                            cols += '<g class="gm-col" data-idx="' + j + '">' +
-                                '<rect class="gm-hi" x="' + (padL + j * slotW).toFixed(1) + '" y="' + padT + '" width="' + slotW.toFixed(1) + '" height="' + plotH + '"/>' +
-                                '<rect class="gm-bar' + tone + '" x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="2"/>' +
-                                '<text class="gm-val' + tone + '" x="' + cx.toFixed(1) + '" y="' + txtY.toFixed(1) + '" text-anchor="middle" font-size="10.5" font-weight="600" ' +
-                                    'font-variant-numeric="tabular-nums">' + signTxt + '</text>' +
-                                '<text class="gm-cat" x="' + cx.toFixed(1) + '" y="' + lblY + '" text-anchor="end" font-size="11" ' +
-                                    'transform="rotate(-42 ' + cx.toFixed(1) + ' ' + lblY + ')">' + esc(d.label) + '</text>' +
-                                '</g>';
-                        }}
-
-                        host.innerHTML =
-                            '<svg viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '">' +
-                                grid + cols +
-                            '</svg>';
-
-                        var svg = host.querySelector('svg');
-                        if (!svg || !tip || !card) return;
-                        svg.addEventListener('mousemove', function (ev) {{
-                            var g = ev.target && ev.target.closest ? ev.target.closest('.gm-col') : null;
-                            if (!g) {{ tip.style.opacity = '0'; return; }}
-                            var idx = parseInt(g.getAttribute('data-idx'), 10);
-                            var item = DATA[idx];
-                            if (!item) {{ tip.style.opacity = '0'; return; }}
-                            var isUp = item.ytd_pct >= 0;
-                            var themeDark = document.documentElement.getAttribute('data-theme') === 'dark';
-                            var color = isUp ? (themeDark ? '#f28b82' : '#d93025')
-                                             : (themeDark ? '#6fcf97' : '#188038');
-                            var sgn = (item.ytd_pct > 0 ? '+' : '') + item.ytd_pct.toFixed(2) + '%';
-                            tip.innerHTML =
-                                '<div class="t-head">' + esc(item.market) + ' · ' + esc(item.index_name) + '</div>' +
-                                '<div class="t-val" style="color:' + color + '">' + sgn + '</div>' +
-                                '<div class="t-sub t-row"><span>最新收盘</span><b>' + fmtNum(item.latest_close) + '</b></div>' +
-                                '<div class="t-sub t-row"><span>' + esc(item.latest_date) + '</span></div>' +
-                                '<div class="t-sub t-row"><span>上年基准</span><b>' + fmtNum(item.prev_close) + '</b></div>' +
-                                '<div class="t-sub t-row"><span>' + esc(item.prev_date) + '</span></div>';
-                            tip.style.opacity = '1';
-                            var cBox = card.getBoundingClientRect();
-                            var lx = ev.clientX - cBox.left + 14;
-                            var ly = ev.clientY - cBox.top - 10;
-                            if (lx + 210 > cBox.width) lx = ev.clientX - cBox.left - 215;
-                            if (ly < 8) ly = 8;
-                            if (ly + 120 > cBox.height) ly = cBox.height - 124;
-                            tip.style.left = Math.max(8, lx) + 'px';
-                            tip.style.top = ly + 'px';
-                        }});
-                        svg.addEventListener('mouseleave', function () {{
-                            tip.style.opacity = '0';
-                        }});
                     }}
 
-                    render();
-                    if (typeof ResizeObserver !== 'undefined') {{
-                        var lastW = host.clientWidth;
-                        new ResizeObserver(function () {{
-                            var curW = host.clientWidth;
-                            if (Math.abs(curW - lastW) > 30) {{ lastW = curW; render(); }}
-                        }}).observe(host);
+                    mountHBar('globalMarketYtdChart', 'globalMarketYtdTip', GLOBAL_DATA, 'global');
+                    if (SECTOR_DATA.length) {{
+                        mountHBar('cnSectorYtdChart', 'cnSectorYtdTip', SECTOR_DATA, 'sector');
                     }}
                 }})();
                 </script>
@@ -7491,7 +7664,7 @@ ANNUAL_DD_JS = r'''
         }
 '''
 
-def generate_html_report(results, start_date, end_date, today_str, metrics, index_valuations, fed_monitor=None, is_debug_mode=False, filename="fund_drawdown_dashboard.html", index_annual_data=None, macro_history=None, index_valuation_history=None, index_point_history=None, index_annual_drawdown=None, global_market_ytd=None):
+def generate_html_report(results, start_date, end_date, today_str, metrics, index_valuations, fed_monitor=None, is_debug_mode=False, filename="fund_drawdown_dashboard.html", index_annual_data=None, macro_history=None, index_valuation_history=None, index_point_history=None, index_annual_drawdown=None, global_market_ytd=None, cn_sector_ytd=None):
     CPO_CODES = {"022365", "540010", "002112", "011892", "021528", "009645", "011370", "011452", "016371", "001956", "016234", "016173", "006616", "018291", "020661", "017462", "001438", "008984", "180031", "004320", "027063"}
     STORAGE_CODES = {"025500", "025209", "018816", "014320"}
     SEMICONDUCTOR_CODES = {"024418", "024975", "020640", "019633", "024424", "017811", "013841", "007491", "020629", "017747", "026633", "162214", "007343", "018777"}
@@ -11247,7 +11420,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             f'title="名称里没有 A/C/E 等份额标识的基金">无份额 {share_counts["none"]}</button>'
         )
 
-    global_market_ytd_html = _build_global_market_ytd_html(global_market_ytd)
+    global_market_ytd_html = _build_global_market_ytd_html(global_market_ytd, cn_sector_ytd)
     html_content = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -20593,6 +20766,7 @@ def main():
         fut_fed        = ex.submit(lambda: fetch_fed_rate_monitor(get_direct_opener()))
         fut_macro_history = ex.submit(fetch_macro_history)
         fut_global_ytd = ex.submit(fetch_global_market_ytd, REFRESH_HISTORY)
+        fut_cn_sector_ytd = ex.submit(fetch_cn_sector_ytd, REFRESH_HISTORY)
 
         # 各自的默认值，用于优雅降级
         DEFAULT_METRICS = {
@@ -20661,6 +20835,12 @@ def main():
         except Exception as e:
             print(f"⚠️ 全球市场年度涨幅抓取失败，本轮沿用本地缓存: {_brief_error(e)}")
             global_market_ytd = _read_global_market_ytd_cache()
+
+        try:
+            cn_sector_ytd = fut_cn_sector_ytd.result(timeout=30)
+        except Exception as e:
+            print(f"⚠️ A股行业年度涨幅抓取失败，本轮沿用本地缓存: {_brief_error(e)}")
+            cn_sector_ytd = _read_cn_sector_ytd_cache()
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
@@ -21064,7 +21244,8 @@ def main():
             macro_history=macro_history,
             index_point_history=index_point_history,
             index_annual_drawdown=index_annual_drawdown,
-            global_market_ytd=global_market_ytd
+            global_market_ytd=global_market_ytd,
+            cn_sector_ytd=cn_sector_ytd
         )
         print(f"\n🎉 升级版网页构建成功！文件路径: {abs_path}")
         # ★ CI 下「构建成功」后必须硬退出（2026-11-22，#77 事故）：
