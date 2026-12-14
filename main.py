@@ -1189,10 +1189,9 @@ def _build_global_market_ytd_html(global_market_ytd, cn_sector_ytd=None):
                             var rowH = 22;
                             var barH = 13;
                             var padT = 8, padB = 24;
-                            var labelW = mode === 'global' ? 116 : 86;
+                            var padL = 8, padR = 8;
+                            var minLbl = mode === 'global' ? 114 : 84;
                             var valPadL = 56, valPadR = 56;
-                            var plotL = labelW + 10;
-                            var plotR = W - 10;
                             var H = padT + n * rowH + padB;
 
                             var rawMax = 0, rawMin = 0;
@@ -1206,12 +1205,25 @@ def _build_global_market_ytd_html(global_market_ytd, cn_sector_ytd=None):
                             var xMin = rawMin < 0 ? Math.floor(rawMin / step) * step : 0;
                             if (xMax === 0 && xMin === 0) xMax = 10;
 
-                            var barAreaL = plotL + (xMin < 0 ? valPadL : 6);
-                            var barAreaR = plotR - (xMax > 0 ? valPadR : 6);
-                            var barAreaW = Math.max(80, barAreaR - barAreaL);
-                            var span = (xMax - xMin) || 1;
-                            function xOf(v) {{ return barAreaL + ((v - xMin) / span) * barAreaW; }}
-                            var x0 = xOf(0);
+                            var leftSpan = Math.abs(xMin);
+                            var rightSpan = xMax;
+                            var span = (leftSpan + rightSpan) || 1;
+                            var x0, scale;
+                            if (leftSpan === 0) {{
+                                x0 = minLbl + 12;
+                                scale = Math.max(1, (W - padR - valPadR - x0) / rightSpan);
+                            }} else if (rightSpan === 0) {{
+                                x0 = W - minLbl - 12;
+                                scale = Math.max(1, (x0 - padL - valPadL) / leftSpan);
+                            }} else {{
+                                var availW = Math.max(100, W - padL - padR - valPadL - valPadR);
+                                var rawX0 = (padL + valPadL) + (leftSpan / span) * availW;
+                                x0 = Math.max(minLbl + 12, Math.min(W - minLbl - 12, rawX0));
+                                var sL = (x0 - padL - valPadL) / leftSpan;
+                                var sR = (W - padR - valPadR - x0) / rightSpan;
+                                scale = Math.max(0.5, Math.min(sL, sR));
+                            }}
+                            function xOf(v) {{ return x0 + v * scale; }}
 
                             var grid = '';
                             var tStart = Math.ceil(xMin / step) * step;
@@ -1240,11 +1252,14 @@ def _build_global_market_ytd_html(global_market_ytd, cn_sector_ytd=None):
                                 var signTxt = (v > 0 ? '+' : '') + v.toFixed(2) + '%';
                                 var txtX = isUp ? (bx + bw + 5) : (bx - 5);
                                 var txtAnchor = isUp ? 'start' : 'end';
+                                // >0% 名称放 0% 轴左侧，<=0% 放 0% 轴右侧
+                                var lblX = isUp ? (x0 - 8) : (x0 + 8);
+                                var lblAnchor = isUp ? 'end' : 'start';
                                 var cy = ry + rowH / 2 + 4;
 
                                 rows += '<g class="gm-row" data-idx="' + j + '">' +
                                     '<rect class="gm-hi" x="0" y="' + ry.toFixed(1) + '" width="' + W + '" height="' + rowH + '" rx="3"/>' +
-                                    '<text class="gm-cat" x="' + labelW + '" y="' + cy.toFixed(1) + '" text-anchor="end" font-size="11.5" font-weight="500">' + esc(d.label) + '</text>' +
+                                    '<text class="gm-cat" x="' + lblX.toFixed(1) + '" y="' + cy.toFixed(1) + '" text-anchor="' + lblAnchor + '" font-size="11.5" font-weight="500">' + esc(d.label) + '</text>' +
                                     '<rect class="gm-bar' + tone + '" x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + barH + '" rx="2.5"/>' +
                                     '<text class="gm-val' + tone + '" x="' + txtX.toFixed(1) + '" y="' + cy.toFixed(1) + '" text-anchor="' + txtAnchor + '" font-size="11" font-weight="600" ' +
                                         'font-variant-numeric="tabular-nums">' + signTxt + '</text>' +
