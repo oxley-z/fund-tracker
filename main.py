@@ -3922,6 +3922,8 @@ def fetch_index_annual_drawdown():
         print(f"📉 年内最大回撤: 更新 {refreshed}/{len(ANNUAL_DD_TARGETS)} 条")
     else:
         print("📉 年内最大回撤: 本轮未取到新数据，使用本地缓存")
+        if not result["items"] and cached_items:
+            return cached
     _write_index_daily_weekly(weekly_items)
     return result
 
@@ -20825,8 +20827,8 @@ def main():
         try:
             index_annual_drawdown = fut_annual_dd.result(timeout=180)
         except Exception as e:
-            print(f"⚠️ 年内最大回撤抓取失败: {e}")
-            index_annual_drawdown = {}
+            print(f"⚠️ 年内最大回撤抓取失败，本轮沿用本地缓存: {_brief_error(e)}")
+            index_annual_drawdown = _read_annual_dd_cache()
 
         try:
             fed_monitor = fut_fed.result(timeout=60)
