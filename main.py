@@ -175,6 +175,7 @@ CFTC_DASHBOARD_FILE = "web/cftc_dashboard.html"
 DUAL_DASHBOARD_FILE = "web/dual_final_dashboard.html"
 HOUSING_DASHBOARD_FILE = "web/housing_dashboard.html"
 STORAGE_DASHBOARD_FILE = "web/storage_dashboard.html"
+FED_RATE_DASHBOARD_FILE = "web/fed_rate_dashboard.html"
 
 INDEX_NAMES = {
     "NDX": "纳斯达克100指数",
@@ -15018,11 +15019,12 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             <button class="nav-tab-btn" data-view="allAssetView"><span class="tab-ico">📊</span>CFTC资产数据</button>
             <button class="nav-tab-btn" data-view="dualView"><span class="tab-ico">📈</span>ETF份额看板</button>
             <div class="nav-dropdown">
-                <button class="nav-tab-btn" id="otherNavTab" data-view="housingView" type="button" title="悬停查看子项：房价 / 存储"><span class="tab-ico">🗂️</span>其他 ▾</button>
+                <button class="nav-tab-btn" id="otherNavTab" data-view="housingView" type="button" title="悬停查看子项：房价 / 存储 / 美联储利率"><span class="tab-ico">🗂️</span>其他 ▾</button>
                 <div class="nav-dropdown-menu">
                     <div class="nav-dropdown-panel">
                         <button class="nav-dropdown-item" data-view="housingView" type="button">🏠 房价</button>
                         <button class="nav-dropdown-item" data-view="storageView" type="button">💾 存储</button>
+                        <button class="nav-dropdown-item" data-view="fedRateView" type="button">🏦 美联储利率</button>
                     </div>
                 </div>
             </div>
@@ -15564,6 +15566,25 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             </div>
         </section>
 
+        <!-- ★ 视图 6c：其他 → 美联储利率（美联储加降息周期与全球主要指数走势面板） -->
+        <section id="fedRateView" class="view-pane">
+            <div class="asset-iframe-wrap">
+                <div class="asset-iframe-bar">
+                    <span>📱 美联储加息/降息周期与全球主要指数走势面板</span>
+                    <a href="{FED_RATE_DASHBOARD_FILE}" target="_blank" rel="noopener">新窗口打开 ↗</a>
+                </div>
+                <div class="asset-iframe-loading" id="fedRateIframeLoading">⏳ 正在加载美联储利率周期面板...</div>
+                <iframe
+                    id="fedRateFrame"
+                    data-src="{FED_RATE_DASHBOARD_FILE}"
+                    title="美联储利率周期与全球主要指数走势面板"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                    sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
+                ></iframe>
+            </div>
+        </section>
+
     </main>
 
     <!-- 基金详情浮窗：持仓 / 持有人结构 / 国家地区 / 年度收益 / 走势图 -->
@@ -15810,12 +15831,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             return detailMorePromise;
         }}
 
-        // ★ 内嵌面板（CFTC / 沪深宽基ETF / 房价超级K线 / 存储周期）懒加载 + 主题联动
+        // ★ 内嵌面板（CFTC / 沪深宽基ETF / 房价超级K线 / 存储周期 / 美联储利率）懒加载 + 主题联动
         const EMBED_FRAMES = {{
             allAssetView: {{ frameId: 'cftcFrame',    loadingId: 'assetIframeLoading' }},
             dualView:     {{ frameId: 'dualFrame',    loadingId: 'dualIframeLoading' }},
             housingView:  {{ frameId: 'housingFrame', loadingId: 'housingIframeLoading' }},
-            storageView:  {{ frameId: 'storageFrame', loadingId: 'storageIframeLoading' }}
+            storageView:  {{ frameId: 'storageFrame', loadingId: 'storageIframeLoading' }},
+            fedRateView:  {{ frameId: 'fedRateFrame', loadingId: 'fedRateIframeLoading' }}
         }};
         function iframeThemedSrc(frameId) {{
             const frame = document.getElementById(frameId);
@@ -15835,7 +15857,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             Object.values(EMBED_FRAMES).forEach(cfg => syncIframeTheme(cfg.frameId, theme));
         }}
 
-        const OTHER_SUB_VIEWS = new Set(['housingView', 'storageView']);
+        const OTHER_SUB_VIEWS = new Set(['housingView', 'storageView', 'fedRateView']);
         function activateView(viewId, directBtn) {{
             document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
             document.querySelectorAll('.nav-dropdown-item').forEach(i => {{

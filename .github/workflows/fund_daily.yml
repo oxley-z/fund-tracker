@@ -85,6 +85,12 @@ jobs:
         continue-on-error: true
         run: python -u storage_dashboard.py
 
+      # ★ 美联储利率周期与全球主要指数走势看板
+      - name: Rebuild Fed Rate Cycle Dashboard
+        id: fed_rate
+        continue-on-error: true
+        run: python -u fed_rate_dashboard.py
+
       # 运行基金主程序，生成 index.html
       - name: Generate Main Fund Dashboard
         run: |
@@ -102,7 +108,7 @@ jobs:
         run: |
           bash .github/scripts/commit_and_push.sh \
             "chore(data): update macro history & holdings cache" \
-            data/ web/storage_dashboard.html
+            data/ web/storage_dashboard.html web/fed_rate_dashboard.html
 
       # ★ 盘中行情快照：gh-pages 是「全量覆盖」的站点快照，
       #   如果工作区里没有 live_quotes.json，下面的 --delete 同步会把它一起删掉，
