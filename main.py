@@ -16029,12 +16029,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             storageView:  {{ frameId: 'storageFrame', loadingId: 'storageIframeLoading' }},
             fedRateView:  {{ frameId: 'fedRateFrame', loadingId: 'fedRateIframeLoading' }}
         }};
+        const PAGE_LOAD_TS = String(Date.now());
         function iframeThemedSrc(frameId) {{
             const frame = document.getElementById(frameId);
             if (!frame) return '';
             const base = (frame.getAttribute('data-src') || '').split('?')[0];
             const theme = document.documentElement.getAttribute('data-theme') || 'light';
-            return base + '?theme=' + encodeURIComponent(theme);
+            return base + '?theme=' + encodeURIComponent(theme) + '&_t=' + PAGE_LOAD_TS;
         }}
         function syncIframeTheme(frameId, theme) {{
             const frame = document.getElementById(frameId);
