@@ -1,18 +1,18 @@
 {
   "year": 2026,
-  "saved_date": "2026-12-18",
-  "updated_at": "2026-12-18 02:23:37",
-  "latest_date": "2026-12-17",
+  "saved_date": "2026-12-19",
+  "updated_at": "2026-12-19 02:05:24",
+  "latest_date": "2026-12-18",
   "items": [
     {
       "key": "twii",
       "market": "中国台湾",
       "index_name": "台湾加权",
       "source": "yahoo:^TWII",
-      "ytd_pct": 27.29,
-      "latest_close": 36866.52,
+      "ytd_pct": 32.12,
+      "latest_close": 38267.23,
       "prev_close": 28963.6,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "prev_date": "2025-12-31"
     },
     {
@@ -20,10 +20,10 @@
       "market": "挪威",
       "index_name": "挪威OSEBX",
       "source": "yahoo:OSEBX.OL",
-      "ytd_pct": 23.02,
-      "latest_close": 2076.26,
+      "ytd_pct": 24.63,
+      "latest_close": 2103.42,
       "prev_close": 1687.77,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
     },
     {
@@ -31,10 +31,10 @@
       "market": "韩国",
       "index_name": "韩国KOSPI",
       "source": "yahoo:^KS11",
-      "ytd_pct": 19.59,
-      "latest_close": 5039.69,
+      "ytd_pct": 22.29,
+      "latest_close": 5153.66,
       "prev_close": 4214.17,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "prev_date": "2025-12-30"
     },
     {
@@ -42,21 +42,32 @@
       "market": "比利时",
       "index_name": "比利时BEL20",
       "source": "yahoo:^BFX",
-      "ytd_pct": 18.8,
-      "latest_close": 6033.39,
+      "ytd_pct": 19.61,
+      "latest_close": 6074.23,
       "prev_close": 5078.43,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
+    },
+    {
+      "key": "n225",
+      "market": "日本",
+      "index_name": "日经225",
+      "source": "yahoo:^N225",
+      "ytd_pct": 18.73,
+      "latest_close": 59765.96,
+      "prev_close": 50339.48,
+      "latest_date": "2026-12-17",
+      "prev_date": "2025-12-30"
     },
     {
       "key": "aex",
       "market": "荷兰",
       "index_name": "荷兰AEX",
       "source": "yahoo:^AEX",
-      "ytd_pct": 15.84,
-      "latest_close": 1102.0,
+      "ytd_pct": 17.39,
+      "latest_close": 1116.69,
       "prev_close": 951.29,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -64,21 +75,10 @@
       "market": "奥地利",
       "index_name": "奥地利ATX",
       "source": "yahoo:^ATX",
-      "ytd_pct": 15.82,
-      "latest_close": 6169.17,
+      "ytd_pct": 16.32,
+      "latest_close": 6195.74,
       "prev_close": 5326.33,
-      "latest_date": "2026-12-17",
-      "prev_date": "2025-12-30"
-    },
-    {
-      "key": "n225",
-      "market": "日本",
-      "index_name": "日经225",
-      "source": "yahoo:^N225",
-      "ytd_pct": 15.28,
-      "latest_close": 58033.11,
-      "prev_close": 50339.48,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
     },
     {
@@ -86,10 +86,10 @@
       "market": "瑞士",
       "index_name": "瑞士SMI",
       "source": "yahoo:^SSMI",
-      "ytd_pct": 10.56,
-      "latest_close": 14667.93,
+      "ytd_pct": 11.63,
+      "latest_close": 14810.32,
       "prev_close": 13267.48,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
     },
     {
@@ -97,10 +97,10 @@
       "market": "意大利",
       "index_name": "富时意大利MIB",
       "source": "yahoo:FTSEMIB.MI",
-      "ytd_pct": 9.57,
-      "latest_close": 49244.13,
+      "ytd_pct": 10.74,
+      "latest_close": 49773.77,
       "prev_close": 44945.0,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
     },
     {
@@ -108,10 +108,10 @@
       "market": "瑞典",
       "index_name": "瑞典OMXSPI",
       "source": "yahoo:^OMXSPI",
-      "ytd_pct": 9.31,
-      "latest_close": 1143.06,
+      "ytd_pct": 10.5,
+      "latest_close": 1155.51,
       "prev_close": 1045.68,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
     },
     {
@@ -119,10 +119,10 @@
       "market": "加拿大",
       "index_name": "加拿大TSX",
       "source": "yahoo:^GSPTSE",
-      "ytd_pct": 9.07,
-      "latest_close": 34587.78,
+      "ytd_pct": 10.01,
+      "latest_close": 34887.57,
       "prev_close": 31712.8,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -130,21 +130,10 @@
       "market": "西班牙",
       "index_name": "西班牙IBEX35",
       "source": "yahoo:^IBEX",
-      "ytd_pct": 8.84,
-      "latest_close": 18838.2,
+      "ytd_pct": 9.8,
+      "latest_close": 19003.5,
       "prev_close": 17307.8,
-      "latest_date": "2026-12-17",
-      "prev_date": "2025-12-31"
-    },
-    {
-      "key": "ftse",
-      "market": "英国",
-      "index_name": "富时100",
-      "source": "yahoo:^FTSE",
-      "ytd_pct": 6.69,
-      "latest_close": 10596.25,
-      "prev_close": 9931.4,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -152,10 +141,21 @@
       "market": "墨西哥",
       "index_name": "墨西哥IPC",
       "source": "yahoo:^MXX",
-      "ytd_pct": 5.71,
-      "latest_close": 67980.13,
+      "ytd_pct": 8.05,
+      "latest_close": 69487.65,
       "prev_close": 64308.29,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
+      "prev_date": "2025-12-31"
+    },
+    {
+      "key": "ftse",
+      "market": "英国",
+      "index_name": "富时100",
+      "source": "yahoo:^FTSE",
+      "ytd_pct": 7.59,
+      "latest_close": 10684.84,
+      "prev_close": 9931.4,
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -163,10 +163,10 @@
       "market": "美国",
       "index_name": "标普500",
       "source": "yahoo:^GSPC",
-      "ytd_pct": 4.91,
-      "latest_close": 7181.57,
+      "ytd_pct": 6.52,
+      "latest_close": 7291.96,
       "prev_close": 6845.5,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -174,10 +174,10 @@
       "market": "美国",
       "index_name": "纳斯达克",
       "source": "yahoo:^IXIC",
-      "ytd_pct": 4.81,
-      "latest_close": 24361.04,
+      "ytd_pct": 6.51,
+      "latest_close": 24754.72,
       "prev_close": 23241.99,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -185,21 +185,32 @@
       "market": "德国",
       "index_name": "德国DAX",
       "source": "yahoo:^GDAXI",
-      "ytd_pct": 2.8,
-      "latest_close": 25175.51,
+      "ytd_pct": 3.98,
+      "latest_close": 25464.88,
       "prev_close": 24490.41,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
+    },
+    {
+      "key": "dji",
+      "market": "美国",
+      "index_name": "道琼斯",
+      "source": "yahoo:^DJI",
+      "ytd_pct": 3.33,
+      "latest_close": 49662.44,
+      "prev_close": 48063.29,
+      "latest_date": "2026-12-18",
+      "prev_date": "2025-12-31"
     },
     {
       "key": "bvsp",
       "market": "巴西",
       "index_name": "巴西IBOV",
       "source": "yahoo:^BVSP",
-      "ytd_pct": 2.43,
-      "latest_close": 165043.55,
+      "ytd_pct": 2.34,
+      "latest_close": 164897.39,
       "prev_close": 161125.0,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-30"
     },
     {
@@ -207,21 +218,21 @@
       "market": "新加坡",
       "index_name": "海峡时报",
       "source": "yahoo:^STI",
-      "ytd_pct": 2.34,
-      "latest_close": 4754.8,
+      "ytd_pct": 0.9,
+      "latest_close": 4687.85,
       "prev_close": 4646.21,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "prev_date": "2025-12-31"
     },
     {
-      "key": "dji",
-      "market": "美国",
-      "index_name": "道琼斯",
-      "source": "yahoo:^DJI",
-      "ytd_pct": 1.73,
-      "latest_close": 48895.3,
-      "prev_close": 48063.29,
-      "latest_date": "2026-12-17",
+      "key": "fchi",
+      "market": "法国",
+      "index_name": "法国CAC40",
+      "source": "yahoo:^FCHI",
+      "ytd_pct": 0.06,
+      "latest_close": 8154.31,
+      "prev_close": 8149.5,
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -236,25 +247,14 @@
       "prev_date": "2025-12-31"
     },
     {
-      "key": "fchi",
-      "market": "法国",
-      "index_name": "法国CAC40",
-      "source": "yahoo:^FCHI",
-      "ytd_pct": -0.92,
-      "latest_close": 8074.45,
-      "prev_close": 8149.5,
-      "latest_date": "2026-12-17",
-      "prev_date": "2025-12-31"
-    },
-    {
       "key": "bsesn",
       "market": "印度",
       "index_name": "印度SENSEX",
       "source": "yahoo:^BSESN",
-      "ytd_pct": -1.99,
-      "latest_close": 83527.41,
+      "ytd_pct": -1.54,
+      "latest_close": 83912.12,
       "prev_close": 85220.6,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "prev_date": "2025-12-31"
     },
     {
@@ -262,10 +262,10 @@
       "market": "中国内地",
       "index_name": "上证指数",
       "source": "yahoo:000001.SS",
-      "ytd_pct": -8.74,
-      "latest_close": 3622.14,
+      "ytd_pct": -8.89,
+      "latest_close": 3616.04,
       "prev_close": 3968.84,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "prev_date": "2025-12-31"
     },
     {
@@ -273,10 +273,10 @@
       "market": "中国香港",
       "index_name": "恒生指数",
       "source": "yahoo:^HSI",
-      "ytd_pct": -14.33,
-      "latest_close": 21956.81,
+      "ytd_pct": -14.66,
+      "latest_close": 21872.67,
       "prev_close": 25630.54,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "prev_date": "2025-12-31"
     },
     {
@@ -284,10 +284,10 @@
       "market": "中国内地",
       "index_name": "深证成指",
       "source": "yahoo:399001.SZ",
-      "ytd_pct": -20.1,
-      "latest_close": 10806.19,
+      "ytd_pct": -20.05,
+      "latest_close": 10813.23,
       "prev_close": 13525.02,
-      "latest_date": "2026-12-16",
+      "latest_date": "2026-12-17",
       "prev_date": "2025-12-31"
     },
     {
