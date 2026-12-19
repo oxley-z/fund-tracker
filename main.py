@@ -2565,7 +2565,8 @@ INDEX_POINT_SOURCE_LABELS = {
 # ===== 指数「年内最大收盘价回撤」=====
 # 口径：每个自然年内，用当年内的收盘价滚动高点算最大回撤（peak 起算点不跨年），
 #      即「年内从阶段高点到之后阶段低点的最大跌幅」，与年度涨跌幅（12/31 对 12/31）不同。
-# 数据源用指数日线（腾讯/新浪），只缓存算好的年度结果，日线本身不入库。
+# 数据源用指数日线（腾讯/新浪/东财）；年度结果与完整日线分别落盘（日线见下方
+# INDEX_DAILY_HISTORY_CACHE）。
 ANNUAL_DD_CACHE = os.path.join("data", "index_annual_drawdown.json")
 ANNUAL_DD_CACHE_VERSION = 1
 ANNUAL_DD_START_YEAR = 2000          # 与「指数历年回报（2000 年至今）」对齐
@@ -2575,6 +2576,9 @@ ANNUAL_DD_MIN_BARS = 5               # 年内有效交易日少于该值则不�
 # 单独存盘是因为估值图需要的是「2000 年起的点位」，而 index_point_history 只有
 # 与 PE 日期对齐后的 2016 年起片段。
 INDEX_DAILY_WEEKLY_CACHE = os.path.join("data", "index_daily_weekly.json")
+# 指数完整日线快照（2000 年起）：年内回撤抓取本来就会拉全量日线，顺手整段落盘，
+# 供「指数历年回报」点击年度查看每个交易日走势的弹窗使用；周线快照仍保留给估值图。
+INDEX_DAILY_HISTORY_CACHE = os.path.join("data", "index_daily_history.json")
 ANNUAL_DD_TARGETS = {
     # 坑：东财 100.NDX 实际返回的是纳斯达克综合指数（2000-03-10 收盘 5048.62，
     # 那是综合指数的历史高点），与卡片上的「纳指100」不同标的，只能走腾讯/新浪的 .NDX
@@ -3828,6 +3832,72 @@ def _write_index_daily_weekly(items):
         print(f"    ⚠️ 指数周线缓存写入失败: {e}")
 
 
+def _read_index_daily_history():
+    try:
+        with open(INDEX_DAILY_HISTORY_CACHE, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        items = (data or {}).get("items") or {}
+        return items if isinstance(items, dict) else {}
+    except Exception:
+        return {}
+
+
+def _write_index_daily_history(items):
+    if not items:
+        return
+    try:
+        os.makedirs(os.path.dirname(INDEX_DAILY_HISTORY_CACHE) or ".", exist_ok=True)
+        payload = {
+            "generated_at": now_beijing().strftime("%Y-%m-%d %H:%M:%S"),
+            "items": items,
+        }
+        tmp = INDEX_DAILY_HISTORY_CACHE + ".tmp"
+        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+        os.replace(tmp, INDEX_DAILY_HISTORY_CACHE)
+    except Exception as e:
+        print(f"    ⚠️ 指数日线缓存写入失败: {e}")
+
+
+def _merge_daily_history_points(old_points, new_points):
+    """按日期合并日线（新数据覆盖同日旧值），只保留 2000 年起的有效收盘价。"""
+    by_date = {}
+    for row in list(old_points or []) + list(new_points or []):
+        try:
+            date_str = str(row[0])[:10]
+            value = float(row[1])
+        except (IndexError, TypeError, ValueError):
+            continue
+        if len(date_str) < 10 or value <= 0:
+            continue
+        try:
+            if int(date_str[:4]) < ANNUAL_DD_START_YEAR:
+                continue
+        except ValueError:
+            continue
+        by_date[date_str] = [date_str, round(value, 2)]
+    return [v for _d, v in sorted(by_date.items())]
+
+
+def _group_index_points_by_year(items):
+    """按指数、年份分组日线序列 → {指数: {年: [[MM-DD, 收盘], ...]}}。"""
+    grouped = {}
+    for _name, _item in (items or {}).items():
+        _by_year = {}
+        for _row in ((_item or {}).get("points") or []):
+            try:
+                _d = str(_row[0])
+                _v = float(_row[1])
+            except (IndexError, TypeError, ValueError):
+                continue
+            if len(_d) < 10 or _v <= 0:
+                continue
+            _by_year.setdefault(_d[:4], []).append([_d[5:10], round(_v, 2)])
+        if _by_year:
+            grouped[_name] = _by_year
+    return grouped
+
+
 def _fetch_annual_dd_daily(sources):
     """按配置顺序抓指数日线，拿到足够长的序列就返回 (points, 来源)。"""
     beg = f"{ANNUAL_DD_START_YEAR}0101"
@@ -3864,7 +3934,7 @@ def fetch_index_annual_drawdown():
     cached_day = str(cached.get("generated_at") or "")[:10]
     if (not REFRESH_HISTORY and version_ok and cached_items
             and cached_day == now_beijing().strftime("%Y-%m-%d")
-            and _read_index_daily_weekly()):
+            and _read_index_daily_weekly() and _read_index_daily_history()):
         print("📉 年内最大回撤: 命中当日缓存，跳过网络请求")
         return cached
 
@@ -3874,6 +3944,8 @@ def fetch_index_annual_drawdown():
         "items": {},
     }
     weekly_items = dict(_read_index_daily_weekly())
+    daily_history_items = dict(_read_index_daily_history())
+    daily_updated = False
     refreshed = 0
     for name, sources in ANNUAL_DD_TARGETS.items():
         old = cached_items.get(name) or {}
@@ -3885,6 +3957,15 @@ def fetch_index_annual_drawdown():
                 result["items"][name] = old
                 print(f"    [warn] 年内回撤 {name} 数据源全失败，沿用缓存")
             continue
+
+        merged_daily = _merge_daily_history_points(
+            ((daily_history_items.get(name) or {}).get("points") or []), daily)
+        if merged_daily:
+            daily_history_items[name] = {
+                "source": used_source or (daily_history_items.get(name) or {}).get("source") or "",
+                "points": merged_daily,
+            }
+            daily_updated = True
 
         fresh_years = _annual_mdd_from_points(daily)
         if not fresh_years:
@@ -3925,6 +4006,8 @@ def fetch_index_annual_drawdown():
         if not result["items"] and cached_items:
             return cached
     _write_index_daily_weekly(weekly_items)
+    if daily_updated:
+        _write_index_daily_history(daily_history_items)
     return result
 
 
@@ -9690,23 +9773,17 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     else:
         index_annual_update_time = now_beijing().strftime("%Y-%m-%d %H:%M")
 
-    # ===== 年内周线走势：周采样快照（data/index_daily_weekly.json）按指数、年份分组 =====
+    # ===== 年内日线走势：日线快照（data/index_daily_history.json）按指数、年份分组 =====
     # 供「点击热力图年份 / 柱状图柱体 → 查看该年度指数走势」弹窗使用；日期只留 MM-DD。
+    # 日线缓存缺失时退回周采样快照 data/index_daily_weekly.json（旧数据兜底）。
+    _index_daily_by_year = {}
     _index_weekly_by_year = {}
     try:
-        for _wname, _witem in (_read_index_daily_weekly() or {}).items():
-            _by_year = {}
-            for _row in (_witem.get("points") or []):
-                try:
-                    _d = str(_row[0])
-                    _v = float(_row[1])
-                except (IndexError, TypeError, ValueError):
-                    continue
-                if len(_d) < 10 or _v <= 0:
-                    continue
-                _by_year.setdefault(_d[:4], []).append([_d[5:], round(_v, 2)])
-            if _by_year:
-                _index_weekly_by_year[_wname] = _by_year
+        _index_daily_by_year = _group_index_points_by_year(_read_index_daily_history())
+    except Exception:
+        _index_daily_by_year = {}
+    try:
+        _index_weekly_by_year = _group_index_points_by_year(_read_index_daily_weekly())
     except Exception:
         _index_weekly_by_year = {}
 
@@ -9781,14 +9858,15 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 ensure_ascii=False
             )
 
-            # ===== 年度走势：{年份: {p: 年度涨跌, c: 年末收盘, d: [[MM-DD, 周收盘], ...]}} =====
+            # ===== 年度走势：{年份: {p: 年度涨跌, c: 年末收盘, d: [[MM-DD, 日收盘], ...]}} =====
             _yearly_trend = {}
-            _weekly_years = _index_weekly_by_year.get(idx_name) or {}
+            _trend_years = (_index_daily_by_year.get(idx_name)
+                            or _index_weekly_by_year.get(idx_name) or {})
             for _row in yearly_data:
                 _ykey = str(_row.get("year", ""))
                 if not _ykey:
                     continue
-                _pts = _weekly_years.get(_ykey) or []
+                _pts = _trend_years.get(_ykey) or []
                 if not _pts:
                     continue
                 _yearly_trend[_ykey] = {
@@ -14632,6 +14710,24 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
 
         /* ===== 指数历年回报 - 年度走势（点击热力图/柱状图年度弹窗）===== */
+        .modal-card.annual-trend-card {{
+            width: 92%;
+            max-width: 1120px;
+        }}
+        .annual-trend-chart {{
+            height: clamp(360px, 58vh, 520px);
+            width: 100%;
+            position: relative;
+        }}
+        @media (max-width: 768px) {{
+            .modal-card.annual-trend-card {{
+                width: 95%;
+                max-width: 780px;
+            }}
+            .annual-trend-chart {{
+                height: 320px;
+            }}
+        }}
         .annual-trend-hint {{
             margin-top: 8px;
             font-size: 10.5px;
@@ -15849,17 +15945,17 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
     <!-- 指数年度走势弹窗：点击「指数历年回报」热力图年份格子 / 柱状图柱体时打开 -->
     <div class="modal-overlay" id="annualTrendModal">
-        <div class="modal-card" style="max-width: 780px;">
+        <div class="modal-card annual-trend-card">
             <div class="modal-header">
                 <h3 id="annualTrendTitle">📈 年度走势</h3>
                 <button class="modal-close" id="annualTrendClose" title="关闭">&times;</button>
             </div>
             <div class="modal-body">
                 <div class="annual-trend-meta" id="annualTrendMeta"></div>
-                <div style="height: 320px; width: 100%; position: relative;">
+                <div class="annual-trend-chart">
                     <canvas id="annualTrendCanvas"></canvas>
                 </div>
-                <div class="annual-trend-foot" id="annualTrendNote">数据为周收盘点位（每周最后一个交易日）· 点击遮罩或按 Esc 关闭</div>
+                <div class="annual-trend-foot" id="annualTrendNote">数据为每个交易日收盘点位 · 点击遮罩或按 Esc 关闭</div>
             </div>
         </div>
     </div>
@@ -16451,7 +16547,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 }}
                 if (pts.length) {{
                     metaHtml += '<span class="annual-trend-sub">' + year + '-' + pts[0][0] + ' ~ ' + year + '-' + pts[pts.length - 1][0]
-                        + ' · ' + pts.length + ' 个周采样点</span>';
+                        + ' · ' + pts.length + ' 个交易日</span>';
                 }}
                 metaEl.innerHTML = metaHtml;
 
@@ -16462,14 +16558,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 modal.classList.add('show');
 
                 if (!pts.length) {{
-                    noteEl.textContent = '该年度暂无周线走势数据（指数周线自 2000 年起、各指数起点不同）· 点击遮罩或按 Esc 关闭';
+                    noteEl.textContent = '该年度暂无日线走势数据（指数日线自 2000 年起、各指数起点不同）· 点击遮罩或按 Esc 关闭';
                     return;
                 }}
                 if (typeof Chart === 'undefined') {{
                     noteEl.textContent = '图表组件尚未加载完成，请稍候再点年度重试';
                     return;
                 }}
-                noteEl.textContent = '数据为周收盘点位（每周最后一个交易日）· 点击遮罩或按 Esc 关闭';
+                noteEl.textContent = '数据为每个交易日收盘点位 · 点击遮罩或按 Esc 关闭';
 
                 const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
                 const textColor = isDark ? '#b9c0c8' : '#5f6368';
@@ -16494,7 +16590,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                             pointRadius: 0,
                             pointHoverRadius: 4,
                             pointHoverBackgroundColor: lineColor,
-                            tension: 0.25,
+                            tension: 0.15,
                             fill: true,
                             spanGaps: true
                         }}]
@@ -16516,7 +16612,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                                         const pct = firstVal ? (v / firstVal - 1) * 100 : 0;
                                         return [
                                             '收盘点位: ' + v.toLocaleString(undefined, {{ maximumFractionDigits: 2 }}),
-                                            '较首周: ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%'
+                                            '较首日: ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%'
                                         ];
                                     }}
                                 }}
