@@ -443,7 +443,7 @@
         <p>单位：亿份 · 正数净申购，负数净赎回</p>
       </div>
       <div class="rng" id="rngDelta" data-target="delta">
-        <button data-n="60">近3月</button><button data-n="120">近6月</button><button data-n="242" class="on">近1年</button>
+        <button data-n="60">近3月</button><button data-n="120" class="on">近6月</button><button data-n="242">近1年</button>
       </div>
     </div>
     <div class="chartbox" id="chartDelta"><div class="chart-tip"></div></div>
@@ -456,7 +456,7 @@
         <p>区间首日 = 100 · 高于 100 为估算净加仓</p>
       </div>
       <div class="rng" id="rngIndex" data-target="index">
-        <button data-n="60">近3月</button><button data-n="120">近6月</button><button data-n="242" class="on">近1年</button>
+        <button data-n="60">近3月</button><button data-n="120" class="on">近6月</button><button data-n="242">近1年</button>
       </div>
     </div>
     <div class="chartbox" id="chartIndex"><div class="chart-tip"></div></div>
@@ -473,8 +473,8 @@
           在图表顶部空白处横向拖动可框选区间，查看该区间合计</p>
       </div>
       <div class="rng" id="rngAmt">
-        <button data-n="M1">近1月</button><button data-n="M3">近3月</button><button data-n="M6">近6月</button>
-        <button data-n="Y1">近1年</button><button data-n="Y3">近3年</button><button data-n="ALL" class="on">全部</button>
+        <button data-n="M1">近1月</button><button data-n="M3">近3月</button><button data-n="M6" class="on">近6月</button>
+        <button data-n="Y1">近1年</button><button data-n="Y3">近3年</button><button data-n="ALL">全部</button>
       </div>
     </div>
     <div class="sel-bar"><span class="sel-badge" id="selAmt"></span></div>
@@ -492,8 +492,8 @@
           在图表顶部空白处横向拖动可框选区间，查看该区间净流入合计</p>
       </div>
       <div class="rng" id="rngNet">
-        <button data-n="M1">近1月</button><button data-n="M3">近3月</button><button data-n="M6">近6月</button>
-        <button data-n="Y1">近1年</button><button data-n="Y3">近3年</button><button data-n="ALL" class="on">全部</button>
+        <button data-n="M1">近1月</button><button data-n="M3">近3月</button><button data-n="M6" class="on">近6月</button>
+        <button data-n="Y1">近1年</button><button data-n="Y3">近3年</button><button data-n="ALL">全部</button>
       </div>
     </div>
     <div class="sel-bar"><span class="sel-badge" id="selNet"></span></div>
@@ -515,7 +515,7 @@
       <select class="fsel" id="focusSel" title="只看某一只 ETF（与上证指数叠加）"></select>
       <div class="segmented" id="rangeCtrl">
         <button data-v="M1">近1月</button><button data-v="M3">近3月</button>
-        <button data-v="M6">近6月</button><button data-v="Y1" class="active">近1年</button>
+        <button data-v="M6" class="active">近6月</button><button data-v="Y1">近1年</button>
         <button data-v="Y2">近2年</button><button data-v="Y3">近3年</button>
         <button data-v="ALL">全部</button>
       </div>
@@ -639,8 +639,8 @@
       <span class="clabel">区间</span>
       <div class="crange" id="crRange">
         <button data-n="30">近1月</button>
-        <button data-n="90" class="on">近3月</button>
-        <button data-n="180">近6月</button>
+        <button data-n="90">近3月</button>
+        <button data-n="180" class="on">近6月</button>
         <button data-n="365">近1年</button>
         <button data-n="0">全部</button>
       </div>
@@ -996,12 +996,12 @@ var SNAP = {"dates":["2023-01-03","2023-01-04","2023-01-05","2023-01-06","2023-0
   }
 
   // ============ 份额序列（前值顺延） ============
-  var RANGE = {delta:242, index:242};
+  var RANGE = {delta:120, index:120};
 
   function seriesData(n){
     var H = SNAP.shares || {}, dates = SNAP.dates || [];
     if(dates.length < 2) return null;
-    n = Math.max(8, Math.min(n || 242, dates.length - 1));
+    n = Math.max(8, Math.min(n || 120, dates.length - 1));
     var wd = dates.slice(Math.max(0, dates.length - 1 - n));
     // 只统计区间首尾都有份额的标的：中途上市/补数会让「池内总份额」凭空跳变，
     // 那不是申赎，必须剔除，否则加仓指数会出现假台阶
@@ -1187,7 +1187,7 @@ var SNAP = {"dates":["2023-01-03","2023-01-04","2023-01-05","2023-01-06","2023-0
     eth:{label:'以太坊现货 ETF', tick:'ETH', color:'#627eea'}
   };
   var CR_NEG = '#3fb950';          // 净赎回：统一绿色，与 A 股「跌绿」一致
-  var crWin = 90;
+  var crWin = 180;
 
   function crData(key){
     var o = (SNAP.crypto || {})[key];
@@ -1409,7 +1409,7 @@ var SNAP = {"dates":["2023-01-03","2023-01-04","2023-01-05","2023-01-06","2023-0
     net:{host:'svgNet', box:'chartNet', badge:'selNet', key:'net', label:'净流入', unit:'亿元', note:'netNote'}
   };
   var TR_WIN = {M1:23, M3:66, M6:130, Y1:250, Y3:750, ALL:1e9};
-  var trSt = {amt:{win:'ALL', sel:null}, net:{win:'ALL', sel:null}};
+  var trSt = {amt:{win:'M6', sel:null}, net:{win:'M6', sel:null}};
 
   function trSlice(key){
     var T = SNAP.trend;
@@ -1655,13 +1655,13 @@ var SNAP = {"dates":["2023-01-03","2023-01-04","2023-01-05","2023-01-06","2023-0
   }
 
   // ============ 份额走势（Plotly） ============
-  var st = {range:'Y1', mode:'ABS', index:true, hidden:{}, focus:null};
+  var st = {range:'M6', mode:'ABS', index:true, hidden:{}, focus:null};
   // 单位为「交易日」，不是自然日：一月按 21 日、一年按 250 日折算
   // （近1周/近2周已按需求移除：样本点太少，20 条线在 5~10 个点上几乎不可读）
   var RLEN = {M1:21, M3:63, M6:126, Y1:250, Y2:500, Y3:750, ALL:1e9};
 
   function startIdx(){
-    var n = Math.min(RLEN[st.range] || 250, SNAP.dates.length);
+    var n = Math.min(RLEN[st.range] || 126, SNAP.dates.length);
     return Math.max(0, SNAP.dates.length - n);
   }
   function activeCodes(){

@@ -23560,6 +23560,23 @@
                 for (let k = dates.length - 1; k >= 0; k--) {
                     const d = dates[k];
                     let tds = '<td class="fcmp-label fcmp-val">' + esc(d) + '</td>';
+                    // 每日「优」按当日涨跌判定（不同基金净值绝对值不可比）：
+                    // 统一按界面展示精度（2 位小数）比较，避免两格都显示 +0.29% 却只标一个；
+                    // 至少两只基金有当日涨跌才标注；并列最优全部标，全部相同则不标
+                    const dayChgs = codes.map(function (code, i) {
+                        const m = maps[i];
+                        const cell = m ? m.get(d) : null;
+                        return (cell && cell.chg != null && isFinite(cell.chg))
+                            ? Number(cell.chg.toFixed(2)) : null;
+                    });
+                    const validChgs = dayChgs.filter(function (v) { return v != null; });
+                    let dayBest = null;
+                    if (validChgs.length >= 2) {
+                        const mx = Math.max.apply(null, validChgs);
+                        let allSame = true;
+                        validChgs.forEach(function (v) { if (Math.abs(v - mx) > 1e-9) allSame = false; });
+                        if (!allSame) dayBest = mx;
+                    }
                     codes.forEach(function (code, i) {
                         const m = maps[i];
                         const cell = m ? m.get(d) : null;
@@ -23567,9 +23584,13 @@
                             tds += '<td class="fcmp-val fcmp-sub">--</td>';
                             return;
                         }
+                        const isBest = dayBest != null && dayChgs[i] != null && Math.abs(dayChgs[i] - dayBest) <= 1e-9;
                         const cls = cell.chg == null ? '' : (cell.chg > 0 ? 'gain-positive' : (cell.chg < 0 ? 'gain-negative' : ''));
                         const sign = (cell.chg != null && cell.chg > 0) ? '+' : '';
-                        tds += '<td class="fcmp-val">' + cell.nav.toFixed(4)
+                        tds += '<td class="fcmp-val' + (isBest ? ' fcmp-best' : '') + '"'
+                            + (isBest ? ' title="当日涨跌更优"' : '') + '>'
+                            + (isBest ? '<i class="fcmp-best-tag">优</i>' : '')
+                            + cell.nav.toFixed(4)
                             + (cell.chg == null ? ''
                                 : '<div class="fcmp-sub ' + cls + '">' + sign + cell.chg.toFixed(2) + '%</div>')
                             + '</td>';
@@ -23580,7 +23601,7 @@
 
                 if (note) {
                     note.textContent = dates[0] + ' ~ ' + dates[dates.length - 1]
-                        + ' · ' + dates.length + ' 个交易日（新→旧）';
+                        + ' · ' + dates.length + ' 个交易日（新→旧）· 每日「优」为当日涨跌更优';
                 }
                 // 自定义日期的上下限取自数据本身，避免选到空区间
                 const startEl = document.getElementById('cmpNavStart');
