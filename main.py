@@ -9429,22 +9429,22 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 <table id="qdiiTable">
                     <thead>
                         <tr>
-                            <th style="width:52px;"  data-sort="text" data-col="0">代码 <span class="sort-icon">⇅</span></th>
-                            <th style="width:160px;" data-sort="text" data-col="1">基金简称 <span class="sort-icon">⇅</span></th>
-                            <th style="width:76px;"  data-sort="text" data-col="2">跟踪标的 <span class="sort-icon">⇅</span></th>
-                            <th style="width:80px;"  data-sort="text" data-col="3">申购状态 <span class="sort-icon">⇅</span></th>
-                            <th style="width:84px;"  data-sort="num"  data-col="4">日累计限额 <span class="sort-icon">⇅</span></th>
-                            <th style="width:68px;"  data-sort="num"  data-col="5">今年内 <span class="sort-icon">⇅</span></th>
-                            <th style="width:68px;"  data-sort="num"  data-col="6">近一年 <span class="sort-icon">⇅</span></th>
-                            <th style="width:68px;"  data-sort="num"  data-col="7">近三年 <span class="sort-icon">⇅</span></th>
-                            <th style="width:68px;"  data-sort="num"  data-col="8">近五年 <span class="sort-icon">⇅</span></th>
-                            <th style="width:68px;"  data-sort="num"  data-col="9">近十年 <span class="sort-icon">⇅</span></th>
-                            <th style="width:82px;"  data-sort="num"  data-col="10">年化跟踪误差 <span class="sort-icon">⇅</span></th>
-                            <th style="width:90px;"  data-sort="num"  data-col="11">夏普比率 <span class="sort-icon">⇅</span></th>
-                            <th style="width:70px;"  data-sort="num"  data-col="12">同类平均 <span class="sort-icon">⇅</span></th>
-                            <th style="width:134px;" data-sort="num"  data-col="13" title="运作费 = 管理费 + 托管费 + 销售服务费">运作费 <span class="sort-icon">⇅</span></th>
-                            <th style="width:68px;"  data-sort="num"  data-col="14">手续费 <span class="sort-icon">⇅</span></th>
-                            <th style="width:74px;"  data-sort="num"  data-col="15">最新规模 <span class="sort-icon">⇅</span></th>
+                            <th style="width:60px;"  data-sort="text" data-col="0">代码 <span class="sort-icon">⇅</span></th>
+                            <th style="width:404px;" data-sort="text" data-col="1">基金简称 <span class="sort-icon">⇅</span></th>
+                            <th style="width:100px;" data-sort="text" data-col="2">跟踪标的 <span class="sort-icon">⇅</span></th>
+                            <th style="width:104px;" data-sort="text" data-col="3">申购状态 <span class="sort-icon">⇅</span></th>
+                            <th style="width:92px;"  data-sort="num"  data-col="4">日累计限额 <span class="sort-icon">⇅</span></th>
+                            <th style="width:74px;"  data-sort="num"  data-col="5">今年内 <span class="sort-icon">⇅</span></th>
+                            <th style="width:74px;"  data-sort="num"  data-col="6">近一年 <span class="sort-icon">⇅</span></th>
+                            <th style="width:74px;"  data-sort="num"  data-col="7">近三年 <span class="sort-icon">⇅</span></th>
+                            <th style="width:74px;"  data-sort="num"  data-col="8">近五年 <span class="sort-icon">⇅</span></th>
+                            <th style="width:74px;"  data-sort="num"  data-col="9">近十年 <span class="sort-icon">⇅</span></th>
+                            <th style="width:100px;" data-sort="num"  data-col="10">年化跟踪误差 <span class="sort-icon">⇅</span></th>
+                            <th style="width:108px;" data-sort="num"  data-col="11">夏普比率 <span class="sort-icon">⇅</span></th>
+                            <th style="width:80px;"  data-sort="num"  data-col="12">同类平均 <span class="sort-icon">⇅</span></th>
+                            <th style="width:112px;" data-sort="num"  data-col="13" title="运作费 = 管理费 + 托管费 + 销售服务费">运作费 <span class="sort-icon">⇅</span></th>
+                            <th style="width:72px;"  data-sort="num"  data-col="14">手续费 <span class="sort-icon">⇅</span></th>
+                            <th style="width:78px;"  data-sort="num"  data-col="15">最新规模 <span class="sort-icon">⇅</span></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -14801,8 +14801,9 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         #qdiiTable {{
             width: 100%;
-            /* 列变多（收益 5 档 + 运作费），给一个下限宽度，不够就横向滚动 */
-            min-width: 1600px;
+            /* 列宽总和 = 1680px（基金简称列 404px 完整显示名称，右侧列按内容所需宽度略收紧）；
+               窗口不够宽时横向滚动 */
+            min-width: 1680px;
             border-collapse: collapse;
             font-size: 12px;
             table-layout: fixed;
@@ -14815,14 +14816,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             font-size: 11px;
             font-weight: 600;
             text-align: left;
-            padding: 12px 10px;
+            padding: 12px 8px;
             border-bottom: 1px solid var(--border);
             white-space: nowrap;
             letter-spacing: 0.3px;
             z-index: 2;
         }}
         #qdiiTable tbody td {{
-            padding: 12px 10px;
+            padding: 12px 8px;
             border-bottom: 1px solid var(--border);
             white-space: nowrap;
             overflow: hidden;
@@ -15160,7 +15161,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             .qdii-search-wrap {{ margin-left: 0; width: 100%; }}
             .qdii-search-wrap input {{ width: 100%; }}
             .qdii-table-wrap {{ max-height: none; }}
-            #qdiiTable {{ min-width: 1020px; font-size: 11px; }}
+            /* 移动端保持与桌面一致的 1680px 列宽（横向滚动），确保基金简称等列不被截断；仅字号与纵向内边距收紧 */
+            #qdiiTable {{ min-width: 1680px; font-size: 11px; }}
             #qdiiTable thead th,
             #qdiiTable tbody td {{ padding: 8px 8px; }}
 
@@ -21131,8 +21133,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 if (!modal) return;
                 modal.classList.add('show');
                 isOpen = true;
-                document.querySelectorAll('.fcmp-period-btn').forEach(function (btn) {{
+                // 只同步上方「对比区间」按钮的选中态；每日净值对比窗口（#cmpNavWindows）的按钮
+                // 使用 data-days，与 period 无关，不能放进同一个选择器里（否则默认的「近5日」高亮会被清掉）
+                document.querySelectorAll('#cmpPeriods .fcmp-period-btn').forEach(function (btn) {{
                     btn.classList.toggle('active', btn.dataset.period === period);
+                }});
+                // 每日净值窗口：按当前 navDays 同步（默认 5 日；自定义日期区间时 navDays=0，全部不高亮）
+                document.querySelectorAll('#cmpNavWindows .fcmp-period-btn').forEach(function (btn) {{
+                    btn.classList.toggle('active', navDays > 0 && parseInt(btn.dataset.days, 10) === navDays);
                 }});
                 render();
             }}
@@ -21233,7 +21241,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         const btn = e.target.closest('.fcmp-period-btn');
                         if (!btn) return;
                         period = btn.dataset.period;
-                        document.querySelectorAll('.fcmp-period-btn').forEach(function (b) {{
+                        // 只在对比区间按钮组内切换高亮，避免清掉每日净值窗口的选中态
+                        periods.querySelectorAll('.fcmp-period-btn').forEach(function (b) {{
                             b.classList.toggle('active', b === btn);
                         }});
                         render();
