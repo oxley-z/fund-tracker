@@ -9123,6 +9123,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     def _badge_html(_letter):
         return f'<span class="sc-letter sc-{_letter.lower()}" title="{_letter} 类份额">{_letter}</span>'
 
+    def _a_share_code(_codes):
+        """近一年 / 误差列只展示 A 类份额：优先取 A 类代码，无 A 类（单份额/无字母）取首个代码。"""
+        for _c in _codes:
+            if _share_letter_for(_res_by_code.get(_c)) == 'A':
+                return _c
+        return _codes[0] if _codes else None
+
     def _multi_cell(_codes, _renderer, _letters):
         """多份额单元格：单一份额直接渲染；多份额横向排布并标注彩色类别字母。"""
         if len(_codes) <= 1:
@@ -9181,35 +9188,39 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         return -4.0
 
     def _row_sort_attrs(_prod_name, _codes):
-        """输出行级排序属性（首份额优先，缺失值留空由前端排到最后）。"""
+        """输出行级排序属性（近一年/误差取 A 类份额口径，缺失值留空由前端排到最后）。"""
         _primary = _res_by_code.get(_codes[0]) if _codes else None
         _s_limit = _limit_sort_val(_primary)
-        _s_fee = _s_y1 = _s_te = None
+        _s_fee = None
         for _c in _codes:
             _rc = _res_by_code.get(_c)
             if not _rc:
                 continue
-            if _s_fee is None:
-                _ft = _clean_none_str(_rc.get('fee_total'))
-                _fv = _rc.get('fee_val')
-                if _ft not in (None, '--', '未知') and _fv is not None:
-                    try:
-                        _s_fee = float(_fv)
-                    except (TypeError, ValueError):
-                        pass
-            if _s_y1 is None and _rc.get('year_gain') is not None:
+            _ft = _clean_none_str(_rc.get('fee_total'))
+            _fv = _rc.get('fee_val')
+            if _ft not in (None, '--', '未知') and _fv is not None:
                 try:
-                    _s_y1 = float(_rc.get('year_gain'))
+                    _s_fee = float(_fv)
+                    break
                 except (TypeError, ValueError):
                     pass
-            if _s_te is None:
-                _n = _pct_str_to_num((( _rc.get('te_data') or {}).get('tracking_error')) or '')
-                if _n is not None:
-                    _s_te = _n
+        _ac = _a_share_code(_codes)
+        _ra = _res_by_code.get(_ac) if _ac else None
+        _s_y1 = _s_te = None
+        if _ra:
+            if _ra.get('year_gain') is not None:
+                try:
+                    _s_y1 = float(_ra.get('year_gain'))
+                except (TypeError, ValueError):
+                    pass
+            _n = _pct_str_to_num(((_ra.get('te_data') or {}).get('tracking_error')) or '')
+            if _n is not None:
+                _s_te = _n
         def _s(v):
             return '' if v is None else repr(v)
         return (
             f' data-name="{html.escape(_prod_name, quote=True)}"'
+            f' data-code="{html.escape(_codes[0] if _codes else "", quote=True)}"'
             f' data-sort-limit="{_s(_s_limit)}"'
             f' data-sort-fee="{_s(_s_fee)}"'
             f' data-sort-y1="{_s(_s_y1)}"'
@@ -9241,10 +9252,12 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
     qdii_limits_html = ['<div class="qdii-container qdii-limits-container">']
     qdii_limits_html.append(
-        '<div class="qdii-limits-note">数据口径：代销与直销暂均采用天天基金单一日累计限额；'
-        '费率 = 运作费（管理费 + 托管费 + 销售服务费）；误差 = 年化跟踪误差。'
-        '同一基金按份额类别归并为一行，类别顺序与限额 / 费率 / 收益一致；点击表头可按该列升 / 降序排序。</div>'
+        '<div class="qdii-limits-note">数据口径：日累计限额采用天天基金单一日累计限额；'
+        '费率 = 运作费（管理费 + 托管费 + 销售服务费）；误差 = 年化跟踪误差；'
+        '近一年、误差列仅展示 A 类份额（无 A 类份额时为单一份额）；费率仍按各份额分列。'
+        '同一基金按份额类别归并为一行，代码按份额顺序以 / 连接；点击表头可按该列升 / 降序排序。</div>'
     )
+    _limits_updated = now_beijing().strftime('%Y-%m-%d %H:%M')
     for _sec in QDII_LIMIT_SECTIONS:
         _row_count = sum(len(p[1]) for p in _sec["products"])
         _bench = _index_1y_cache.get(_sec["index_key"])
@@ -9252,9 +9265,9 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         _rows = []
         _rows.append(
             f'<tr class="limit-bench-row">'
+            f'<td class="limit-cell limit-code-cell"><span class="limit-na">—</span></td>'
             f'<td class="limit-name-cell"><span class="limit-bench-tag">标准</span>'
             f'<span class="limit-bench-name">{html.escape(_sec["benchmark"])}</span></td>'
-            f'<td class="limit-cell"><span class="limit-na">—</span></td>'
             f'<td class="limit-cell"><span class="limit-na">—</span></td>'
             f'<td class="limit-cell"><span class="limit-na">—</span></td>'
             f'<td class="limit-cell">{_bench_1y}</td>'
@@ -9265,8 +9278,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             _letters = [_share_letter_for(_res_by_code.get(_c)) for _c in _codes]
             _shown = [(c, lt) for c, lt in zip(_codes, _letters) if lt]
             _primary = _res_by_code.get(_codes[0])
+            _ac = _a_share_code(_codes)
+            _res_a = _res_by_code.get(_ac) if _ac else None
             _fund_url = f"https://fund.eastmoney.com/{_codes[0]}.html"
             _code_title = " / ".join(_codes)
+            _code_join = '/'.join(_codes)
+            _code_tip = ' / '.join(
+                (f'{lt}:{c}' if lt else c) for c, lt in zip(_codes, _letters)
+            )
             if _shown:
                 _cls_html = '<span class="limit-cls">（' + '/'.join(_badge_html(lt) for _, lt in _shown) + '）</span>'
             else:
@@ -9274,16 +9293,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             _limit_join = _limit_slash_text(_codes)
             if len(_codes) > 1:
                 _fee_html = _multi_cell(_codes, _render_fee, _letters)
-                _y1_html = _multi_cell(_codes, _render_1y, _letters)
-                _te_html = _multi_cell(_codes, _render_te, _letters)
             else:
                 _fee_html = _render_fee(_primary)
-                _y1_html = _render_1y(_primary)
-                _te_html = _render_te(_primary)
+            _y1_html = _render_1y(_res_a)
+            _te_html = _render_te(_res_a)
             _rows.append(
                 f'<tr class="limit-row"{_row_sort_attrs(_prod_name, _codes)}>'
+                f'<td class="limit-cell limit-code-cell" title="{html.escape(_code_tip, quote=True)}">{html.escape(_code_join)}</td>'
                 f'<td class="limit-name-cell"><a href="{_fund_url}" target="_blank" title="{html.escape(_prod_name)}（{html.escape(_code_title)}）">{html.escape(_prod_name)}</a>{_cls_html}</td>'
-                f'<td class="limit-cell limit-slash-cell">{_limit_join}</td>'
                 f'<td class="limit-cell limit-slash-cell">{_limit_join}</td>'
                 f'<td class="limit-cell">{_fee_html}</td>'
                 f'<td class="limit-cell">{_y1_html}</td>'
@@ -9294,18 +9311,21 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         <div class="qdii-table-card qdii-limits-card">
             <div class="qdii-limits-head">
                 <span class="qdii-limits-title">{html.escape(_sec["title"])}</span>
-                <span class="qdii-limits-sub">共 {len(_sec["products"])} 只基金 · {_row_count} 个份额类别</span>
+                <span class="qdii-limits-meta">
+                    <span class="qdii-limits-sub">共 {len(_sec["products"])} 只基金 · {_row_count} 个份额类别</span>
+                    <span class="qdii-limits-updated">🕒 更新于 {_limits_updated}</span>
+                </span>
             </div>
             <div class="qdii-table-wrap qdii-limits-wrap">
                 <table class="limit-table">
                     <thead>
                         <tr>
-                            <th class="limit-th-sort limit-th-name" data-sort="name" style="width:32%;" title="点击按名称排序">名称<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="limit" style="width:11%;" title="点击按代销限额排序">代销<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="limit2" style="width:11%;" title="点击按直销限额排序">直销金额<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="fee" style="width:15%;" title="点击按费率排序">费率<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="y1" style="width:17%;" title="点击按近一年涨跌幅排序">近一年<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="te" style="width:14%;" title="点击按年化跟踪误差排序">误差<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort limit-th-code" data-sort="code" style="width:13%;" title="点击按代码排序">代码<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort limit-th-name" data-sort="name" style="width:34%;" title="点击按名称排序">名称<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="limit" style="width:14%;" title="点击按日累计限额排序">日累计限额<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="fee" style="width:16%;" title="点击按费率排序">费率<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="y1" style="width:12%;" title="点击按近一年涨跌幅排序">近一年<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="te" style="width:11%;" title="点击按年化跟踪误差排序">误差<i class="limit-sort-ind"></i></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -14186,11 +14206,44 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             font-size: 12px;
             color: var(--footer-text);
         }}
-        .qdii-limits-wrap {{
+        .qdii-limits-meta {{
+            display: inline-flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px 12px;
+        }}
+        .qdii-limits-updated {{
+            font-size: 11.5px;
+            color: var(--footer-text);
+            white-space: nowrap;
+            padding: 1px 8px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--hover-bg);
+        }}
+        /* 表头吸顶需要卡片与滚动包裹层不裁剪纵向溢出（桌面由 .qdii-container 整体滚动） */
+        .qdii-table-card.qdii-limits-card {{ overflow: visible; }}
+        .qdii-limits-head {{ border-radius: 10px 10px 0 0; }}
+        .qdii-table-wrap.qdii-limits-wrap {{
             max-height: none;
-            overflow-x: auto;
-            overflow-y: visible;
+            overflow: visible;
             padding: 0 8px 2px;
+        }}
+        @media (max-width: 768px) {{
+            /* 手机上表格需横向滚动且页面由 window 滚动：包裹层自带滚动，表头仍可吸顶 */
+            .qdii-table-wrap.qdii-limits-wrap {{
+                overflow: auto;
+                max-height: calc(100vh - 190px);
+                -webkit-overflow-scrolling: touch;
+            }}
+            /* 窄表宽度下 13% 代码列放不下 3 个份额代码（如 270042/006479/021778），单独放宽 */
+            .limit-table {{ min-width: 760px; }}
+            .limit-table thead th:nth-child(1) {{ width: 18% !important; }}
+            .limit-table thead th:nth-child(2) {{ width: 29% !important; }}
+            .limit-table thead th:nth-child(3) {{ width: 14% !important; }}
+            .limit-table thead th:nth-child(4) {{ width: 16% !important; }}
+            .limit-table thead th:nth-child(5) {{ width: 12% !important; }}
+            .limit-table thead th:nth-child(6) {{ width: 11% !important; }}
         }}
         .limit-table {{
             width: 100%;
@@ -14202,6 +14255,9 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             font-size: 12px;
         }}
         .limit-table thead th {{
+            position: sticky;
+            top: 0;
+            z-index: 6;
             background: var(--header-bg);
             color: var(--footer-text);
             font-size: 11px;
@@ -14209,10 +14265,12 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             text-align: center;
             padding: 8px 8px;
             border-bottom: 1px solid var(--border);
+            box-shadow: inset 0 -1px 0 var(--border);
             white-space: nowrap;
             letter-spacing: 0.3px;
         }}
         .limit-table thead th.limit-th-name {{ text-align: left; }}
+        .limit-table thead th.limit-th-code {{ text-align: center; }}
         .limit-th-sort {{ cursor: pointer; user-select: none; }}
         .limit-th-sort:hover {{ color: var(--link-color); }}
         .limit-th-sort.asc, .limit-th-sort.desc {{ color: var(--link-color); }}
@@ -14240,9 +14298,25 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         .limit-table tbody td.limit-name-cell {{
             text-align: left;
-            white-space: normal;
-            word-break: break-word;
+            white-space: nowrap;
+            word-break: normal;
             line-height: 1.45;
+        }}
+        .limit-table tbody td.limit-code-cell {{
+            text-align: center;
+            font-family: "SFMono-Regular", Consolas, monospace;
+            font-size: 10.5px;
+            letter-spacing: -0.25px;
+            color: var(--footer-text);
+            white-space: nowrap;
+            padding-left: 4px;
+            padding-right: 4px;
+        }}
+        @media (max-width: 768px) {{
+            .limit-table tbody td.limit-name-cell {{
+                white-space: normal;
+                word-break: break-word;
+            }}
         }}
         .limit-table tbody td.limit-cell {{ white-space: nowrap; }}
         .limit-table tbody tr:last-child td {{ border-bottom: none; }}
@@ -14341,6 +14415,20 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         .qdii-annual-foot {{
             padding: 10px 14px; font-size: 12px; color: var(--footer-text);
             border-top: 1px solid var(--border); flex-shrink: 0;
+        }}
+        /* 年化排行桌面列宽：原先「类型」列自适应过宽（约 290px）挤占基金列导致名称被截断，
+           这里收窄类型列并给名称列足够宽度；基金名里已含 6 位代码，不再重复追加代码 */
+        #qdiiAnnualTable .etf-code {{ display: none; }}
+        @media (min-width: 769px) {{
+            #qdiiAnnualTable th.cmp-code, #qdiiAnnualTable td.cmp-code {{ width: 66px; }}
+            #qdiiAnnualTable th.cmp-name, #qdiiAnnualTable td.cmp-name {{ width: 33%; max-width: none; }}
+            #qdiiAnnualTable th:nth-child(3), #qdiiAnnualTable td:nth-child(3) {{ width: 8%; }}
+            #qdiiAnnualTable th:nth-child(4), #qdiiAnnualTable td:nth-child(4) {{ width: 7%; }}
+            #qdiiAnnualTable th:nth-child(5), #qdiiAnnualTable td:nth-child(5) {{ width: 10.5%; }}
+            #qdiiAnnualTable th:nth-child(6), #qdiiAnnualTable td:nth-child(6) {{ width: 7.5%; }}
+            #qdiiAnnualTable th:nth-child(7), #qdiiAnnualTable td:nth-child(7) {{ width: 9%; }}
+            #qdiiAnnualTable th:nth-child(8), #qdiiAnnualTable td:nth-child(8) {{ width: 9%; }}
+            #qdiiAnnualTable th:nth-child(9), #qdiiAnnualTable td:nth-child(9) {{ width: 10%; }}
         }}
         .qdii-span-hint {{
             display: block; font-size: 10px; color: var(--footer-text);
@@ -17418,6 +17506,27 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 if (rec && rec.c != null && isFinite(rec.c)) {{
                     metaHtml += '<span>年末收盘 <b>' + Number(rec.c).toLocaleString(undefined, {{ maximumFractionDigits: 2 }}) + '</b></span>';
                 }}
+                // 年内最大跌幅：按年内收盘价运行峰值计算最大回撤（峰 → 随后谷）
+                if (pts.length) {{
+                    let peak = null, peakDate = '', mdd = 0, ddPeak = '', ddTrough = '';
+                    for (let pi = 0; pi < pts.length; pi++) {{
+                        const pd = String(pts[pi][0]);
+                        const pv = Number(pts[pi][1]);
+                        if (!isFinite(pv)) continue;
+                        if (peak === null || pv > peak) {{ peak = pv; peakDate = pd; }}
+                        if (peak > 0) {{
+                            const dd = (pv / peak - 1) * 100;
+                            if (dd < mdd) {{ mdd = dd; ddPeak = peakDate; ddTrough = pd; }}
+                        }}
+                    }}
+                    if (peak !== null) {{
+                        const ddTitle = ddPeak
+                            ? ' title="峰值 ' + year + '-' + ddPeak + ' → 谷值 ' + year + '-' + ddTrough + '"'
+                            : '';
+                        metaHtml += '<span' + ddTitle + '>年内最大跌幅 <b' + (mdd < 0 ? ' class="down"' : '') + '>'
+                            + mdd.toFixed(2) + '%</b></span>';
+                    }}
+                }}
                 if (pts.length) {{
                     metaHtml += '<span class="annual-trend-sub">' + year + '-' + pts[0][0] + ' ~ ' + year + '-' + pts[pts.length - 1][0]
                         + ' · ' + pts.length + ' 个交易日</span>';
@@ -19640,12 +19749,15 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         return isFinite(v) ? v : null;
                     }};
                     const sortBy = (key, dir) => {{
-                        const metric = key === 'limit2' ? 'limit' : key;
+                        const metric = key;
                         const sorted = rows.slice().sort((a, b) => {{
-                            if (metric === 'name') {{
-                                const na = a.getAttribute('data-name') || '';
-                                const nb = b.getAttribute('data-name') || '';
-                                let cmp = na.localeCompare(nb, 'zh-Hans-CN');
+                            if (metric === 'name' || metric === 'code') {{
+                                const attr = metric === 'code' ? 'data-code' : 'data-name';
+                                const na = a.getAttribute(attr) || '';
+                                const nb = b.getAttribute(attr) || '';
+                                let cmp = metric === 'code'
+                                    ? (na < nb ? -1 : (na > nb ? 1 : 0))
+                                    : na.localeCompare(nb, 'zh-Hans-CN');
                                 if (cmp === 0) cmp = origIdx.get(a) - origIdx.get(b);
                                 return dir === 'asc' ? cmp : -cmp;
                             }}
@@ -19667,7 +19779,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                             const repeated = th.classList.contains('asc') || th.classList.contains('desc');
                             const dir = repeated
                                 ? (th.classList.contains('desc') ? 'asc' : 'desc')
-                                : (key === 'name' ? 'asc' : 'desc');
+                                : ((key === 'name' || key === 'code') ? 'asc' : 'desc');
                             heads.forEach(h => {{
                                 h.classList.remove('asc', 'desc');
                                 h.removeAttribute('aria-sort');
