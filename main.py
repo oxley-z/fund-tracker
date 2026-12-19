@@ -7840,6 +7840,68 @@ ANNUAL_DD_JS = r'''
         }
 '''
 
+SHARE_CLASS_LETTERS = ("A", "B", "C", "D", "E", "F", "H", "I", "O", "R", "T", "Y")
+_SHARE_CLASS_TAIL_RE = re.compile(r"\(\d{6}\)基金$")
+
+
+def _split_share_class(name):
+    """拆基金名称的份额类别字母 → (前缀, 类别字母, 后缀)，识别不出返回 None。
+
+    名称形如「国富全球科技互联混合(QDII)人民币A(012922)基金」：先剥掉尾部
+    「(6位代码)基金」，再反复剥掉尾部括号块与币种词（(QDII) / (人民币份额) /
+    (QDII-LOF)(人民币) / 人民币），最后剩余部分末尾的大写字母即份额类别。
+    后缀保留原始文字（如 "(人民币)"），供页面把类别字母单独着色而不改动名称。
+    """
+    s = str(name or "").strip()
+    m = _SHARE_CLASS_TAIL_RE.search(s)
+    if not m:
+        return None
+    head = s[:m.start()]
+    tail = s[m.start():]
+    core = head
+    while True:
+        m1 = re.match(r"^(.*)\([^()]*\)$", core)
+        if m1:
+            core = m1.group(1)
+            continue
+        m2 = re.match(r"^(.*?)(人民币现汇|人民币现钞|美元现汇|美元现钞|人民币|美元|港币)$", core)
+        if m2:
+            core = m2.group(1)
+            continue
+        break
+    # 只认单个字母；…ETF / …LOF 结尾的 F 不是份额类别
+    if core.endswith("ETF") or core.endswith("LOF"):
+        return None
+    m3 = re.search(r"([A-Z])$", core)
+    if not m3 or m3.group(1) not in SHARE_CLASS_LETTERS:
+        return None
+    pos = len(core) - 1
+    return head[:pos], core[pos], head[pos + 1:] + tail
+
+
+def _fund_share_class(name):
+    """基金份额类别字母；非基金品种（无「(6位代码)基金」尾巴）返回 ""，基金但无类别返回 "none"。"""
+    s = str(name or "").strip()
+    if not _SHARE_CLASS_TAIL_RE.search(s):
+        return ""
+    parts = _split_share_class(s)
+    return parts[1] if parts else "none"
+
+
+def _mark_share_class_html(name):
+    """HTML 转义并把份额类别字母包成彩色徽标（A 红 / C 黄 等），非基金名称原样转义。"""
+    raw = str(name or "")
+    parts = _split_share_class(raw)
+    if not parts:
+        return html.escape(raw)
+    pre, letter, post = parts
+    return (
+        html.escape(pre)
+        + f'<span class="sc-letter sc-{letter.lower()}" title="{letter} 类份额">{letter}</span>'
+        + html.escape(post)
+    )
+
+
 def generate_html_report(results, start_date, end_date, today_str, metrics, index_valuations, fed_monitor=None, is_debug_mode=False, filename="fund_drawdown_dashboard.html", index_annual_data=None, macro_history=None, index_valuation_history=None, index_point_history=None, index_annual_drawdown=None, global_market_ytd=None, cn_sector_ytd=None):
     CPO_CODES = {"022365", "540010", "002112", "011892", "021528", "009645", "011370", "011452", "016371", "001956", "016234", "016173", "006616", "018291", "020661", "017462", "001438", "008984", "180031", "004320", "027063"}
     STORAGE_CODES = {"025500", "025209", "018816", "014320"}
@@ -7924,34 +7986,8 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         return 'open'
 
     # ============ 份额类别（A / C / E 等）============
-    # 名称形如「国富全球科技互联混合(QDII)人民币A(012922)基金」：
-    #   先剥掉尾部「(6位代码)基金」，再反复剥掉尾部括号块与币种词
-    #   （(QDII) / (人民币份额) / (QDII-LOF)(人民币) / 人民币），
-    #   最后取剩余名称末尾的那个大写字母作为份额类别。
-    # 非基金品种（SPY / BTC / XAU 等）名字不带「(6位代码)基金」尾巴，返回空串，
-    # 这样选任何份额类别时它们都会被排除，选「全部」时照常显示。
-    _SHARE_CLASS_LETTERS = ("A", "B", "C", "D", "E", "H", "I", "O", "R", "Y")
-
-    def _share_class(name):
-        s = str(name or "").strip()
-        if not re.search(r"\(\d{6}\)基金$", s):
-            return ""
-        s = re.sub(r"\(\d{6}\)基金$", "", s)
-        while True:
-            m = re.match(r"^(.*)\([^()]*\)$", s)
-            if m:
-                s = m.group(1)
-                continue
-            m = re.match(r"^(.*?)(人民币现汇|人民币现钞|美元现汇|美元现钞|人民币|美元|港币)$", s)
-            if m:
-                s = m.group(1)
-                continue
-            break
-        # 只认单个字母，避免把「…ETF」的 F、「ETF-SPDR」的 R 之类误判成份额类别
-        m = re.search(r"([A-Z])$", s)
-        if m and m.group(1) in _SHARE_CLASS_LETTERS:
-            return m.group(1)
-        return "none"
+    # 解析逻辑抽到模块级 _fund_share_class / _mark_share_class_html（份额类别徽标共用）
+    _share_class = _fund_share_class
 
     # ============ 年化跟踪误差 & 同类平均 ============
     # ★ 仅使用 tsdata 页面的权威数据，不再本地兜底计算
@@ -8186,7 +8222,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         qdii_rows_html += f'''
         <tr class="qdii-row" data-group="{item['group']}" data-buy="{item['buy_cat']}" data-code="{r['code']}" data-name="{r['name']}">
             <td class="qdii-code-cell" data-val="{r['code']}"><a href="{fund_url}" target="_blank">{r['code']}</a></td>
-            <td class="qdii-name-cell" data-val="{r['name']}"><a href="{fund_url}" target="_blank" title="{r['name']}">{r['name']}</a></td>
+            <td class="qdii-name-cell" data-val="{r['name']}"><a href="{fund_url}" target="_blank" title="{r['name']}">{_mark_share_class_html(r['name'])}</a></td>
             <td data-val="{item['group_label']}"><span class="qdii-track-tag" data-g="{item['group']}">{item['group_label']}</span></td>
             <td data-val="{item['buy_cat']}">{_status_badge(r)}</td>
             <td class="qdii-limit-cell" data-val="{limit_sort}">{limit_display}</td>
@@ -8353,7 +8389,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
     for fund in holdings_sorted:
         meta = (f'<td class="cmp-code">{_esc_cmp(fund["code"])}</td>'
-                f'<td class="cmp-name" title="{_esc_cmp(fund["name"])}">{_esc_cmp(fund["name"])}</td>'
+                f'<td class="cmp-name" title="{_esc_cmp(fund["name"])}">{_mark_share_class_html(fund["name"])}</td>'
                 f'<td><span class="qdii-track-tag" data-g="{fund["group"]}">{_esc_cmp(fund["group_label"])}</span></td>')
         cmp_holding_rows.append(
             f'<tr data-group="{fund["group"]}">{meta}'
@@ -8365,7 +8401,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         cmp_country_rows.append(
             f'<tr data-group="{fund["group"]}">'
             f'<td class="cmp-code">{_esc_cmp(fund["code"])}</td>'
-            f'<td class="cmp-name" title="{_esc_cmp(fund["name"])}">{_esc_cmp(fund["name"])}</td>'
+            f'<td class="cmp-name" title="{_esc_cmp(fund["name"])}">{_mark_share_class_html(fund["name"])}</td>'
             f'<td class="cmp-scale">{_esc_cmp(fund["scale"])}</td>'
             + "".join(_country_cell(fund, i) for i in range(len(cmp_country_quarters)))
             + "</tr>"
@@ -8458,6 +8494,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         qdii_annual_funds.append({
             "code": r["code"],
             "name": r.get("name", ""),
+            "name_html": _mark_share_class_html(r.get("name", "")),
             "group": item["group"],
             "group_label": item["group_label"],
             "share": _share_class(r.get("name", "")),
@@ -8655,6 +8692,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         rows.push({
                             code: f.code,
                             name: f.name,
+                            name_html: f.name_html || f.name,
                             group: f.group,
                             group_label: f.group_label,
                             share: f.share || 'none',
@@ -8706,7 +8744,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         }
                         return '<tr' + (beat ? ' class="qdii-beat-row"' : '') + '>'
                             + '<td class="cmp-code">' + (i + 1) + '</td>'
-                            + '<td class="cmp-name"><div class="etf-cell"><strong>' + r.name
+                            + '<td class="cmp-name"><div class="etf-cell"><strong>' + (r.name_html || r.name)
                             + '</strong><span class="etf-code">' + r.code + '</span></div></td>'
                             + '<td class="qdii-col-secondary">' + r.group_label + '</td>'
                             + '<td class="qdii-col-secondary">' + r.inception + '</td>'
@@ -9141,7 +9179,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             <td class="code" data-val="{r['code']}">{r['code']}</td>
             <td class="name" data-val="{r['name']}">
                 <div style="display: flex; align-items: center; justify-content: space-between; gap: 4px;">
-                    <a href="{fund_url}" target="_blank" title="点击查看行情/概况" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">{r['name']}</a>
+                    <a href="{fund_url}" target="_blank" title="点击查看行情/概况" style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">{_mark_share_class_html(r['name'])}</a>
                     <button class="dca-btn" data-code="{r['code']}" title="启动定投回测测算小工具">📊 定投</button>
                 </div>
                 <div class="redemption-sub" style="white-space: normal; line-height: 1.6;">赎回:<br><span class="highlight-redemption">{redemption_lines}</span></div>
@@ -11917,6 +11955,45 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 font-size: 12px;
                 white-space: nowrap;
             }}
+            /* 「其他」下拉：移动端改为点击展开，菜单定位到导航栏（不再被横向滚动容器裁剪） */
+            .main-navbar {{ position: relative; }}
+            .nav-dropdown {{ position: static; }}
+            .nav-dropdown-menu {{
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                min-width: 0;
+                padding: 4px 12px 10px;
+                z-index: 900;
+            }}
+            .nav-dropdown:hover .nav-dropdown-menu,
+            .nav-dropdown:focus-within .nav-dropdown-menu {{
+                opacity: 0;
+                visibility: hidden;
+                pointer-events: none;
+                transform: translateY(-4px);
+            }}
+            .nav-dropdown.open .nav-dropdown-menu {{
+                opacity: 1;
+                visibility: visible;
+                pointer-events: auto;
+                transform: translateY(0);
+            }}
+            .nav-dropdown-panel {{
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 8px;
+            }}
+            .nav-dropdown-item {{
+                flex: 1 1 auto;
+                justify-content: center;
+                background: var(--btn-bg);
+                border: 1px solid var(--border);
+                border-radius: 14px;
+                padding: 7px 12px;
+                font-size: 12px;
+            }}
 
             /* 内嵌面板：移动端改为纵向布局，iframe 撑满可视区域，避免高度塌陷 */
             #allAssetView,
@@ -13939,6 +14016,45 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             text-overflow: ellipsis;
             white-space: nowrap;
         }}
+        /* ===== 份额类别字母徽标（A 红 / C 黄 / D、E、F、I、T 等分色） ===== */
+        .sc-letter {{
+            display: inline-block;
+            min-width: 1.15em;
+            padding: 0 3px;
+            margin-left: 2px;
+            border-radius: 4px;
+            font-weight: 800;
+            font-size: 0.92em;
+            line-height: 1.35;
+            text-align: center;
+            vertical-align: baseline;
+            border: 1px solid transparent;
+            letter-spacing: 0;
+        }}
+        .sc-letter.sc-a {{ color: #d93025; background: rgba(217,48,37,0.10); border-color: rgba(217,48,37,0.26); }}
+        .sc-letter.sc-c {{ color: #c98a00; background: rgba(245,166,35,0.16); border-color: rgba(245,166,35,0.42); }}
+        .sc-letter.sc-d {{ color: #8e24aa; background: rgba(142,36,170,0.10); border-color: rgba(142,36,170,0.28); }}
+        .sc-letter.sc-e {{ color: #188038; background: rgba(24,128,56,0.10); border-color: rgba(24,128,56,0.28); }}
+        .sc-letter.sc-f {{ color: #1a73e8; background: rgba(26,115,232,0.10); border-color: rgba(26,115,232,0.28); }}
+        .sc-letter.sc-i {{ color: #e8710a; background: rgba(232,113,10,0.12); border-color: rgba(232,113,10,0.32); }}
+        .sc-letter.sc-t {{ color: #00838f; background: rgba(0,131,143,0.10); border-color: rgba(0,131,143,0.28); }}
+        .sc-letter.sc-h {{ color: #0277bd; background: rgba(2,119,189,0.10); border-color: rgba(2,119,189,0.28); }}
+        .sc-letter.sc-o {{ color: #c2185b; background: rgba(194,24,91,0.10); border-color: rgba(194,24,91,0.28); }}
+        .sc-letter.sc-r {{ color: #8d6e63; background: rgba(141,110,99,0.12); border-color: rgba(141,110,99,0.30); }}
+        .sc-letter.sc-y {{ color: #558b2f; background: rgba(85,139,47,0.12); border-color: rgba(85,139,47,0.30); }}
+        .sc-letter.sc-b {{ color: #5f6368; background: rgba(95,99,104,0.10); border-color: rgba(95,99,104,0.26); }}
+        [data-theme="dark"] .sc-letter.sc-a {{ color: #ff7b72; background: rgba(255,123,114,0.16); border-color: rgba(255,123,114,0.36); }}
+        [data-theme="dark"] .sc-letter.sc-c {{ color: #ffd166; background: rgba(255,209,102,0.16); border-color: rgba(255,209,102,0.38); }}
+        [data-theme="dark"] .sc-letter.sc-d {{ color: #ce93d8; background: rgba(206,147,216,0.14); border-color: rgba(206,147,216,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-e {{ color: #6fcf97; background: rgba(111,207,151,0.14); border-color: rgba(111,207,151,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-f {{ color: #69a8ff; background: rgba(105,168,255,0.14); border-color: rgba(105,168,255,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-i {{ color: #ffb74d; background: rgba(255,183,77,0.14); border-color: rgba(255,183,77,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-t {{ color: #4dd0e1; background: rgba(77,208,225,0.14); border-color: rgba(77,208,225,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-h {{ color: #4fc3f7; background: rgba(79,195,247,0.14); border-color: rgba(79,195,247,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-o {{ color: #f48fb1; background: rgba(244,143,177,0.14); border-color: rgba(244,143,177,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-r {{ color: #bcaaa4; background: rgba(188,170,164,0.14); border-color: rgba(188,170,164,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-y {{ color: #aed581; background: rgba(174,213,129,0.14); border-color: rgba(174,213,129,0.34); }}
+        [data-theme="dark"] .sc-letter.sc-b {{ color: #b0bec5; background: rgba(176,190,197,0.14); border-color: rgba(176,190,197,0.34); }}
         .qdii-name-cell a:hover {{
             color: var(--link-color);
         }}
@@ -15451,7 +15567,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             <button class="nav-tab-btn" data-view="allAssetView"><span class="tab-ico">📊</span>CFTC资产数据</button>
             <button class="nav-tab-btn" data-view="dualView"><span class="tab-ico">📈</span>ETF份额看板</button>
             <div class="nav-dropdown">
-                <button class="nav-tab-btn" id="otherNavTab" data-view="housingView" type="button" title="悬停查看子项：房价 / 存储 / 美联储利率"><span class="tab-ico">🗂️</span>其他 ▾</button>
+                <button class="nav-tab-btn" id="otherNavTab" data-view="housingView" type="button" aria-expanded="false" title="查看子项：房价 / 存储 / 美联储利率"><span class="tab-ico">🗂️</span>其他 ▾</button>
                 <div class="nav-dropdown-menu">
                     <div class="nav-dropdown-panel">
                         <button class="nav-dropdown-item" data-view="housingView" type="button">🏠 房价</button>
@@ -16308,7 +16424,15 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
 
         const OTHER_SUB_VIEWS = new Set(['housingView', 'storageView', 'fedRateView']);
+        function closeOtherNavDropdown() {{
+            document.querySelectorAll('.nav-dropdown.open').forEach(function(dd) {{
+                dd.classList.remove('open');
+                const btn = dd.querySelector('#otherNavTab');
+                if (btn) btn.setAttribute('aria-expanded', 'false');
+            }});
+        }}
         function activateView(viewId, directBtn) {{
+            closeOtherNavDropdown();
             document.querySelectorAll('.nav-tab-btn').forEach(b => b.classList.remove('active'));
             document.querySelectorAll('.nav-dropdown-item').forEach(i => {{
                 i.classList.toggle('active', i.getAttribute('data-view') === viewId);
@@ -16353,7 +16477,21 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
         // Tab 切换
         document.querySelectorAll('.nav-tab-btn').forEach(btn => {{
-            btn.addEventListener('click', function() {{
+            btn.addEventListener('click', function(ev) {{
+                // 移动端：「其他」不再直接进房价，而是点开/收起二级菜单（房价 / 存储 / 美联储利率）
+                if (this.id === 'otherNavTab' && window.matchMedia('(max-width: 992px)').matches) {{
+                    ev.preventDefault();
+                    ev.stopPropagation();
+                    const dd = this.closest('.nav-dropdown');
+                    if (!dd) return;
+                    const willOpen = !dd.classList.contains('open');
+                    closeOtherNavDropdown();
+                    if (willOpen) {{
+                        dd.classList.add('open');
+                        this.setAttribute('aria-expanded', 'true');
+                    }}
+                    return;
+                }}
                 activateView(this.dataset.view, this);
             }});
         }});
@@ -16366,6 +16504,14 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 if (viewId) activateView(viewId, null);
                 this.blur();
             }});
+        }});
+
+        // 移动端点击菜单外部 / 按 Esc 收起「其他」二级菜单
+        document.addEventListener('click', function(ev) {{
+            if (!ev.target || !ev.target.closest || !ev.target.closest('.nav-dropdown')) closeOtherNavDropdown();
+        }});
+        document.addEventListener('keydown', function(ev) {{
+            if (ev.key === 'Escape') closeOtherNavDropdown();
         }});
 
         // ===== 市场大类菜单：桌面端仅在悬停「基金量化看板」页签时浮出 =====
