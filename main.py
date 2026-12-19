@@ -15151,12 +15151,12 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             .macro-metrics-grid.is-commodity {{ grid-template-columns: repeat(3, 1fr); gap: 8px; }}
             .index-metrics-grid, .friend-links-grid {{ grid-template-columns: repeat(2, 1fr); gap: 8px; }}
 
-            /* 移动端留白沿用桌面端 32px（与 #fundView 一致，那边窄屏也是 32px） */
+            /* 移动端两页只保留 .views-container 的 10px 边距：去掉内层 32px 留白（原与首页桌面保持一致，窄屏下两侧空白过大） */
             .qdii-container {{ gap: 16px; }}
             .qdii-cards-grid {{ grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }}
             .qdii-nav {{ font-size: 18px; }}
 
-            .qdii-container {{ gap: 10px; }}
+            .qdii-container {{ gap: 10px; padding-left: 0; padding-right: 0; }}
             .qdii-filter-bar {{ padding: 8px 10px; gap: 8px; }}
             .qdii-search-wrap {{ margin-left: 0; width: 100%; }}
             .qdii-search-wrap input {{ width: 100%; }}
@@ -15491,10 +15491,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             .annual-card-grid {{ grid-template-columns: 1fr !important; }}
 
             /* ===== 简洁模式：移动端列宽优化（仅窄屏生效） ===== */
-            #fundView.simple-mode {{
-                padding-left: 2%;
-                padding-right: 2%;
-            }}
+            /* 窄屏左右留白统一由 .views-container 的 10px 提供，这里不再额外加 2%（与 QDII 页对齐，避免两侧空白过大） */
             #fundView.simple-mode .table-container {{
                 padding: 4px 6px;
                 overflow-x: auto;
@@ -15828,14 +15825,19 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         /* 简洁模式下移动端「📊 定投」开关一并隐藏，避免点开一个不存在的面板 */
         #fundView.simple-mode .mobile-panel-switches .dca-toggle-btn {{ display: none !important; }}
 
-        /* 简洁模式：与首页同一套留白规则（左右 32px，上限 2000） */
+        /* 简洁模式：与首页同一套留白规则（左右 32px，上限 2000）；
+           左右 32px 仅桌面端（≥993px）生效，窄屏由 .views-container 统一 10px 边距，避免两侧空白过大 */
         #fundView.simple-mode {{
-            padding-left: 32px;
-            padding-right: 32px;
             box-sizing: border-box;
             max-width: 2000px;
             margin: 0 auto;
             width: 100%;
+        }}
+        @media (min-width: 993px) {{
+            #fundView.simple-mode {{
+                padding-left: 32px;
+                padding-right: 32px;
+            }}
         }}
 
         /* 详细模式也跟首页对齐留白（默认模式由上面的 simple-mode 规则控制） */
