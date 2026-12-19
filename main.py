@@ -1631,7 +1631,8 @@ def fetch_index_annual_data(force=False):
         """从 historyofmarket.com 获取费城半导体指数(SOX)历年回报。
 
         该接口直接返回年度回报率（百分比），无需二次计算。
-        返回格式：[{'year': int, 'close': None, 'pct': float}, ...]
+        年末收盘点位由同站 ^SOX 日线（_sox_yearend_closes，每年最后一个交易日）补齐。
+        返回格式：[{'year': int, 'close': float|None, 'pct': float}, ...]
         """
         url = "https://historyofmarket.com/api/semi/annual-returns.json"
         req = urllib.request.Request(url, headers=DEFAULT_HEADERS)
@@ -1639,6 +1640,7 @@ def fetch_index_annual_data(force=False):
             with _opener.open(req, timeout=15) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
             series = data.get("series", [])
+            yearend = _sox_yearend_closes()
             yearly_data = []
             for item in series:
                 year = item.get("year")
@@ -1646,7 +1648,7 @@ def fetch_index_annual_data(force=False):
                 if year and pct is not None:
                     yearly_data.append({
                         "year": int(year),
-                        "close": None,          # 接口未提供年末收盘点位
+                        "close": yearend.get(str(int(year))),
                         "pct": round(float(pct), 2)
                     })
             yearly_data.sort(key=lambda x: x["year"])
@@ -3954,6 +3956,30 @@ def _fetch_hom_semi_daily(url):
             continue
         points[date_str] = value
     return _compact_macro_points(points)
+
+
+def _sox_yearend_closes():
+    """费城半导体各年末收盘点位 → {年: 收盘}（取每年最后一个交易日）。
+
+    年度回报接口 annual-returns.json 只给涨跌幅不给点位，这里用同站 ^SOX 日线
+    （1994 年起）按年取最后一条收盘补上；再并入本地日线快照（新浪，通常比该接口
+    早一天更新，重叠日以新浪为准），保证当年那一行与走势弹窗曲线末值一致。
+    失败返回空字典，年度涨跌不受影响。
+    """
+    points = _fetch_hom_semi_daily("https://historyofmarket.com/api/semi/price.json")
+    local = ((_read_index_daily_history().get("费城半导体指数") or {}).get("points") or [])
+    if local:
+        try:
+            points = _merge_daily_history_points(points, local)
+        except Exception:
+            pass
+    closes = {}
+    for row in points:
+        try:
+            closes[str(row[0])[:4]] = round(float(row[1]), 2)
+        except (IndexError, TypeError, ValueError):
+            continue
+    return closes
 
 
 def fetch_index_annual_drawdown():
