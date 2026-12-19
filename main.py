@@ -9690,6 +9690,26 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     else:
         index_annual_update_time = now_beijing().strftime("%Y-%m-%d %H:%M")
 
+    # ===== 年内周线走势：周采样快照（data/index_daily_weekly.json）按指数、年份分组 =====
+    # 供「点击热力图年份 / 柱状图柱体 → 查看该年度指数走势」弹窗使用；日期只留 MM-DD。
+    _index_weekly_by_year = {}
+    try:
+        for _wname, _witem in (_read_index_daily_weekly() or {}).items():
+            _by_year = {}
+            for _row in (_witem.get("points") or []):
+                try:
+                    _d = str(_row[0])
+                    _v = float(_row[1])
+                except (IndexError, TypeError, ValueError):
+                    continue
+                if len(_d) < 10 or _v <= 0:
+                    continue
+                _by_year.setdefault(_d[:4], []).append([_d[5:], round(_v, 2)])
+            if _by_year:
+                _index_weekly_by_year[_wname] = _by_year
+    except Exception:
+        _index_weekly_by_year = {}
+
     # ===== 生成指数历年回报 HTML (优化版 v3) =====
     index_annual_html = ""
     if index_annual_data and isinstance(index_annual_data, dict):
@@ -9760,6 +9780,23 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 [{"year": r.get("year"), "pct": r.get("pct"), "close": r.get("close")} for r in yearly_data],
                 ensure_ascii=False
             )
+
+            # ===== 年度走势：{年份: {p: 年度涨跌, c: 年末收盘, d: [[MM-DD, 周收盘], ...]}} =====
+            _yearly_trend = {}
+            _weekly_years = _index_weekly_by_year.get(idx_name) or {}
+            for _row in yearly_data:
+                _ykey = str(_row.get("year", ""))
+                if not _ykey:
+                    continue
+                _pts = _weekly_years.get(_ykey) or []
+                if not _pts:
+                    continue
+                _yearly_trend[_ykey] = {
+                    "p": _row.get("pct"),
+                    "c": _row.get("close"),
+                    "d": _pts,
+                }
+            trend_data_json = json.dumps(_yearly_trend, ensure_ascii=False, separators=(",", ":"))
 
             # ===== 年内最大收盘价回撤（独立视图）=====
             _dd_item = ((index_annual_drawdown or {}).get("items") or {}).get(idx_name) or {}
@@ -9859,7 +9896,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             index_annual_html += '</div>'
 
             # --- 视图 2：热力图布局 (默认显示) ---
-            index_annual_html += f'<div id="annual-heatmap-{idx_name}" class="annual-mode-content" style="display:block;">'
+            index_annual_html += f'<div id="annual-heatmap-{idx_name}" class="annual-mode-content" data-idx="{idx_name}" data-trend=\'{trend_data_json}\' style="display:block;">'
             index_annual_html += '<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr)); gap: 6px;">'
             for row in yearly_data:
                 year = row.get("year", "")
@@ -9877,19 +9914,21 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                     bg_color = "rgba(110, 110, 110, 0.9)"
                 # 去掉 text-shadow，改用更清晰的字重与颜色
                 index_annual_html += f'''
-                <div class="annual-heatmap-cell" style="background:{bg_color}; border-radius:4px; padding:6px 2px; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); cursor: default;">
+                <div class="annual-heatmap-cell" data-year="{year}" title="点击查看 {year} 年走势" onclick="openAnnualTrend('{idx_name}', '{year}')" style="background:{bg_color}; border-radius:4px; padding:6px 2px; text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); cursor: pointer;">
                     <div style="font-size:10px; font-weight:600; color:#ffffff;">{year}</div>
                     <div style="font-size:13px; font-weight:800; color:#ffffff; letter-spacing: 0.2px;">{pct_val:+.2f}%</div>
                     <div style="font-size:9px; font-weight:500; color:rgba(255,255,255,0.92);">{close_heatmap_display}</div>
                 </div>
                 '''
             index_annual_html += '</div>'
+            index_annual_html += '<div class="annual-trend-hint">点击年份格子查看该年度指数走势</div>'
             index_annual_html += stats_html
             index_annual_html += '</div>'
 
             # --- 视图 3：柱状图布局 (默认隐藏) ---
             index_annual_html += f'<div id="annual-bar-{idx_name}" class="annual-mode-content" style="display:none;">'
             index_annual_html += f'<div style="height: 280px; width: 100%; position: relative;"><canvas id="annual-bar-chart-{idx_name}" data-bar=\'{bar_data_json}\'></canvas></div>'
+            index_annual_html += '<div class="annual-trend-hint">点击柱体查看该年度指数走势</div>'
             index_annual_html += stats_html
             index_annual_html += '</div>'
 
@@ -14592,6 +14631,37 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             color: var(--footer-text);
         }}
 
+        /* ===== 指数历年回报 - 年度走势（点击热力图/柱状图年度弹窗）===== */
+        .annual-trend-hint {{
+            margin-top: 8px;
+            font-size: 10.5px;
+            color: var(--footer-text);
+            text-align: center;
+        }}
+        .annual-trend-meta {{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 6px 16px;
+            font-size: 12.5px;
+            color: var(--footer-text);
+        }}
+        .annual-trend-meta b {{
+            font-family: "SFMono-Regular", Consolas, monospace;
+            font-size: 14px;
+            color: var(--text);
+        }}
+        .annual-trend-meta b.up {{ color: #d93025; }}
+        .annual-trend-meta b.down {{ color: #188038; }}
+        [data-theme="dark"] .annual-trend-meta b.up {{ color: #f28b82; }}
+        [data-theme="dark"] .annual-trend-meta b.down {{ color: #6fcf97; }}
+        .annual-trend-sub {{ font-size: 11px; }}
+        .annual-trend-foot {{
+            font-size: 10.5px;
+            color: var(--footer-text);
+            text-align: right;
+        }}
+
         /* ===== 指数历年回报 - 热力图单格悬停高亮 ===== */
         .annual-heatmap-cell {{
             transition: transform 0.15s ease, outline 0.15s ease;
@@ -15777,6 +15847,23 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
     </main>
 
+    <!-- 指数年度走势弹窗：点击「指数历年回报」热力图年份格子 / 柱状图柱体时打开 -->
+    <div class="modal-overlay" id="annualTrendModal">
+        <div class="modal-card" style="max-width: 780px;">
+            <div class="modal-header">
+                <h3 id="annualTrendTitle">📈 年度走势</h3>
+                <button class="modal-close" id="annualTrendClose" title="关闭">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="annual-trend-meta" id="annualTrendMeta"></div>
+                <div style="height: 320px; width: 100%; position: relative;">
+                    <canvas id="annualTrendCanvas"></canvas>
+                </div>
+                <div class="annual-trend-foot" id="annualTrendNote">数据为周收盘点位（每周最后一个交易日）· 点击遮罩或按 Esc 关闭</div>
+            </div>
+        </div>
+    </div>
+
     <!-- 基金详情浮窗：持仓 / 持有人结构 / 国家地区 / 年度收益 / 走势图 -->
     <div class="modal-overlay" id="fundDetailModal">
         <div class="modal-card modal-card-wide">
@@ -16277,6 +16364,16 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                     responsive: true,
                     maintainAspectRatio: false,
                     interaction: {{ mode: 'index', intersect: false }},
+                    onClick: function (evt, elements) {{
+                        if (elements && elements.length) {{
+                            const item = data[elements[0].index];
+                            if (item) openAnnualTrend(idxName, item.year);
+                        }}
+                    }},
+                    onHover: function (evt, elements) {{
+                        const t = evt && evt.native && evt.native.target;
+                        if (t) t.style.cursor = (elements && elements.length) ? 'pointer' : 'default';
+                    }},
                     plugins: {{
                         legend: {{ display: false }},
                         tooltip: {{
@@ -16313,6 +16410,152 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 plugins: [avgLinePlugin]
             }});
         }}
+
+        // ===== 指数历年回报：点击年度（热力图格子 / 柱状图柱体）查看该年度走势 =====
+        (function() {{
+            let annualTrendChart = null;
+
+            function closeAnnualTrend() {{
+                const modal = document.getElementById('annualTrendModal');
+                if (!modal) return;
+                modal.classList.remove('show');
+                if (annualTrendChart) {{
+                    try {{ annualTrendChart.destroy(); }} catch (e) {{}}
+                    annualTrendChart = null;
+                }}
+            }}
+
+            function openAnnualTrend(idxName, year) {{
+                const modal = document.getElementById('annualTrendModal');
+                const canvas = document.getElementById('annualTrendCanvas');
+                const titleEl = document.getElementById('annualTrendTitle');
+                const metaEl = document.getElementById('annualTrendMeta');
+                const noteEl = document.getElementById('annualTrendNote');
+                if (!modal || !canvas || !titleEl || !metaEl || !noteEl) return;
+                const host = document.getElementById('annual-heatmap-' + idxName);
+                let trend = null;
+                try {{ trend = JSON.parse((host && host.getAttribute('data-trend')) || 'null'); }} catch (e) {{}}
+                const rec = (trend && trend[String(year)]) || null;
+                const pts = (rec && rec.d) || [];
+
+                titleEl.textContent = '📈 ' + idxName + ' · ' + year + ' 年走势';
+
+                let metaHtml = '';
+                if (rec && rec.p != null && isFinite(rec.p)) {{
+                    const up = rec.p >= 0;
+                    metaHtml += '<span>年度涨跌 <b class="' + (up ? 'up' : 'down') + '">'
+                        + (up ? '+' : '') + Number(rec.p).toFixed(2) + '%</b></span>';
+                }}
+                if (rec && rec.c != null && isFinite(rec.c)) {{
+                    metaHtml += '<span>年末收盘 <b>' + Number(rec.c).toLocaleString(undefined, {{ maximumFractionDigits: 2 }}) + '</b></span>';
+                }}
+                if (pts.length) {{
+                    metaHtml += '<span class="annual-trend-sub">' + year + '-' + pts[0][0] + ' ~ ' + year + '-' + pts[pts.length - 1][0]
+                        + ' · ' + pts.length + ' 个周采样点</span>';
+                }}
+                metaEl.innerHTML = metaHtml;
+
+                if (annualTrendChart) {{
+                    try {{ annualTrendChart.destroy(); }} catch (e) {{}}
+                    annualTrendChart = null;
+                }}
+                modal.classList.add('show');
+
+                if (!pts.length) {{
+                    noteEl.textContent = '该年度暂无周线走势数据（指数周线自 2000 年起、各指数起点不同）· 点击遮罩或按 Esc 关闭';
+                    return;
+                }}
+                if (typeof Chart === 'undefined') {{
+                    noteEl.textContent = '图表组件尚未加载完成，请稍候再点年度重试';
+                    return;
+                }}
+                noteEl.textContent = '数据为周收盘点位（每周最后一个交易日）· 点击遮罩或按 Esc 关闭';
+
+                const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+                const textColor = isDark ? '#b9c0c8' : '#5f6368';
+                const gridColor = isDark ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.06)';
+                const lineColor = isDark ? '#69a8ff' : '#1a73e8';
+                const fillColor = isDark ? 'rgba(105,168,255,0.16)' : 'rgba(26,115,232,0.10)';
+
+                const labels = pts.map(function (p) {{ return String(p[0]); }});
+                const values = pts.map(function (p) {{ return Number(p[1]); }});
+                const firstVal = values.length ? values[0] : 0;
+
+                annualTrendChart = new Chart(canvas.getContext('2d'), {{
+                    type: 'line',
+                    data: {{
+                        labels: labels,
+                        datasets: [{{
+                            label: '收盘点位',
+                            data: values,
+                            borderColor: lineColor,
+                            backgroundColor: fillColor,
+                            borderWidth: 2,
+                            pointRadius: 0,
+                            pointHoverRadius: 4,
+                            pointHoverBackgroundColor: lineColor,
+                            tension: 0.25,
+                            fill: true,
+                            spanGaps: true
+                        }}]
+                    }},
+                    options: {{
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        interaction: {{ mode: 'index', intersect: false }},
+                        plugins: {{
+                            legend: {{ display: false }},
+                            tooltip: {{
+                                backgroundColor: 'rgba(30, 30, 30, 0.92)',
+                                padding: 10,
+                                cornerRadius: 6,
+                                callbacks: {{
+                                    title: function (items) {{ return String(year) + '-' + items[0].label; }},
+                                    label: function (c) {{
+                                        const v = c.parsed.y;
+                                        const pct = firstVal ? (v / firstVal - 1) * 100 : 0;
+                                        return [
+                                            '收盘点位: ' + v.toLocaleString(undefined, {{ maximumFractionDigits: 2 }}),
+                                            '较首周: ' + (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%'
+                                        ];
+                                    }}
+                                }}
+                            }}
+                        }},
+                        scales: {{
+                            x: {{
+                                ticks: {{ color: textColor, font: {{ size: 10 }}, maxRotation: 0, autoSkip: true, maxTicksLimit: 12 }},
+                                grid: {{ display: false }}
+                            }},
+                            y: {{
+                                grace: '8%',
+                                ticks: {{
+                                    color: textColor,
+                                    font: {{ size: 10 }},
+                                    callback: function (v) {{ return Number(v).toLocaleString(); }}
+                                }},
+                                grid: {{ color: gridColor }}
+                            }}
+                        }}
+                    }}
+                }});
+            }}
+
+            window.openAnnualTrend = openAnnualTrend;
+            window.closeAnnualTrend = closeAnnualTrend;
+
+            const trendModal = document.getElementById('annualTrendModal');
+            if (trendModal) {{
+                trendModal.addEventListener('click', function (e) {{
+                    if (e.target === trendModal) closeAnnualTrend();
+                }});
+            }}
+            const trendCloseBtn = document.getElementById('annualTrendClose');
+            if (trendCloseBtn) trendCloseBtn.addEventListener('click', closeAnnualTrend);
+            document.addEventListener('keydown', function (e) {{
+                if (e.key === 'Escape' && trendModal && trendModal.classList.contains('show')) closeAnnualTrend();
+            }});
+        }})();
 
         {ANNUAL_DD_JS}
 
