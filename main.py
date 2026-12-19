@@ -199,6 +199,7 @@ QDII_LIMIT_SECTIONS = [
         "key": "ndx",
         "title": "纳斯达克限额一览",
         "benchmark": "纳斯达克100指数",
+        "bench_code": "NDX",
         "index_key": "纳指100",
         "products": [
             ("广发纳指100ETF联接(QDII)", ["270042", "006479", "021778"]),
@@ -225,6 +226,7 @@ QDII_LIMIT_SECTIONS = [
         "key": "spx",
         "title": "标普500限额一览",
         "benchmark": "标普500指数",
+        "bench_code": "SPX",
         "index_key": "标普500",
         "products": [
             ("大成标普500等权重指数(QDII)", ["096001", "008401"]),
@@ -240,6 +242,7 @@ QDII_LIMIT_SECTIONS = [
         "key": "active",
         "title": "QDII主动基金限额一览",
         "benchmark": "纳斯达克100指数",
+        "bench_code": "NDX",
         "index_key": "纳指100",
         "products": [
             # 12-19 按全市场补齐 QDII 主动基金（116 只产品 / 203 个份额，人民币份额，剔除美元/后端/T 类）
@@ -9130,19 +9133,66 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 return _c
         return _codes[0] if _codes else None
 
-    def _multi_cell(_codes, _renderer, _letters):
-        """多份额单元格：单一份额直接渲染；多份额横向排布并标注彩色类别字母。"""
-        if len(_codes) <= 1:
-            return _renderer(_res_by_code.get(_codes[0]) if _codes else None)
-        _chips = []
-        for _c, _lt in zip(_codes, _letters):
-            _val_html = _renderer(_res_by_code.get(_c))
-            if _lt:
-                _prefix = f'<span class="sc-letter sc-{_lt.lower()}" title="{_lt} 类份额">{_lt}</span>'
-            else:
-                _prefix = '<span class="limit-dot">·</span>'
-            _chips.append(f'<span class="limit-chip">{_prefix}{_val_html}</span>')
-        return '<div class="limit-multi">' + ''.join(_chips) + '</div>'
+    _SLOT_COUNT = 3  # 代码 / 日累计限额 / 费率固定三槽位（各产品份额上限即 3 个）
+
+    def _slot_cell(_codes, _renderer):
+        """固定三槽位单元格：按份额顺序（A → C → D…）左对齐排布，缺失槽位以 -- 占位。"""
+        _out = []
+        for _c in _codes[:_SLOT_COUNT]:
+            _out.append(f'<span class="limit-slot">{_renderer(_c, _res_by_code.get(_c))}</span>')
+        for _ in range(_SLOT_COUNT - len(_out)):
+            _out.append('<span class="limit-slot limit-slot-empty" aria-hidden="true">--</span>')
+        return '<div class="limit-slots">' + ''.join(_out) + '</div>'
+
+    def _render_code_slot(_c, _r):
+        _lt = _share_letter_for(_r)
+        _badge = _badge_html(_lt) if _lt else ''
+        return (
+            f'{_badge}<a class="limit-code-link" href="https://fund.eastmoney.com/{_c}.html" '
+            f'target="_blank" rel="noopener" title="{_c} · 天天基金">{_c}</a>'
+        )
+
+    def _render_limit_slot(_c, _r):
+        _txt, _cls = _limit_val_text(_r)
+        return f'<span class="limit-val limit-{_cls}">{html.escape(_txt)}</span>'
+
+    def _render_fee_slot(_c, _r):
+        return _render_fee(_r)
+
+    # 主动 QDII 美股占比：取最新定期报告国家/地区分布缓存中「美国」的占比
+    _us_info_cache = {}
+
+    def _us_info_for_code(_c):
+        if _c in _us_info_cache:
+            return _us_info_cache[_c]
+        _info = None
+        try:
+            _cp = os.path.join(COUNTRY_CACHE_DIR, f"{_c}_country.json")
+            with open(_cp, 'r', encoding='utf-8') as _f:
+                _cd = json.load(_f)
+            _cs = _cd.get('countries') or []
+            _dt = _cd.get('date')
+            if _cs and _dt not in ('--', '', None):
+                _ratio = 0.0
+                for _it in _cs:
+                    if _it.get('country') == '美国':
+                        try:
+                            _ratio = float(_it.get('ratio') or 0)
+                        except (TypeError, ValueError):
+                            _ratio = 0.0
+                        break
+                _info = {'ratio': _ratio, 'date': str(_dt), 'countries': _cs[:4]}
+        except Exception:
+            _info = None
+        _us_info_cache[_c] = _info
+        return _info
+
+    def _prod_us_info(_codes):
+        for _c in _codes:
+            _info = _us_info_for_code(_c)
+            if _info is not None:
+                return _info
+        return None
 
     def _render_limit(_r):
         _txt, _cls = _limit_val_text(_r)
@@ -9164,14 +9214,6 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             return '<span class="limit-na">--</span>'
         return f'<span class="qdii-te-num">{_n:.2f}%</span>'
 
-    def _limit_slash_text(_codes):
-        """代销/直销限额：按份额顺序以 / 连接（同一单一限额口径，两列同值）。"""
-        _parts = []
-        for _c in _codes:
-            _txt, _cls = _limit_val_text(_res_by_code.get(_c))
-            _parts.append(f'<span class="limit-val limit-{_cls}">{html.escape(_txt)}</span>')
-        return '<span class="limit-sep">/</span>'.join(_parts)
-
     def _limit_sort_val(_r):
         """限额排序键：无限额最大，数字限额按金额，限大额（无具体数值）次之，暂停最小。"""
         _txt, _cls = _limit_val_text(_r)
@@ -9187,7 +9229,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             return _lv if _lv > 0 else -2.0
         return -4.0
 
-    def _row_sort_attrs(_prod_name, _codes):
+    def _row_sort_attrs(_prod_name, _codes, _us_val=None):
         """输出行级排序属性（近一年/误差取 A 类份额口径，缺失值留空由前端排到最后）。"""
         _primary = _res_by_code.get(_codes[0]) if _codes else None
         _s_limit = _limit_sort_val(_primary)
@@ -9225,6 +9267,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             f' data-sort-fee="{_s(_s_fee)}"'
             f' data-sort-y1="{_s(_s_y1)}"'
             f' data-sort-te="{_s(_s_te)}"'
+            f' data-sort-us="{_s(_us_val)}"'
         )
 
     # 基准指数近一年涨跌（用本地指数日线计算）
@@ -9254,20 +9297,28 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     qdii_limits_html.append(
         '<div class="qdii-limits-note">数据口径：日累计限额采用天天基金单一日累计限额；'
         '费率 = 运作费（管理费 + 托管费 + 销售服务费）；误差 = 年化跟踪误差；'
-        '近一年、误差列仅展示 A 类份额（无 A 类份额时为单一份额）；费率仍按各份额分列。'
-        '同一基金按份额类别归并为一行，代码按份额顺序以 / 连接；点击表头可按该列升 / 降序排序。</div>'
+        '近一年、误差列仅展示 A 类份额（无 A 类份额时为单一份额）。'
+        '同一基金按份额类别归并为一行；代码、日累计限额、费率按 A → C → D… 固定三个位置对齐（缺失份额以 -- 占位），'
+        '点击代码可跳转天天基金页面；主动 QDII 的美股占比取最新定期报告国家/地区分布中「美国」的占比（暂无披露数据的以 -- 展示）。'
+        '点击表头可按该列升 / 降序排序。</div>'
     )
     _limits_updated = now_beijing().strftime('%Y-%m-%d %H:%M')
     for _sec in QDII_LIMIT_SECTIONS:
         _row_count = sum(len(p[1]) for p in _sec["products"])
         _bench = _index_1y_cache.get(_sec["index_key"])
         _bench_1y = _fmt_pct(_bench) if _bench is not None else '<span class="limit-na">--</span>'
+        _is_active = _sec.get("key") == "active"
+        _table_cls = "limit-table limit-table-active" if _is_active else "limit-table limit-table-base"
         _rows = []
+        _us_bench_td = (
+            '<td class="limit-cell limit-us-cell"><span class="limit-us-val limit-us-bench" '
+            'title="纳斯达克100指数成份股均为美股">100%</span></td>'
+        ) if _is_active else ''
         _rows.append(
             f'<tr class="limit-bench-row">'
-            f'<td class="limit-cell limit-code-cell"><span class="limit-na">—</span></td>'
-            f'<td class="limit-name-cell"><span class="limit-bench-tag">标准</span>'
-            f'<span class="limit-bench-name">{html.escape(_sec["benchmark"])}</span></td>'
+            f'<td class="limit-cell limit-code-cell"><span class="limit-bench-code">{html.escape(_sec.get("bench_code") or "")}</span></td>'
+            f'<td class="limit-name-cell"><span class="limit-bench-name">{html.escape(_sec["benchmark"])}</span></td>'
+            f'{_us_bench_td}'
             f'<td class="limit-cell"><span class="limit-na">—</span></td>'
             f'<td class="limit-cell"><span class="limit-na">—</span></td>'
             f'<td class="limit-cell">{_bench_1y}</td>'
@@ -9277,36 +9328,66 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         for _prod_name, _codes in _sec["products"]:
             _letters = [_share_letter_for(_res_by_code.get(_c)) for _c in _codes]
             _shown = [(c, lt) for c, lt in zip(_codes, _letters) if lt]
-            _primary = _res_by_code.get(_codes[0])
             _ac = _a_share_code(_codes)
             _res_a = _res_by_code.get(_ac) if _ac else None
             _fund_url = f"https://fund.eastmoney.com/{_codes[0]}.html"
             _code_title = " / ".join(_codes)
-            _code_join = '/'.join(_codes)
-            _code_tip = ' / '.join(
-                (f'{lt}:{c}' if lt else c) for c, lt in zip(_codes, _letters)
-            )
             if _shown:
                 _cls_html = '<span class="limit-cls">（' + '/'.join(_badge_html(lt) for _, lt in _shown) + '）</span>'
             else:
                 _cls_html = ''
-            _limit_join = _limit_slash_text(_codes)
-            if len(_codes) > 1:
-                _fee_html = _multi_cell(_codes, _render_fee, _letters)
-            else:
-                _fee_html = _render_fee(_primary)
+            _code_html = _slot_cell(_codes, _render_code_slot)
+            _limit_html = _slot_cell(_codes, _render_limit_slot)
+            _fee_html = _slot_cell(_codes, _render_fee_slot)
             _y1_html = _render_1y(_res_a)
             _te_html = _render_te(_res_a)
+            _us_td = ''
+            _us_val = None
+            if _is_active:
+                _us_info = _prod_us_info(_codes)
+                if _us_info is None:
+                    _us_td = '<td class="limit-cell limit-us-cell"><span class="limit-na" title="暂无定期报告国家/地区分布数据">--</span></td>'
+                else:
+                    _us_val = _us_info['ratio']
+                    _us_txt = '0%' if _us_val <= 0 else f'{_us_val:.2f}%'
+                    _us_cls = 'limit-us-val' + (' limit-us-zero' if _us_val <= 0 else '')
+                    _us_tip = f"{_us_info['date']} 报告期"
+                    for _it_c in _us_info['countries']:
+                        try:
+                            _us_tip += f" · {_it_c.get('country')} {float(_it_c.get('ratio') or 0):.2f}%"
+                        except (TypeError, ValueError):
+                            continue
+                    _us_td = (
+                        f'<td class="limit-cell limit-us-cell">'
+                        f'<span class="{_us_cls}" title="{html.escape(_us_tip, quote=True)}">{_us_txt}</span></td>'
+                    )
+            _us_attr = _us_val if _is_active else None
             _rows.append(
-                f'<tr class="limit-row"{_row_sort_attrs(_prod_name, _codes)}>'
-                f'<td class="limit-cell limit-code-cell" title="{html.escape(_code_tip, quote=True)}">{html.escape(_code_join)}</td>'
+                f'<tr class="limit-row"{_row_sort_attrs(_prod_name, _codes, _us_attr)}>'
+                f'<td class="limit-cell limit-code-cell">{_code_html}</td>'
                 f'<td class="limit-name-cell"><a href="{_fund_url}" target="_blank" title="{html.escape(_prod_name)}（{html.escape(_code_title)}）">{html.escape(_prod_name)}</a>{_cls_html}</td>'
-                f'<td class="limit-cell limit-slash-cell">{_limit_join}</td>'
-                f'<td class="limit-cell">{_fee_html}</td>'
+                f'{_us_td}'
+                f'<td class="limit-cell limit-limit-cell">{_limit_html}</td>'
+                f'<td class="limit-cell limit-fee-cell">{_fee_html}</td>'
                 f'<td class="limit-cell">{_y1_html}</td>'
                 f'<td class="limit-cell">{_te_html}</td>'
                 f'</tr>'
             )
+        if _is_active:
+            _w_code, _w_name, _w_limit, _w_fee, _w_y1, _w_te = 17, 35, 13, 12, 8, 7
+            _th_us = '<th class="limit-th-sort limit-th-us" data-sort="us" style="width:8%;" title="点击按美股占比排序">美股占比<i class="limit-sort-ind"></i></th>'
+        else:
+            _w_code, _w_name, _w_limit, _w_fee, _w_y1, _w_te = 18, 38, 15, 13, 9, 7
+            _th_us = ''
+        _thead_cells = (
+            f'<th class="limit-th-sort limit-th-code" data-sort="code" style="width:{_w_code}%;" title="点击按代码排序">代码<i class="limit-sort-ind"></i></th>'
+            f'<th class="limit-th-sort limit-th-name" data-sort="name" style="width:{_w_name}%;" title="点击按名称排序">名称<i class="limit-sort-ind"></i></th>'
+            f'{_th_us}'
+            f'<th class="limit-th-sort limit-th-limit" data-sort="limit" style="width:{_w_limit}%;" title="点击按日累计限额排序">日累计限额<i class="limit-sort-ind"></i></th>'
+            f'<th class="limit-th-sort limit-th-fee" data-sort="fee" style="width:{_w_fee}%;" title="点击按费率排序">费率<i class="limit-sort-ind"></i></th>'
+            f'<th class="limit-th-sort" data-sort="y1" style="width:{_w_y1}%;" title="点击按近一年涨跌幅排序">近一年<i class="limit-sort-ind"></i></th>'
+            f'<th class="limit-th-sort" data-sort="te" style="width:{_w_te}%;" title="点击按年化跟踪误差排序">误差<i class="limit-sort-ind"></i></th>'
+        )
         qdii_limits_html.append(f'''
         <div class="qdii-table-card qdii-limits-card">
             <div class="qdii-limits-head">
@@ -9317,15 +9398,10 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 </span>
             </div>
             <div class="qdii-table-wrap qdii-limits-wrap">
-                <table class="limit-table">
+                <table class="{_table_cls}">
                     <thead>
                         <tr>
-                            <th class="limit-th-sort limit-th-code" data-sort="code" style="width:13%;" title="点击按代码排序">代码<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort limit-th-name" data-sort="name" style="width:34%;" title="点击按名称排序">名称<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="limit" style="width:14%;" title="点击按日累计限额排序">日累计限额<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="fee" style="width:16%;" title="点击按费率排序">费率<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="y1" style="width:12%;" title="点击按近一年涨跌幅排序">近一年<i class="limit-sort-ind"></i></th>
-                            <th class="limit-th-sort" data-sort="te" style="width:11%;" title="点击按年化跟踪误差排序">误差<i class="limit-sort-ind"></i></th>
+                            {_thead_cells}
                         </tr>
                     </thead>
                     <tbody>
@@ -14236,24 +14312,24 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 max-height: calc(100vh - 190px);
                 -webkit-overflow-scrolling: touch;
             }}
-            /* 窄表宽度下 13% 代码列放不下 3 个份额代码（如 270042/006479/021778），单独放宽 */
-            .limit-table {{ min-width: 760px; }}
-            .limit-table thead th:nth-child(1) {{ width: 18% !important; }}
-            .limit-table thead th:nth-child(2) {{ width: 29% !important; }}
-            .limit-table thead th:nth-child(3) {{ width: 14% !important; }}
-            .limit-table thead th:nth-child(4) {{ width: 16% !important; }}
-            .limit-table thead th:nth-child(5) {{ width: 12% !important; }}
-            .limit-table thead th:nth-child(6) {{ width: 11% !important; }}
+        }}
+        /* 窄窗口（>768px 但不足以放下完整列宽）：在卡片内横向滚动，避免撑破布局 */
+        @media (min-width: 769px) and (max-width: 1120px) {{
+            .qdii-table-wrap.qdii-limits-wrap {{
+                overflow-x: auto;
+                overflow-y: hidden;
+            }}
         }}
         .limit-table {{
             width: 100%;
             max-width: 1080px;
-            min-width: 720px;
+            min-width: 950px;
             margin: 0 auto;
             border-collapse: collapse;
             table-layout: fixed;
             font-size: 12px;
         }}
+        .limit-table.limit-table-active {{ min-width: 1000px; }}
         .limit-table thead th {{
             position: sticky;
             top: 0;
@@ -14263,14 +14339,19 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             font-size: 11px;
             font-weight: 600;
             text-align: center;
-            padding: 8px 8px;
+            padding: 8px 6px;
             border-bottom: 1px solid var(--border);
             box-shadow: inset 0 -1px 0 var(--border);
             white-space: nowrap;
             letter-spacing: 0.3px;
         }}
-        .limit-table thead th.limit-th-name {{ text-align: left; }}
-        .limit-table thead th.limit-th-code {{ text-align: center; }}
+        .limit-table thead th.limit-th-name,
+        .limit-table thead th.limit-th-code,
+        .limit-table thead th.limit-th-limit,
+        .limit-table thead th.limit-th-fee,
+        .limit-table thead th.limit-th-us {{ text-align: left; }}
+        .limit-table thead th.limit-th-name {{ padding-left: 8px; }}
+        .limit-table thead th.limit-th-code {{ padding-left: 8px; }}
         .limit-th-sort {{ cursor: pointer; user-select: none; }}
         .limit-th-sort:hover {{ color: var(--link-color); }}
         .limit-th-sort.asc, .limit-th-sort.desc {{ color: var(--link-color); }}
@@ -14288,7 +14369,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         .limit-th-sort.desc .limit-sort-ind {{ opacity: 1; }}
         .limit-th-sort.desc .limit-sort-ind::after {{ content: "▼"; }}
         .limit-table tbody td {{
-            padding: 8px 8px;
+            padding: 8px 6px;
             border-bottom: 1px solid var(--border);
             vertical-align: middle;
             text-align: center;
@@ -14301,21 +14382,30 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             white-space: nowrap;
             word-break: normal;
             line-height: 1.45;
+            padding-left: 8px;
         }}
         .limit-table tbody td.limit-code-cell {{
-            text-align: center;
-            font-family: "SFMono-Regular", Consolas, monospace;
-            font-size: 10.5px;
-            letter-spacing: -0.25px;
+            text-align: left;
             color: var(--footer-text);
             white-space: nowrap;
+            padding-left: 8px;
+            padding-right: 4px;
+        }}
+        .limit-table tbody td.limit-limit-cell,
+        .limit-table tbody td.limit-fee-cell {{
+            text-align: left;
             padding-left: 4px;
+            padding-right: 2px;
+        }}
+        .limit-table tbody td.limit-us-cell {{
+            text-align: left;
+            padding-left: 6px;
             padding-right: 4px;
         }}
         @media (max-width: 768px) {{
             .limit-table tbody td.limit-name-cell {{
-                white-space: normal;
-                word-break: break-word;
+                white-space: nowrap;
+                word-break: normal;
             }}
         }}
         .limit-table tbody td.limit-cell {{ white-space: nowrap; }}
@@ -14325,17 +14415,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             background: rgba(26,115,232,0.06);
             font-weight: 600;
         }}
-        .limit-bench-tag {{
+        .limit-bench-code {{
             display: inline-block;
-            margin-right: 8px;
-            padding: 1px 7px;
-            border-radius: 4px;
+            font-family: "SFMono-Regular", Consolas, monospace;
             font-size: 11px;
             font-weight: 700;
-            color: #1a73e8;
-            background: rgba(26,115,232,0.12);
-            border: 1px solid rgba(26,115,232,0.32);
-            vertical-align: 1px;
+            letter-spacing: 0.2px;
+            color: var(--link-color);
         }}
         .limit-bench-name {{ color: var(--header-text); font-size: 13px; font-weight: 700; }}
         .limit-name-cell {{ line-height: 1.45; }}
@@ -14350,31 +14436,36 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         .limit-cls {{ margin-left: 1px; font-weight: 700; white-space: nowrap; }}
         .limit-cls .sc-letter {{ margin-left: 1px; margin-right: 1px; }}
         .limit-cell {{ white-space: nowrap; }}
-        .limit-slash-cell {{ font-family: "SFMono-Regular", Consolas, monospace; font-size: 11.5px; }}
-        .limit-sep {{ color: var(--footer-text); margin: 0 1px; font-weight: 400; }}
-        .limit-val {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; font-size: 11.5px; }}
+        .limit-val {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; font-size: 11px; }}
         .limit-val.limit-limited {{ color: var(--text); }}
         .limit-val.limit-paused {{ color: var(--footer-text); font-weight: 500; }}
         .limit-val.limit-open {{ color: #188038; font-weight: 600; }}
         .limit-val.limit-na, .limit-na {{ color: var(--footer-text); font-weight: 400; }}
-        .limit-num {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; color: var(--text); font-size: 11.5px; }}
-        /* 多份额费率 / 近一年 / 误差：同一行横向排布，空间不足时自动折行 */
-        .limit-multi {{
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
+        .limit-num {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; color: var(--text); font-size: 11px; }}
+        /* 代码 / 日累计限额 / 费率：固定 3 个槽位（按 A、C、D…顺序），缺失以 -- 占位，跨行纵向对齐 */
+        .limit-slots {{
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             align-items: center;
-            gap: 2px 7px;
+            justify-items: start;
+            column-gap: 2px;
             line-height: 1.5;
+            text-align: left;
         }}
-        .limit-chip {{
+        .limit-slot {{
             display: inline-flex;
             align-items: center;
-            gap: 2px;
+            gap: 1px;
+            min-width: 0;
             white-space: nowrap;
             font-size: 11px;
         }}
-        .limit-chip .sc-letter {{
+        .limit-slot-empty, .limit-slot .limit-na {{
+            color: var(--footer-text);
+            opacity: 0.6;
+            font-weight: 400;
+        }}
+        .limit-slot .sc-letter {{
             min-width: 0;
             margin: 0;
             padding: 0;
@@ -14383,11 +14474,25 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             font-size: 0.95em;
             line-height: 1;
         }}
-        .limit-chip .limit-num, .limit-chip .limit-val,
-        .limit-chip .qdii-te-num, .limit-chip .gain-positive, .limit-chip .gain-negative {{ font-size: 11px; }}
-        .limit-dot {{ display: inline-block; min-width: 0.7em; text-align: center; color: var(--footer-text); }}
+        .limit-code-link {{
+            font-family: "SFMono-Regular", Consolas, monospace;
+            font-size: 10.5px;
+            letter-spacing: -0.2px;
+            color: var(--text);
+            text-decoration: none;
+            border-bottom: 1px dotted transparent;
+        }}
+        .limit-code-link:hover {{ color: var(--link-color); border-bottom-color: currentColor; }}
+        /* 主动 QDII 美股占比 */
+        .limit-us-val {{
+            font-family: "SFMono-Regular", Consolas, monospace;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--text);
+        }}
+        .limit-us-val.limit-us-zero {{ color: var(--footer-text); font-weight: 500; }}
+        .limit-us-val.limit-us-bench {{ color: var(--link-color); }}
         [data-theme="dark"] .limit-bench-row td {{ background: rgba(138,180,248,0.10); }}
-        [data-theme="dark"] .limit-bench-tag {{ color: #8ab4f8; background: rgba(138,180,248,0.16); border-color: rgba(138,180,248,0.4); }}
         [data-theme="dark"] .limit-val.limit-open {{ color: #81c995; }}
 
         /* ===== QDII 年化收益排行 ===== */
