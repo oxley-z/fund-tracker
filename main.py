@@ -132,7 +132,21 @@ PROD_FUNDS = [
     # 机器人组
     "016531", "018345", "020482", "018125", "007519",
     "014243", "018957", "003835", "014939", "008998",
-    "004233", "008182", "017968", "024648"
+    "004233", "008182", "017968", "024648",
+    # 12-19 按全市场补齐 QDII 主动基金（116 只产品 / 203 个份额，东财 QDII 股票/混合/主动 FOF 人民币份额）
+    "012535", "012536", "025070", "025071", "027379", "027380", "015884", "015885", "026291", "026292", "020957", "027450",
+    "027451", "519696", "027170", "025587", "025589", "018155", "018156", "012379", "012380", "000041", "002230", "005534",
+    "006445", "006448", "012208", "012209", "040021", "016742", "040018", "027755", "027756", "241001", "460010", "012584",
+    "012585", "202801", "023591", "019415", "019416", "019265", "019266", "160125", "001691", "050015", "000988", "019075",
+    "013328", "017429", "017431", "070012", "000934", "161229", "029177", "026442", "026443", "013363", "013364", "025787",
+    "011583", "011584", "008763", "008764", "022524", "006105", "026015", "028041", "028042", "100061", "024846", "010644",
+    "023907", "012060", "012062", "022170", "025654", "025655", "025852", "009108", "007455", "486001", "164824", "005699",
+    "025403", "002379", "027186", "026357", "026358", "029677", "027205", "027206", "011422", "026492", "028615", "028616",
+    "007729", "023559", "025339", "028865", "028866", "003243", "001984", "019573", "377016", "019641", "003629", "019512",
+    "378546", "019578", "006282", "019450", "017970", "020512", "118001", "110011", "008284", "019035", "262001", "016988",
+    "026246", "026247", "004877", "016199", "016202", "006308", "006309", "470888", "017873", "519601", "017071", "017072",
+    "161620", "014127", "163208", "015205", "026259", "026260", "029167", "029168", "026703", "026704", "025174", "025175",
+    "028491", "160644",
 ]
 
 US_ACTIVE_CODES = {
@@ -145,6 +159,20 @@ US_ACTIVE_CODES = {
     "019454", "019455", "378006",
     "163813", "080006", "486002", "011420", "015204",   # 11-24 按限额日报补齐
     "015203", "023402", "026228",   # 12-19 补齐主动基金份额（D/F 类）
+    # 12-19 按全市场补齐 QDII 主动基金份额
+    "012535", "012536", "025070", "025071", "027379", "027380", "015884", "015885", "026291", "026292", "020957", "027450",
+    "027451", "519696", "027170", "025587", "025589", "018155", "018156", "012379", "012380", "000041", "002230", "005534",
+    "006445", "006448", "012208", "012209", "040021", "016742", "040018", "027755", "027756", "241001", "460010", "012584",
+    "012585", "202801", "023591", "019415", "019416", "019265", "019266", "160125", "001691", "050015", "000988", "019075",
+    "013328", "017429", "017431", "070012", "000934", "161229", "029177", "026442", "026443", "013363", "013364", "025787",
+    "011583", "011584", "008763", "008764", "022524", "006105", "026015", "028041", "028042", "100061", "024846", "010644",
+    "023907", "012060", "012062", "022170", "025654", "025655", "025852", "009108", "007455", "486001", "164824", "005699",
+    "025403", "002379", "027186", "026357", "026358", "029677", "027205", "027206", "011422", "026492", "028615", "028616",
+    "007729", "023559", "025339", "028865", "028866", "003243", "001984", "019573", "377016", "019641", "003629", "019512",
+    "378546", "019578", "006282", "019450", "017970", "020512", "118001", "110011", "008284", "019035", "262001", "016988",
+    "026246", "026247", "004877", "016199", "016202", "006308", "006309", "470888", "017873", "519601", "017071", "017072",
+    "161620", "014127", "163208", "015205", "026259", "026260", "029167", "029168", "026703", "026704", "025174", "025175",
+    "028491", "160644",
 }
 
 NDX_PASSIVE_CODES = {
@@ -214,6 +242,7 @@ QDII_LIMIT_SECTIONS = [
         "benchmark": "纳斯达克100指数",
         "index_key": "纳指100",
         "products": [
+            # 12-19 按全市场补齐 QDII 主动基金（116 只产品 / 203 个份额，人民币份额，剔除美元/后端/T 类）
             ("汇添富全球移动互联混合", ["001668", "015202", "015203"]),
             ("银华海外数字经济量化选股混合", ["016701", "016702"]),
             ("华宝致远混合", ["008253", "008254"]),
@@ -230,6 +259,106 @@ QDII_LIMIT_SECTIONS = [
             ("富国全球科技互联网股票", ["100055", "022184", "026228"]),
             ("天弘全球高端制造混合", ["016664", "016665"]),
             ("易方达全球配置混合", ["019155", "019156"]),
+            ("万家全球成长一年持有期混合(QDII)", ["012535", "012536"]),
+            ("东方红医疗创新混合(QDII)", ["025070", "025071"]),
+            ("中欧港股医药混合发起(QDII)", ["027379", "027380"]),
+            ("中欧港股数字经济混合发起(QDII)", ["015884", "015885"]),
+            ("中欧港股消费混合发起(QDII)", ["026291", "026292"]),
+            ("中银全球策略(QDII-FOF)", ["163813", "020957"]),
+            ("交银港股消费混合(QDII)", ["027450", "027451"]),
+            ("交银环球精选混合(QDII)", ["519696", "027170"]),
+            ("光大阳光香港精选混合(QDII)", ["025587", "025589"]),
+            ("创金合信全球医药生物股票发起(QDII)", ["018155", "018156"]),
+            ("创金合信全球芯片产业股票发起(QDII)", ["017653", "017654"]),
+            ("创金合信港股互联网3个月持有期混合(QDII)", ["012379", "012380"]),
+            ("华夏全球科技先锋混合(QDII)", ["005698", "024239"]),
+            ("华夏全球股票(QDII)", ["000041"]),
+            ("华夏大中华混合(QDII)", ["002230"]),
+            ("华夏新时代混合(QDII)", ["005534"]),
+            ("华夏海外聚享混合发起式(QDII-FOF)", ["006445", "006448"]),
+            ("华夏港股前沿经济混合(QDII)", ["012208", "012209"]),
+            ("华安大中华升级股票(QDII)", ["040021", "016742"]),
+            ("华安香港精选股票(QDII)", ["040018"]),
+            ("华宝医药精选混合(QDII)", ["027755", "027756"]),
+            ("华宝海外中国成长混合", ["241001"]),
+            ("华宝海外新能源汽车股票发起式(QDII)", ["017144", "017145"]),
+            ("华宝海外科技股票(QDII-LOF)", ["501312", "017204"]),
+            ("华宝纳斯达克精选股票发起式(QDII)", ["017436", "017437"]),
+            ("华泰柏瑞亚洲领导企业混合", ["460010"]),
+            ("南方中国新兴经济9个月持有期混合(QDII)", ["012584", "012585"]),
+            ("南方全球精选配置股票(QDII-FOF)", ["202801", "023591"]),
+            ("南方港股医药行业混合发起(QDII)", ["019415", "019416"]),
+            ("南方港股数字经济混合发起(QDII)", ["019265", "019266"]),
+            ("南方香港优选股票", ["160125"]),
+            ("南方香港成长灵活配置混合", ["001691"]),
+            ("博时大中华亚太精选股票(QDII)", ["050015"]),
+            ("嘉实全球互联网股票", ["000988"]),
+            ("嘉实全球产业精选混合发起式(QDII)", ["019075"]),
+            ("嘉实全球价值股票(QDII)", ["013328"]),
+            ("嘉实全球创新龙头股票(QDII)", ["017429", "017431"]),
+            ("嘉实海外中国股票混合", ["070012"]),
+            ("国富亚洲机会股票(QDII)", ["457001", "021662"]),
+            ("国富大中华精选混合", ["000934"]),
+            ("国投中国价值LOF", ["161229", "029177"]),
+            ("国泰海通港股优势精选股票发起(QDII)", ["026442", "026443"]),
+            ("大成中国优势混合(QDII)", ["013363", "013364"]),
+            ("大成港股恒信混合(QDII)", ["025787"]),
+            ("大成港股精选混合(QDII)", ["011583", "011584"]),
+            ("天弘越南市场股票发起(QDII)", ["008763", "008764", "022524"]),
+            ("宏利印度股票(QDII)", ["006105", "026015"]),
+            ("宏利港股数字经济混合发起(QDII)", ["028041", "028042"]),
+            ("富国中国中小盘混合(QDII)", ["100061", "024846"]),
+            ("富国全球健康生活主题混合(QDII)", ["010644", "023907"]),
+            ("富国全球消费精选混合(QDII)", ["012060", "012062", "022170"]),
+            ("富国医药精选混合(QDII)", ["025654", "025655"]),
+            ("富国港股精选混合(QDII)", ["025852"]),
+            ("富国红利精选混合(QDII)", ["009108"]),
+            ("富国蓝筹精选股票(QDII)", ["007455"]),
+            ("工银全球精选股票(QDII)", ["486002"]),
+            ("工银全球股票(QDII)", ["486001"]),
+            ("工银印度基金", ["164824"]),
+            ("工银新经济混合(QDII)", ["005699", "025403"]),
+            ("工银香港中小盘", ["002379"]),
+            ("平安启瑞港股甄选混合(QDII)", ["027186"]),
+            ("平安港股医疗优选股票(QDII)", ["026357", "026358"]),
+            ("平安港股量化选股混合发起式(QDII)", ["029677"]),
+            ("广发优势企业混合(QDII)", ["027205", "027206"]),
+            ("广发全球科技三个月定开混合(QDII)", ["011420", "011422"]),
+            ("广发港股优选混合(QDII)", ["026492"]),
+            ("建信港股科技智选混合发起(QDII)", ["028615", "028616"]),
+            ("招商普盛全球配置(QDII)", ["007729", "023559", "025339"]),
+            ("招商港股科技严选混合发起式(QDII)", ["028865", "028866"]),
+            ("摩根中国世纪混合(QDII)", ["003243"]),
+            ("摩根中国生物医药混合(QDII)", ["001984", "019573"]),
+            ("摩根亚太优势混合(QDII)", ["377016", "019641"]),
+            ("摩根全球多元配置(QDII-FOF)", ["003629", "019512"]),
+            ("摩根全球天然资源混合(QDII)", ["378546", "019578"]),
+            ("摩根全球新兴市场混合(QDII)", ["378006"]),
+            ("摩根日本精选股票(QDII)", ["007280", "019449"]),
+            ("摩根欧洲动力策略股票(QDII)", ["006282", "019450"]),
+            ("摩根海外稳健配置混合(QDII-FOF)", ["017970", "020512"]),
+            ("易方达亚洲精选股票(QDII)", ["118001"]),
+            ("易方达优质精选混合(QDII)", ["110011"]),
+            ("易方达全球优质企业混合(QDII)", ["018229", "018230"]),
+            ("易方达全球医药行业混合发起式(QDII)", ["008284", "019035"]),
+            ("景顺长城全球半导体芯片股票(QDII-LOF)", ["501225", "016668"]),
+            ("景顺长城大中华混合(QDII)", ["262001", "016988"]),
+            ("汇丰晋信港股精选股票(QDII)", ["026246", "026247"]),
+            ("汇添富全球医疗混合(QDII)", ["004877"]),
+            ("汇添富全球汽车产业升级混合(QDII)", ["016199", "016202"]),
+            ("汇添富全球消费混合(QDII)", ["006308", "006309"]),
+            ("汇添富香港优势精选混合(QDII)", ["470888", "017873"]),
+            ("海富通中国海外混合", ["519601"]),
+            ("申万菱信全球新能源股票型发起式(QDII)", ["017071", "017072"]),
+            ("融通核心价值混合(QDII)", ["161620", "014127"]),
+            ("诺安油气能源", ["163208"]),
+            ("银华全球新能源车量化优选股票(QDII)", ["015204", "015205"]),
+            ("银华医疗创新混合(QDII)", ["026259", "026260"]),
+            ("长信港股消费混合发起式(QDII)", ["029167", "029168"]),
+            ("长城港股价值优选股票(QDII)", ["026703", "026704"]),
+            ("长城港股医疗保健精选混合发起(QDII)", ["025174", "025175"]),
+            ("长盛环球行业混合(QDII)", ["080006", "028491"]),
+            ("鹏华港美互联股票", ["160644"]),
         ],
     },
 ]
@@ -4582,6 +4711,15 @@ def fetch_fund_country_distribution(opener, code, is_qdii=False):
             if (isinstance(data, dict) and data.get("_v") == COUNTRY_CACHE_VERSION
                     and data.get("countries") and data.get("date") not in ["--", "", None]):
                 return data
+            # 无国家分布数据的 QDII（新基金 / 区域型基金接口无数据）：负缓存 24 小时，
+            # 避免每次构建都重试公告接口 + PDF 解析（单只可耗时 1 分钟以上）。
+            if (isinstance(data, dict) and data.get("_v") == COUNTRY_CACHE_VERSION
+                    and not data.get("countries") and data.get("_empty_at")):
+                try:
+                    if time.time() - float(data.get("_empty_at")) < 86400:
+                        return {"date": "--", "countries": [], "periods": []}
+                except (TypeError, ValueError):
+                    pass
             if isinstance(data, dict) and data.get("countries"):
                 stale_cache = data
         except Exception:
@@ -4800,7 +4938,13 @@ def fetch_fund_country_distribution(opener, code, is_qdii=False):
     if stale_cache:
         return _with_country_periods(stale_cache)
 
-    return {"date": "--", "countries": [], "periods": []}
+    _empty = {"date": "--", "countries": [], "periods": [], "_v": COUNTRY_CACHE_VERSION}
+    try:
+        with open(cache_file, 'w', encoding='utf-8') as f:
+            json.dump(dict(_empty, _empty_at=time.time()), f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+    return _empty
 
 
 def _fetch_holder_periods_cyrjg(opener, query_code):
@@ -8035,7 +8179,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     EMERGING_KWS = ["新兴市场", "新兴", "越南", "印度", "巴西", "东南亚"]
 
     QDII_GROUP_LABELS = {
-        "us_active":   "美股主动",
+        "us_active":   "主动QDII",
         "ndx_passive": "纳斯达克100",
         "spx_passive": "标普500",
         "emerging":    "新兴市场",
@@ -8139,7 +8283,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             <button class="qdii-chip active" data-filter="track" data-value="all" data-label="全部">全部 {len(qdii_funds)}</button>
             <button class="qdii-chip" data-filter="track" data-value="ndx_passive" data-label="纳斯达克100">纳斯达克100 {qdii_group_counts["ndx_passive"]}</button>
             <button class="qdii-chip" data-filter="track" data-value="spx_passive" data-label="标普500">标普500 {qdii_group_counts["spx_passive"]}</button>
-            <button class="qdii-chip" data-filter="track" data-value="us_active" data-label="美股主动">美股主动 {qdii_group_counts["us_active"]}</button>
+            <button class="qdii-chip" data-filter="track" data-value="us_active" data-label="主动QDII">主动QDII {qdii_group_counts["us_active"]}</button>
             <button class="qdii-chip" data-filter="track" data-value="emerging" data-label="新兴市场">新兴市场 {qdii_group_counts["emerging"]}</button>
             <button class="qdii-chip" data-filter="track" data-value="other" data-label="其他">其他 {qdii_group_counts["other"]}</button>
         </div>
@@ -8607,7 +8751,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 <button type="button" class="qdii-chip active" data-atype="all" data-label="全部">全部</button>
                 <button type="button" class="qdii-chip" data-atype="ndx_passive" data-label="纳指100">纳指100</button>
                 <button type="button" class="qdii-chip" data-atype="spx_passive" data-label="标普500">标普500</button>
-                <button type="button" class="qdii-chip" data-atype="us_active" data-label="美股主动">美股主动</button>
+                <button type="button" class="qdii-chip" data-atype="us_active" data-label="主动QDII">主动QDII</button>
                 <button type="button" class="qdii-chip" data-atype="emerging" data-label="新兴市场">新兴市场</button>
                 <button type="button" class="qdii-chip" data-atype="other" data-label="其他">其他</button>
             </div>
@@ -8928,6 +9072,32 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     # ============ QDII 限额一览 ============
     _res_by_code = {_r.get('code'): _r for _r in results if _r.get('code')}
 
+    # 限额一览：个别新发基金尚无历史净值（未进入 results），用元数据缓存兜底，
+    # 至少展示限额 / 费率等可得字段，避免整行显示 --。
+    def _meta_fallback_res(_c):
+        try:
+            with open(os.path.join(FEE_CACHE_DIR, f"{_c}_meta.json"), 'r', encoding='utf-8') as _f:
+                _m = json.load(_f)
+        except Exception:
+            return None
+        return {
+            'code': _c, 'name': _m.get('name', ''),
+            'buy_status': _m.get('buy_status', '--'),
+            'buy_limit': _m.get('buy_limit', '无限额'),
+            'buy_limit_val': _m.get('buy_limit_val', -1),
+            'fee_total': _m.get('fee_total', '--'),
+            'fee_val': _m.get('fee_val', -1.0),
+            'year_gain': None,
+            'te_data': {},
+        }
+    for _sec_fb in QDII_LIMIT_SECTIONS:
+        for _pn_fb, _cs_fb in _sec_fb['products']:
+            for _c_fb in _cs_fb:
+                if _c_fb not in _res_by_code:
+                    _fb = _meta_fallback_res(_c_fb)
+                    if _fb:
+                        _res_by_code[_c_fb] = _fb
+
     def _limit_val_text(_r):
         if not _r:
             return ('--', 'na')
@@ -8954,18 +9124,18 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         return f'<span class="sc-letter sc-{_letter.lower()}" title="{_letter} 类份额">{_letter}</span>'
 
     def _multi_cell(_codes, _renderer, _letters):
-        """多份额单元格：单一份额直接渲染；多份额纵向多行并在行首标注彩色类别。"""
+        """多份额单元格：单一份额直接渲染；多份额横向排布并标注彩色类别字母。"""
         if len(_codes) <= 1:
             return _renderer(_res_by_code.get(_codes[0]) if _codes else None)
-        _lines = []
+        _chips = []
         for _c, _lt in zip(_codes, _letters):
             _val_html = _renderer(_res_by_code.get(_c))
             if _lt:
-                _prefix = _badge_html(_lt)
+                _prefix = f'<span class="sc-letter sc-{_lt.lower()}" title="{_lt} 类份额">{_lt}</span>'
             else:
                 _prefix = '<span class="limit-dot">·</span>'
-            _lines.append(f'<div class="limit-line">{_prefix}{_val_html}</div>')
-        return '<div class="limit-multi">' + ''.join(_lines) + '</div>'
+            _chips.append(f'<span class="limit-chip">{_prefix}{_val_html}</span>')
+        return '<div class="limit-multi">' + ''.join(_chips) + '</div>'
 
     def _render_limit(_r):
         _txt, _cls = _limit_val_text(_r)
@@ -8995,6 +9165,57 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             _parts.append(f'<span class="limit-val limit-{_cls}">{html.escape(_txt)}</span>')
         return '<span class="limit-sep">/</span>'.join(_parts)
 
+    def _limit_sort_val(_r):
+        """限额排序键：无限额最大，数字限额按金额，限大额（无具体数值）次之，暂停最小。"""
+        _txt, _cls = _limit_val_text(_r)
+        if _cls == 'paused':
+            return -3.0
+        if _cls == 'open':
+            return 1e12
+        if _cls == 'limited':
+            try:
+                _lv = float((_r or {}).get('buy_limit_val'))
+            except (TypeError, ValueError):
+                _lv = -1
+            return _lv if _lv > 0 else -2.0
+        return -4.0
+
+    def _row_sort_attrs(_prod_name, _codes):
+        """输出行级排序属性（首份额优先，缺失值留空由前端排到最后）。"""
+        _primary = _res_by_code.get(_codes[0]) if _codes else None
+        _s_limit = _limit_sort_val(_primary)
+        _s_fee = _s_y1 = _s_te = None
+        for _c in _codes:
+            _rc = _res_by_code.get(_c)
+            if not _rc:
+                continue
+            if _s_fee is None:
+                _ft = _clean_none_str(_rc.get('fee_total'))
+                _fv = _rc.get('fee_val')
+                if _ft not in (None, '--', '未知') and _fv is not None:
+                    try:
+                        _s_fee = float(_fv)
+                    except (TypeError, ValueError):
+                        pass
+            if _s_y1 is None and _rc.get('year_gain') is not None:
+                try:
+                    _s_y1 = float(_rc.get('year_gain'))
+                except (TypeError, ValueError):
+                    pass
+            if _s_te is None:
+                _n = _pct_str_to_num((( _rc.get('te_data') or {}).get('tracking_error')) or '')
+                if _n is not None:
+                    _s_te = _n
+        def _s(v):
+            return '' if v is None else repr(v)
+        return (
+            f' data-name="{html.escape(_prod_name, quote=True)}"'
+            f' data-sort-limit="{_s(_s_limit)}"'
+            f' data-sort-fee="{_s(_s_fee)}"'
+            f' data-sort-y1="{_s(_s_y1)}"'
+            f' data-sort-te="{_s(_s_te)}"'
+        )
+
     # 基准指数近一年涨跌（用本地指数日线计算）
     _index_1y_cache = {}
     try:
@@ -9022,7 +9243,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
     qdii_limits_html.append(
         '<div class="qdii-limits-note">数据口径：代销与直销暂均采用天天基金单一日累计限额；'
         '费率 = 运作费（管理费 + 托管费 + 销售服务费）；误差 = 年化跟踪误差。'
-        '同一基金按份额类别归并为一行，类别顺序与限额 / 费率 / 收益一致。</div>'
+        '同一基金按份额类别归并为一行，类别顺序与限额 / 费率 / 收益一致；点击表头可按该列升 / 降序排序。</div>'
     )
     for _sec in QDII_LIMIT_SECTIONS:
         _row_count = sum(len(p[1]) for p in _sec["products"])
@@ -9060,7 +9281,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 _y1_html = _render_1y(_primary)
                 _te_html = _render_te(_primary)
             _rows.append(
-                f'<tr class="limit-row">'
+                f'<tr class="limit-row"{_row_sort_attrs(_prod_name, _codes)}>'
                 f'<td class="limit-name-cell"><a href="{_fund_url}" target="_blank" title="{html.escape(_prod_name)}（{html.escape(_code_title)}）">{html.escape(_prod_name)}</a>{_cls_html}</td>'
                 f'<td class="limit-cell limit-slash-cell">{_limit_join}</td>'
                 f'<td class="limit-cell limit-slash-cell">{_limit_join}</td>'
@@ -9079,12 +9300,12 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                 <table class="limit-table">
                     <thead>
                         <tr>
-                            <th style="width:38%;">名称</th>
-                            <th style="width:15%;">代销</th>
-                            <th style="width:15%;">直销金额</th>
-                            <th style="width:12%;">费率</th>
-                            <th style="width:10%;">近一年</th>
-                            <th style="width:10%;">误差</th>
+                            <th class="limit-th-sort limit-th-name" data-sort="name" style="width:32%;" title="点击按名称排序">名称<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="limit" style="width:11%;" title="点击按代销限额排序">代销<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="limit2" style="width:11%;" title="点击按直销限额排序">直销金额<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="fee" style="width:15%;" title="点击按费率排序">费率<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="y1" style="width:17%;" title="点击按近一年涨跌幅排序">近一年<i class="limit-sort-ind"></i></th>
+                            <th class="limit-th-sort" data-sort="te" style="width:14%;" title="点击按年化跟踪误差排序">误差<i class="limit-sort-ind"></i></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -13931,6 +14152,10 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             padding-top: 12px;
             gap: 14px;
         }}
+        /* 限额一览内容限宽，避免宽屏下各列间距被拉得过开 */
+        .qdii-container.qdii-limits-container > * {{
+            max-width: 1120px;
+        }}
         .qdii-limits-note {{
             font-size: 12px;
             color: var(--footer-text);
@@ -13965,10 +14190,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             max-height: none;
             overflow-x: auto;
             overflow-y: visible;
+            padding: 0 8px 2px;
         }}
         .limit-table {{
             width: 100%;
-            min-width: 760px;
+            max-width: 1080px;
+            min-width: 720px;
+            margin: 0 auto;
             border-collapse: collapse;
             table-layout: fixed;
             font-size: 12px;
@@ -13978,19 +14206,45 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             color: var(--footer-text);
             font-size: 11px;
             font-weight: 600;
-            text-align: left;
-            padding: 10px 12px;
+            text-align: center;
+            padding: 8px 8px;
             border-bottom: 1px solid var(--border);
             white-space: nowrap;
             letter-spacing: 0.3px;
         }}
+        .limit-table thead th.limit-th-name {{ text-align: left; }}
+        .limit-th-sort {{ cursor: pointer; user-select: none; }}
+        .limit-th-sort:hover {{ color: var(--link-color); }}
+        .limit-th-sort.asc, .limit-th-sort.desc {{ color: var(--link-color); }}
+        .limit-sort-ind {{
+            display: inline-block;
+            margin-left: 3px;
+            font-style: normal;
+            font-size: 10px;
+            line-height: 1;
+            opacity: 0.45;
+        }}
+        .limit-sort-ind::after {{ content: "⇅"; }}
+        .limit-th-sort.asc .limit-sort-ind {{ opacity: 1; }}
+        .limit-th-sort.asc .limit-sort-ind::after {{ content: "▲"; }}
+        .limit-th-sort.desc .limit-sort-ind {{ opacity: 1; }}
+        .limit-th-sort.desc .limit-sort-ind::after {{ content: "▼"; }}
         .limit-table tbody td {{
-            padding: 10px 12px;
+            padding: 8px 8px;
             border-bottom: 1px solid var(--border);
             vertical-align: middle;
             text-align: center;
+            white-space: normal;
+            overflow: visible;
+            text-overflow: clip;
         }}
-        .limit-table tbody td.limit-name-cell {{ text-align: left; }}
+        .limit-table tbody td.limit-name-cell {{
+            text-align: left;
+            white-space: normal;
+            word-break: break-word;
+            line-height: 1.45;
+        }}
+        .limit-table tbody td.limit-cell {{ white-space: nowrap; }}
         .limit-table tbody tr:last-child td {{ border-bottom: none; }}
         .limit-row:hover td {{ background: var(--hover-bg); }}
         .limit-bench-row td {{
@@ -14010,29 +14264,54 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
             vertical-align: 1px;
         }}
         .limit-bench-name {{ color: var(--header-text); font-size: 13px; font-weight: 700; }}
-        .limit-name-cell {{ line-height: 1.5; }}
+        .limit-name-cell {{ line-height: 1.45; }}
         .limit-name-cell a {{
             color: var(--text);
             text-decoration: none;
             font-weight: 600;
-            font-size: 13px;
+            font-size: 12.5px;
+            word-break: break-word;
         }}
         .limit-name-cell a:hover {{ color: var(--link-color); }}
-        .limit-cls {{ margin-left: 2px; font-weight: 700; white-space: nowrap; }}
+        .limit-cls {{ margin-left: 1px; font-weight: 700; white-space: nowrap; }}
         .limit-cls .sc-letter {{ margin-left: 1px; margin-right: 1px; }}
         .limit-cell {{ white-space: nowrap; }}
-        .limit-slash-cell {{ font-family: "SFMono-Regular", Consolas, monospace; font-size: 12px; }}
-        .limit-sep {{ color: var(--footer-text); margin: 0 2px; font-weight: 400; }}
-        .limit-val {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; font-size: 12px; }}
+        .limit-slash-cell {{ font-family: "SFMono-Regular", Consolas, monospace; font-size: 11.5px; }}
+        .limit-sep {{ color: var(--footer-text); margin: 0 1px; font-weight: 400; }}
+        .limit-val {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; font-size: 11.5px; }}
         .limit-val.limit-limited {{ color: var(--text); }}
         .limit-val.limit-paused {{ color: var(--footer-text); font-weight: 500; }}
         .limit-val.limit-open {{ color: #188038; font-weight: 600; }}
         .limit-val.limit-na, .limit-na {{ color: var(--footer-text); font-weight: 400; }}
-        .limit-num {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; color: var(--text); font-size: 12px; }}
-        .limit-multi {{ display: flex; flex-direction: column; gap: 2px; line-height: 1.35; }}
-        .limit-line {{ display: flex; align-items: center; gap: 5px; white-space: nowrap; }}
-        .limit-line .sc-letter {{ margin-left: 0; }}
-        .limit-dot {{ display: inline-block; min-width: 1.15em; text-align: center; color: var(--footer-text); }}
+        .limit-num {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; color: var(--text); font-size: 11.5px; }}
+        /* 多份额费率 / 近一年 / 误差：同一行横向排布，空间不足时自动折行 */
+        .limit-multi {{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 2px 7px;
+            line-height: 1.5;
+        }}
+        .limit-chip {{
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            white-space: nowrap;
+            font-size: 11px;
+        }}
+        .limit-chip .sc-letter {{
+            min-width: 0;
+            margin: 0;
+            padding: 0;
+            border-color: transparent;
+            background: transparent;
+            font-size: 0.95em;
+            line-height: 1;
+        }}
+        .limit-chip .limit-num, .limit-chip .limit-val,
+        .limit-chip .qdii-te-num, .limit-chip .gain-positive, .limit-chip .gain-negative {{ font-size: 11px; }}
+        .limit-dot {{ display: inline-block; min-width: 0.7em; text-align: center; color: var(--footer-text); }}
         [data-theme="dark"] .limit-bench-row td {{ background: rgba(138,180,248,0.10); }}
         [data-theme="dark"] .limit-bench-tag {{ color: #8ab4f8; background: rgba(138,180,248,0.16); border-color: rgba(138,180,248,0.4); }}
         [data-theme="dark"] .limit-val.limit-open {{ color: #81c995; }}
@@ -16302,7 +16581,7 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
 
                         <span class="category-title" style="margin-left: 8px;">美股:</span>
                         <button class="cat-btn macro-filter" data-macro="us_share" data-sub="all">美股全量</button>
-                        <button class="cat-btn macro-filter" data-macro="us_share" data-sub="us_active">美股主动</button>
+                        <button class="cat-btn macro-filter" data-macro="us_share" data-sub="us_active">主动QDII</button>
                         <button class="cat-btn macro-filter" data-macro="us_share" data-sub="ndx_passive">纳指被动</button>
                         <button class="cat-btn macro-filter" data-macro="us_share" data-sub="spx_passive">标普被动</button>
                         <button class="cat-btn macro-filter" data-macro="us_share" data-sub="us_etf">美股ETF</button>   <!-- ★ 新增 -->
@@ -19341,6 +19620,61 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                                 return dir === 'desc' ? bv - av : av - bv;
                             }});
                             rows.forEach(r => tbody.appendChild(r));
+                        }});
+                    }});
+                }});
+
+                // 限额一览排序：点击表头在降序 / 升序之间切换，基准行固定置顶
+                document.querySelectorAll('.limit-table').forEach(table => {{
+                    const tbody = table.querySelector('tbody');
+                    const heads = Array.from(table.querySelectorAll('th.limit-th-sort'));
+                    if (!tbody || !heads.length) return;
+                    const rows = Array.from(tbody.querySelectorAll('tr.limit-row'));
+                    if (!rows.length) return;
+                    const benchRow = tbody.querySelector('tr.limit-bench-row');
+                    const origIdx = new Map(rows.map((r, i) => [r, i]));
+                    const getNum = (tr, key) => {{
+                        const raw = tr.getAttribute('data-sort-' + key);
+                        if (raw === null || raw === '') return null;
+                        const v = parseFloat(raw);
+                        return isFinite(v) ? v : null;
+                    }};
+                    const sortBy = (key, dir) => {{
+                        const metric = key === 'limit2' ? 'limit' : key;
+                        const sorted = rows.slice().sort((a, b) => {{
+                            if (metric === 'name') {{
+                                const na = a.getAttribute('data-name') || '';
+                                const nb = b.getAttribute('data-name') || '';
+                                let cmp = na.localeCompare(nb, 'zh-Hans-CN');
+                                if (cmp === 0) cmp = origIdx.get(a) - origIdx.get(b);
+                                return dir === 'asc' ? cmp : -cmp;
+                            }}
+                            const av = getNum(a, metric);
+                            const bv = getNum(b, metric);
+                            // 缺失值（--）无论升降序都排在最后
+                            if (av === null && bv === null) return origIdx.get(a) - origIdx.get(b);
+                            if (av === null) return 1;
+                            if (bv === null) return -1;
+                            if (av === bv) return origIdx.get(a) - origIdx.get(b);
+                            return dir === 'asc' ? av - bv : bv - av;
+                        }});
+                        sorted.forEach(r => tbody.appendChild(r));
+                        if (benchRow) tbody.insertBefore(benchRow, tbody.firstChild);
+                    }};
+                    heads.forEach(th => {{
+                        th.addEventListener('click', function() {{
+                            const key = th.dataset.sort;
+                            const repeated = th.classList.contains('asc') || th.classList.contains('desc');
+                            const dir = repeated
+                                ? (th.classList.contains('desc') ? 'asc' : 'desc')
+                                : (key === 'name' ? 'asc' : 'desc');
+                            heads.forEach(h => {{
+                                h.classList.remove('asc', 'desc');
+                                h.removeAttribute('aria-sort');
+                            }});
+                            th.classList.add(dir);
+                            th.setAttribute('aria-sort', dir === 'asc' ? 'ascending' : 'descending');
+                            sortBy(key, dir);
                         }});
                     }});
                 }});
