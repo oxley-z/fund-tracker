@@ -2584,12 +2584,23 @@ ANNUAL_DD_TARGETS = {
     # 那是综合指数的历史高点），与卡片上的「纳指100」不同标的，只能走腾讯/新浪的 .NDX
     "纳指100":        [("tx_us", "usNDX"), ("sina_us", ".NDX")],
     "标普500":        [("eastmoney", "100.SPX"), ("tx_us", "us.INX"), ("sina_us", ".INX")],
-    # 费城半导体没有长期免费日线，新浪只有 2014 年起，故该指数从 2014 年算起
+    # 费城半导体：新浪美股日线只回吐 2014 年起，主源仍用新浪；
+    # 2000-2013 年由 History of Market 的 ^SOX 日线补齐（见 ANNUAL_DD_HISTORY_BACKFILL）
     "费城半导体指数": [("sina_us", ".SOX"), ("eastmoney", "100.SOX")],
     "沪深300":        [("eastmoney", "1.000300"), ("tx_a", "sh000300"), ("sina_a", "sh000300")],
     "科创50":         [("eastmoney", "1.000688"), ("tx_a", "sh000688"), ("sina_a", "sh000688")],
     # 东财的 HSTECH 用官方回溯序列（2014-12-31=3000）会与 2020 年起的年度收益错位，改用腾讯
     "恒生科技":       [("tx_hk", "hkHSTECH"), ("eastmoney", "124.HSTECH")],
+}
+# 历史回填源：主源只覆盖近年时，用长历史源补齐更早年份（只补缺失日期，重叠日以主源为准）。
+# 费城半导体：新浪 .SOX 仅 2014-01-16 起；History of Market 的 ^SOX 日线自 1994 年起
+# （与新浪 2014 年起重叠的 3000+ 个交易日逐日核对一致），用于补齐 2000-2013 年，
+# 让「指数历年回报」点击早年也能看到逐日走势与年内回撤。
+ANNUAL_DD_HISTORY_BACKFILL = {
+    "费城半导体指数": {
+        "url": "https://historyofmarket.com/api/semi/price.json",
+        "label": "History of Market 指数日线",
+    },
 }
 
 MACRO_HISTORY_VALUE_LIMITS = {
@@ -3919,6 +3930,32 @@ def _fetch_annual_dd_daily(sources):
     return [], None
 
 
+def _fetch_hom_semi_daily(url):
+    """History of Market 费城半导体日线（^SOX，1994 年起）→ [[YYYY-MM-DD, 收盘], ...]。
+
+    仅用作 ANNUAL_DD_HISTORY_BACKFILL 的历史回填；失败返回空列表，不影响主源。
+    """
+    try:
+        raw = _http_text(url, "https://historyofmarket.com/", timeout=15)
+        payload = json.loads(raw)
+    except Exception as exc:
+        print(f"    [warn] 费半历史回填获取失败: {exc}")
+        return []
+    points = {}
+    for row in (payload.get("series") or []) if isinstance(payload, dict) else []:
+        if not isinstance(row, dict):
+            continue
+        date_str = str(row.get("date") or "")[:10]
+        try:
+            value = float(row.get("close"))
+        except (TypeError, ValueError):
+            continue
+        if len(date_str) < 10 or value <= 0:
+            continue
+        points[date_str] = value
+    return _compact_macro_points(points)
+
+
 def fetch_index_annual_drawdown():
     """抓取/更新各指数「年内最大收盘价回撤」，结果落独立缓存。
 
@@ -3952,6 +3989,19 @@ def fetch_index_annual_drawdown():
         old_years = (old.get("years") or {}) if version_ok else {}
 
         daily, used_source = _fetch_annual_dd_daily(sources)
+        if daily:
+            backfill = ANNUAL_DD_HISTORY_BACKFILL.get(name)
+            if backfill:
+                # 主源起点晚于回填源时，用长历史源补齐更早日期；重叠日保留主源收盘
+                extra = _fetch_hom_semi_daily(backfill.get("url") or "")
+                if extra and str(extra[0][0]) < str(daily[0][0]):
+                    merged_full = _merge_daily_history_points(extra, daily)
+                    if len(merged_full) > len(daily):
+                        daily = merged_full
+                        used_source = (
+                            f"{used_source} + {backfill.get('label')}"
+                            if used_source else backfill.get("label")
+                        )
         if not daily:
             if old_years:
                 result["items"][name] = old
