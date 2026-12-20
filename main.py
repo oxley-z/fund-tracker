@@ -9311,8 +9311,11 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         _table_cls = "limit-table limit-table-active" if _is_active else "limit-table limit-table-base"
         _rows = []
         _us_bench_td = (
-            '<td class="limit-cell limit-us-cell"><span class="limit-us-val limit-us-bench" '
-            'title="纳斯达克100指数成份股均为美股">100%</span></td>'
+            '<td class="limit-cell limit-us-cell">'
+            '<div class="limit-us-wrap" title="纳斯达克100指数成份股均为美股">'
+            '<span class="limit-us-val limit-us-bench">100%</span>'
+            '<span class="limit-us-bar limit-us-bar-bench"><i style="width:100%;"></i></span>'
+            '</div></td>'
         ) if _is_active else ''
         _rows.append(
             f'<tr class="limit-bench-row">'
@@ -9357,9 +9360,13 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                             _us_tip += f" · {_it_c.get('country')} {float(_it_c.get('ratio') or 0):.2f}%"
                         except (TypeError, ValueError):
                             continue
+                    _us_bar_pct = max(0.0, min(float(_us_val), 100.0))
                     _us_td = (
                         f'<td class="limit-cell limit-us-cell">'
-                        f'<span class="{_us_cls}" title="{html.escape(_us_tip, quote=True)}">{_us_txt}</span></td>'
+                        f'<div class="limit-us-wrap" title="{html.escape(_us_tip, quote=True)}">'
+                        f'<span class="{_us_cls}">{_us_txt}</span>'
+                        f'<span class="limit-us-bar"><i style="width:{_us_bar_pct:.2f}%;"></i></span>'
+                        f'</div></td>'
                     )
             _us_attr = _us_val if _is_active else None
             _rows.append(
@@ -14492,6 +14499,35 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         .limit-us-val.limit-us-zero {{ color: var(--footer-text); font-weight: 500; }}
         .limit-us-val.limit-us-bench {{ color: var(--link-color); }}
+        /* 美股占比进度条：数值在上、进度条在下，0~100% 线性映射，满格 100% */
+        .limit-us-wrap {{
+            display: inline-flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 3px;
+            width: 100%;
+            max-width: 66px;
+            vertical-align: middle;
+        }}
+        .limit-us-bar {{
+            display: block;
+            width: 100%;
+            min-width: 40px;
+            height: 4px;
+            border-radius: 2px;
+            background: var(--progress-track, #e5e7eb);
+            overflow: hidden;
+        }}
+        .limit-us-bar i {{
+            display: block;
+            height: 100%;
+            border-radius: 2px;
+            background: linear-gradient(90deg, #7bb0f5, #1a73e8);
+            transition: width 0.2s ease;
+        }}
+        .limit-us-bar.limit-us-bar-bench i {{
+            background: linear-gradient(90deg, #7bb0f5, var(--link-color));
+        }}
         [data-theme="dark"] .limit-bench-row td {{ background: rgba(138,180,248,0.10); }}
         [data-theme="dark"] .limit-val.limit-open {{ color: #81c995; }}
 
