@@ -366,81 +366,6 @@ QDII_LIMIT_SECTIONS = [
     },
 ]
 
-# QDII 监控「限额一览」：各份额类别的限额使用范围（依据基金最新限购公告整理，2026-12-21）。
-# 值 = (口径, 公告日期, 公告表述摘要)
-#   "sep"   分别计算：各份额限额相同，分别计算、互不占用
-#   "ind"   独立计算：各份额限额不同，各自独立计算、互不占用
-#   "share" 额度共享：各份额合并计算，共用同一单日额度
-# 仅列出「多份额且至少两个份额有数值限额」的产品；单份额或无具体限额的产品不显示标签。
-QDII_LIMIT_SCOPE = {
-    # 纳斯达克100
-    "广发纳指100ETF联接(QDII)": ("sep", "2026-12-04", "不同份额的申请将单独计算限额"),
-    "大成纳斯达克100ETF联接(QDII)": ("sep", "2026-11-27", "各类基金份额的申请金额单独计算"),
-    "南方纳斯达克100指数发起(QDII)": ("sep", "2026-07-08", "各类基金份额的申请金额每类单独计算"),
-    "天弘纳斯达克100指数发起(QDII)": ("sep", "2026-09-01", "单日累计申购单个基金份额的金额不得超过100元"),
-    "华泰柏瑞纳斯达克100ETF发起式联接(QDII)": ("share", "2026-09-22", "A、C、I份额合并计算"),
-    "宝盈纳斯达克100指数发起(QDII)": ("sep", "2026-09-24", "每一类基金份额单日累计申购不超过10元"),
-    "摩根纳斯达克100指数(QDII)": ("sep", "2026-12-18", "单个基金账户单个份额类别的单日累计不得超过限额"),
-    "万家纳斯达克100指数发起式(QDII)": ("sep", "2026-12-11", "A类、C类份额不合并计算"),
-    "建信纳斯达克100指数(QDII)": ("sep", "2026-08-19", "不同份额分别计算"),
-    "景顺长城纳斯达克科技ETF联接(QDII)": ("sep", "2026-09-18", "任意一类人民币基金份额中累计申请不超过100元"),
-    "华夏纳斯达克100ETF发起式联接(QDII)": ("sep", "2026-07-31", "A/C 各类别均应不超过100元"),
-    "华安纳斯达克100ETF联接(QDII)": ("sep", "2026-09-23", "每一类基金份额单日累计申购不超过5元"),
-    "嘉实纳斯达克100ETF发起联接(QDII)": ("sep", "2025-11-04", "A/C/I 金额各类别均不得超过100元"),
-    "招商纳斯达克100ETF发起式联接(QDII)": ("sep", "2026-09-01", "A/C 各类份额限制申购金额各10元"),
-    "易方达纳斯达克100ETF联接(QDII-LOF)": ("sep", "2025-11-04", "A类或C类人民币份额，该类基金份额不超过10元"),
-    "汇添富纳斯达克100ETF发起式联接(QDII)": ("sep", "2026-09-22", "该份额的累计申购金额超过10元即拒绝"),
-    # 标普500
-    "大成标普500等权重指数(QDII)": ("sep", "2026-10-15", "各类基金份额的申请金额单独计算"),
-    "摩根标普500指数(QDII)": ("sep", "2026-12-18", "单个基金账户单个份额类别的单日累计不得超过限额"),
-    "天弘标普500发起(QDII-FOF)": ("sep", "2026-09-01", "单日累计申购单个基金份额的金额不得超过100元"),
-    "华夏标普500ETF发起式联接(QDII)": ("sep", "2026-07-31", "A/C 各类别均应不超过100元"),
-    "博时标普500ETF联接": ("sep", "2026-04-09", "A/C/E 人民币份额申请金额不予以合计"),
-    "国泰标普500ETF发起联接(QDII)": ("share", "2025-10-15", "不同份额类别申购申请金额合并计算"),
-    "易方达标普500指数": ("sep", "2025-11-06", "A类或C类人民币份额，该类基金份额不超过10元"),
-    # QDII 主动
-    "汇添富全球移动互联混合": ("sep", "2026-12-01", "该份额的累计申购金额超过200元即拒绝"),
-    "银华海外数字经济量化选股混合": ("share", "2026-10-29", "A类、C类基金份额的合计金额超过500元"),
-    "华宝致远混合": ("sep", "2026-12-17", "该基金份额的申购金额上限"),
-    "国富全球科技互联混合": ("sep", "2026-12-03", "人民币A类、C类份额分开计算"),
-    "长城全球新能源车股票发起式": ("ind", "2026-10-21", "A类单日累计不超过50万元、C类不超过1万元"),
-    "浦银全球智能科技": ("sep", "2026-12-12", "A、C份额分别计算"),
-    "天弘全球新能源汽车股票": ("sep", "2026-09-18", "单个基金份额的金额不得超过1000元"),
-    "易方达全球成长精选混合": ("sep", "2026-10-20", "A类或C类人民币份额，该类基金份额不超过1万元"),
-    "广发全球精选股票": ("sep", "2026-12-04", "不同份额的申请将单独计算限额"),
-    "建信新兴市场混合": ("sep", "2026-12-08", "不同份额分别计算"),
-    "嘉实全球产业升级股票发起式": ("sep", "2026-07-23", "A或C的金额各类别均不得超过1000元"),
-    "富国全球科技互联网股票": ("sep", "2026-11-04", "单个基金份额日累计金额不得超过10万元"),
-    "天弘全球高端制造混合": ("sep", "2026-09-18", "单个基金份额的金额不得超过1000元"),
-    "易方达全球配置混合": ("sep", "2026-09-02", "A类或C类人民币份额，该类基金份额不超过1万元"),
-    "中银全球策略(QDII-FOF)": ("sep", "2026-09-23", "本基金单一类别的金额超过100元"),
-    "创金合信全球医药生物股票发起(QDII)": ("share", "2026-07-07", "A、C二类份额加总进行合并判断"),
-    "创金合信全球芯片产业股票发起(QDII)": ("share", "2026-12-05", "A、C、T三类份额加总进行合并判断"),
-    "华夏全球科技先锋混合(QDII)": ("sep", "2026-07-21", "A/C 各类别均应不超过5000元"),
-    "华夏海外聚享混合发起式(QDII-FOF)": ("sep", "2026-05-22", "A或C的金额各类别均应不超过10万元"),
-    "华夏港股前沿经济混合(QDII)": ("sep", "2024-09-11", "A类或C类各类别均应不超过5万元"),
-    "华宝海外新能源汽车股票发起式(QDII)": ("sep", "2026-01-14", "该基金份额的申购金额上限"),
-    "华宝海外科技股票(QDII-LOF)": ("sep", "2026-06-22", "该基金份额的申购金额上限"),
-    "华宝纳斯达克精选股票发起式(QDII)": ("sep", "2026-11-07", "该基金份额的申购金额上限"),
-    "南方全球精选配置股票(QDII-FOF)": ("sep", "2026-12-15", "各类基金份额的申请金额每类单独计算"),
-    "国富亚洲机会股票(QDII)": ("share", "2026-12-02", "A级和C级合并计算"),
-    "天弘越南市场股票发起(QDII)": ("sep", "2026-09-18", "单个基金份额的金额不得超过1000元"),
-    "摩根亚太优势混合(QDII)": ("sep", "2026-11-12", "单个基金账户单个份额类别的累计限额"),
-    "摩根全球多元配置(QDII-FOF)": ("sep", "2026-11-12", "单个基金账户单个人民币份额类别"),
-    "摩根全球天然资源混合(QDII)": ("sep", "2026-11-12", "单个基金账户单个份额类别的累计限额"),
-    "摩根日本精选股票(QDII)": ("sep", "2026-12-18", "单个基金账户单个份额类别的单日累计不得超过限额"),
-    "摩根海外稳健配置混合(QDII-FOF)": ("sep", "2026-11-12", "单个基金账户单个人民币份额类别"),
-    "易方达全球优质企业混合(QDII)": ("sep", "2026-12-03", "A类或C类人民币份额，该类基金份额不超过50万元"),
-    "景顺长城全球半导体芯片股票(QDII-LOF)": ("sep", "2025-11-07", "人民币份额中任意一类基金份额"),
-    "汇添富全球消费混合(QDII)": ("sep", "2025-03-08", "该份额的金额超过1000元"),
-    "长盛环球行业混合(QDII)": ("share", "2026-12-18", "A类、C类及T类单笔或多笔合计超过10000元"),
-}
-QDII_LIMIT_SCOPE_LABELS = {
-    "sep": ("分别计算", "各份额限额相同，分别计算、互不占用", "limit-scope-sep"),
-    "ind": ("独立计算", "各份额限额不同，各自独立计算、互不占用", "limit-scope-ind"),
-    "share": ("额度共享", "各份额合并计算，共用同一单日额度", "limit-scope-share"),
-}
-
 # 分级 C 份额到主代码/A 份额映射（补全新增的美股/标普/行业子份额映射）
 MAIN_CODE_MAP = {
     "014002": "006555",
@@ -9375,7 +9300,6 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         '近一年、误差列仅展示 A 类份额（无 A 类份额时为单一份额）。'
         '同一基金按份额类别归并为一行；代码、日累计限额、费率按 A → C → D… 固定三个位置对齐（缺失份额以 -- 占位），'
         '点击代码可跳转天天基金页面；主动 QDII 的美股占比取最新定期报告国家/地区分布中「美国」的占比（暂无披露数据的以 -- 展示）。'
-        '名称下方标签为该基金各份额限额的计算口径：分别计算（各份额限额相同、分别计算）、独立计算（各份额限额不同、各自独立）、额度共享（各份额合并计算、共用同一额度），依据最新限购公告整理，悬停可查看依据。'
         '点击表头可按该列升 / 降序排序。</div>'
     )
     _limits_updated = now_beijing().strftime('%Y-%m-%d %H:%M')
@@ -9445,21 +9369,10 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
                         f'</div></td>'
                     )
             _us_attr = _us_val if _is_active else None
-            _scope_info = QDII_LIMIT_SCOPE.get(_prod_name)
-            _scope_html = ''
-            if _scope_info:
-                _scope_label, _scope_desc, _scope_cls = QDII_LIMIT_SCOPE_LABELS.get(_scope_info[0], (None, '', ''))
-                if _scope_label:
-                    _scope_tip = f'限额口径：{_scope_label}（{_scope_desc}）。依据 {_scope_info[1]} 公告：{_scope_info[2]}'
-                    _scope_html = (
-                        f'<div class="limit-scope-line">'
-                        f'<span class="limit-scope {_scope_cls}" title="{html.escape(_scope_tip, quote=True)}">{_scope_label}</span>'
-                        f'</div>'
-                    )
             _rows.append(
                 f'<tr class="limit-row"{_row_sort_attrs(_prod_name, _codes, _us_attr)}>'
                 f'<td class="limit-cell limit-code-cell">{_code_html}</td>'
-                f'<td class="limit-name-cell"><a href="{_fund_url}" target="_blank" title="{html.escape(_prod_name)}（{html.escape(_code_title)}）">{html.escape(_prod_name)}</a>{_cls_html}{_scope_html}</td>'
+                f'<td class="limit-name-cell"><a href="{_fund_url}" target="_blank" title="{html.escape(_prod_name)}（{html.escape(_code_title)}）">{html.escape(_prod_name)}</a>{_cls_html}</td>'
                 f'{_us_td}'
                 f'<td class="limit-cell limit-limit-cell">{_limit_html}</td>'
                 f'<td class="limit-cell limit-fee-cell">{_fee_html}</td>'
@@ -14529,26 +14442,6 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         .limit-name-cell a:hover {{ color: var(--link-color); }}
         .limit-cls {{ margin-left: 1px; font-weight: 700; white-space: nowrap; }}
         .limit-cls .sc-letter {{ margin-left: 1px; margin-right: 1px; }}
-        /* 限额口径标签：名称下方第二行，分别计算 / 独立计算 / 额度共享 */
-        .limit-scope-line {{
-            margin-top: 2px;
-            line-height: 1;
-        }}
-        .limit-scope {{
-            display: inline-block;
-            padding: 1px 5px;
-            border-radius: 3px;
-            font-size: 10px;
-            font-weight: 500;
-            line-height: 1.4;
-            white-space: nowrap;
-            vertical-align: middle;
-            cursor: default;
-            user-select: none;
-        }}
-        .limit-scope-sep {{ color: #1a73e8; background: rgba(26,115,232,0.10); }}
-        .limit-scope-ind {{ color: #7c3aed; background: rgba(124,58,237,0.10); }}
-        .limit-scope-share {{ color: #b06000; background: rgba(232,113,10,0.14); }}
         .limit-cell {{ white-space: nowrap; }}
         .limit-val {{ font-family: "SFMono-Regular", Consolas, monospace; font-weight: 700; font-size: 11px; }}
         .limit-val.limit-limited {{ color: var(--text); }}
@@ -14637,9 +14530,6 @@ def generate_html_report(results, start_date, end_date, today_str, metrics, inde
         }}
         [data-theme="dark"] .limit-bench-row td {{ background: rgba(138,180,248,0.10); }}
         [data-theme="dark"] .limit-val.limit-open {{ color: #81c995; }}
-        [data-theme="dark"] .limit-scope-sep {{ color: #8ab4f8; background: rgba(138,180,248,0.16); }}
-        [data-theme="dark"] .limit-scope-ind {{ color: #c58af9; background: rgba(197,138,249,0.18); }}
-        [data-theme="dark"] .limit-scope-share {{ color: #f6ae6c; background: rgba(246,174,108,0.16); }}
 
         /* ===== QDII 年化收益排行 ===== */
         .qdii-annual-wrap {{ max-height: calc(100vh - 300px); overflow: auto; }}

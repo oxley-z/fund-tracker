@@ -2,8 +2,9 @@ name: Daily Fund Dashboard Update
 
 on:
   schedule:
-    # 每天北京时间 21:13 (UTC 13:13) 执行（错峰避开整点/半点排队高峰）
-    - cron: '13 13 * * *'
+    # 周一至周五北京时间 21:13 (UTC 13:13) 执行（错峰避开整点/半点排队高峰）
+    # 周六、周日晚上不构建（周末无新净值，且周末东财限流更严重）
+    - cron: '13 13 * * 1-5'
   workflow_dispatch: # 支持手动点击立即执行
 
 permissions:
