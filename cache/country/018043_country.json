@@ -37,6 +37,36 @@
         }
       ],
       "total": 89.08
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 86.48
+        }
+      ],
+      "total": 86.48
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 85.21
+        }
+      ],
+      "total": 85.21
+    },
+    {
+      "date": "2024-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 83.4
+        }
+      ],
+      "total": 83.4
     }
   ],
   "_v": 5

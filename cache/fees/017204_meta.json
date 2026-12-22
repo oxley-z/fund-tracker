@@ -1,7 +1,7 @@
 {
   "name": "华宝海外科技股票(QDII-LOF)C(017204)基金",
-  "scale": "5.59 亿",
-  "scale_val": 5.5911300405999995,
+  "scale": "4.94 亿",
+  "scale_val": 4.9432751236,
   "fee_manage": "1.00%",
   "fee_custody": "0.20%",
   "fee_sales": "0.30%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 20.0,
   "fee_total": "1.50%",
   "fee_val": 1.5,
-  "fetched_at": "2026-12-21 09:14:41"
+  "fetched_at": "2026-12-22 06:13:25"
 }

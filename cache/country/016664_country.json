@@ -221,6 +221,32 @@
         }
       ],
       "total": 85.84
+    },
+    {
+      "date": "2024-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 44.93
+        },
+        {
+          "country": "中国",
+          "ratio": 17.69
+        },
+        {
+          "country": "日本",
+          "ratio": 16.54
+        },
+        {
+          "country": "荷兰",
+          "ratio": 6.41
+        },
+        {
+          "country": "德国",
+          "ratio": 4.67
+        }
+      ],
+      "total": 90.24
     }
   ],
   "_v": 5

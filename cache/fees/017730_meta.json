@@ -1,7 +1,7 @@
 {
   "name": "嘉实全球产业升级股票发起式(QDII)A(017730)基金",
-  "scale": "31.48 亿",
-  "scale_val": 31.479956366,
+  "scale": "33.14 亿",
+  "scale_val": 33.1414969975,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.00%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 1000.0,
   "fee_total": "1.40%",
   "fee_val": 1.4,
-  "fetched_at": "2026-12-21 09:14:41"
+  "fetched_at": "2026-12-22 06:08:26"
 }

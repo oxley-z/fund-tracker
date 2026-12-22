@@ -55,20 +55,6 @@
       "total": 93.37
     },
     {
-      "date": "2025-12-31",
-      "countries": [
-        {
-          "country": "美国",
-          "ratio": 88.09
-        },
-        {
-          "country": "中国香港",
-          "ratio": 6.41
-        }
-      ],
-      "total": 94.5
-    },
-    {
       "date": "2025-09-30",
       "countries": [
         {
@@ -81,20 +67,6 @@
         }
       ],
       "total": 94.16
-    },
-    {
-      "date": "2025-06-30",
-      "countries": [
-        {
-          "country": "美国",
-          "ratio": 87.91
-        },
-        {
-          "country": "中国香港",
-          "ratio": 6.04
-        }
-      ],
-      "total": 93.96
     }
   ],
   "_v": 5

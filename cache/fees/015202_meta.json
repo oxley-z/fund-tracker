@@ -1,7 +1,7 @@
 {
   "name": "汇添富全球移动互联混合(QDII)人民币C(015202)基金",
-  "scale": "6.33 亿",
-  "scale_val": 6.3318901986,
+  "scale": "6.40 亿",
+  "scale_val": 6.4014678084000005,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.60%",
@@ -9,9 +9,9 @@
   "fee_purchase": "0.00%",
   "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于30天: 0.50% | 大于等于30天: 0.00%",
   "buy_status": "暂停申购",
-  "buy_limit": "200元",
+  "buy_limit": "200.00元",
   "buy_limit_val": 200.0,
   "fee_total": "2.00%",
   "fee_val": 2.0,
-  "fetched_at": "2026-12-21 09:14:42"
+  "fetched_at": "2026-12-22 06:17:59"
 }

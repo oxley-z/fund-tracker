@@ -1,7 +1,7 @@
 {
   "name": "万家纳斯达克100指数发起式(QDII)A(019441)基金",
-  "scale": "9.68 亿",
-  "scale_val": 9.6791800871,
+  "scale": "14.86 亿",
+  "scale_val": 14.8585383106,
   "fee_manage": "0.50%",
   "fee_custody": "0.15%",
   "fee_sales": "0.00%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 5.0,
   "fee_total": "0.65%",
   "fee_val": 0.65,
-  "fetched_at": "2026-12-21 09:14:42"
+  "fetched_at": "2026-12-22 06:22:34"
 }

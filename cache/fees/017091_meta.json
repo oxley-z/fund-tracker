@@ -1,7 +1,7 @@
 {
   "name": "景顺长城纳斯达克科技ETF联接(QDII)A人民币(017091)基金",
-  "scale": "27.70 亿",
-  "scale_val": 27.6959201671,
+  "scale": "31.25 亿",
+  "scale_val": 31.2526920185,
   "fee_manage": "0.80%",
   "fee_custody": "0.20%",
   "fee_sales": "0.00%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 100.0,
   "fee_total": "1.00%",
   "fee_val": 1.0,
-  "fetched_at": "2026-12-21 09:14:42"
+  "fetched_at": "2026-12-22 06:22:10"
 }

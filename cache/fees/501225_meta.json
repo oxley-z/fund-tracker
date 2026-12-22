@@ -1,7 +1,7 @@
 {
   "name": "景顺长城全球半导体芯片股票A(QDII-LOF)(人民币)(501225)基金",
-  "scale": "9.03 亿",
-  "scale_val": 9.0334995971,
+  "scale": "7.24 亿",
+  "scale_val": 7.244943237,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.00%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 100.0,
   "fee_total": "1.40%",
   "fee_val": 1.4,
-  "fetched_at": "2026-12-21 09:14:42"
+  "fetched_at": "2026-12-22 06:17:37"
 }

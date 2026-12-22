@@ -1,11 +1,11 @@
 {
   "tracking_index": "纳斯达克科技市值加权指数",
-  "tracking_error": "3.13%",
+  "tracking_error": "3.12%",
   "peer_avg": "2.38%",
   "deadline": "2026-09-30",
-  "sharp_1y": "-0.10",
-  "sharp_2y": "0.23",
-  "sharp_3y": "0.63",
+  "sharp_1y": "0.27",
+  "sharp_2y": "0.36",
+  "sharp_3y": "0.74",
   "std_1y": "",
   "std_2y": "",
   "std_3y": ""

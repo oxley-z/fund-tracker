@@ -1,17 +1,17 @@
 {
   "name": "建信新兴市场混合(QDII)C(018147)基金",
-  "scale": "55.33 亿",
-  "scale_val": 55.3299470926,
+  "scale": "83.38 亿",
+  "scale_val": 83.3764092322,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.40%",
   "fee_source": "0.00%",
   "fee_purchase": "0.00%",
-  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于30天: 0.50% | 大于等于30天: 0.00%",
   "buy_status": "限大额",
   "buy_limit": "3000元",
   "buy_limit_val": 3000.0,
   "fee_total": "1.80%",
   "fee_val": 1.7999999999999998,
-  "fetched_at": "2026-12-21 09:14:41"
+  "fetched_at": "2026-12-22 06:08:09"
 }

@@ -1,11 +1,11 @@
 {
   "tracking_index": "中证韩交所中韩半导体指数",
-  "tracking_error": "6.46%",
+  "tracking_error": "6.48%",
   "peer_avg": "2.38%",
   "deadline": "2026-09-30",
   "sharp_1y": "0.89",
   "sharp_2y": "1.19",
-  "sharp_3y": "0.94",
+  "sharp_3y": "0.97",
   "std_1y": "",
   "std_2y": "",
   "std_3y": ""

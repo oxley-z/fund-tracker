@@ -1,7 +1,7 @@
 {
   "name": "富国全球科技互联网股票(QDII)A(100055)基金",
-  "scale": "66.94 亿",
-  "scale_val": 66.943919901,
+  "scale": "45.47 亿",
+  "scale_val": 45.4693568806,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.00%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 100000.0,
   "fee_total": "1.40%",
   "fee_val": 1.4,
-  "fetched_at": "2026-12-21 09:14:41"
+  "fetched_at": "2026-12-22 06:14:01"
 }

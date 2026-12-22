@@ -83,50 +83,6 @@
       "total": 70.97
     },
     {
-      "date": "2025-12-31",
-      "countries": [
-        {
-          "country": "美国",
-          "ratio": 46.66
-        },
-        {
-          "country": "韩国",
-          "ratio": 15.22
-        },
-        {
-          "country": "中国台湾",
-          "ratio": 3.07
-        },
-        {
-          "country": "中国香港",
-          "ratio": 0.04
-        }
-      ],
-      "total": 64.99
-    },
-    {
-      "date": "2025-09-30",
-      "countries": [
-        {
-          "country": "美国",
-          "ratio": 50.29
-        },
-        {
-          "country": "韩国",
-          "ratio": 8.7
-        },
-        {
-          "country": "中国台湾",
-          "ratio": 8.28
-        },
-        {
-          "country": "中国香港",
-          "ratio": 0.12
-        }
-      ],
-      "total": 67.39
-    },
-    {
       "date": "2025-06-30",
       "countries": [
         {

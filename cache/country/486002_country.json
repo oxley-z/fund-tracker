@@ -501,64 +501,6 @@
         }
       ],
       "total": 70.18
-    },
-    {
-      "date": "2024-12-31",
-      "countries": [
-        {
-          "country": "美国",
-          "ratio": 54.06
-        },
-        {
-          "country": "英国",
-          "ratio": 9.27
-        },
-        {
-          "country": "日本",
-          "ratio": 3.45
-        },
-        {
-          "country": "法国",
-          "ratio": 3.38
-        },
-        {
-          "country": "德国",
-          "ratio": 2.58
-        },
-        {
-          "country": "瑞士",
-          "ratio": 2.21
-        },
-        {
-          "country": "中国香港",
-          "ratio": 1.67
-        },
-        {
-          "country": "瑞典",
-          "ratio": 1.12
-        },
-        {
-          "country": "新加坡",
-          "ratio": 0.86
-        },
-        {
-          "country": "西班牙",
-          "ratio": 0.85
-        },
-        {
-          "country": "加拿大",
-          "ratio": 0.76
-        },
-        {
-          "country": "韩国",
-          "ratio": 0.44
-        },
-        {
-          "country": "比利时",
-          "ratio": 0.38
-        }
-      ],
-      "total": 81.03
     }
   ],
   "_v": 5

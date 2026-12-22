@@ -1,7 +1,7 @@
 {
   "name": "长城全球新能源车股票发起式(QDII)A(501226)基金",
-  "scale": "12.68 亿",
-  "scale_val": 12.6772909909,
+  "scale": "16.99 亿",
+  "scale_val": 16.9896457673,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.00%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 500000.0,
   "fee_total": "1.40%",
   "fee_val": 1.4,
-  "fetched_at": "2026-12-21 09:14:41"
+  "fetched_at": "2026-12-22 06:08:29"
 }

@@ -1,7 +1,7 @@
 {
   "name": "天弘全球高端制造混合(QDII)C(016665)基金",
-  "scale": "41.44 亿",
-  "scale_val": 41.4367059201,
+  "scale": "25.76 亿",
+  "scale_val": 25.7604852518,
   "fee_manage": "1.20%",
   "fee_custody": "0.20%",
   "fee_sales": "0.30%",
@@ -13,5 +13,5 @@
   "buy_limit_val": 1000.0,
   "fee_total": "1.70%",
   "fee_val": 1.7,
-  "fetched_at": "2026-12-21 09:14:41"
+  "fetched_at": "2026-12-22 06:09:55"
 }

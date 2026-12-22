@@ -153,32 +153,6 @@
       "total": 65.56
     },
     {
-      "date": "2025-03-31",
-      "countries": [
-        {
-          "country": "美国",
-          "ratio": 47.1
-        },
-        {
-          "country": "韩国",
-          "ratio": 8.6
-        },
-        {
-          "country": "中国台湾",
-          "ratio": 6.1
-        },
-        {
-          "country": "日本",
-          "ratio": 1.19
-        },
-        {
-          "country": "中国香港",
-          "ratio": 0.03
-        }
-      ],
-      "total": 63.03
-    },
-    {
       "date": "2024-12-31",
       "countries": [
         {
