@@ -556,6 +556,9 @@ class _RateLimiter:
 _F10_LIMITER = _RateLimiter(rate=1.2, burst=2)
 # 季报持仓接口单独限速：批量拉取 160+ 只基金时，1.2/s 太慢，4/s 实测不触发 514。
 _HOLDINGS_LIMITER = _RateLimiter(rate=3.0, burst=3)
+# ★ 12-22：全局限速。缓存补齐后主构建每秒会连发多只基金的元数据/净值小请求，
+#   实测 12 并发下第 138 只后被东财整体挂起（连接不返回），因此放慢整体节奏。
+_FUND_PACE_LIMITER = _RateLimiter(rate=1.0, burst=2)
 # ★ 已取消 F10 HTML 本地缓存：不再创建 cache/f10 目录，也不再写盘
 # F10 费率页异常计数：只报前几次 + 结束时汇总一次，避免刷屏
 _F10_ERR = {"n": 0}
@@ -4594,6 +4597,8 @@ def _curl_text(url, headers=None, timeout=20):
 
 
 _CURL_ONLY_HOSTS = set()      # 已被判定「Python 通道必被重置」的域名，后续直接走 curl
+_NET_DEAD_HOSTS = {}          # 域名 -> 恢复时间戳（超时熔断，期间直接跳过，避免每只基金都白等超时）
+_NET_DEAD_LOCK = threading.Lock()
 
 
 def _url_host(url):
@@ -4603,16 +4608,57 @@ def _url_host(url):
         return ""
 
 
+def _is_timeout_err(e):
+    if isinstance(e, (socket.timeout, TimeoutError)):
+        return True
+    name = type(e).__name__
+    if "Timeout" in name:
+        return True
+    return "timed out" in str(e).lower()
+
+
+def _net_mark_dead(url, window=180):
+    host = _url_host(url)
+    if host:
+        with _NET_DEAD_LOCK:
+            _NET_DEAD_HOSTS[host] = time.time() + window
+
+
+def _net_is_dead(url):
+    host = _url_host(url)
+    if not host:
+        return False
+    with _NET_DEAD_LOCK:
+        exp = _NET_DEAD_HOSTS.get(host)
+        if exp is None:
+            return False
+        if exp > time.time():
+            return True
+        _NET_DEAD_HOSTS.pop(host, None)
+        return False
+
+
+def _net_any_dead():
+    now = time.time()
+    with _NET_DEAD_LOCK:
+        return any(exp > now for exp in _NET_DEAD_HOSTS.values())
+
+
 def _fetch_text_with_retry(opener, req, timeout=10, attempts=3, backoff=0.6):
     """带重试的请求。
 
     公告接口偶发 ConnectionReset（限流/反爬），单次失败不代表没有数据，
     这里重试若干次；仍失败则改用 curl 通道，最后才抛异常由调用方决定降级。
     一旦某域名被确认只能走 curl，后续请求直接走 curl，避免每次都白等重试。
+    ★ 12-22：超时（被限流/连接挂起）不再重试、不走 curl，并把域名熔断 180 秒，
+      让后续基金快速降级用旧缓存，避免每只基金卡十几秒导致整轮构建停滞。
     """
     url = getattr(req, "full_url", "")
     host = _url_host(url)
     headers = dict(getattr(req, "headers", {}) or {})
+
+    if _net_is_dead(url):
+        raise TimeoutError(f"域名暂时熔断: {host}")
 
     if host and host in _CURL_ONLY_HOSTS:
         text = _curl_text(url, headers, timeout=max(timeout, 20))
@@ -4626,6 +4672,12 @@ def _fetch_text_with_retry(opener, req, timeout=10, attempts=3, backoff=0.6):
                 return resp.read().decode("utf-8", errors="ignore")
         except Exception as e:
             last_err = e
+            if _is_timeout_err(e):
+                # api.fund.eastmoney.com 同时承载净值增量（关键数据），只由净值请求自己熔断，
+                # 避免国家分布这类可选请求偶发超时误伤整轮净值更新。
+                if host != "api.fund.eastmoney.com":
+                    _net_mark_dead(url)
+                raise
             if i < attempts - 1:
                 time.sleep(backoff * (i + 1))
     fallback = _curl_text(url, headers, timeout=max(timeout, 20))
@@ -4636,8 +4688,10 @@ def _fetch_text_with_retry(opener, req, timeout=10, attempts=3, backoff=0.6):
     raise last_err
 
 
-def _download_bytes(opener, url, timeout=30):
+def _download_bytes(opener, url, timeout=15):
     """下载二进制内容（优先用 curl：pdf.dfcfw.com 对 Python 客户端有 TLS 指纹挑战）"""
+    if _net_is_dead(url):
+        return None
     try:
         import shutil
         import subprocess
@@ -4646,6 +4700,9 @@ def _download_bytes(opener, url, timeout=30):
                 ["curl", "-s", "-L", "-m", str(timeout), "-A", DEFAULT_HEADERS["User-Agent"], url],
                 capture_output=True,
             )
+            if proc.returncode == 28:
+                _net_mark_dead(url)
+                return None
             data = proc.stdout or b""
             if proc.returncode == 0 and bytes(data[:4]) == b"%PDF":
                 return data
@@ -4660,7 +4717,9 @@ def _download_bytes(opener, url, timeout=30):
         with opener.open(req, timeout=timeout) as resp:
             data = resp.read() or b""
         return data if bytes(data[:4]) == b"%PDF" else None
-    except Exception:
+    except Exception as e:
+        if _is_timeout_err(e):
+            _net_mark_dead(url)
         return None
 
 
@@ -4746,7 +4805,7 @@ def fetch_fund_country_distribution(opener, code, is_qdii=False):
                 **DEFAULT_HEADERS,
                 "Referer": f"https://fund.eastmoney.com/{query_code}.html"
             })
-            data_rep = json.loads(_fetch_text_with_retry(opener, req_rep, timeout=12, attempts=3))
+            data_rep = json.loads(_fetch_text_with_retry(opener, req_rep, timeout=8, attempts=2))
 
             report_items = data_rep.get("Data") or []
             candidates = []
@@ -4782,7 +4841,7 @@ def fetch_fund_country_distribution(opener, code, is_qdii=False):
                             **DEFAULT_HEADERS,
                             "Referer": "https://fund.eastmoney.com/"
                         })
-                        data_ann = json.loads(_fetch_text_with_retry(opener, req_ann, timeout=15, attempts=3))
+                        data_ann = json.loads(_fetch_text_with_retry(opener, req_ann, timeout=10, attempts=2))
                         content = (data_ann.get("data") or {}).get("notice_content", "")
                     except Exception:
                         content = ""
@@ -5367,16 +5426,18 @@ def _fetch_holdings_year(code, year):
     季报接口（fundf10 FundArchivesDatas）限频严格，多线程直连会返回 514，
     因此复用全局令牌桶限速器，并对失败做指数退避重试。
     """
-    for attempt in range(4):
-        if not _HOLDINGS_LIMITER.acquire(timeout=600):
+    for attempt in range(3):
+        if not _HOLDINGS_LIMITER.acquire(timeout=30):
             return None
         try:
             df = ak.fund_portfolio_hold_em(symbol=code, date=str(year))
             return df if df is not None and not df.empty else None
-        except Exception:
-            if attempt == 3:
+        except Exception as e:
+            if _is_timeout_err(e):
+                _net_mark_dead("https://fundf10.eastmoney.com/")
+            if attempt == 2:
                 return None
-            time.sleep([2, 6, 15][attempt] + random.random() * 2)
+            time.sleep([2, 5][attempt] + random.random() * 2)
     return None
 
 
@@ -5493,6 +5554,10 @@ def fetch_holdings(opener, code):
     (cached_data, probed_min_year,
      needs_rebuild, history_exhausted) = _load_holdings_cache(cache_file)
 
+    # 12-22：f10 超时熔断期间直接返回旧缓存（缺失则空），避免每只缺持仓的基金都等重试。
+    if _net_is_dead("https://fundf10.eastmoney.com/"):
+        return cached_data or []
+
     target_quarter = holdings_target_quarter()
     newest_cached = None
     oldest_cached_year = None
@@ -5547,7 +5612,10 @@ def fetch_holdings(opener, code):
         probed_floor = probed_min_year
         empty_streak = 0
         broke_on_empty = False
+        _hold_t0 = time.time()
         for year in need_years:
+            if time.time() - _hold_t0 > 45:
+                break
             df = _fetch_holdings_year(code, year)
             if df is None or df.empty:
                 # 当前年没数据不算"探测过"：新季报随时可能发布，下次还要试
@@ -6088,12 +6156,16 @@ def _refresh_trade_status(opener, code, cached):
                 "https://fundmobapi.eastmoney.com/FundMNewApi/FundMNBasicInformation"
                 f"?FCODE={c}&deviceid=3&plat=Iphone&product=EFund&version=6.6.6"
             )
+            if _net_is_dead(url):
+                return False
             req = urllib.request.Request(url, headers={
                 "User-Agent": "EMTianTianFund/6.6.6 (iPhone; iOS 16.0; Scale/3.00)"
             })
-            with opener.open(req, timeout=6) as resp:
+            with opener.open(req, timeout=5) as resp:
                 data = (json.loads(resp.read().decode('utf-8')) or {}).get("Datas") or {}
-        except Exception:
+        except Exception as e:
+            if _is_timeout_err(e):
+                _net_mark_dead(url)
             continue
 
         sgzt = str(data.get("SGZT") or "").strip()
@@ -6732,11 +6804,23 @@ def _fetch_fund_nav_tail(code, start_date, end_date, max_pages=12, timeout=10):
             "User-Agent": DEFAULT_HEADERS["User-Agent"],
             "Referer": f"https://fundf10.eastmoney.com/jjjz_{code}.html",
         }
-        try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                html = resp.read().decode("utf-8", errors="ignore")
-        except Exception:
+        html = None
+        for _try in range(2):
+            try:
+                req = urllib.request.Request(url, headers=headers)
+                if _net_is_dead(url):
+                    break
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    html = resp.read().decode("utf-8", errors="ignore")
+                break
+            except Exception as e:
+                if _is_timeout_err(e):
+                    if _try == 0:
+                        time.sleep(1.0)
+                        continue
+                    _net_mark_dead(url)
+                break
+        if html is None:
             break
         match = re.search(r"jQuery11230_lsjz\((.*)\)", html)
         if not match:
@@ -22504,6 +22588,8 @@ def main():
     results = []
 
     def process_single_fund(code):
+        # ★ 12-22：全局限速，避免缓存命中后瞬间打出过多小请求触发东财挂起（138 只即被限）。
+        _FUND_PACE_LIMITER.acquire(timeout=600)
         t_opener = get_thread_opener()
         meta = fetch_fund_detail_meta(t_opener, code)
         raw_data = fetch_from_eastmoney(t_opener, code, args.start, args.end)
@@ -22563,7 +22649,7 @@ def main():
             return code, meta["name"], res
         return code, meta["name"], None
 
-    max_workers = 8 if is_debug else 12
+    max_workers = 6   # 12-22：12 → 6（配合 _FUND_PACE_LIMITER，避免节奏过快触发东财挂起）
     print(f"⚙️ 启用多线程并发抓取 (并发数: {max_workers}) ...", flush=True)
     # ★ 这里刻意不再用 `with ThreadPoolExecutor(...)`：
     #   with 退出时是 shutdown(wait=True)，会 join 所有工作线程；
@@ -22576,7 +22662,7 @@ def main():
     #   6 只（新发份额，缺快照）在 CI 里挂起且不返回，旧写法要等满 130 分钟预算。
     #   连续 STALL_TIMEOUT 秒无任何一只完成即判定剩余挂起、跳过继续（343/350
     #   已远超 80% 保护线），CI 末尾 os._exit(0) 不 join 挂起线程。
-    STALL_TIMEOUT = 180
+    STALL_TIMEOUT = 300
     budget = 600 if is_debug else 7800   # 全局预算：默认 130 分钟（12-22 实测白天冷构建 ~3.0 只/分钟，350 只需 ~117 分钟；90 分钟只到 274 只仍触发 80% 保护）
     deadline = time.time() + budget
     executor = ThreadPoolExecutor(max_workers=max_workers)
