@@ -1,0 +1,17 @@
+{
+  "name": "国泰A股电网设备ETF联接C(023639)基金",
+  "scale": "29.84 亿",
+  "scale_val": 29.843325033899998,
+  "fee_manage": "0.50%",
+  "fee_custody": "0.10%",
+  "fee_sales": "0.20%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "开放申购",
+  "buy_limit": "无限额",
+  "buy_limit_val": -1,
+  "fee_total": "0.80%",
+  "fee_val": 0.8,
+  "fetched_at": "2026-12-21 09:15:10"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "国泰上证科创板人工智能ETF发起联接A(026613)基金",
+  "scale": "3.64 亿",
+  "scale_val": 3.6422461733,
+  "fee_manage": "0.50%",
+  "fee_custody": "0.10%",
+  "fee_sales": "0.00%",
+  "fee_source": "0.30%",
+  "fee_purchase": "0.03%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "开放申购",
+  "buy_limit": "无限额",
+  "buy_limit_val": -1,
+  "fee_total": "0.60%",
+  "fee_val": 0.6,
+  "fetched_at": "2026-12-21 09:15:10"
+}

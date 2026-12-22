@@ -1,0 +1,17 @@
+{
+  "name": "万家纳斯达克100指数发起式(QDII)C(019442)基金",
+  "scale": "6.97 亿",
+  "scale_val": 6.9723693838,
+  "fee_manage": "0.50%",
+  "fee_custody": "0.15%",
+  "fee_sales": "0.20%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "5元",
+  "buy_limit_val": 5.0,
+  "fee_total": "0.85%",
+  "fee_val": 0.8500000000000001,
+  "fetched_at": "2026-12-21 09:14:52"
+}

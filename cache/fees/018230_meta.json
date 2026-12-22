@@ -1,0 +1,17 @@
+{
+  "name": "易方达全球优质企业混合(QDII)C(人民币份额)(018230)基金",
+  "scale": "51.99 亿",
+  "scale_val": 51.985408588999995,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.50%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于等于6天: 1.50% | 大于等于7天，小于等于29天: 0.50% | 大于等于30天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "50万元",
+  "buy_limit_val": 500000.0,
+  "fee_total": "1.90%",
+  "fee_val": 1.9,
+  "fetched_at": "2026-12-21 09:14:41"
+}

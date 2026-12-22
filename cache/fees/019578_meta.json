@@ -1,0 +1,17 @@
+{
+  "name": "摩根全球天然资源混合(QDII)C(019578)基金",
+  "scale": "2.43 亿",
+  "scale_val": 2.4304944131,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.50%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "100元",
+  "buy_limit_val": 100.0,
+  "fee_total": "1.90%",
+  "fee_val": 1.9,
+  "fetched_at": "2026-12-21 09:15:26"
+}

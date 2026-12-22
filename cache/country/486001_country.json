@@ -1,0 +1,251 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 42.34
+    },
+    {
+      "country": "中国香港",
+      "ratio": 32.88
+    },
+    {
+      "country": "英国",
+      "ratio": 5.15
+    },
+    {
+      "country": "日本",
+      "ratio": 3.47
+    },
+    {
+      "country": "法国",
+      "ratio": 1.78
+    },
+    {
+      "country": "比利时",
+      "ratio": 1.29
+    },
+    {
+      "country": "意大利",
+      "ratio": 1.07
+    },
+    {
+      "country": "荷兰",
+      "ratio": 1.01
+    },
+    {
+      "country": "奥地利",
+      "ratio": 0.88
+    },
+    {
+      "country": "巴西",
+      "ratio": 0.64
+    },
+    {
+      "country": "韩国",
+      "ratio": 0.45
+    },
+    {
+      "country": "瑞士",
+      "ratio": 0.28
+    }
+  ],
+  "total": 91.24,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 42.34
+        },
+        {
+          "country": "中国香港",
+          "ratio": 32.88
+        },
+        {
+          "country": "英国",
+          "ratio": 5.15
+        },
+        {
+          "country": "日本",
+          "ratio": 3.47
+        },
+        {
+          "country": "法国",
+          "ratio": 1.78
+        },
+        {
+          "country": "比利时",
+          "ratio": 1.29
+        },
+        {
+          "country": "意大利",
+          "ratio": 1.07
+        },
+        {
+          "country": "荷兰",
+          "ratio": 1.01
+        },
+        {
+          "country": "奥地利",
+          "ratio": 0.88
+        },
+        {
+          "country": "巴西",
+          "ratio": 0.64
+        },
+        {
+          "country": "韩国",
+          "ratio": 0.45
+        },
+        {
+          "country": "瑞士",
+          "ratio": 0.28
+        }
+      ],
+      "total": 91.24
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 40.46
+        },
+        {
+          "country": "中国香港",
+          "ratio": 33.33
+        },
+        {
+          "country": "英国",
+          "ratio": 6.62
+        },
+        {
+          "country": "日本",
+          "ratio": 3.58
+        },
+        {
+          "country": "韩国",
+          "ratio": 1.46
+        },
+        {
+          "country": "比利时",
+          "ratio": 1.39
+        },
+        {
+          "country": "法国",
+          "ratio": 1.38
+        },
+        {
+          "country": "荷兰",
+          "ratio": 1.06
+        },
+        {
+          "country": "意大利",
+          "ratio": 0.98
+        },
+        {
+          "country": "奥地利",
+          "ratio": 0.9
+        },
+        {
+          "country": "巴西",
+          "ratio": 0.9
+        },
+        {
+          "country": "卢森堡",
+          "ratio": 0.67
+        },
+        {
+          "country": "瑞典",
+          "ratio": 0.44
+        },
+        {
+          "country": "以色列",
+          "ratio": 0.33
+        },
+        {
+          "country": "瑞士",
+          "ratio": 0.19
+        },
+        {
+          "country": "新加坡",
+          "ratio": 0.15
+        }
+      ],
+      "total": 93.82
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 40.86
+        },
+        {
+          "country": "中国香港",
+          "ratio": 32.32
+        },
+        {
+          "country": "英国",
+          "ratio": 4.93
+        },
+        {
+          "country": "日本",
+          "ratio": 3.41
+        },
+        {
+          "country": "法国",
+          "ratio": 1.96
+        },
+        {
+          "country": "比利时",
+          "ratio": 1.23
+        },
+        {
+          "country": "巴西",
+          "ratio": 0.99
+        },
+        {
+          "country": "荷兰",
+          "ratio": 0.94
+        },
+        {
+          "country": "韩国",
+          "ratio": 0.85
+        },
+        {
+          "country": "以色列",
+          "ratio": 0.76
+        },
+        {
+          "country": "奥地利",
+          "ratio": 0.72
+        },
+        {
+          "country": "意大利",
+          "ratio": 0.69
+        },
+        {
+          "country": "新加坡",
+          "ratio": 0.66
+        },
+        {
+          "country": "瑞典",
+          "ratio": 0.64
+        },
+        {
+          "country": "瑞士",
+          "ratio": 0.51
+        },
+        {
+          "country": "德国",
+          "ratio": 0.38
+        }
+      ],
+      "total": 91.85
+    }
+  ],
+  "_v": 5
+}

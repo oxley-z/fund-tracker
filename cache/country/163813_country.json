@@ -1,0 +1,121 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 3.76
+    },
+    {
+      "country": "日本",
+      "ratio": 0.12
+    }
+  ],
+  "total": 3.88,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 3.76
+        },
+        {
+          "country": "日本",
+          "ratio": 0.12
+        }
+      ],
+      "total": 3.88
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 13.96
+        },
+        {
+          "country": "日本",
+          "ratio": 0.8
+        }
+      ],
+      "total": 14.76
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 6.31
+        }
+      ],
+      "total": 6.31
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 15.17
+        },
+        {
+          "country": "中国香港",
+          "ratio": 1.26
+        }
+      ],
+      "total": 16.43
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 14.81
+        },
+        {
+          "country": "中国香港",
+          "ratio": 0.49
+        }
+      ],
+      "total": 15.3
+    },
+    {
+      "date": "2025-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 10.76
+        },
+        {
+          "country": "中国香港",
+          "ratio": 1.9
+        }
+      ],
+      "total": 12.66
+    },
+    {
+      "date": "2025-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 8.37
+        },
+        {
+          "country": "中国香港",
+          "ratio": 1.46
+        }
+      ],
+      "total": 9.83
+    },
+    {
+      "date": "2024-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 10.89
+        }
+      ],
+      "total": 10.89
+    }
+  ],
+  "_v": 5
+}

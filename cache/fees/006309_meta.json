@@ -1,0 +1,17 @@
+{
+  "name": "汇添富全球消费混合(QDII)人民币C(006309)基金",
+  "scale": "0.70 亿",
+  "scale_val": 0.6988997740999999,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "1.00%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "1000元",
+  "buy_limit_val": 1000.0,
+  "fee_total": "2.40%",
+  "fee_val": 2.4,
+  "fetched_at": "2026-12-21 09:15:28"
+}

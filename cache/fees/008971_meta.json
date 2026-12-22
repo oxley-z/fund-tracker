@@ -1,0 +1,17 @@
+{
+  "name": "大成纳斯达克100ETF联接(QDII)C(008971)基金",
+  "scale": "11.15 亿",
+  "scale_val": 11.1475347966,
+  "fee_manage": "0.80%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.30%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "5元",
+  "buy_limit_val": 5.0,
+  "fee_total": "1.30%",
+  "fee_val": 1.3,
+  "fetched_at": "2026-12-21 09:14:48"
+}

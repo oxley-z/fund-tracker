@@ -1,0 +1,57 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 59.2
+    },
+    {
+      "country": "中国",
+      "ratio": 23.35
+    },
+    {
+      "country": "中国香港",
+      "ratio": 5.09
+    }
+  ],
+  "total": 87.63,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 59.2
+        },
+        {
+          "country": "中国",
+          "ratio": 23.35
+        },
+        {
+          "country": "中国香港",
+          "ratio": 5.09
+        }
+      ],
+      "total": 87.63
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 44.19
+        },
+        {
+          "country": "中国",
+          "ratio": 35.81
+        },
+        {
+          "country": "中国香港",
+          "ratio": 6.07
+        }
+      ],
+      "total": 86.07
+    }
+  ],
+  "_v": 5
+}

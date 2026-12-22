@@ -129,12 +129,14 @@ jobs:
       # ★ 直接提交整个 data/：main.py 会改写 data/index_point_history.json 这类缓存，
       #   漏掉它工作区就一直是脏的，push 被拒时 `git pull --rebase` 会直接报
       #   `cannot pull with rebase: You have unstaged changes`（2026-11-16 就是这样挂的）。
+      # ★ 12-22 起 cache/ 下的持久化元数据（country/holder/fees/tracking_error/annual_returns）
+      #   也入库（.gitignore 白名单），构建时刷新的内容要随 data/ 一起提交，否则下轮 CI 仍用旧快照。
       - name: Commit Macro History & Holdings Cache
         continue-on-error: true
         run: |
           bash .github/scripts/commit_and_push.sh \
             "chore(data): update macro history & holdings cache" \
-            data/ web/storage_dashboard.html web/fed_rate_dashboard.html
+            data/ cache/ web/storage_dashboard.html web/fed_rate_dashboard.html
 
       # ★ 盘中行情快照：gh-pages 是「全量覆盖」的站点快照，
       #   如果工作区里没有 live_quotes.json，下面的 --delete 同步会把它一起删掉，

@@ -1,0 +1,55 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 3.76
+    },
+    {
+      "country": "日本",
+      "ratio": 0.12
+    }
+  ],
+  "total": 3.88,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 3.76
+        },
+        {
+          "country": "日本",
+          "ratio": 0.12
+        }
+      ],
+      "total": 3.88
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 13.96
+        },
+        {
+          "country": "日本",
+          "ratio": 0.8
+        }
+      ],
+      "total": 14.76
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 6.31
+        }
+      ],
+      "total": 6.31
+    }
+  ],
+  "_v": 5
+}

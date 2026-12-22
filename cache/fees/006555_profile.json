@@ -1,0 +1,17 @@
+{
+  "_v": 2,
+  "inception_date": "2019-01-29",
+  "fund_type": "QDII-普通股票",
+  "objective": "本基金重点关注受益于代表全球智能科技等相关行业股票,在严格控制投资风险的前提下,谋求基金资产的长期稳定增值。",
+  "managers": [
+    {
+      "name": "IKEDA KAE",
+      "start_date": "2019-01-29",
+      "tenure_days": 0,
+      "tenure_str": "7年又293天",
+      "return_pct": "207.84%",
+      "peer_avg_pct": "81.71%",
+      "brief": ""
+    }
+  ]
+}

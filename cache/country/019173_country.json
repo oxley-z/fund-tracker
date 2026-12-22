@@ -1,0 +1,93 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 94.35
+    }
+  ],
+  "total": 94.35,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 94.35
+        }
+      ],
+      "total": 94.35
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 91.55
+        }
+      ],
+      "total": 91.55
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 95.32
+        }
+      ],
+      "total": 95.32
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 94.03
+        }
+      ],
+      "total": 94.03
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 90.07
+        }
+      ],
+      "total": 90.07
+    },
+    {
+      "date": "2025-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 94.97
+        }
+      ],
+      "total": 94.97
+    },
+    {
+      "date": "2025-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 94.66
+        }
+      ],
+      "total": 94.66
+    },
+    {
+      "date": "2024-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 94.75
+        }
+      ],
+      "total": 94.75
+    }
+  ],
+  "_v": 5
+}

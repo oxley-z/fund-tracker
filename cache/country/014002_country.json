@@ -1,0 +1,177 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 71.29
+    },
+    {
+      "country": "韩国",
+      "ratio": 7.57
+    },
+    {
+      "country": "日本",
+      "ratio": 6.0
+    }
+  ],
+  "total": 84.86,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 71.29
+        },
+        {
+          "country": "韩国",
+          "ratio": 7.57
+        },
+        {
+          "country": "日本",
+          "ratio": 6.0
+        }
+      ],
+      "total": 84.86
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 73.31
+        },
+        {
+          "country": "日本",
+          "ratio": 9.61
+        },
+        {
+          "country": "韩国",
+          "ratio": 7.59
+        }
+      ],
+      "total": 90.51
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 81.74
+        },
+        {
+          "country": "日本",
+          "ratio": 3.71
+        },
+        {
+          "country": "德国",
+          "ratio": 0.57
+        },
+        {
+          "country": "中国香港",
+          "ratio": 0.08
+        }
+      ],
+      "total": 86.1
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 85.03
+        },
+        {
+          "country": "荷兰",
+          "ratio": 0.43
+        },
+        {
+          "country": "日本",
+          "ratio": 0.35
+        }
+      ],
+      "total": 85.81
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 90.07
+        },
+        {
+          "country": "荷兰",
+          "ratio": 0.22
+        },
+        {
+          "country": "日本",
+          "ratio": 0.19
+        }
+      ],
+      "total": 90.48
+    },
+    {
+      "date": "2025-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 89.6
+        },
+        {
+          "country": "荷兰",
+          "ratio": 1.29
+        },
+        {
+          "country": "日本",
+          "ratio": 0.27
+        }
+      ],
+      "total": 91.15
+    },
+    {
+      "date": "2025-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 78.42
+        },
+        {
+          "country": "中国香港",
+          "ratio": 6.04
+        },
+        {
+          "country": "荷兰",
+          "ratio": 1.22
+        },
+        {
+          "country": "日本",
+          "ratio": 0.3
+        }
+      ],
+      "total": 85.97
+    },
+    {
+      "date": "2024-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 80.42
+        },
+        {
+          "country": "荷兰",
+          "ratio": 1.51
+        },
+        {
+          "country": "中国香港",
+          "ratio": 0.73
+        },
+        {
+          "country": "日本",
+          "ratio": 0.25
+        }
+      ],
+      "total": 82.91
+    }
+  ],
+  "_v": 5
+}

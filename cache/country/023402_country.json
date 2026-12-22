@@ -1,0 +1,251 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 55.62
+    },
+    {
+      "country": "中国",
+      "ratio": 16.06
+    },
+    {
+      "country": "中国香港",
+      "ratio": 8.22
+    },
+    {
+      "country": "韩国",
+      "ratio": 4.52
+    },
+    {
+      "country": "日本",
+      "ratio": 4.5
+    }
+  ],
+  "total": 88.92,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 55.62
+        },
+        {
+          "country": "中国",
+          "ratio": 16.06
+        },
+        {
+          "country": "中国香港",
+          "ratio": 8.22
+        },
+        {
+          "country": "韩国",
+          "ratio": 4.52
+        },
+        {
+          "country": "日本",
+          "ratio": 4.5
+        }
+      ],
+      "total": 88.92
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 46.65
+        },
+        {
+          "country": "中国",
+          "ratio": 17.43
+        },
+        {
+          "country": "中国香港",
+          "ratio": 12.81
+        },
+        {
+          "country": "日本",
+          "ratio": 7.56
+        },
+        {
+          "country": "韩国",
+          "ratio": 3.08
+        }
+      ],
+      "total": 87.53
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 55.63
+        },
+        {
+          "country": "中国香港",
+          "ratio": 13.56
+        },
+        {
+          "country": "中国",
+          "ratio": 10.7
+        },
+        {
+          "country": "日本",
+          "ratio": 7.13
+        },
+        {
+          "country": "瑞士",
+          "ratio": 0.12
+        },
+        {
+          "country": "法国",
+          "ratio": 0.1
+        },
+        {
+          "country": "英国",
+          "ratio": 0.09
+        }
+      ],
+      "total": 87.34
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 61.66
+        },
+        {
+          "country": "中国",
+          "ratio": 8.9
+        },
+        {
+          "country": "中国香港",
+          "ratio": 7.16
+        },
+        {
+          "country": "日本",
+          "ratio": 2.58
+        },
+        {
+          "country": "法国",
+          "ratio": 1.76
+        },
+        {
+          "country": "瑞士",
+          "ratio": 1.6
+        },
+        {
+          "country": "英国",
+          "ratio": 0.18
+        },
+        {
+          "country": "德国",
+          "ratio": 0.16
+        }
+      ],
+      "total": 84.01
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 74.75
+        },
+        {
+          "country": "法国",
+          "ratio": 4.32
+        },
+        {
+          "country": "中国香港",
+          "ratio": 3.72
+        },
+        {
+          "country": "中国",
+          "ratio": 3.13
+        },
+        {
+          "country": "日本",
+          "ratio": 2.02
+        },
+        {
+          "country": "瑞士",
+          "ratio": 1.8
+        },
+        {
+          "country": "德国",
+          "ratio": 1.0
+        },
+        {
+          "country": "英国",
+          "ratio": 0.81
+        }
+      ],
+      "total": 91.53
+    },
+    {
+      "date": "2025-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 73.45
+        },
+        {
+          "country": "法国",
+          "ratio": 5.82
+        },
+        {
+          "country": "中国香港",
+          "ratio": 5.63
+        },
+        {
+          "country": "瑞士",
+          "ratio": 2.23
+        },
+        {
+          "country": "德国",
+          "ratio": 2.17
+        },
+        {
+          "country": "英国",
+          "ratio": 0.9
+        }
+      ],
+      "total": 90.19
+    },
+    {
+      "date": "2025-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 60.98
+        },
+        {
+          "country": "中国香港",
+          "ratio": 11.36
+        },
+        {
+          "country": "法国",
+          "ratio": 6.06
+        },
+        {
+          "country": "中国",
+          "ratio": 2.22
+        },
+        {
+          "country": "德国",
+          "ratio": 0.66
+        },
+        {
+          "country": "瑞士",
+          "ratio": 0.42
+        }
+      ],
+      "total": 81.7
+    }
+  ],
+  "_v": 5
+}

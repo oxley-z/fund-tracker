@@ -1,0 +1,17 @@
+{
+  "name": "嘉实纳斯达克100ETF发起联接(QDII)C人民币(016533)基金",
+  "scale": "15.39 亿",
+  "scale_val": 15.386587434700001,
+  "fee_manage": "0.50%",
+  "fee_custody": "0.10%",
+  "fee_sales": "0.25%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "暂停申购",
+  "buy_limit": "100.00元",
+  "buy_limit_val": 100.0,
+  "fee_total": "0.85%",
+  "fee_val": 0.85,
+  "fetched_at": "2026-12-21 09:14:53"
+}

@@ -1,0 +1,151 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "中国香港",
+      "ratio": 26.5
+    },
+    {
+      "country": "中国台湾",
+      "ratio": 21.53
+    },
+    {
+      "country": "韩国",
+      "ratio": 20.04
+    },
+    {
+      "country": "澳大利亚",
+      "ratio": 10.33
+    },
+    {
+      "country": "印度",
+      "ratio": 6.38
+    },
+    {
+      "country": "新加坡",
+      "ratio": 3.09
+    },
+    {
+      "country": "美国",
+      "ratio": 1.86
+    }
+  ],
+  "total": 89.73,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 26.5
+        },
+        {
+          "country": "中国台湾",
+          "ratio": 21.53
+        },
+        {
+          "country": "韩国",
+          "ratio": 20.04
+        },
+        {
+          "country": "澳大利亚",
+          "ratio": 10.33
+        },
+        {
+          "country": "印度",
+          "ratio": 6.38
+        },
+        {
+          "country": "新加坡",
+          "ratio": 3.09
+        },
+        {
+          "country": "美国",
+          "ratio": 1.86
+        }
+      ],
+      "total": 89.73
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 26.53
+        },
+        {
+          "country": "韩国",
+          "ratio": 22.18
+        },
+        {
+          "country": "中国台湾",
+          "ratio": 20.79
+        },
+        {
+          "country": "澳大利亚",
+          "ratio": 10.9
+        },
+        {
+          "country": "印度",
+          "ratio": 5.98
+        },
+        {
+          "country": "新加坡",
+          "ratio": 2.77
+        },
+        {
+          "country": "美国",
+          "ratio": 0.77
+        },
+        {
+          "country": "马来西亚",
+          "ratio": 0.75
+        }
+      ],
+      "total": 90.67
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 33.08
+        },
+        {
+          "country": "中国台湾",
+          "ratio": 15.26
+        },
+        {
+          "country": "澳大利亚",
+          "ratio": 14.38
+        },
+        {
+          "country": "韩国",
+          "ratio": 14.14
+        },
+        {
+          "country": "印度",
+          "ratio": 5.17
+        },
+        {
+          "country": "新加坡",
+          "ratio": 2.65
+        },
+        {
+          "country": "美国",
+          "ratio": 1.94
+        },
+        {
+          "country": "马来西亚",
+          "ratio": 0.48
+        },
+        {
+          "country": "印度尼西亚",
+          "ratio": 0.29
+        }
+      ],
+      "total": 87.4
+    }
+  ],
+  "_v": 5
+}

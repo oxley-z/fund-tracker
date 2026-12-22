@@ -1,0 +1,43 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "印度",
+      "ratio": 91.51
+    }
+  ],
+  "total": 91.51,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "印度",
+          "ratio": 91.51
+        }
+      ],
+      "total": 91.51
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "印度",
+          "ratio": 93.28
+        }
+      ],
+      "total": 93.28
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "印度",
+          "ratio": 88.85
+        }
+      ],
+      "total": 88.85
+    }
+  ],
+  "_v": 5
+}

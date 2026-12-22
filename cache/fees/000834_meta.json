@@ -1,0 +1,17 @@
+{
+  "name": "大成纳斯达克100ETF联接(QDII)A(000834)基金",
+  "scale": "48.87 亿",
+  "scale_val": 48.868941947299994,
+  "fee_manage": "0.80%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.00%",
+  "fee_source": "1.20%",
+  "fee_purchase": "0.12%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于1年: 0.50% | 大于等于1年，小于2年: 0.25% | 大于等于2年: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "5元",
+  "buy_limit_val": 5.0,
+  "fee_total": "1.00%",
+  "fee_val": 1.0,
+  "fetched_at": "2026-12-21 09:14:43"
+}

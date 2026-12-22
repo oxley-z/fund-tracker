@@ -1,0 +1,17 @@
+{
+  "name": "创金合信港股互联网3个月持有期混合(QDII)C(012380)基金",
+  "scale": "1.05 亿",
+  "scale_val": 1.0532978376,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.50%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "开放申购",
+  "buy_limit": "无限额",
+  "buy_limit_val": -1,
+  "fee_total": "1.90%",
+  "fee_val": 1.9,
+  "fetched_at": "2026-12-21 09:15:15"
+}

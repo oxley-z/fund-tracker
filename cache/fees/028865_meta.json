@@ -1,0 +1,17 @@
+{
+  "name": "招商港股科技严选混合发起式(QDII)A(028865)基金",
+  "scale": "未知",
+  "scale_val": 0.0,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.00%",
+  "fee_source": "0.80%",
+  "fee_purchase": "0.08%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于1年: 0.50% | 大于等于1年，小于2年: 0.30% | 大于等于2年: 0.00%",
+  "buy_status": "认购期",
+  "buy_limit": "无限额",
+  "buy_limit_val": -1,
+  "fee_total": "1.40%",
+  "fee_val": 1.4,
+  "fetched_at": "2026-12-21 09:15:25"
+}

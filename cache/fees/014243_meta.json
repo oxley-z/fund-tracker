@@ -1,0 +1,17 @@
+{
+  "name": "富国新材料新能源混合C(014243)基金",
+  "scale": "6.95 亿",
+  "scale_val": 6.953342253500001,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.60%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于30天: 0.75% | 大于等于30天: 0.00%",
+  "buy_status": "开放申购",
+  "buy_limit": "无限额",
+  "buy_limit_val": -1,
+  "fee_total": "2.00%",
+  "fee_val": 2.0,
+  "fetched_at": "2026-12-21 09:15:12"
+}

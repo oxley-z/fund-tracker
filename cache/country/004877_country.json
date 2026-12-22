@@ -1,0 +1,119 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 73.99
+    },
+    {
+      "country": "中国香港",
+      "ratio": 7.41
+    },
+    {
+      "country": "中国",
+      "ratio": 0.79
+    },
+    {
+      "country": "法国",
+      "ratio": 0.73
+    },
+    {
+      "country": "德国",
+      "ratio": 0.24
+    },
+    {
+      "country": "瑞典",
+      "ratio": 0.09
+    }
+  ],
+  "total": 83.25,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 73.99
+        },
+        {
+          "country": "中国香港",
+          "ratio": 7.41
+        },
+        {
+          "country": "中国",
+          "ratio": 0.79
+        },
+        {
+          "country": "法国",
+          "ratio": 0.73
+        },
+        {
+          "country": "德国",
+          "ratio": 0.24
+        },
+        {
+          "country": "瑞典",
+          "ratio": 0.09
+        }
+      ],
+      "total": 83.25
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 80.15
+        },
+        {
+          "country": "中国香港",
+          "ratio": 6.83
+        },
+        {
+          "country": "中国",
+          "ratio": 0.69
+        },
+        {
+          "country": "法国",
+          "ratio": 0.54
+        },
+        {
+          "country": "德国",
+          "ratio": 0.26
+        },
+        {
+          "country": "瑞典",
+          "ratio": 0.14
+        }
+      ],
+      "total": 88.6
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 67.71
+        },
+        {
+          "country": "中国香港",
+          "ratio": 11.33
+        },
+        {
+          "country": "法国",
+          "ratio": 1.43
+        },
+        {
+          "country": "瑞士",
+          "ratio": 1.06
+        },
+        {
+          "country": "中国",
+          "ratio": 1.0
+        }
+      ],
+      "total": 82.54
+    }
+  ],
+  "_v": 5
+}

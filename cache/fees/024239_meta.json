@@ -1,0 +1,17 @@
+{
+  "name": "华夏全球科技先锋混合(QDII)C(024239)基金",
+  "scale": "105.73 亿",
+  "scale_val": 105.7319132846,
+  "fee_manage": "1.20%",
+  "fee_custody": "0.20%",
+  "fee_sales": "0.60%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于30天: 0.50% | 大于等于30天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "5000元",
+  "buy_limit_val": 5000.0,
+  "fee_total": "2.00%",
+  "fee_val": 2.0,
+  "fetched_at": "2026-12-21 09:14:41"
+}

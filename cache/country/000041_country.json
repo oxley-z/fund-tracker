@@ -1,0 +1,153 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 83.48
+    },
+    {
+      "country": "中国香港",
+      "ratio": 5.96
+    }
+  ],
+  "total": 89.44,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 83.48
+        },
+        {
+          "country": "中国香港",
+          "ratio": 5.96
+        }
+      ],
+      "total": 89.44
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 84.1
+        },
+        {
+          "country": "中国香港",
+          "ratio": 5.04
+        }
+      ],
+      "total": 89.14
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 68.85
+        },
+        {
+          "country": "中国香港",
+          "ratio": 18.48
+        }
+      ],
+      "total": 87.32
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 65.91
+        },
+        {
+          "country": "中国香港",
+          "ratio": 20.25
+        }
+      ],
+      "total": 86.15
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 62.73
+        },
+        {
+          "country": "中国香港",
+          "ratio": 22.68
+        }
+      ],
+      "total": 85.41
+    },
+    {
+      "date": "2025-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 63.31
+        },
+        {
+          "country": "中国香港",
+          "ratio": 20.95
+        },
+        {
+          "country": "英国",
+          "ratio": 0.15
+        },
+        {
+          "country": "意大利",
+          "ratio": 0.1
+        }
+      ],
+      "total": 84.51
+    },
+    {
+      "date": "2025-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 60.58
+        },
+        {
+          "country": "中国香港",
+          "ratio": 21.86
+        },
+        {
+          "country": "英国",
+          "ratio": 0.23
+        },
+        {
+          "country": "意大利",
+          "ratio": 0.08
+        }
+      ],
+      "total": 82.75
+    },
+    {
+      "date": "2024-12-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 63.65
+        },
+        {
+          "country": "中国香港",
+          "ratio": 19.15
+        },
+        {
+          "country": "英国",
+          "ratio": 0.3
+        },
+        {
+          "country": "意大利",
+          "ratio": 0.1
+        }
+      ],
+      "total": 83.2
+    }
+  ],
+  "_v": 5
+}

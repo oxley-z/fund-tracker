@@ -1,0 +1,43 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "美国",
+      "ratio": 88.71
+    }
+  ],
+  "total": 88.71,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 88.71
+        }
+      ],
+      "total": 88.71
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 90.62
+        }
+      ],
+      "total": 90.62
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 92.06
+        }
+      ],
+      "total": 92.06
+    }
+  ],
+  "_v": 5
+}

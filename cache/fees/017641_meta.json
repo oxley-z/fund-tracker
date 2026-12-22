@@ -1,0 +1,17 @@
+{
+  "name": "摩根标普500指数(QDII)人民币A(017641)基金",
+  "scale": "53.03 亿",
+  "scale_val": 53.031687048500004,
+  "fee_manage": "0.50%",
+  "fee_custody": "0.15%",
+  "fee_sales": "0.00%",
+  "fee_source": "1.20%",
+  "fee_purchase": "0.12%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于365天: 0.50% | 大于等于365天，小于730天: 0.25% | 大于等于730天: 0.00%",
+  "buy_status": "暂停申购",
+  "buy_limit": "10元",
+  "buy_limit_val": 10.0,
+  "fee_total": "0.65%",
+  "fee_val": 0.65,
+  "fetched_at": "2026-12-21 09:15:01"
+}

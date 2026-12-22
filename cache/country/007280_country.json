@@ -1,0 +1,43 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "日本",
+      "ratio": 92.61
+    }
+  ],
+  "total": 92.61,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "日本",
+          "ratio": 92.61
+        }
+      ],
+      "total": 92.61
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "日本",
+          "ratio": 93.0
+        }
+      ],
+      "total": 93.0
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "日本",
+          "ratio": 90.44
+        }
+      ],
+      "total": 90.44
+    }
+  ],
+  "_v": 5
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "中国香港",
+      "ratio": 86.11
+    }
+  ],
+  "total": 86.11,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 86.11
+        }
+      ],
+      "total": 86.11
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 90.33
+        }
+      ],
+      "total": 90.33
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 89.79
+        }
+      ],
+      "total": 89.79
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 88.24
+        }
+      ],
+      "total": 88.24
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 80.78
+        }
+      ],
+      "total": 80.78
+    }
+  ],
+  "_v": 5
+}

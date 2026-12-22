@@ -1,0 +1,17 @@
+{
+  "name": "南方纳斯达克100指数发起(QDII)C(016453)基金",
+  "scale": "46.49 亿",
+  "scale_val": 46.486027024799995,
+  "fee_manage": "0.50%",
+  "fee_custody": "0.15%",
+  "fee_sales": "0.10%",
+  "fee_source": "0.00%",
+  "fee_purchase": "0.00%",
+  "fee_redemption": "小于7天: 1.50% | 大于等于7天: 0.00%",
+  "buy_status": "限大额",
+  "buy_limit": "10元",
+  "buy_limit_val": 10.0,
+  "fee_total": "0.75%",
+  "fee_val": 0.75,
+  "fetched_at": "2026-12-21 09:14:49"
+}

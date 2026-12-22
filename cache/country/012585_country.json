@@ -1,0 +1,103 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "中国香港",
+      "ratio": 42.42
+    },
+    {
+      "country": "美国",
+      "ratio": 30.53
+    },
+    {
+      "country": "中国内地",
+      "ratio": 11.92
+    }
+  ],
+  "total": 84.87,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 42.42
+        },
+        {
+          "country": "美国",
+          "ratio": 30.53
+        },
+        {
+          "country": "中国内地",
+          "ratio": 11.92
+        }
+      ],
+      "total": 84.87
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "美国",
+          "ratio": 34.22
+        },
+        {
+          "country": "中国内地",
+          "ratio": 20.38
+        },
+        {
+          "country": "中国香港",
+          "ratio": 19.81
+        },
+        {
+          "country": "日本",
+          "ratio": 6.73
+        }
+      ],
+      "total": 81.14
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 79.27
+        },
+        {
+          "country": "美国",
+          "ratio": 6.58
+        }
+      ],
+      "total": 85.86
+    },
+    {
+      "date": "2025-12-31",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 89.39
+        },
+        {
+          "country": "美国",
+          "ratio": 2.18
+        }
+      ],
+      "total": 91.57
+    },
+    {
+      "date": "2025-09-30",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 88.33
+        },
+        {
+          "country": "美国",
+          "ratio": 3.67
+        }
+      ],
+      "total": 92.01
+    }
+  ],
+  "_v": 5
+}

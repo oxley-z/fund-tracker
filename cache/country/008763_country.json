@@ -1,0 +1,33 @@
+{
+  "date": "2026-06-30",
+  "countries": [
+    {
+      "country": "越南",
+      "ratio": 92.55
+    }
+  ],
+  "total": 92.55,
+  "periods": [
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "越南",
+          "ratio": 92.55
+        }
+      ],
+      "total": 92.55
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "越南",
+          "ratio": 93.86
+        }
+      ],
+      "total": 93.86
+    }
+  ],
+  "_v": 5
+}

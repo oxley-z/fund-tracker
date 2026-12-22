@@ -1,0 +1,211 @@
+{
+  "date": "2026-09-30",
+  "countries": [
+    {
+      "country": "韩国",
+      "ratio": 22.33
+    },
+    {
+      "country": "中国香港",
+      "ratio": 21.21
+    },
+    {
+      "country": "美国",
+      "ratio": 13.54
+    },
+    {
+      "country": "中国台湾",
+      "ratio": 7.47
+    },
+    {
+      "country": "巴西",
+      "ratio": 6.04
+    },
+    {
+      "country": "英国",
+      "ratio": 2.86
+    },
+    {
+      "country": "希腊",
+      "ratio": 2.76
+    },
+    {
+      "country": "南非",
+      "ratio": 2.63
+    },
+    {
+      "country": "匈牙利",
+      "ratio": 1.89
+    }
+  ],
+  "total": null,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "countries": [
+        {
+          "country": "韩国",
+          "ratio": 22.33
+        },
+        {
+          "country": "中国香港",
+          "ratio": 21.21
+        },
+        {
+          "country": "美国",
+          "ratio": 13.54
+        },
+        {
+          "country": "中国台湾",
+          "ratio": 7.47
+        },
+        {
+          "country": "巴西",
+          "ratio": 6.04
+        },
+        {
+          "country": "英国",
+          "ratio": 2.86
+        },
+        {
+          "country": "希腊",
+          "ratio": 2.76
+        },
+        {
+          "country": "南非",
+          "ratio": 2.63
+        },
+        {
+          "country": "匈牙利",
+          "ratio": 1.89
+        }
+      ],
+      "total": null
+    },
+    {
+      "date": "2026-06-30",
+      "countries": [
+        {
+          "country": "韩国",
+          "ratio": 24.76
+        },
+        {
+          "country": "中国香港",
+          "ratio": 21.54
+        },
+        {
+          "country": "美国",
+          "ratio": 14.84
+        },
+        {
+          "country": "中国台湾",
+          "ratio": 7.33
+        },
+        {
+          "country": "巴西",
+          "ratio": 6.12
+        },
+        {
+          "country": "希腊",
+          "ratio": 4.52
+        },
+        {
+          "country": "英国",
+          "ratio": 2.83
+        },
+        {
+          "country": "南非",
+          "ratio": 2.47
+        },
+        {
+          "country": "匈牙利",
+          "ratio": 2.3
+        },
+        {
+          "country": "波兰",
+          "ratio": 1.78
+        },
+        {
+          "country": "泰国",
+          "ratio": 1.38
+        },
+        {
+          "country": "印度尼西亚",
+          "ratio": 0.35
+        },
+        {
+          "country": "土耳其",
+          "ratio": 0.31
+        },
+        {
+          "country": "马来西亚",
+          "ratio": 0.27
+        }
+      ],
+      "total": 90.8
+    },
+    {
+      "date": "2026-03-31",
+      "countries": [
+        {
+          "country": "中国香港",
+          "ratio": 33.0
+        },
+        {
+          "country": "韩国",
+          "ratio": 17.92
+        },
+        {
+          "country": "美国",
+          "ratio": 16.66
+        },
+        {
+          "country": "巴西",
+          "ratio": 8.27
+        },
+        {
+          "country": "中国台湾",
+          "ratio": 5.39
+        },
+        {
+          "country": "英国",
+          "ratio": 4.38
+        },
+        {
+          "country": "希腊",
+          "ratio": 2.76
+        },
+        {
+          "country": "匈牙利",
+          "ratio": 1.6
+        },
+        {
+          "country": "南非",
+          "ratio": 1.27
+        },
+        {
+          "country": "波兰",
+          "ratio": 1.18
+        },
+        {
+          "country": "印度尼西亚",
+          "ratio": 0.93
+        },
+        {
+          "country": "智利",
+          "ratio": 0.91
+        },
+        {
+          "country": "泰国",
+          "ratio": 0.4
+        },
+        {
+          "country": "马来西亚",
+          "ratio": 0.31
+        }
+      ],
+      "total": 94.98
+    }
+  ],
+  "_v": 5
+}

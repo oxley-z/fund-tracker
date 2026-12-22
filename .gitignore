@@ -1,4 +1,15 @@
-/cache
+# ★ cache/ 的持久化元数据快照（2026-12-22 起入库，与 data/holdings、asset_alloc 同理）：
+#   country（国家分布，公告 + PDF 解析单只可 1 分钟+）/ holder（持有人结构，无 TTL）/ fees（费率 +
+#   概况，无 TTL；申购状态 12h 过期后仅补抓 1 次移动端接口）/ tracking_error（7 天）/ annual_returns。
+#   CI 每轮冷抓它们是耗时主体（350 只份额约 2 小时），入库后 CI 可直接命中；
+#   仅忽略 cache/nav（yfinance 指数缓存 11 MB）及其他临时文件。
+/cache/*
+!/cache/country/
+!/cache/holder/
+!/cache/fees/
+!/cache/tracking_error/
+!/cache/annual_returns/
+/cache/*/*.tmp
 /__pycache__
 /index.html
 /fund_drawdown_dashboard.html
