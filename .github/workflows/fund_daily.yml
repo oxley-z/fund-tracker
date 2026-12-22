@@ -6,6 +6,11 @@ on:
     # 周六、周日晚上不构建（周末无新净值，且周末东财限流更严重）
     - cron: '13 13 * * 1-5'
   workflow_dispatch: # 支持手动点击立即执行
+    inputs:
+      refresh_slow_meta:
+        description: '手动刷新低频元数据（季度持仓/资产配置/国家分布/持有人结构/基金概况/跟踪误差）'
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # 需要提交 dual 断点与 ETF 看板，保证每天走增量更新
@@ -110,11 +115,21 @@ jobs:
         run: python -u fed_rate_dashboard.py
 
       # 运行基金主程序，生成 index.html
+      # ★ 12-22：低频元数据（季度持仓/资产配置/国家分布/持有人结构/基金概况/跟踪误差）
+      #   只在手动运行并勾选 refresh_slow_meta 时才联网刷新；每日定时构建只读本地缓存。
       - name: Generate Main Fund Dashboard
+        env:
+          FUND_REFRESH_SLOW_META: ${{ inputs.refresh_slow_meta && '1' || '' }}
         run: |
           # -u：不缓冲输出。以前不带 -u，进度是整块落盘的，
           # 日志里看到「119 行同一毫秒」且卡死后一行都没有，很难判断停在哪。
-          python -u main.py --out index.html
+          if [ "$FUND_REFRESH_SLOW_META" = "1" ]; then
+            echo "🔄 手动刷新模式：允许联网更新低频元数据"
+            python -u main.py --out index.html --refresh-slow-meta
+          else
+            echo "⚡ 自动模式：低频元数据仅读本地缓存，不联网抓取"
+            python -u main.py --out index.html
+          fi
 
       # ★ 无论构建成功与否都保存本轮 cache/（失败时也保留已抓部分，下轮可直接复用）
       - name: Save fund data cache

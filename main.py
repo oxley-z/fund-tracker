@@ -475,6 +475,19 @@ def _year_of(value):
 # --refresh-history 时置 True：忽略已有快照，重新抓全历史（仅调试/修数据时用）
 REFRESH_HISTORY = False
 
+
+def _env_truthy(name):
+    return str(os.environ.get(name) or "").strip().lower() in ("1", "true", "yes", "on")
+
+
+# ★ 12-22：低频元数据（季度持仓 / 资产配置 / 国家分布 / 持有人结构 / 基金概况 / 跟踪误差）
+#   只有季报、半年报披露才变化，单只抓取慢（国家分布含公告解析甚至 PDF 下载）且容易触发
+#   东财限流。每日自动构建默认只读本地缓存、完全不联网；需要更新时手动触发：
+#     本地：python main.py --refresh-slow-meta
+#     CI  ：Actions 手动运行 Daily Fund Dashboard Update 并勾选 refresh_slow_meta
+#   环境变量 FUND_REFRESH_SLOW_META=1 同样生效。
+SLOW_META_REFRESH = _env_truthy("FUND_REFRESH_SLOW_META")
+
 CACHE_DIR = "cache"
 # 季报持仓缓存必须跨 CI 运行保留（/cache 在 .gitignore 里，CI 每次都是空目录），
 # 因此放到已提交的 data/ 下，配合「只在披露期刷新」避免每天全量重抓。
@@ -4770,12 +4783,14 @@ def fetch_fund_country_distribution(opener, code, is_qdii=False):
             with open(cache_file, 'r', encoding='utf-8') as f:
                 data = json.load(f)
             # 版本校验：旧版解析逻辑（目录误命中/漏「中国」）写入的缓存自动失效重抓
-            if (isinstance(data, dict) and data.get("_v") == COUNTRY_CACHE_VERSION
-                    and data.get("countries") and data.get("date") not in ["--", "", None]):
+            valid_cache = (isinstance(data, dict) and data.get("_v") == COUNTRY_CACHE_VERSION
+                           and data.get("countries") and data.get("date") not in ["--", "", None])
+            if valid_cache and not SLOW_META_REFRESH:
                 return data
             # 无国家分布数据的 QDII（新基金 / 区域型基金接口无数据）：负缓存 24 小时，
             # 避免每次构建都重试公告接口 + PDF 解析（单只可耗时 1 分钟以上）。
-            if (isinstance(data, dict) and data.get("_v") == COUNTRY_CACHE_VERSION
+            if (not SLOW_META_REFRESH and isinstance(data, dict)
+                    and data.get("_v") == COUNTRY_CACHE_VERSION
                     and not data.get("countries") and data.get("_empty_at")):
                 try:
                     if time.time() - float(data.get("_empty_at")) < 86400:
@@ -4786,6 +4801,22 @@ def fetch_fund_country_distribution(opener, code, is_qdii=False):
                 stale_cache = data
         except Exception:
             pass
+
+    if not SLOW_META_REFRESH:
+        # ★ 12-22：每日自动构建只读缓存（公告解析 / PDF 下载单只可达数分钟，改为手动刷新）
+        if stale_cache:
+            return _with_country_periods(stale_cache)
+        if not is_qdii:
+            return _with_country_periods(
+                {"date": "长期基准", "countries": [{"country": "中国大陆", "ratio": 100.0}]}
+            )
+        if code in SPX_PASSIVE_CODES or code in NDX_PASSIVE_CODES:
+            return _with_country_periods({
+                "date": "指数成份分布",
+                "countries": [{"country": "美国", "ratio": 95.0}, {"country": "现金及其他", "ratio": 5.0}],
+                "_v": COUNTRY_CACHE_VERSION,
+            })
+        return {"date": "--", "countries": [], "periods": []}
 
     query_code = MAIN_CODE_MAP.get(code, code)
 
@@ -5075,15 +5106,23 @@ def fetch_fund_holder_structure(opener, code):
          "periods": [{"date", "inst", "indiv"}, ...], "_v": 2}
     """
     cache_file = os.path.join(HOLDER_CACHE_DIR, f"{code}_holder.json")
+    stale_any = None
     if os.path.exists(cache_file):
         try:
             with open(cache_file, 'r', encoding='utf-8') as f:
                 data = json.load(f)
             if (isinstance(data, dict) and data.get("_v") == HOLDER_CACHE_VERSION
                     and data.get("periods")):
-                return data
+                if not SLOW_META_REFRESH:
+                    return data
+            if isinstance(data, dict) and data.get("periods"):
+                stale_any = data
         except Exception:
             pass
+
+    if not SLOW_META_REFRESH:
+        # ★ 12-22：仅半年报/年报披露才变化，默认只读缓存不联网
+        return stale_any
 
     query_code = MAIN_CODE_MAP.get(code, code)
 
@@ -5097,7 +5136,7 @@ def fetch_fund_holder_structure(opener, code):
             break
 
     if not periods:
-        return None
+        return stale_any
 
     periods.sort(key=lambda x: x["date"], reverse=True)
     periods = periods[:HOLDER_PERIODS_KEEP]
@@ -5159,10 +5198,14 @@ def fetch_fund_asset_alloc(opener, code):
                     age = (now_beijing().date() - datetime.strptime(fetched, "%Y-%m-%d").date()).days
                 except Exception:
                     age = 9999
-                if age < ASSET_ALLOC_REFRESH_DAYS:
+                if age < ASSET_ALLOC_REFRESH_DAYS and not SLOW_META_REFRESH:
                     return data
         except Exception:
             cached = None
+
+    if not SLOW_META_REFRESH:
+        # ★ 12-22：随季报更新，默认只读 data/asset_alloc 缓存不联网（无缓存返回 None）
+        return cached
 
     query_code = MAIN_CODE_MAP.get(code, code)
     payload = None
@@ -5558,6 +5601,11 @@ def fetch_holdings(opener, code):
     if _net_is_dead("https://fundf10.eastmoney.com/"):
         return cached_data or []
 
+    # ★ 12-22：季度持仓常年只有 4 次披露，默认只读 data/holdings 缓存不联网（缺失返回空）；
+    #   需要抓新季报 / 回补历史 / 补齐缺失份额时手动触发 --refresh-slow-meta。
+    if not SLOW_META_REFRESH:
+        return cached_data or []
+
     target_quarter = holdings_target_quarter()
     newest_cached = None
     oldest_cached_year = None
@@ -5597,9 +5645,13 @@ def fetch_holdings(opener, code):
 
     # 抓取节流只作用于「刷新最新季度」；补历史是一次性任务，不该被节流挡住。
     if latest_stale:
-        throttle_days = 1 if holdings_disclosure_quarter() else 7
-        allowed = (_should_attempt_holdings(code, 1) if needs_rebuild
-                   else _should_attempt_holdings(code, throttle_days))
+        if SLOW_META_REFRESH:
+            # 手动刷新：忽略节流窗口，立即尝试抓最新季度
+            allowed = True
+        else:
+            throttle_days = 1 if holdings_disclosure_quarter() else 7
+            allowed = (_should_attempt_holdings(code, 1) if needs_rebuild
+                       else _should_attempt_holdings(code, throttle_days))
         if not allowed:
             need_years = [y for y in need_years if y != current_year]
     if not need_years:
@@ -5895,14 +5947,24 @@ def fetch_fund_profile(opener, code):
       - managers: [{name, start_date, tenure_days, tenure_str, return_pct, peer_avg_pct}]
     """
     cache_file = os.path.join(FEE_CACHE_DIR, f"{code}_profile.json")
+    _cached_profile = None
     if os.path.exists(cache_file):
         try:
             with open(cache_file, 'r', encoding='utf-8') as f:
                 cached = json.load(f)
             if cached.get('_v') == _FUND_PROFILE_CACHE_VERSION and cached.get('managers'):
-                return cached
+                if not SLOW_META_REFRESH:
+                    return cached
+                _cached_profile = cached
         except Exception:
             pass
+
+    if not SLOW_META_REFRESH:
+        # ★ 12-22：概况/基金经理只在换人、发新基金时变化，默认只读缓存不联网
+        return _cached_profile or {
+            '_v': _FUND_PROFILE_CACHE_VERSION,
+            'inception_date': '', 'fund_type': '', 'objective': '', 'managers': []
+        }
 
     headers = {"User-Agent": DEFAULT_HEADERS["User-Agent"]}
     profile = {
@@ -6093,6 +6155,9 @@ def fetch_fund_profile(opener, code):
                 json.dump(profile, f, ensure_ascii=False, indent=2)
         except Exception:
             pass
+    elif _cached_profile:
+        # 手动刷新失败时沿用旧缓存，避免把已有概况清空
+        return _cached_profile
 
     return profile
 
@@ -7140,13 +7205,18 @@ def fetch_fund_tracking_error(fund_code, max_retries=3):
     失败时返回空字典 {}。
     """
     cache_file = os.path.join(TRACKING_ERROR_CACHE_DIR, f"{fund_code}.json")
+    _cached_te = None
     if os.path.exists(cache_file):
         try:
-            if time.time() - os.path.getmtime(cache_file) < 7 * 86400:   # 7 天有效
+            _is_fresh = time.time() - os.path.getmtime(cache_file) < 7 * 86400   # 7 天有效
+            if _is_fresh or not SLOW_META_REFRESH:
                 with open(cache_file, "r", encoding="utf-8") as f:
-                    return json.load(f)
+                    _cached_te = json.load(f)
         except Exception:
-            pass
+            _cached_te = None
+    # ★ 12-22：跟踪误差/夏普/同类平均随季报更新，默认只读缓存不联网（手动 --refresh-slow-meta 才回源）
+    if not SLOW_META_REFRESH:
+        return _cached_te or {}
 
     url = f"https://fundf10.eastmoney.com/tsdata_{fund_code}.html"
     headers = {
@@ -7176,7 +7246,7 @@ def fetch_fund_tracking_error(fund_code, max_retries=3):
         except Exception:
             time.sleep(2)
 
-    return {}
+    return _cached_te or {}
 
 def _cme_html_tables(raw_html: str):
     """使用标准库提取 CME/QuikStrike 页面中的 HTML 表格。"""
@@ -22375,9 +22445,16 @@ def main():
     parser.add_argument("--refresh-history", action="store_true",
                         help="强制重抓全历史快照（data/fund_nav、data/index_annual.json）；"
                              "默认只在快照缺失或落后时补增量")
+    parser.add_argument("--refresh-slow-meta", action="store_true",
+                        help="手动刷新低频元数据（季度持仓/资产配置/国家分布/持有人结构/基金概况/跟踪误差）；"
+                             "默认只读本地缓存，不发起网络请求")
 
     args = parser.parse_args()
     REFRESH_HISTORY = bool(args.refresh_history)
+    global SLOW_META_REFRESH
+    if args.refresh_slow_meta or _env_truthy("FUND_REFRESH_SLOW_META"):
+        SLOW_META_REFRESH = True
+    print(f"📦 低频元数据模式: {'手动刷新（允许联网）' if SLOW_META_REFRESH else '只读本地缓存（不联网）'}", flush=True)
 
     if args.mode: is_debug = (args.mode == "debug")
     else: is_debug = IS_DEBUG
