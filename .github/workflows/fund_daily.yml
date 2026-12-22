@@ -22,8 +22,8 @@ jobs:
     # ★ 显式作业超时。默认 360 分钟太长：主程序一旦卡在某个网络请求上，
     #   会白占 6 小时，还会一直占着 "pages" 并发组，把后面的部署全挡住
     #   （2026-11-21 11:23 与 11-22 04:36 两次全量构建就是这样挂掉的）。
-    #   main.py 内部预算 50 分钟，这里留到 75 分钟。
-    timeout-minutes: 75
+    #   main.py 内部预算 90 分钟，这里留到 120 分钟。
+    timeout-minutes: 120
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,6 +38,19 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+
+      # ★ 加速缓存（12-22）：cache/ 不入库，CI 每次冷启动都要全量抓 nav/fees/country/
+      #   holder/annual_returns，350 只需 ~80 分钟。用 actions/cache 缓存 cache/，
+      #   暖缓存下可大幅缩短；key 用 run_id 保证每次都保存新版本，restore-keys 取最近一份。
+      #   缓存失效（7 天未用被清 / 超配额淘汰）会退化为冷构建，由 main.py 的 90 分钟
+      #   预算 + 120 分钟作业超时兜底。
+      - name: Restore fund data cache
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: fund-cache-${{ github.run_id }}
+          restore-keys: |
+            fund-cache-
 
       # ★ 每次都基于 report/ 里的最新报告重新生成 CFTC 面板：
       #   仓库里的 web/cftc_dashboard.html 可能滞后于 report/（历史 bug），

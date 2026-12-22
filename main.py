@@ -22572,7 +22572,7 @@ def main():
     #   GitHub 的 360 分钟作业上限（2026-11-21、11-22 两次事故都是这个形态：
     #   进度停在 119/162 和 124/162 后彻底静默）。
     #   现在 as_completed 自带截止时间，退出时不等待线程。
-    budget = 600 if is_debug else 3000   # 全局预算：默认 50 分钟
+    budget = 600 if is_debug else 5400   # 全局预算：默认 90 分钟（12-22：350 只冷构建约 80 分钟，原 50 分钟会在 ~210 只时耗尽）
     deadline = time.time() + budget
     executor = ThreadPoolExecutor(max_workers=max_workers)
     done_count = 0
