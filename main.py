@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from calendar import monthrange
 from http.cookiejar import CookieJar
 import threading
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor, as_completed, wait, FIRST_COMPLETED
 from concurrent.futures import TimeoutError as FuturesTimeoutError
 import logging
 
@@ -22571,42 +22571,61 @@ def main():
     #   网络请求上，循环就永远等不到下一只，预算检查也执行不到，最后挂到
     #   GitHub 的 360 分钟作业上限（2026-11-21、11-22 两次事故都是这个形态：
     #   进度停在 119/162 和 124/162 后彻底静默）。
-    #   现在 as_completed 自带截止时间，退出时不等待线程。
+    #   现在 wait(FIRST_COMPLETED) 轮询，退出时不等待线程。
+    #   ★ 12-22 补：单只挂起保护。缓存补齐后 344/350 只在 2.5 分钟完成，但剩余
+    #   6 只（新发份额，缺快照）在 CI 里挂起且不返回，旧写法要等满 130 分钟预算。
+    #   连续 STALL_TIMEOUT 秒无任何一只完成即判定剩余挂起、跳过继续（343/350
+    #   已远超 80% 保护线），CI 末尾 os._exit(0) 不 join 挂起线程。
+    STALL_TIMEOUT = 180
     budget = 600 if is_debug else 7800   # 全局预算：默认 130 分钟（12-22 实测白天冷构建 ~3.0 只/分钟，350 只需 ~117 分钟；90 分钟只到 274 只仍触发 80% 保护）
     deadline = time.time() + budget
     executor = ThreadPoolExecutor(max_workers=max_workers)
     done_count = 0
     ok_count = 0
+    pending = set()
+    fut2code = {}
     try:
         futures = [executor.submit(process_single_fund, code) for code in target_funds]
-        completed_iter = as_completed(futures, timeout=max(0.1, deadline - time.time()))
-        while True:
-            try:
-                fut = next(completed_iter)
-            except StopIteration:
-                break
-            except FuturesTimeoutError:
+        fut2code = {fut: code for fut, code in zip(futures, target_funds)}
+        pending = set(futures)
+        last_progress = time.time()
+        while pending:
+            remain = deadline - time.time()
+            if remain <= 0:
                 print("⏰ 达到总时间预算，跳过剩余基金任务（缓存已写入，下次可复用）", flush=True)
                 break
-            done_count += 1
-            try:
-                code, name, res = fut.result(timeout=1)
-            except Exception as exc:
-                print(f"[{done_count}/{len(target_funds)}] 处理异常: {exc}", flush=True)
+            finished, pending = wait(list(pending), timeout=min(5.0, remain), return_when=FIRST_COMPLETED)
+            if not finished:
+                if time.time() - last_progress >= STALL_TIMEOUT:
+                    left = sorted(fut2code[f] for f in pending if f in fut2code)
+                    print(f"⏳ 连续 {STALL_TIMEOUT} 秒无新完成，判定剩余 {len(left)} 只挂起并跳过："
+                          f"{','.join(left)}", flush=True)
+                    break
                 continue
-            if res:
-                results.append(res)
-                ok_count += 1
-                c_date = res["countries_info"].get("date", "--")
-                print(f"[{done_count}/{len(target_funds)}] {code} - {name} ... ✅ 完成 (国家披露期: {c_date})", flush=True)
-            else:
-                print(f"[{done_count}/{len(target_funds)}] {code} - {name} ... ❌ 历史净值抓取失败", flush=True)
+            for fut in finished:
+                last_progress = time.time()
+                done_count += 1
+                try:
+                    code, name, res = fut.result(timeout=1)
+                except Exception as exc:
+                    print(f"[{done_count}/{len(target_funds)}] 处理异常: {exc}", flush=True)
+                    continue
+                if res:
+                    results.append(res)
+                    ok_count += 1
+                    c_date = res["countries_info"].get("date", "--")
+                    print(f"[{done_count}/{len(target_funds)}] {code} - {name} ... ✅ 完成 (国家披露期: {c_date})", flush=True)
+                else:
+                    print(f"[{done_count}/{len(target_funds)}] {code} - {name} ... ❌ 历史净值抓取失败", flush=True)
     finally:
         # wait=False：剩余结果已经用不上（缓存已落盘，下次接着跑），
         # 不能为了个别慢请求把整轮构建拖住。
         executor.shutdown(wait=False, cancel_futures=True)
     if done_count < len(target_funds):
-        print(f"⚠️ 本轮完成 {done_count}/{len(target_funds)} 只，其余跳过（未完成的缓存为空，下轮自动重抓）", flush=True)
+        _left = sorted(fut2code[f] for f in pending if f in fut2code and not f.done())
+        print(f"⚠️ 本轮完成 {done_count}/{len(target_funds)} 只，其余跳过"
+              + (f"（挂起/未开始：{','.join(_left)}）" if _left else "")
+              + "；未完成的缓存为空，下轮自动重抓", flush=True)
 
     # ★ 完成率保护（2026-11-28）：低于阈值直接中止，不生成也不发布残缺页面。
     #   背景：2026-11-27 那轮被东财限流，50 分钟预算只跑完 64/167（38%），
