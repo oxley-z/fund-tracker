@@ -1,0 +1,2442 @@
+{
+  "_v": 2,
+  "probed_min_year": 2021,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.74,
+          "code": "2330"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 9.0,
+          "code": "005930"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 5.86,
+          "code": "000660"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.56,
+          "code": "00700"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 2.32,
+          "code": "03750"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.2,
+          "code": "00388"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 2.19,
+          "code": "055550"
+        },
+        {
+          "name": "DBS GROUP HOLDINGS LTD",
+          "ratio": 2.16,
+          "code": "DBS"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 2.05,
+          "code": "02388"
+        },
+        {
+          "name": "TELSTRA GROUP LTD",
+          "ratio": 1.99,
+          "code": "TLS"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.82,
+          "code": "2330"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 9.48,
+          "code": "005930"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.1,
+          "code": "00700"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 5.77,
+          "code": "000660"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 4.28,
+          "code": "03750"
+        },
+        {
+          "name": "台达电",
+          "ratio": 2.46,
+          "code": "2308"
+        },
+        {
+          "name": "TELSTRA GROUP LTD",
+          "ratio": 2.37,
+          "code": "TLS"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.12,
+          "code": "00388"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 1.89,
+          "code": "055550"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 1.88,
+          "code": "01299"
+        },
+        {
+          "name": "DBS GROUP HOLDINGS LTD",
+          "ratio": 1.8,
+          "code": "DBS"
+        },
+        {
+          "name": "创科实业",
+          "ratio": 1.78,
+          "code": "00669"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.72,
+          "code": "02899"
+        },
+        {
+          "name": "信和置业",
+          "ratio": 1.49,
+          "code": "00083"
+        },
+        {
+          "name": "中信金",
+          "ratio": 1.48,
+          "code": "2891"
+        },
+        {
+          "name": "智邦",
+          "ratio": 1.45,
+          "code": "2345"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 1.43,
+          "code": "09988"
+        },
+        {
+          "name": "华润置地",
+          "ratio": 1.43,
+          "code": "01109"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 1.41,
+          "code": "02318"
+        },
+        {
+          "name": "台耀",
+          "ratio": 1.35,
+          "code": "6274"
+        },
+        {
+          "name": "HDFC ASSET MANAGEMEN T CO LTD",
+          "ratio": 1.29,
+          "code": "HDFCAMC"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 1.21,
+          "code": "02338"
+        },
+        {
+          "name": "MEDIBANK PRIVATE LTD",
+          "ratio": 1.11,
+          "code": "MPL"
+        },
+        {
+          "name": "创新实业",
+          "ratio": 1.1,
+          "code": "02788"
+        },
+        {
+          "name": "SK集团",
+          "ratio": 1.05,
+          "code": "034730"
+        },
+        {
+          "name": "RIO TINTO LTD",
+          "ratio": 1.0,
+          "code": "RIO"
+        },
+        {
+          "name": "SINGAPORE EXCHANGE LTD",
+          "ratio": 0.97,
+          "code": "SGX"
+        },
+        {
+          "name": "ASX LTD",
+          "ratio": 0.95,
+          "code": "ASX"
+        },
+        {
+          "name": "SANTOS LTD",
+          "ratio": 0.95,
+          "code": "STO"
+        },
+        {
+          "name": "BHARTI AIRTEL LTD",
+          "ratio": 0.87,
+          "code": "BHARTI"
+        },
+        {
+          "name": "大立光",
+          "ratio": 0.85,
+          "code": "3008"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 0.85,
+          "code": "BHP"
+        },
+        {
+          "name": "CHOLAMAND ALAM INVESTMEN T AND",
+          "ratio": 0.85,
+          "code": "CIFC"
+        },
+        {
+          "name": "亚德客-KY",
+          "ratio": 0.81,
+          "code": "1590"
+        },
+        {
+          "name": "鸿劲",
+          "ratio": 0.77,
+          "code": "7769"
+        },
+        {
+          "name": "MALAYAN BANKING BHD",
+          "ratio": 0.75,
+          "code": "MAY"
+        },
+        {
+          "name": "STATE BANK OF INDIA",
+          "ratio": 0.72,
+          "code": "SBIN"
+        },
+        {
+          "name": "日月光投控",
+          "ratio": 0.68,
+          "code": "3711"
+        },
+        {
+          "name": "COLES GROUP LTD",
+          "ratio": 0.66,
+          "code": "COL"
+        },
+        {
+          "name": "Kumho Petro Chemical",
+          "ratio": 0.63,
+          "code": "011780"
+        },
+        {
+          "name": "SHRIRAM FINANCE LTD",
+          "ratio": 0.6,
+          "code": "SHFL"
+        },
+        {
+          "name": "BHARAT ELECTRONI CS LTD",
+          "ratio": 0.6,
+          "code": "BHE"
+        },
+        {
+          "name": "三星物产",
+          "ratio": 0.54,
+          "code": "028260"
+        },
+        {
+          "name": "KB金融集团",
+          "ratio": 0.53,
+          "code": "105560"
+        },
+        {
+          "name": "NORTHERN STAR RESOURCES LTD",
+          "ratio": 0.51,
+          "code": "NST"
+        },
+        {
+          "name": "光宝科",
+          "ratio": 0.51,
+          "code": "2301"
+        },
+        {
+          "name": "WOOLWORTH S GROUP LTD",
+          "ratio": 0.5,
+          "code": "WOW"
+        },
+        {
+          "name": "HDFC银行",
+          "ratio": 0.5,
+          "code": "HDB"
+        },
+        {
+          "name": "SK Square",
+          "ratio": 0.5,
+          "code": "402340"
+        },
+        {
+          "name": "VICINITY CENTRES STAPLED SECS",
+          "ratio": 0.46,
+          "code": "VCX"
+        },
+        {
+          "name": "TRENT LTD",
+          "ratio": 0.44,
+          "code": "TRENT"
+        },
+        {
+          "name": "嘉泽",
+          "ratio": 0.42,
+          "code": "3533"
+        },
+        {
+          "name": "GOODMAN GROUP",
+          "ratio": 0.38,
+          "code": "GMG"
+        },
+        {
+          "name": "PLS Group Ltd",
+          "ratio": 0.37,
+          "code": "PLS"
+        },
+        {
+          "name": "SK电讯",
+          "ratio": 0.37,
+          "code": "017670"
+        },
+        {
+          "name": "INTERGLOB E AVIATION LTD",
+          "ratio": 0.37,
+          "code": "INDIGO"
+        },
+        {
+          "name": "LG集团",
+          "ratio": 0.36,
+          "code": "003550"
+        },
+        {
+          "name": "Hugel",
+          "ratio": 0.36,
+          "code": "145020"
+        },
+        {
+          "name": "NATIONAL AUSTRALIA BANK LTD",
+          "ratio": 0.32,
+          "code": "NAB"
+        },
+        {
+          "name": "时代电气",
+          "ratio": 0.3,
+          "code": "03898"
+        },
+        {
+          "name": "胜宏科技",
+          "ratio": 0.29,
+          "code": "02476"
+        },
+        {
+          "name": "COMMONWEA LTH BANK OF AUSTRAL",
+          "ratio": 0.25,
+          "code": "CBA"
+        },
+        {
+          "name": "ICICI PRUDENTIA L ASSET MANAG",
+          "ratio": 0.24,
+          "code": "ICICIAMC"
+        },
+        {
+          "name": "Hyundai Develop",
+          "ratio": 0.24,
+          "code": "294870"
+        },
+        {
+          "name": "QANTAS AIRWAYS LTD",
+          "ratio": 0.21,
+          "code": "QAN"
+        },
+        {
+          "name": "Samsung Electronics Co Pref",
+          "ratio": 0.2,
+          "code": "005935"
+        },
+        {
+          "name": "世界",
+          "ratio": 0.19,
+          "code": "5347"
+        },
+        {
+          "name": "Hyundai Electric & Energy",
+          "ratio": 0.15,
+          "code": "267260"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 0.15,
+          "code": "SE"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 0.12,
+          "code": "IBN"
+        },
+        {
+          "name": "Kiwoom",
+          "ratio": 0.11,
+          "code": "039490"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.65,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.94,
+          "code": "00700"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 5.67,
+          "code": "005930"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 3.55,
+          "code": "01299"
+        },
+        {
+          "name": "TELSTRA GROUP LTD",
+          "ratio": 3.01,
+          "code": "TLS"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.95,
+          "code": "00388"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 2.52,
+          "code": "00939"
+        },
+        {
+          "name": "台达电",
+          "ratio": 2.4,
+          "code": "2308"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.96,
+          "code": "02899"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 1.88,
+          "code": "055550"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 10.1,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.11,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.82,
+          "code": "09988"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 5.39,
+          "code": "005930"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 3.16,
+          "code": "01299"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.86,
+          "code": "00388"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 2.77,
+          "code": "02899"
+        },
+        {
+          "name": "TELSTRA GROUP LTD",
+          "ratio": 2.57,
+          "code": "TLS"
+        },
+        {
+          "name": "HDFC BANK LIMITED",
+          "ratio": 2.43,
+          "code": "HDFCB"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 2.27,
+          "code": "00939"
+        },
+        {
+          "name": "鸿海",
+          "ratio": 1.85,
+          "code": "2317"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 1.72,
+          "code": "055550"
+        },
+        {
+          "name": "DBS GROUP HOLDINGS LTD",
+          "ratio": 1.67,
+          "code": "DBS"
+        },
+        {
+          "name": "台达电",
+          "ratio": 1.58,
+          "code": "2308"
+        },
+        {
+          "name": "华润置地",
+          "ratio": 1.56,
+          "code": "01109"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 1.48,
+          "code": "00268"
+        },
+        {
+          "name": "RIO TINTO LTD",
+          "ratio": 1.42,
+          "code": "RIO"
+        },
+        {
+          "name": "Hyundai Motor Co Pref",
+          "ratio": 1.3,
+          "code": "005387"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 1.27,
+          "code": "02313"
+        },
+        {
+          "name": "NATIONAL AUSTRALIA BANK LTD",
+          "ratio": 1.23,
+          "code": "NAB"
+        },
+        {
+          "name": "SK集团",
+          "ratio": 1.22,
+          "code": "034730"
+        },
+        {
+          "name": "MAHINDRA&MAHINDRA LTD",
+          "ratio": 1.19,
+          "code": "MM"
+        },
+        {
+          "name": "LG集团",
+          "ratio": 1.19,
+          "code": "003550"
+        },
+        {
+          "name": "SHRIRAM FINANCE LTD",
+          "ratio": 1.13,
+          "code": "SHFL"
+        },
+        {
+          "name": "网易",
+          "ratio": 1.12,
+          "code": "09999"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 1.12,
+          "code": "000660"
+        },
+        {
+          "name": "三星物产",
+          "ratio": 1.11,
+          "code": "028260"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 1.06,
+          "code": "02338"
+        },
+        {
+          "name": "BHARTI AIRTEL LTD",
+          "ratio": 1.02,
+          "code": "BHARTI"
+        },
+        {
+          "name": "CHOLAMAND ALAM INVESTMEN T AND",
+          "ratio": 0.96,
+          "code": "CIFC"
+        },
+        {
+          "name": "TELKOM INDONESIA PERSERO TBK",
+          "ratio": 0.93,
+          "code": "TLKM"
+        },
+        {
+          "name": "BANK CENTRAL ASIA TBK PT",
+          "ratio": 0.92,
+          "code": "BBCA"
+        },
+        {
+          "name": "MEDIBANK PRIVATE LTD",
+          "ratio": 0.91,
+          "code": "MPL"
+        },
+        {
+          "name": "信义光能",
+          "ratio": 0.89,
+          "code": "00968"
+        },
+        {
+          "name": "NORTHERN STAR RESOURCES LTD",
+          "ratio": 0.89,
+          "code": "NST"
+        },
+        {
+          "name": "ETERNAL LTD",
+          "ratio": 0.87,
+          "code": "ETERNAL"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.81,
+          "code": "01088"
+        },
+        {
+          "name": "SINGAPORE EXCHANGE LTD",
+          "ratio": 0.75,
+          "code": "SGX"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 0.74,
+          "code": "IBN"
+        },
+        {
+          "name": "BLUE STAR LTD",
+          "ratio": 0.73,
+          "code": "BLSTR"
+        },
+        {
+          "name": "WOOLWORTH S GROUP LTD",
+          "ratio": 0.71,
+          "code": "WOW"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 0.68,
+          "code": "01810"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 0.68,
+          "code": "SE"
+        },
+        {
+          "name": "COLES GROUP LTD",
+          "ratio": 0.66,
+          "code": "COL"
+        },
+        {
+          "name": "紫金黄金国际",
+          "ratio": 0.65,
+          "code": "02259"
+        },
+        {
+          "name": "BHARAT ELECTRONI CS LTD",
+          "ratio": 0.64,
+          "code": "BHE"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 0.63,
+          "code": "09888"
+        },
+        {
+          "name": "Hyundai Electric & Energy",
+          "ratio": 0.6,
+          "code": "267260"
+        },
+        {
+          "name": "现代制铁",
+          "ratio": 0.56,
+          "code": "004020"
+        },
+        {
+          "name": "GPT GROUP",
+          "ratio": 0.54,
+          "code": "GPT"
+        },
+        {
+          "name": "BAJAJ AUTO LTD",
+          "ratio": 0.51,
+          "code": "BJAUT"
+        },
+        {
+          "name": "Kumho Petro Chemical",
+          "ratio": 0.5,
+          "code": "011780"
+        },
+        {
+          "name": "Kiwoom",
+          "ratio": 0.45,
+          "code": "039490"
+        },
+        {
+          "name": "腾讯音乐",
+          "ratio": 0.45,
+          "code": "TME"
+        },
+        {
+          "name": "GODREJ CONSUMER PRODUCTS LTD",
+          "ratio": 0.44,
+          "code": "GCPL"
+        },
+        {
+          "name": "DEXUS/AU",
+          "ratio": 0.42,
+          "code": "DXS"
+        },
+        {
+          "name": "Hugel",
+          "ratio": 0.35,
+          "code": "145020"
+        },
+        {
+          "name": "INTERGLOB E AVIATION LTD",
+          "ratio": 0.35,
+          "code": "INDIGO"
+        },
+        {
+          "name": "ASX LTD",
+          "ratio": 0.35,
+          "code": "ASX"
+        },
+        {
+          "name": "MARUTI SUZUKI INDIA LTD",
+          "ratio": 0.34,
+          "code": "MSIL"
+        },
+        {
+          "name": "Hyundai Develop",
+          "ratio": 0.3,
+          "code": "294870"
+        },
+        {
+          "name": "NTT DC REIT",
+          "ratio": 0.29,
+          "code": "NTTDCR"
+        },
+        {
+          "name": "COFORGE LIMITED",
+          "ratio": 0.15,
+          "code": "COFORGE"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 9.63,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.06,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 6.84,
+          "code": "09988"
+        },
+        {
+          "name": "SamsungElectronics",
+          "ratio": 3.38,
+          "code": "005930"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 3.07,
+          "code": "09999"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.7,
+          "code": "00388"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 2.46,
+          "code": "02899"
+        },
+        {
+          "name": "澳大利亚电信集团有限公司",
+          "ratio": 2.33,
+          "code": "TLS"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 2.23,
+          "code": "01299"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 2.0,
+          "code": "00939"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.68,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.43,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.35,
+          "code": "09988"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 3.08,
+          "code": "00388"
+        },
+        {
+          "name": "网易",
+          "ratio": 2.61,
+          "code": "09999"
+        },
+        {
+          "name": "TELSTRA GROUP LTD",
+          "ratio": 2.55,
+          "code": "TLS"
+        },
+        {
+          "name": "HDFC BANK LIMITED",
+          "ratio": 2.38,
+          "code": "HDFCB"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 2.16,
+          "code": "055550"
+        },
+        {
+          "name": "DBS GROUP HOLDINGS LTD",
+          "ratio": 1.98,
+          "code": "DBS"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.65,
+          "code": "02899"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 1.63,
+          "code": "000660"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 1.58,
+          "code": "00939"
+        },
+        {
+          "name": "大立光",
+          "ratio": 1.53,
+          "code": "3008"
+        },
+        {
+          "name": "华润置地",
+          "ratio": 1.45,
+          "code": "01109"
+        },
+        {
+          "name": "QBE INSURANCE GROUP LTD",
+          "ratio": 1.41,
+          "code": "QBE"
+        },
+        {
+          "name": "RIO TINTO LTD",
+          "ratio": 1.33,
+          "code": "RIO"
+        },
+        {
+          "name": "BANK CENTRAL ASIA TBK PT",
+          "ratio": 1.31,
+          "code": "BBCA"
+        },
+        {
+          "name": "RELIANCE INDUSTRIE S LTD",
+          "ratio": 1.3,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "SK电讯",
+          "ratio": 1.27,
+          "code": "017670"
+        },
+        {
+          "name": "WOOLWORTH S GROUP LTD",
+          "ratio": 1.26,
+          "code": "WOW"
+        },
+        {
+          "name": "SHRIRAM FINANCE LTD",
+          "ratio": 1.25,
+          "code": "SHFL"
+        },
+        {
+          "name": "BHARAT ELECTRONI CS LTD",
+          "ratio": 1.23,
+          "code": "BHE"
+        },
+        {
+          "name": "台达电",
+          "ratio": 1.2,
+          "code": "2308"
+        },
+        {
+          "name": "CHOLAMAND ALAM INVESTMEN T AND",
+          "ratio": 1.18,
+          "code": "CIFC"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 1.17,
+          "code": "02338"
+        },
+        {
+          "name": "海底捞",
+          "ratio": 1.15,
+          "code": "06862"
+        },
+        {
+          "name": "COLES GROUP LTD",
+          "ratio": 1.13,
+          "code": "COL"
+        },
+        {
+          "name": "QANTAS AIRWAYS LTD",
+          "ratio": 1.13,
+          "code": "QAN"
+        },
+        {
+          "name": "福耀玻璃",
+          "ratio": 1.09,
+          "code": "03606"
+        },
+        {
+          "name": "亚德客-KY",
+          "ratio": 1.08,
+          "code": "1590"
+        },
+        {
+          "name": "信义光能",
+          "ratio": 1.08,
+          "code": "00968"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 1.04,
+          "code": "SE"
+        },
+        {
+          "name": "KOTAK MAHINDRA BANK LTD",
+          "ratio": 0.97,
+          "code": "KMB"
+        },
+        {
+          "name": "ASX LTD",
+          "ratio": 0.96,
+          "code": "ASX"
+        },
+        {
+          "name": "MEDIBANK PRIVATE LTD",
+          "ratio": 0.94,
+          "code": "MPL"
+        },
+        {
+          "name": "EMBASSY OFFICE PARKS REIT",
+          "ratio": 0.92,
+          "code": "EMBASSY"
+        },
+        {
+          "name": "谱瑞-KY",
+          "ratio": 0.91,
+          "code": "4966"
+        },
+        {
+          "name": "AXIS BANK LTD",
+          "ratio": 0.89,
+          "code": "AXSB"
+        },
+        {
+          "name": "三星生物制剂",
+          "ratio": 0.89,
+          "code": "207940"
+        },
+        {
+          "name": "HINDUSTAN AERONAUTI CS LTD",
+          "ratio": 0.89,
+          "code": "HNAL"
+        },
+        {
+          "name": "Hyundai Motor Co Pref",
+          "ratio": 0.85,
+          "code": "005387"
+        },
+        {
+          "name": "BLUE STAR LTD",
+          "ratio": 0.82,
+          "code": "BLSTR"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 0.82,
+          "code": "02423"
+        },
+        {
+          "name": "NATIONAL AUSTRALIA BANK LTD",
+          "ratio": 0.81,
+          "code": "NAB"
+        },
+        {
+          "name": "DEXUS/AU",
+          "ratio": 0.81,
+          "code": "DXS"
+        },
+        {
+          "name": "COLGATE PALMOLIVE(INDIA)",
+          "ratio": 0.81,
+          "code": "CLGT"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 0.74,
+          "code": "005930"
+        },
+        {
+          "name": "SK集团",
+          "ratio": 0.74,
+          "code": "034730"
+        },
+        {
+          "name": "BANK MANDIRI PERSERO TBK PT",
+          "ratio": 0.67,
+          "code": "BMRI"
+        },
+        {
+          "name": "DB Insurance",
+          "ratio": 0.63,
+          "code": "005830"
+        },
+        {
+          "name": "INTERGLOB E AVIATION LTD",
+          "ratio": 0.63,
+          "code": "INDIGO"
+        },
+        {
+          "name": "NORTHERN STAR RESOURCES LTD",
+          "ratio": 0.62,
+          "code": "NST"
+        },
+        {
+          "name": "BHARTI AIRTEL LTD",
+          "ratio": 0.6,
+          "code": "BHARTI"
+        },
+        {
+          "name": "GODREJ CONSUMER PRODUCTS LTD",
+          "ratio": 0.6,
+          "code": "GCPL"
+        },
+        {
+          "name": "LTIMINDTREE LTD",
+          "ratio": 0.59,
+          "code": "LTIM"
+        },
+        {
+          "name": "Kiwoom",
+          "ratio": 0.55,
+          "code": "039490"
+        },
+        {
+          "name": "韩国航空宇宙产业公司",
+          "ratio": 0.53,
+          "code": "047810"
+        },
+        {
+          "name": "MIRVAC GROUP",
+          "ratio": 0.53,
+          "code": "MGR"
+        },
+        {
+          "name": "MAHINDRA&MAHINDRA LTD",
+          "ratio": 0.52,
+          "code": "MM"
+        },
+        {
+          "name": "Hyundai Electric & Energy",
+          "ratio": 0.49,
+          "code": "267260"
+        },
+        {
+          "name": "Hugel",
+          "ratio": 0.49,
+          "code": "145020"
+        },
+        {
+          "name": "ANZ GROUP HOLDINGS LTD",
+          "ratio": 0.49,
+          "code": "ANZ"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.48,
+          "code": "03690"
+        },
+        {
+          "name": "Kumho Petro Chemical",
+          "ratio": 0.48,
+          "code": "011780"
+        },
+        {
+          "name": "现代制铁",
+          "ratio": 0.47,
+          "code": "004020"
+        },
+        {
+          "name": "Coupang Inc-A",
+          "ratio": 0.46,
+          "code": "CPNG"
+        },
+        {
+          "name": "COFORGE LIMITED",
+          "ratio": 0.44,
+          "code": "COFORGE"
+        },
+        {
+          "name": "INFOSYS LTD",
+          "ratio": 0.37,
+          "code": "INFO"
+        },
+        {
+          "name": "Hyundai Develop",
+          "ratio": 0.35,
+          "code": "294870"
+        },
+        {
+          "name": "ETERNAL LTD",
+          "ratio": 0.31,
+          "code": "ETERNAL"
+        },
+        {
+          "name": "康方生物",
+          "ratio": 0.21,
+          "code": "09926"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.17,
+          "code": "09992"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 9.0,
+          "code": "2330"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.96,
+          "code": "09988"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.75,
+          "code": "00700"
+        },
+        {
+          "name": "SamsungElectronics",
+          "ratio": 3.81,
+          "code": "005930"
+        },
+        {
+          "name": "澳大利亚电信集团有限公司",
+          "ratio": 3.01,
+          "code": "TLS"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.68,
+          "code": "00388"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 2.34,
+          "code": "09999"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 2.28,
+          "code": "HDFCB"
+        },
+        {
+          "name": "星展集团",
+          "ratio": 2.19,
+          "code": "DBS"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.09,
+          "code": "09987"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.77,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.47,
+          "code": "00700"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 3.89,
+          "code": "005930"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 3.62,
+          "code": "09988"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.59,
+          "code": "09987"
+        },
+        {
+          "name": "HDFC BANK LIMITED",
+          "ratio": 2.43,
+          "code": "HDFCB"
+        },
+        {
+          "name": "INFOSYS LTD",
+          "ratio": 2.4,
+          "code": "INFO"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 2.39,
+          "code": "01299"
+        },
+        {
+          "name": "TELSTR A GROUP LTD",
+          "ratio": 2.38,
+          "code": "TLS"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.28,
+          "code": "00388"
+        },
+        {
+          "name": "DBS GROUP HOLDIN GS LTD",
+          "ratio": 2.22,
+          "code": "DBS"
+        },
+        {
+          "name": "大立光",
+          "ratio": 1.95,
+          "code": "3008"
+        },
+        {
+          "name": "网易",
+          "ratio": 1.88,
+          "code": "09999"
+        },
+        {
+          "name": "RIO TINTO LTD",
+          "ratio": 1.87,
+          "code": "RIO"
+        },
+        {
+          "name": "MAHIND RA&MAHIND RA LTD",
+          "ratio": 1.86,
+          "code": "MM"
+        },
+        {
+          "name": "RELIAN CE INDUST RIES LTD",
+          "ratio": 1.79,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "Naver Corp",
+          "ratio": 1.71,
+          "code": "035420"
+        },
+        {
+          "name": "ANZ GROUP HOLDIN GS LTD",
+          "ratio": 1.65,
+          "code": "ANZ"
+        },
+        {
+          "name": "台达电",
+          "ratio": 1.56,
+          "code": "2308"
+        },
+        {
+          "name": "BANK CENTRA L ASIA TBK PT",
+          "ratio": 1.53,
+          "code": "BBCA"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.36,
+          "code": "BEKE"
+        },
+        {
+          "name": "QBE INSURA NCE GROUP LTD",
+          "ratio": 1.31,
+          "code": "QBE"
+        },
+        {
+          "name": "KOTAK MAHIND RA BANK LTD",
+          "ratio": 1.29,
+          "code": "KMB"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 1.27,
+          "code": "03690"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.24,
+          "code": "02899"
+        },
+        {
+          "name": "BRAMBL ES LTD",
+          "ratio": 1.22,
+          "code": "BXB"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 1.2,
+          "code": "055550"
+        },
+        {
+          "name": "谱瑞-KY",
+          "ratio": 1.2,
+          "code": "4966"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 1.19,
+          "code": "02319"
+        },
+        {
+          "name": "中国铁塔",
+          "ratio": 1.18,
+          "code": "00788"
+        },
+        {
+          "name": "农夫山泉",
+          "ratio": 1.17,
+          "code": "09633"
+        },
+        {
+          "name": "SANTOS LTD",
+          "ratio": 1.14,
+          "code": "STO"
+        },
+        {
+          "name": "纬颖",
+          "ratio": 1.09,
+          "code": "6669"
+        },
+        {
+          "name": "James Hardie Industries Plc",
+          "ratio": 1.07,
+          "code": "JHX"
+        },
+        {
+          "name": "华住",
+          "ratio": 1.05,
+          "code": "HTHT"
+        },
+        {
+          "name": "MEDIBA NK PRIVATE LTD",
+          "ratio": 1.03,
+          "code": "MPL"
+        },
+        {
+          "name": "智邦",
+          "ratio": 1.0,
+          "code": "2345"
+        },
+        {
+          "name": "COLGAT E PALMOL IVE(INDIA)",
+          "ratio": 0.99,
+          "code": "CLGT"
+        },
+        {
+          "name": "MACQU ARIE GROUP LTD",
+          "ratio": 0.98,
+          "code": "MQG"
+        },
+        {
+          "name": "EMBASS Y OFFICE PARKS REIT",
+          "ratio": 0.95,
+          "code": "EMBASSY"
+        },
+        {
+          "name": "SINGAP ORE EXCHAN GE LTD",
+          "ratio": 0.94,
+          "code": "SGX"
+        },
+        {
+          "name": "ICICI LOMBA RD GENERA L INSURA",
+          "ratio": 0.92,
+          "code": "ICICIGI"
+        },
+        {
+          "name": "SHRIRA M FINANC E LTD",
+          "ratio": 0.87,
+          "code": "SHFL"
+        },
+        {
+          "name": "OIL AND NATURA L GAS CORP LTD",
+          "ratio": 0.83,
+          "code": "ONGC"
+        },
+        {
+          "name": "亚德客-KY",
+          "ratio": 0.75,
+          "code": "1590"
+        },
+        {
+          "name": "BANK MANDIR I PERSER O TBK PT",
+          "ratio": 0.71,
+          "code": "BMRI"
+        },
+        {
+          "name": "GOODM AN GROUP",
+          "ratio": 0.7,
+          "code": "GMG"
+        },
+        {
+          "name": "MARUTI SUZUKI INDIA LTD",
+          "ratio": 0.7,
+          "code": "MSIL"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 0.67,
+          "code": "BHP"
+        },
+        {
+          "name": "SGH LTD",
+          "ratio": 0.66,
+          "code": "SGH"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 0.6,
+          "code": "000660"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 0.59,
+          "code": "XPEV"
+        },
+        {
+          "name": "BHARTI AIRTEL LTD",
+          "ratio": 0.57,
+          "code": "BHARTI"
+        },
+        {
+          "name": "ZOMATO LTD",
+          "ratio": 0.54,
+          "code": "ZOMATO"
+        },
+        {
+          "name": "DEXUS/AU",
+          "ratio": 0.51,
+          "code": "DXS"
+        },
+        {
+          "name": "广发证券",
+          "ratio": 0.48,
+          "code": "01776"
+        },
+        {
+          "name": "韩亚金融集团",
+          "ratio": 0.48,
+          "code": "086790"
+        },
+        {
+          "name": "儒鸿",
+          "ratio": 0.47,
+          "code": "1476"
+        },
+        {
+          "name": "网易",
+          "ratio": 0.46,
+          "code": "NTES"
+        },
+        {
+          "name": "Hanwha Ocean",
+          "ratio": 0.43,
+          "code": "042660"
+        },
+        {
+          "name": "SK电讯",
+          "ratio": 0.4,
+          "code": "017670"
+        },
+        {
+          "name": "Kiwoom",
+          "ratio": 0.27,
+          "code": "039490"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.34,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.07,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.29,
+          "code": "09988"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 2.67,
+          "code": "005930"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 2.47,
+          "code": "000660"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.23,
+          "code": "00388"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 2.21,
+          "code": "01299"
+        },
+        {
+          "name": "澳大利亚电信集团有限公司",
+          "ratio": 2.13,
+          "code": "TLS"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 1.98,
+          "code": "MSIL"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 1.91,
+          "code": "INFO"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.9,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.68,
+          "code": "00700"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 5.63,
+          "code": "005930"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 3.45,
+          "code": "000660"
+        },
+        {
+          "name": "AXIS BANK LTD",
+          "ratio": 2.17,
+          "code": "AXSB"
+        },
+        {
+          "name": "MARUTI SUZUKI INDIA LTD",
+          "ratio": 1.94,
+          "code": "MSIL"
+        },
+        {
+          "name": "MAHIND RA & MAHIND RA LTD",
+          "ratio": 1.85,
+          "code": "MM"
+        },
+        {
+          "name": "HDFC BANK LIMITED",
+          "ratio": 1.84,
+          "code": "HDFCB"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 1.63,
+          "code": "09988"
+        },
+        {
+          "name": "INFOSYS LTD",
+          "ratio": 1.61,
+          "code": "INFO"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 1.59,
+          "code": "03968"
+        },
+        {
+          "name": "DBS GROUP HOLDIN GS LTD",
+          "ratio": 1.58,
+          "code": "DBS"
+        },
+        {
+          "name": "RIO TINTO LTD",
+          "ratio": 1.56,
+          "code": "RIO"
+        },
+        {
+          "name": "SANTOS LTD",
+          "ratio": 1.53,
+          "code": "STO"
+        },
+        {
+          "name": "TELSTR A GROUP LTD",
+          "ratio": 1.52,
+          "code": "TLS"
+        },
+        {
+          "name": "QBE INSURA NCE GROUP LTD",
+          "ratio": 1.5,
+          "code": "QBE"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 1.5,
+          "code": "01299"
+        },
+        {
+          "name": "SINGAP ORE EXCHAN GE LTD",
+          "ratio": 1.48,
+          "code": "SGX"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 1.45,
+          "code": "06690"
+        },
+        {
+          "name": "TATA STEEL LTD",
+          "ratio": 1.34,
+          "code": "TATA"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 1.3,
+          "code": "00388"
+        },
+        {
+          "name": "日月光投控",
+          "ratio": 1.23,
+          "code": "3711"
+        },
+        {
+          "name": "RELIAN CE INDUST RIES LTD",
+          "ratio": 1.22,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "QANTAS AIRWAY S LTD",
+          "ratio": 1.22,
+          "code": "QAN"
+        },
+        {
+          "name": "纬颖",
+          "ratio": 1.22,
+          "code": "6669"
+        },
+        {
+          "name": "BANK CENTRA L ASIA TBK PT",
+          "ratio": 1.18,
+          "code": "BBCA"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 1.09,
+          "code": "09961"
+        },
+        {
+          "name": "BRAMBL ES LTD",
+          "ratio": 1.08,
+          "code": "BXB"
+        },
+        {
+          "name": "MEDIBA NK PRIVATE LTD",
+          "ratio": 1.08,
+          "code": "MPL"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 1.03,
+          "code": "BZ"
+        },
+        {
+          "name": "KOTAK MAHIND RA BANK LTD",
+          "ratio": 1.01,
+          "code": "KMB"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 1.0,
+          "code": "09888"
+        },
+        {
+          "name": "中信证券",
+          "ratio": 1.0,
+          "code": "06030"
+        },
+        {
+          "name": "ANZ GROUP HOLDINGS LTD",
+          "ratio": 0.99,
+          "code": "ANZ"
+        },
+        {
+          "name": "现代汽车",
+          "ratio": 0.94,
+          "code": "005380"
+        },
+        {
+          "name": "MACQU ARIE GROUP LTD",
+          "ratio": 0.91,
+          "code": "MQG"
+        },
+        {
+          "name": "WOODSI DE ENERGY GROUP LTD",
+          "ratio": 0.9,
+          "code": "WDS"
+        },
+        {
+          "name": "新韩金融集团",
+          "ratio": 0.88,
+          "code": "055550"
+        },
+        {
+          "name": "S-Oil Corp",
+          "ratio": 0.87,
+          "code": "010950"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.85,
+          "code": "HTHT"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 0.84,
+          "code": "02338"
+        },
+        {
+          "name": "巨大",
+          "ratio": 0.82,
+          "code": "9921"
+        },
+        {
+          "name": "智邦",
+          "ratio": 0.82,
+          "code": "2345"
+        },
+        {
+          "name": "时代电气",
+          "ratio": 0.81,
+          "code": "03898"
+        },
+        {
+          "name": "VICINIT Y CENTRE S STAPLE D SECS",
+          "ratio": 0.8,
+          "code": "VCX"
+        },
+        {
+          "name": "WOOLW ORTHS GROUP LTD",
+          "ratio": 0.79,
+          "code": "WOW"
+        },
+        {
+          "name": "SHRIRA M FINANC E LTD",
+          "ratio": 0.79,
+          "code": "SHFL"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 0.78,
+          "code": "02313"
+        },
+        {
+          "name": "大立光",
+          "ratio": 0.77,
+          "code": "3008"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 0.77,
+          "code": "09987"
+        },
+        {
+          "name": "韩亚金融集团",
+          "ratio": 0.74,
+          "code": "086790"
+        },
+        {
+          "name": "网易",
+          "ratio": 0.74,
+          "code": "09999"
+        },
+        {
+          "name": "研华",
+          "ratio": 0.7,
+          "code": "2395"
+        },
+        {
+          "name": "GOODM AN GROUP",
+          "ratio": 0.69,
+          "code": "GMG"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.67,
+          "code": "03690"
+        },
+        {
+          "name": "三星重工",
+          "ratio": 0.65,
+          "code": "010140"
+        },
+        {
+          "name": "亚德客-KY",
+          "ratio": 0.63,
+          "code": "1590"
+        },
+        {
+          "name": "CSL LTD",
+          "ratio": 0.62,
+          "code": "CSL"
+        },
+        {
+          "name": "AARTI INDUST RIES LIMITED",
+          "ratio": 0.61,
+          "code": "ARTO"
+        },
+        {
+          "name": "SEVEN GROUP HOLDIN GS LTD",
+          "ratio": 0.61,
+          "code": "SVW"
+        },
+        {
+          "name": "BANK MANDIR I PERSER O TBK PT",
+          "ratio": 0.6,
+          "code": "BMRI"
+        },
+        {
+          "name": "BHARTI AIRTEL LTD",
+          "ratio": 0.58,
+          "code": "BHARTI"
+        },
+        {
+          "name": "BANGK OK DUSIT MED SERV PCL NVDR",
+          "ratio": 0.54,
+          "code": "BDMS-R"
+        },
+        {
+          "name": "SM娱乐",
+          "ratio": 0.53,
+          "code": "041510"
+        },
+        {
+          "name": "WESTPA C BANKIN G CORP",
+          "ratio": 0.53,
+          "code": "WBC"
+        },
+        {
+          "name": "儒鸿",
+          "ratio": 0.5,
+          "code": "1476"
+        },
+        {
+          "name": "中通快递-W",
+          "ratio": 0.49,
+          "code": "02057"
+        },
+        {
+          "name": "TELKOM INDONE SIA PERSER O TBK",
+          "ratio": 0.47,
+          "code": "TLKM"
+        },
+        {
+          "name": "AIRPORT S OF THAILA ND PC- NVDR",
+          "ratio": 0.4,
+          "code": "AOT-R"
+        },
+        {
+          "name": "Samsung Electro-Mechanics",
+          "ratio": 0.39,
+          "code": "009150"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.38,
+          "code": "09618"
+        },
+        {
+          "name": "Kiwoom",
+          "ratio": 0.32,
+          "code": "039490"
+        },
+        {
+          "name": "BANK RAKYAT INDONE SIA PERSER",
+          "ratio": 0.22,
+          "code": "BBRI"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.37,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.21,
+          "code": "00700"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 5.76,
+          "code": "005930"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 2.82,
+          "code": "000660"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.36,
+          "code": "AXSB"
+        },
+        {
+          "name": "Maruti Suzuki印度有限公司",
+          "ratio": 2.18,
+          "code": "MSIL"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 1.85,
+          "code": "01299"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 1.75,
+          "code": "INFO"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 1.75,
+          "code": "HDFCB"
+        },
+        {
+          "name": "力拓有限公司",
+          "ratio": 1.74,
+          "code": "RIO"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 8.43,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.03,
+          "code": "00700"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 5.75,
+          "code": "005930"
+        },
+        {
+          "name": "HDFC Bank Ltd",
+          "ratio": 3.63,
+          "code": "HDFCB"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 3.52,
+          "code": "01299"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 2.66,
+          "code": "02313"
+        },
+        {
+          "name": "Axis Bank Ltd",
+          "ratio": 2.62,
+          "code": "AXSB"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.61,
+          "code": "00388"
+        },
+        {
+          "name": "Infosys Ltd",
+          "ratio": 2.59,
+          "code": "INFO"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 2.48,
+          "code": "000660"
+        },
+        {
+          "name": "Rio Tinto Ltd",
+          "ratio": 2.21,
+          "code": "RIO"
+        },
+        {
+          "name": "Maruti Suzuki India Ltd",
+          "ratio": 2.13,
+          "code": "MSIL"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.01,
+          "code": "03690"
+        },
+        {
+          "name": "Westpac Banking Corp",
+          "ratio": 1.81,
+          "code": "WBC"
+        },
+        {
+          "name": "Telstra Group Ltd",
+          "ratio": 1.76,
+          "code": "TLS"
+        },
+        {
+          "name": "Santos Ltd",
+          "ratio": 1.75,
+          "code": "STO"
+        },
+        {
+          "name": "Singapore Exchange Ltd",
+          "ratio": 1.63,
+          "code": "SGX"
+        },
+        {
+          "name": "大立光",
+          "ratio": 1.5,
+          "code": "3008"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 1.5,
+          "code": "09888"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 1.38,
+          "code": "06690"
+        },
+        {
+          "name": "Samsung Electro-Mechanics",
+          "ratio": 1.36,
+          "code": "009150"
+        },
+        {
+          "name": "Bramble s Ltd",
+          "ratio": 1.31,
+          "code": "BXB"
+        },
+        {
+          "name": "Bank Central Asia Tbk PT",
+          "ratio": 1.24,
+          "code": "BBCA"
+        },
+        {
+          "name": "纬颖",
+          "ratio": 1.21,
+          "code": "6669"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 1.19,
+          "code": "09987"
+        },
+        {
+          "name": "CSL Ltd",
+          "ratio": 1.1,
+          "code": "CSL"
+        },
+        {
+          "name": "BHP Group Ltd",
+          "ratio": 1.08,
+          "code": "BHP"
+        },
+        {
+          "name": "Mahindr a & Mahindr a Ltd",
+          "ratio": 1.03,
+          "code": "MM"
+        },
+        {
+          "name": "QBE Insuranc e Group Ltd",
+          "ratio": 1.02,
+          "code": "QBE"
+        },
+        {
+          "name": "网易",
+          "ratio": 1.02,
+          "code": "09999"
+        },
+        {
+          "name": "研华",
+          "ratio": 1.02,
+          "code": "2395"
+        },
+        {
+          "name": "DBS Group Holdings Ltd",
+          "ratio": 1.02,
+          "code": "DBS"
+        },
+        {
+          "name": "Vicinity Ltd",
+          "ratio": 0.99,
+          "code": "VCX"
+        },
+        {
+          "name": "Woolwort hs Group Ltd",
+          "ratio": 0.98,
+          "code": "WOW"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 0.94,
+          "code": "BZ"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.92,
+          "code": "03968"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 0.91,
+          "code": "02338"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.9,
+          "code": "09618"
+        },
+        {
+          "name": "Airports of Thailand PCL",
+          "ratio": 0.88,
+          "code": "AOT-R"
+        },
+        {
+          "name": "巨大",
+          "ratio": 0.86,
+          "code": "9921"
+        },
+        {
+          "name": "儒鸿",
+          "ratio": 0.84,
+          "code": "1476"
+        },
+        {
+          "name": "日月光投控",
+          "ratio": 0.82,
+          "code": "3711"
+        },
+        {
+          "name": "Macquari e Group Ltd",
+          "ratio": 0.8,
+          "code": "MQG"
+        },
+        {
+          "name": "意法半导体",
+          "ratio": 0.77,
+          "code": "STM"
+        },
+        {
+          "name": "Seven Group Holdings Ltd",
+          "ratio": 0.75,
+          "code": "SVW"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 0.67,
+          "code": "01179"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.66,
+          "code": "09961"
+        },
+        {
+          "name": "Bank Rakyat Indonesia PerseroTbk PT",
+          "ratio": 0.66,
+          "code": "BBRI"
+        },
+        {
+          "name": "Hotel Shilla",
+          "ratio": 0.65,
+          "code": "008770"
+        },
+        {
+          "name": "Bank Mandiri Persero Tbk PT",
+          "ratio": 0.65,
+          "code": "BMRI"
+        },
+        {
+          "name": "Bangkok Dusit Medical Services PCL",
+          "ratio": 0.63,
+          "code": "BDMS-R"
+        },
+        {
+          "name": "时代电气",
+          "ratio": 0.61,
+          "code": "03898"
+        },
+        {
+          "name": "Goodma n Group",
+          "ratio": 0.53,
+          "code": "GMG"
+        },
+        {
+          "name": "中通快递-W",
+          "ratio": 0.5,
+          "code": "02057"
+        },
+        {
+          "name": "LG化学",
+          "ratio": 0.49,
+          "code": "051910"
+        },
+        {
+          "name": "Telkom Indonesi a Persero Tbk PT",
+          "ratio": 0.48,
+          "code": "TLKM"
+        },
+        {
+          "name": "Samsung Electronics Co Pref",
+          "ratio": 0.41,
+          "code": "005935"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 0.4,
+          "code": "02269"
+        },
+        {
+          "name": "现代海上火灾保险",
+          "ratio": 0.37,
+          "code": "001450"
+        },
+        {
+          "name": "Aarti Industrie s Ltd",
+          "ratio": 0.3,
+          "code": "ARTO"
+        },
+        {
+          "name": "NCsoft Corp",
+          "ratio": 0.29,
+          "code": "036570"
+        },
+        {
+          "name": "IGO Ltd",
+          "ratio": 0.26,
+          "code": "IGO"
+        },
+        {
+          "name": "ANZ Group Holdings Ltd",
+          "ratio": 0.2,
+          "code": "ANZ"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 7.4,
+          "code": "2330"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.47,
+          "code": "00700"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 4.93,
+          "code": "005930"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 3.39,
+          "code": "01299"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 3.31,
+          "code": "HDFCB"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.93,
+          "code": "00388"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.84,
+          "code": "AXSB"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 2.55,
+          "code": "02313"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 2.49,
+          "code": "INFO"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.48,
+          "code": "03690"
+        }
+      ]
+    }
+  ]
+}

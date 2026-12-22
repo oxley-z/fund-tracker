@@ -1,0 +1,67 @@
+{
+  "_v": 2,
+  "probed_min_year": 2024,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 7.16,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 6.33,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.98,
+          "code": "MSFT"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 4.33,
+          "code": "MU"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 3.6,
+          "code": "AMD"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.51,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.8,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.64,
+          "code": "GOOGL"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 2.49,
+          "code": "GOOG"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.42,
+          "code": "TSLA"
+        },
+        {
+          "name": "SpaceX",
+          "ratio": 2.33,
+          "code": "SPCX"
+        }
+      ]
+    }
+  ]
+}

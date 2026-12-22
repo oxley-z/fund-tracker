@@ -1,0 +1,1847 @@
+{
+  "_v": 2,
+  "probed_min_year": 2019,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 9.64,
+          "code": "300454"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 8.45,
+          "code": "KYMR"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 7.08,
+          "code": "688256"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.08,
+          "code": "00268"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 6.99,
+          "code": "ALNY"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 6.88,
+          "code": "688536"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 6.27,
+          "code": "300017"
+        },
+        {
+          "name": "Circle Internet Group Inc-A",
+          "ratio": 6.21,
+          "code": "CRCL"
+        },
+        {
+          "name": "Workday Inc-A",
+          "ratio": 5.4,
+          "code": "WDAY"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 4.95,
+          "code": "ARWR"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "寒武纪",
+          "ratio": 8.78,
+          "code": "688256"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 8.01,
+          "code": "688536"
+        },
+        {
+          "name": "深信服",
+          "ratio": 7.76,
+          "code": "300454"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.35,
+          "code": "00268"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 6.99,
+          "code": "688981"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 6.87,
+          "code": "KYMR"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 6.77,
+          "code": "ALNY"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 6.11,
+          "code": "RBLX"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 5.15,
+          "code": "688012"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 4.89,
+          "code": "ARWR"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 4.29,
+          "code": "300017"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 4.14,
+          "code": "603893"
+        },
+        {
+          "name": "Circle Internet Group Inc-A",
+          "ratio": 3.75,
+          "code": "CRCL"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 3.52,
+          "code": "CRM"
+        },
+        {
+          "name": "Workday Inc-A",
+          "ratio": 2.75,
+          "code": "WDAY"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 2.57,
+          "code": "BEAM"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 2.54,
+          "code": "NTLA"
+        },
+        {
+          "name": "北森控股",
+          "ratio": 1.03,
+          "code": "09669"
+        },
+        {
+          "name": "摩尔线程",
+          "ratio": 0.29,
+          "code": "688795"
+        },
+        {
+          "name": "西安奕材",
+          "ratio": 0.28,
+          "code": "688783"
+        },
+        {
+          "name": "沐曦股份",
+          "ratio": 0.24,
+          "code": "688802"
+        },
+        {
+          "name": "大普微",
+          "ratio": 0.06,
+          "code": "301666"
+        },
+        {
+          "name": "视涯科技",
+          "ratio": 0.03,
+          "code": "688781"
+        },
+        {
+          "name": "联讯仪器",
+          "ratio": 0.03,
+          "code": "688808"
+        },
+        {
+          "name": "盛合晶微",
+          "ratio": 0.02,
+          "code": "688820"
+        },
+        {
+          "name": "惠科股份",
+          "ratio": 0.01,
+          "code": "001399"
+        },
+        {
+          "name": "电科蓝天",
+          "ratio": 0.01,
+          "code": "688818"
+        },
+        {
+          "name": "宏明电子",
+          "ratio": 0.01,
+          "code": "301682"
+        },
+        {
+          "name": "臻宝科技",
+          "ratio": 0.01,
+          "code": "688797"
+        },
+        {
+          "name": "恒运昌",
+          "ratio": 0.01,
+          "code": "688785"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "寒武纪",
+          "ratio": 8.34,
+          "code": "688256"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 8.32,
+          "code": "ALNY"
+        },
+        {
+          "name": "深信服",
+          "ratio": 7.8,
+          "code": "300454"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.33,
+          "code": "00268"
+        },
+        {
+          "name": "Circle Internet Group Inc-A",
+          "ratio": 6.4,
+          "code": "CRCL"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 6.25,
+          "code": "688536"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 5.64,
+          "code": "600588"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 5.59,
+          "code": "KYMR"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 5.53,
+          "code": "603893"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 5.26,
+          "code": "ARWR"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 9.25,
+          "code": "300454"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 8.42,
+          "code": "ALNY"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 8.17,
+          "code": "688256"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 8.03,
+          "code": "688536"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 7.99,
+          "code": "600588"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.23,
+          "code": "00268"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 7.16,
+          "code": "603893"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 7.03,
+          "code": "ARWR"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 4.58,
+          "code": "RBLX"
+        },
+        {
+          "name": "Circle Internet Group Inc-A",
+          "ratio": 4.48,
+          "code": "CRCL"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 4.39,
+          "code": "KYMR"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 2.94,
+          "code": "BEAM"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 2.85,
+          "code": "688012"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 2.59,
+          "code": "00981"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 2.51,
+          "code": "ARVN"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 1.9,
+          "code": "NTLA"
+        },
+        {
+          "name": "北森控股",
+          "ratio": 1.32,
+          "code": "09669"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 1.23,
+          "code": "688981"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 1.22,
+          "code": "PRME"
+        },
+        {
+          "name": "摩尔线程",
+          "ratio": 0.16,
+          "code": "688795"
+        },
+        {
+          "name": "沐曦股份",
+          "ratio": 0.12,
+          "code": "688802"
+        },
+        {
+          "name": "西安奕材",
+          "ratio": 0.08,
+          "code": "688783"
+        },
+        {
+          "name": "中国铀业",
+          "ratio": 0.01,
+          "code": "001280"
+        },
+        {
+          "name": "屹唐股份",
+          "ratio": 0.01,
+          "code": "688729"
+        },
+        {
+          "name": "强一股份",
+          "ratio": 0.01,
+          "code": "688809"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 8.54,
+          "code": "300454"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 8.27,
+          "code": "ALNY"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 8.17,
+          "code": "00268"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 7.89,
+          "code": "688256"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 7.68,
+          "code": "603893"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 5.13,
+          "code": "KYMR"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 4.77,
+          "code": "688981"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 4.19,
+          "code": "RBLX"
+        },
+        {
+          "name": "Circle Internet Group Inc-A",
+          "ratio": 4.01,
+          "code": "CRCL"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 3.92,
+          "code": "688235"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 8.28,
+          "code": "300454"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 8.27,
+          "code": "RBLX"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.73,
+          "code": "00268"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.69,
+          "code": "ALNY"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 6.67,
+          "code": "603893"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 6.61,
+          "code": "688256"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 5.15,
+          "code": "KYMR"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 5.13,
+          "code": "688235"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.8,
+          "code": "300661"
+        },
+        {
+          "name": "康方生物",
+          "ratio": 4.61,
+          "code": "09926"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 4.57,
+          "code": "688536"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 4.21,
+          "code": "002230"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.93,
+          "code": "01801"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 2.91,
+          "code": "688981"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 2.69,
+          "code": "00981"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 2.21,
+          "code": "NTLA"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 2.01,
+          "code": "BEAM"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 1.86,
+          "code": "ARWR"
+        },
+        {
+          "name": "北森控股",
+          "ratio": 1.78,
+          "code": "09669"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 0.97,
+          "code": "PRME"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 0.87,
+          "code": "ARVN"
+        },
+        {
+          "name": "影石创新",
+          "ratio": 0.01,
+          "code": "688775"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 8.89,
+          "code": "300454"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 7.57,
+          "code": "00981"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 7.39,
+          "code": "688256"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 7.34,
+          "code": "002230"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.2,
+          "code": "00268"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 6.9,
+          "code": "ALNY"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 6.17,
+          "code": "603893"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 5.67,
+          "code": "688235"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.61,
+          "code": "688536"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 5.18,
+          "code": "300661"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "寒武纪",
+          "ratio": 8.71,
+          "code": "688256"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 8.37,
+          "code": "00268"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 8.32,
+          "code": "002230"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 7.8,
+          "code": "00981"
+        },
+        {
+          "name": "深信服",
+          "ratio": 7.6,
+          "code": "300454"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 7.1,
+          "code": "600588"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 6.72,
+          "code": "ALNY"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 5.74,
+          "code": "KYMR"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 5.51,
+          "code": "RBLX"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.33,
+          "code": "300661"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 4.02,
+          "code": "06160"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 3.76,
+          "code": "688012"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 3.67,
+          "code": "688536"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 3.54,
+          "code": "BEAM"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 2.74,
+          "code": "ARVN"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 2.68,
+          "code": "ARWR"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 1.66,
+          "code": "NTLA"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 1.39,
+          "code": "PRME"
+        },
+        {
+          "name": "苏州天脉",
+          "ratio": 0.01,
+          "code": "301626"
+        },
+        {
+          "name": "合合信息",
+          "ratio": 0.01,
+          "code": "688615"
+        },
+        {
+          "name": "珂玛科技",
+          "ratio": 0.01,
+          "code": "301611"
+        },
+        {
+          "name": "先锋精科",
+          "ratio": 0.01,
+          "code": "688605"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "金蝶国际",
+          "ratio": 9.67,
+          "code": "00268"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 9.57,
+          "code": "688256"
+        },
+        {
+          "name": "深信服",
+          "ratio": 9.3,
+          "code": "300454"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 8.12,
+          "code": "600588"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.65,
+          "code": "ALNY"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 6.59,
+          "code": "KYMR"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.35,
+          "code": "688536"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 5.03,
+          "code": "300661"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 4.98,
+          "code": "00981"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 4.71,
+          "code": "002230"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "寒武纪",
+          "ratio": 8.85,
+          "code": "688256"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.72,
+          "code": "ALNY"
+        },
+        {
+          "name": "深信服",
+          "ratio": 7.51,
+          "code": "300454"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 6.95,
+          "code": "00268"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 6.68,
+          "code": "600588"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 5.91,
+          "code": "RBLX"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 5.8,
+          "code": "00981"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.92,
+          "code": "300661"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 4.74,
+          "code": "KYMR"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 4.36,
+          "code": "688536"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 4.2,
+          "code": "688012"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 3.83,
+          "code": "002230"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 3.72,
+          "code": "BEAM"
+        },
+        {
+          "name": "格科微",
+          "ratio": 3.6,
+          "code": "688728"
+        },
+        {
+          "name": "商汤-W",
+          "ratio": 3.58,
+          "code": "00020"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 3.55,
+          "code": "NTLA"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 2.82,
+          "code": "ARVN"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 2.75,
+          "code": "ARWR"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 1.63,
+          "code": "PRME"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "用友网络",
+          "ratio": 8.06,
+          "code": "600588"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.55,
+          "code": "00268"
+        },
+        {
+          "name": "深信服",
+          "ratio": 7.52,
+          "code": "300454"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.15,
+          "code": "ALNY"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 5.77,
+          "code": "KYMR"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 5.56,
+          "code": "00981"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.52,
+          "code": "688536"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 5.48,
+          "code": "RBLX"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 5.03,
+          "code": "688012"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 4.74,
+          "code": "BEAM"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "用友网络",
+          "ratio": 7.78,
+          "code": "600588"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.41,
+          "code": "ALNY"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 6.76,
+          "code": "00268"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 6.37,
+          "code": "RBLX"
+        },
+        {
+          "name": "深信服",
+          "ratio": 6.32,
+          "code": "300454"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 5.9,
+          "code": "00981"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 5.84,
+          "code": "300661"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 4.8,
+          "code": "688536"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 4.78,
+          "code": "ARVN"
+        },
+        {
+          "name": "格科微",
+          "ratio": 4.48,
+          "code": "688728"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 4.2,
+          "code": "688012"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 4.06,
+          "code": "002230"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 3.94,
+          "code": "KYMR"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 3.54,
+          "code": "NTLA"
+        },
+        {
+          "name": "商汤-W",
+          "ratio": 3.45,
+          "code": "00020"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 3.37,
+          "code": "BEAM"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 3.15,
+          "code": "300676"
+        },
+        {
+          "name": "华大智造",
+          "ratio": 3.13,
+          "code": "688114"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 2.84,
+          "code": "ARWR"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 2.06,
+          "code": "PRME"
+        },
+        {
+          "name": "广钢气体",
+          "ratio": 0.01,
+          "code": "688548"
+        },
+        {
+          "name": "航材股份",
+          "ratio": 0.01,
+          "code": "688563"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 8.22,
+          "code": "300454"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 7.32,
+          "code": "600588"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.0,
+          "code": "ALNY"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 6.82,
+          "code": "00268"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 6.52,
+          "code": "002594"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 6.08,
+          "code": "00981"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 6.01,
+          "code": "688536"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 5.73,
+          "code": "RBLX"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 4.6,
+          "code": "300676"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 4.46,
+          "code": "002230"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 7.86,
+          "code": "300454"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 7.58,
+          "code": "RBLX"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.15,
+          "code": "ALNY"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 6.72,
+          "code": "002594"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 6.71,
+          "code": "00268"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 5.93,
+          "code": "600588"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.68,
+          "code": "688536"
+        },
+        {
+          "name": "科大讯飞",
+          "ratio": 4.72,
+          "code": "002230"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 4.55,
+          "code": "688023"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 4.16,
+          "code": "300676"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 4.0,
+          "code": "BEAM"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 3.84,
+          "code": "NTLA"
+        },
+        {
+          "name": "商汤-W",
+          "ratio": 3.31,
+          "code": "00020"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 3.26,
+          "code": "00981"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 2.88,
+          "code": "KYMR"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 2.85,
+          "code": "300661"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 2.77,
+          "code": "603986"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 2.76,
+          "code": "PRME"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 2.68,
+          "code": "ARWR"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 2.33,
+          "code": "ARVN"
+        },
+        {
+          "name": "华大智造",
+          "ratio": 2.25,
+          "code": "688114"
+        },
+        {
+          "name": "天承科技",
+          "ratio": 0.01,
+          "code": "688603"
+        },
+        {
+          "name": "芯联集成",
+          "ratio": 0.01,
+          "code": "688469"
+        },
+        {
+          "name": "湖南裕能",
+          "ratio": 0.01,
+          "code": "301358"
+        },
+        {
+          "name": "阿特斯",
+          "ratio": 0.01,
+          "code": "688472"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 8.98,
+          "code": "300454"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 7.64,
+          "code": "600588"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 7.04,
+          "code": "RBLX"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 6.76,
+          "code": "00268"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 6.27,
+          "code": "ALNY"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 6.1,
+          "code": "688023"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 5.83,
+          "code": "002594"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.54,
+          "code": "688536"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.13,
+          "code": "00700"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 4.19,
+          "code": "300676"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "深信服",
+          "ratio": 7.98,
+          "code": "300454"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 7.42,
+          "code": "00268"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 7.28,
+          "code": "002594"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 7.04,
+          "code": "ALNY"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 6.85,
+          "code": "600588"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.86,
+          "code": "688536"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 5.61,
+          "code": "688023"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.89,
+          "code": "300661"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.42,
+          "code": "03690"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 4.23,
+          "code": "00700"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 4.21,
+          "code": "RBLX"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 3.86,
+          "code": "BEAM"
+        },
+        {
+          "name": "Prime Medicine Inc",
+          "ratio": 3.67,
+          "code": "PRME"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 2.9,
+          "code": "603986"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 2.78,
+          "code": "688012"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 2.56,
+          "code": "300676"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 2.53,
+          "code": "ARVN"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 2.46,
+          "code": "KYMR"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 2.4,
+          "code": "ARWR"
+        },
+        {
+          "name": "华大智造",
+          "ratio": 2.36,
+          "code": "688114"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 2.07,
+          "code": "NTLA"
+        },
+        {
+          "name": "伟测科技",
+          "ratio": 0.01,
+          "code": "688372"
+        },
+        {
+          "name": "华大九天",
+          "ratio": 0.01,
+          "code": "301269"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 7.3,
+          "code": "RBLX"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 7.23,
+          "code": "002594"
+        },
+        {
+          "name": "深信服",
+          "ratio": 7.17,
+          "code": "300454"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 6.31,
+          "code": "600588"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 6.12,
+          "code": "ALNY"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 6.07,
+          "code": "BEAM"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 5.02,
+          "code": "688536"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.3,
+          "code": "03690"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.04,
+          "code": "300661"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 3.97,
+          "code": "688023"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "比亚迪",
+          "ratio": 8.04,
+          "code": "002594"
+        },
+        {
+          "name": "思瑞浦",
+          "ratio": 6.77,
+          "code": "688536"
+        },
+        {
+          "name": "深信服",
+          "ratio": 6.25,
+          "code": "300454"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 5.32,
+          "code": "RBLX"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.94,
+          "code": "300661"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 4.68,
+          "code": "00981"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 4.32,
+          "code": "300676"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 4.28,
+          "code": "603986"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.0,
+          "code": "03690"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 3.92,
+          "code": "600588"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 3.91,
+          "code": "BEAM"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 3.79,
+          "code": "00268"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.65,
+          "code": "00700"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 3.56,
+          "code": "688023"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 3.54,
+          "code": "ALNY"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 3.52,
+          "code": "688012"
+        },
+        {
+          "name": "晶晨股份",
+          "ratio": 3.04,
+          "code": "688099"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 2.74,
+          "code": "603893"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 2.55,
+          "code": "ARVN"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 2.51,
+          "code": "NTLA"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 1.99,
+          "code": "KYMR"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 1.62,
+          "code": "SE"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 1.42,
+          "code": "ARWR"
+        },
+        {
+          "name": "CRISPR Therapeutics AG",
+          "ratio": 1.23,
+          "code": "CRSP"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.16,
+          "code": "600941"
+        },
+        {
+          "name": "凌云光",
+          "ratio": 0.02,
+          "code": "688400"
+        },
+        {
+          "name": "均普智能",
+          "ratio": 0.01,
+          "code": "688306"
+        },
+        {
+          "name": "臻镭科技",
+          "ratio": 0.01,
+          "code": "688270"
+        },
+        {
+          "name": "南模生物",
+          "ratio": 0.01,
+          "code": "688265"
+        },
+        {
+          "name": "瑞泰新材",
+          "ratio": 0.01,
+          "code": "301238"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "思瑞浦",
+          "ratio": 7.24,
+          "code": "688536"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 6.71,
+          "code": "002594"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 5.72,
+          "code": "300661"
+        },
+        {
+          "name": "深信服",
+          "ratio": 5.21,
+          "code": "300454"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 4.71,
+          "code": "300676"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 4.25,
+          "code": "BEAM"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 4.12,
+          "code": "603986"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 4.06,
+          "code": "00981"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 4.01,
+          "code": "600588"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 3.8,
+          "code": "688023"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "思瑞浦",
+          "ratio": 6.94,
+          "code": "688536"
+        },
+        {
+          "name": "深信服",
+          "ratio": 6.9,
+          "code": "300454"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 6.05,
+          "code": "002594"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 5.94,
+          "code": "RBLX"
+        },
+        {
+          "name": "Beam Therapeutics Inc",
+          "ratio": 5.05,
+          "code": "BEAM"
+        },
+        {
+          "name": "用友网络",
+          "ratio": 4.86,
+          "code": "600588"
+        },
+        {
+          "name": "安恒信息",
+          "ratio": 4.53,
+          "code": "688023"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 4.19,
+          "code": "300661"
+        },
+        {
+          "name": "华大基因",
+          "ratio": 3.96,
+          "code": "300676"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 3.54,
+          "code": "00268"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 3.44,
+          "code": "00981"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.37,
+          "code": "00700"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.33,
+          "code": "03690"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 3.22,
+          "code": "SE"
+        },
+        {
+          "name": "瑞芯微",
+          "ratio": 3.09,
+          "code": "603893"
+        },
+        {
+          "name": "晶晨股份",
+          "ratio": 2.94,
+          "code": "688099"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 2.93,
+          "code": "ALNY"
+        },
+        {
+          "name": "中微公司",
+          "ratio": 2.86,
+          "code": "688012"
+        },
+        {
+          "name": "Intellia Therapeutics Inc",
+          "ratio": 2.72,
+          "code": "NTLA"
+        },
+        {
+          "name": "Arrowhead Pharmaceuticals Inc",
+          "ratio": 1.53,
+          "code": "ARWR"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 1.46,
+          "code": "KYMR"
+        },
+        {
+          "name": "Arvinas Holding Co LLC",
+          "ratio": 1.42,
+          "code": "ARVN"
+        },
+        {
+          "name": "C4 Therapeutics Inc",
+          "ratio": 1.11,
+          "code": "CCCC"
+        },
+        {
+          "name": "CRISPR Therapeutics AG",
+          "ratio": 1.09,
+          "code": "CRSP"
+        },
+        {
+          "name": "Editas Medicine Inc",
+          "ratio": 0.92,
+          "code": "EDIT"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.16,
+          "code": "600941"
+        },
+        {
+          "name": "炬光科技",
+          "ratio": 0.02,
+          "code": "688167"
+        },
+        {
+          "name": "迪哲医药",
+          "ratio": 0.01,
+          "code": "688192"
+        },
+        {
+          "name": "国芯科技",
+          "ratio": 0.01,
+          "code": "688262"
+        },
+        {
+          "name": "南模生物",
+          "ratio": 0.01,
+          "code": "688265"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5122 @@
+{
+  "_v": 2,
+  "probed_min_year": 2020,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 5.81,
+          "code": "TSM"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 4.48,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 2.85,
+          "code": "AAPL"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.82,
+          "code": "GOOGL"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.53,
+          "code": "MSFT"
+        },
+        {
+          "name": "SK海力士株式会社",
+          "ratio": 2.36,
+          "code": "HY9HGF"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 2.12,
+          "code": "MU"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 1.76,
+          "code": "600941"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.3,
+          "code": "AMZN"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 1.14,
+          "code": "601088"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 5.48,
+          "code": "TSM"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 3.99,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.92,
+          "code": "GOOGL"
+        },
+        {
+          "name": "苹果",
+          "ratio": 2.6,
+          "code": "AAPL"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 2.41,
+          "code": "MU"
+        },
+        {
+          "name": "SK海力士株式会社",
+          "ratio": 1.96,
+          "code": "HY9HGF"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 1.61,
+          "code": "WDC"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 1.4,
+          "code": "600941"
+        },
+        {
+          "name": "SAMSUNG ELECTRONICS CO LTD (ATT) GDR (EACH REP 25 COM STK KRW100)(REG S)",
+          "ratio": 1.29,
+          "code": "SMSN"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 1.19,
+          "code": "MRVL"
+        },
+        {
+          "name": "博通",
+          "ratio": 1.14,
+          "code": "AVGO"
+        },
+        {
+          "name": "康宁",
+          "ratio": 1.12,
+          "code": "GLW"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.97,
+          "code": "INTC"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 0.96,
+          "code": "03661"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 0.94,
+          "code": "SNDK"
+        },
+        {
+          "name": "中际旭创",
+          "ratio": 0.94,
+          "code": "300308"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.93,
+          "code": "GOOG"
+        },
+        {
+          "name": "希捷科技",
+          "ratio": 0.85,
+          "code": "STX"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.82,
+          "code": "601088"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.8,
+          "code": "AMZN"
+        },
+        {
+          "name": "Coherent Corp",
+          "ratio": 0.74,
+          "code": "COHR"
+        },
+        {
+          "name": "西门子能源公司",
+          "ratio": 0.73,
+          "code": "ENRGY"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 0.72,
+          "code": "GE"
+        },
+        {
+          "name": "强生",
+          "ratio": 0.71,
+          "code": "JNJ"
+        },
+        {
+          "name": "伟创力",
+          "ratio": 0.69,
+          "code": "FLEX"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 0.68,
+          "code": "002594"
+        },
+        {
+          "name": "Tower半导体",
+          "ratio": 0.67,
+          "code": "TSEM"
+        },
+        {
+          "name": "新易盛",
+          "ratio": 0.67,
+          "code": "300502"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.66,
+          "code": "CAT"
+        },
+        {
+          "name": "圣邦股份",
+          "ratio": 0.66,
+          "code": "300661"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.64,
+          "code": "LLY"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.63,
+          "code": "KLAC"
+        },
+        {
+          "name": "天弘科技",
+          "ratio": 0.62,
+          "code": "CLS"
+        },
+        {
+          "name": "京东方A",
+          "ratio": 0.58,
+          "code": "000725"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.58,
+          "code": "MSFT"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.58,
+          "code": "300750"
+        },
+        {
+          "name": "Comfort Systems USA Inc",
+          "ratio": 0.55,
+          "code": "FIX"
+        },
+        {
+          "name": "阿斯麦控股公司",
+          "ratio": 0.54,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 0.53,
+          "code": "603986"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 0.5,
+          "code": "RR."
+        },
+        {
+          "name": "安集科技",
+          "ratio": 0.5,
+          "code": "688019"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.5,
+          "code": "JPM"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.48,
+          "code": "QCOM"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.46,
+          "code": "00939"
+        },
+        {
+          "name": "Lumentum Holdings Inc",
+          "ratio": 0.45,
+          "code": "LITE"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.45,
+          "code": "AMD"
+        },
+        {
+          "name": "曦智科技-P",
+          "ratio": 0.43,
+          "code": "01879"
+        },
+        {
+          "name": "TCL科技",
+          "ratio": 0.42,
+          "code": "000100"
+        },
+        {
+          "name": "兴业银行",
+          "ratio": 0.42,
+          "code": "601166"
+        },
+        {
+          "name": "三环集团",
+          "ratio": 0.41,
+          "code": "300408"
+        },
+        {
+          "name": "生益科技",
+          "ratio": 0.38,
+          "code": "600183"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.38,
+          "code": "00857"
+        },
+        {
+          "name": "戴尔科技",
+          "ratio": 0.38,
+          "code": "DELL"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.36,
+          "code": "LRCX"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.36,
+          "code": "COST"
+        },
+        {
+          "name": "花旗集团",
+          "ratio": 0.35,
+          "code": "C"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.34,
+          "code": "META"
+        },
+        {
+          "name": "德州仪器",
+          "ratio": 0.34,
+          "code": "TXN"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 0.33,
+          "code": "VRT"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 0.33,
+          "code": "000338"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.33,
+          "code": "600519"
+        },
+        {
+          "name": "日月光半导体",
+          "ratio": 0.33,
+          "code": "ASX"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 0.32,
+          "code": "01211"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 0.32,
+          "code": "VLO"
+        },
+        {
+          "name": "三井住友金融集团",
+          "ratio": 0.32,
+          "code": "8316"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.32,
+          "code": "03988"
+        },
+        {
+          "name": "法国兴业银行",
+          "ratio": 0.29,
+          "code": "GLE"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.28,
+          "code": "600036"
+        },
+        {
+          "name": "三菱日联金融集团",
+          "ratio": 0.28,
+          "code": "8306"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.28,
+          "code": "01658"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 0.27,
+          "code": "XOM"
+        },
+        {
+          "name": "新宙邦",
+          "ratio": 0.27,
+          "code": "300037"
+        },
+        {
+          "name": "高盛",
+          "ratio": 0.27,
+          "code": "GS"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 0.27,
+          "code": "UCGIM"
+        },
+        {
+          "name": "西门子",
+          "ratio": 0.27,
+          "code": "SIEGY"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 0.27,
+          "code": "AMAT"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.27,
+          "code": "00883"
+        },
+        {
+          "name": "诺基亚",
+          "ratio": 0.27,
+          "code": "NOK"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 0.26,
+          "code": "WMT"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.25,
+          "code": "601318"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 0.25,
+          "code": "603259"
+        },
+        {
+          "name": "阳光电源",
+          "ratio": 0.25,
+          "code": "300274"
+        },
+        {
+          "name": "布埃纳文图拉开采",
+          "ratio": 0.25,
+          "code": "BVN"
+        },
+        {
+          "name": "大族激光",
+          "ratio": 0.24,
+          "code": "002008"
+        },
+        {
+          "name": "立讯精密",
+          "ratio": 0.24,
+          "code": "002475"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.23,
+          "code": "APH"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.23,
+          "code": "HSBA"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 0.23,
+          "code": "000333"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 0.23,
+          "code": "MPC"
+        },
+        {
+          "name": "雅克科技",
+          "ratio": 0.23,
+          "code": "002409"
+        },
+        {
+          "name": "江波龙",
+          "ratio": 0.23,
+          "code": "301308"
+        },
+        {
+          "name": "泰瑞达",
+          "ratio": 0.23,
+          "code": "TER"
+        },
+        {
+          "name": "铱星通讯",
+          "ratio": 0.23,
+          "code": "IRDM"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.22,
+          "code": "03328"
+        },
+        {
+          "name": "纽约梅隆银行",
+          "ratio": 0.22,
+          "code": "BNY"
+        },
+        {
+          "name": "广达服务",
+          "ratio": 0.22,
+          "code": "PWR"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 0.22,
+          "code": "CVX"
+        },
+        {
+          "name": "寒武纪",
+          "ratio": 0.22,
+          "code": "688256"
+        },
+        {
+          "name": "中国石油",
+          "ratio": 0.22,
+          "code": "601857"
+        },
+        {
+          "name": "摩根士丹利",
+          "ratio": 0.22,
+          "code": "MS"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 4.59,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 3.04,
+          "code": "GOOGL"
+        },
+        {
+          "name": "苹果",
+          "ratio": 2.69,
+          "code": "AAPL"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.18,
+          "code": "TSM"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.45,
+          "code": "MSFT"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 1.44,
+          "code": "GEV"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 1.24,
+          "code": "WDC"
+        },
+        {
+          "name": "博通",
+          "ratio": 1.21,
+          "code": "AVGO"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 1.05,
+          "code": "GE"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 1.02,
+          "code": "RR."
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.97,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 5.51,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.34,
+          "code": "AAPL"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.92,
+          "code": "GOOGL"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.76,
+          "code": "MSFT"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 2.15,
+          "code": "GE"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.78,
+          "code": "TSM"
+        },
+        {
+          "name": "博通",
+          "ratio": 1.3,
+          "code": "AVGO"
+        },
+        {
+          "name": "Applovin Corp-A",
+          "ratio": 1.24,
+          "code": "APP"
+        },
+        {
+          "name": "礼来",
+          "ratio": 1.15,
+          "code": "LLY"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 1.09,
+          "code": "GOOG"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 1.05,
+          "code": "RR."
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.02,
+          "code": "AMZN"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.97,
+          "code": "TSLA"
+        },
+        {
+          "name": "天弘科技",
+          "ratio": 0.89,
+          "code": "CLS"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.83,
+          "code": "WDC"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.79,
+          "code": "00700"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 0.77,
+          "code": "PLTR"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.77,
+          "code": "META"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.74,
+          "code": "JPM"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 0.73,
+          "code": "GEV"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.6,
+          "code": "00939"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.6,
+          "code": "300750"
+        },
+        {
+          "name": "西门子能源公司",
+          "ratio": 0.58,
+          "code": "ENRGY"
+        },
+        {
+          "name": "强生",
+          "ratio": 0.58,
+          "code": "JNJ"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.54,
+          "code": "APH"
+        },
+        {
+          "name": "SK海力士株式会社",
+          "ratio": 0.53,
+          "code": "HY9HGF"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.53,
+          "code": "601899"
+        },
+        {
+          "name": "腾讯控股(ADR)",
+          "ratio": 0.52,
+          "code": "TCEHY"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.5,
+          "code": "600519"
+        },
+        {
+          "name": "花旗集团",
+          "ratio": 0.47,
+          "code": "C"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.46,
+          "code": "BABA"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.44,
+          "code": "01658"
+        },
+        {
+          "name": "SAMSUNG ELECTRONICS CO LTD (ATT) GDR (EACH REP 25 COM STK KRW100)(REG S)",
+          "ratio": 0.41,
+          "code": "SMSN"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.41,
+          "code": "MU"
+        },
+        {
+          "name": "高盛",
+          "ratio": 0.41,
+          "code": "GS"
+        },
+        {
+          "name": "NEC",
+          "ratio": 0.4,
+          "code": "6701"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 0.39,
+          "code": "UCGIM"
+        },
+        {
+          "name": "希捷科技",
+          "ratio": 0.39,
+          "code": "STX"
+        },
+        {
+          "name": "富国银行",
+          "ratio": 0.37,
+          "code": "WFC"
+        },
+        {
+          "name": "三井住友金融集团",
+          "ratio": 0.36,
+          "code": "8316"
+        },
+        {
+          "name": "法国兴业银行",
+          "ratio": 0.35,
+          "code": "GLE"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.35,
+          "code": "LRCX"
+        },
+        {
+          "name": "海德堡材料股份公司",
+          "ratio": 0.33,
+          "code": "HEIGY"
+        },
+        {
+          "name": "中信证券",
+          "ratio": 0.32,
+          "code": "600030"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.31,
+          "code": "00857"
+        },
+        {
+          "name": "美国银行",
+          "ratio": 0.31,
+          "code": "BAC"
+        },
+        {
+          "name": "三菱日联金融集团",
+          "ratio": 0.3,
+          "code": "8306"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 0.3,
+          "code": "000333"
+        },
+        {
+          "name": "摩根士丹利",
+          "ratio": 0.3,
+          "code": "MS"
+        },
+        {
+          "name": "恒瑞医药",
+          "ratio": 0.3,
+          "code": "600276"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.29,
+          "code": "03328"
+        },
+        {
+          "name": "西门子",
+          "ratio": 0.29,
+          "code": "SIEGY"
+        },
+        {
+          "name": "思科",
+          "ratio": 0.29,
+          "code": "CSCO"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 0.29,
+          "code": "WMT"
+        },
+        {
+          "name": "渣打集团",
+          "ratio": 0.28,
+          "code": "STAN"
+        },
+        {
+          "name": "雷神技术",
+          "ratio": 0.28,
+          "code": "RTX"
+        },
+        {
+          "name": "艾伯维",
+          "ratio": 0.28,
+          "code": "ABBV"
+        },
+        {
+          "name": "第一资本金融",
+          "ratio": 0.28,
+          "code": "COF"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 0.27,
+          "code": "603259"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.27,
+          "code": "09988"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.27,
+          "code": "02899"
+        },
+        {
+          "name": "西班牙对外银行",
+          "ratio": 0.27,
+          "code": "BBVASQ"
+        },
+        {
+          "name": "伟创力",
+          "ratio": 0.27,
+          "code": "FLEX"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 0.27,
+          "code": "ALV"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 0.27,
+          "code": "GILD"
+        },
+        {
+          "name": "加拿大鲍尔公司",
+          "ratio": 0.27,
+          "code": "POWCT"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.26,
+          "code": "HSBA"
+        },
+        {
+          "name": "NATWEST GROUP PLC ORD 107.69P",
+          "ratio": 0.26,
+          "code": "NWG"
+        },
+        {
+          "name": "OTP银行公开股份有限公司",
+          "ratio": 0.26,
+          "code": "OTPHB"
+        },
+        {
+          "name": "中国宏桥",
+          "ratio": 0.26,
+          "code": "01378"
+        },
+        {
+          "name": "中际旭创",
+          "ratio": 0.26,
+          "code": "300308"
+        },
+        {
+          "name": "IDEXX实验室",
+          "ratio": 0.26,
+          "code": "IDXX"
+        },
+        {
+          "name": "住友商事株式会社",
+          "ratio": 0.25,
+          "code": "8053"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.25,
+          "code": "00998"
+        },
+        {
+          "name": "万事达",
+          "ratio": 0.24,
+          "code": "MA"
+        },
+        {
+          "name": "京东方A",
+          "ratio": 0.24,
+          "code": "000725"
+        },
+        {
+          "name": "纽约梅隆银行",
+          "ratio": 0.24,
+          "code": "BNY"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 0.24,
+          "code": "SANSQ"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 0.24,
+          "code": "LLOY"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.24,
+          "code": "BRK_B"
+        },
+        {
+          "name": "因帕拉白金控股有限公司",
+          "ratio": 0.24,
+          "code": "IMPSJ"
+        },
+        {
+          "name": "中国船舶",
+          "ratio": 0.23,
+          "code": "600150"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 0.23,
+          "code": "ISRG"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.23,
+          "code": "601318"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.23,
+          "code": "CAT"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 0.23,
+          "code": "NEM"
+        },
+        {
+          "name": "三一重工",
+          "ratio": 0.23,
+          "code": "600031"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.23,
+          "code": "AMD"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.22,
+          "code": "V"
+        },
+        {
+          "name": "中国石油",
+          "ratio": 0.22,
+          "code": "601857"
+        },
+        {
+          "name": "兴业银行",
+          "ratio": 0.22,
+          "code": "601166"
+        },
+        {
+          "name": "Bank Leumi Le-I srael BM",
+          "ratio": 0.22,
+          "code": "LUMIIT"
+        },
+        {
+          "name": "奥地利第一储蓄银行股份公司",
+          "ratio": 0.21,
+          "code": "EBSAV"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.21,
+          "code": "002415"
+        },
+        {
+          "name": "厦门钨业",
+          "ratio": 0.21,
+          "code": "600549"
+        },
+        {
+          "name": "江西铜业股份",
+          "ratio": 0.21,
+          "code": "00358"
+        },
+        {
+          "name": "SoFi Technologies Inc",
+          "ratio": 0.21,
+          "code": "SOFI"
+        },
+        {
+          "name": "立讯精密",
+          "ratio": 0.21,
+          "code": "002475"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 0.21,
+          "code": "VLO"
+        },
+        {
+          "name": "星展集团",
+          "ratio": 0.21,
+          "code": "DBSSP"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 5.53,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.83,
+          "code": "MSFT"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.3,
+          "code": "AAPL"
+        },
+        {
+          "name": "通用电气(US)",
+          "ratio": 2.27,
+          "code": "GE"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.08,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.85,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Applovin Corp-A",
+          "ratio": 1.7,
+          "code": "APP"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.57,
+          "code": "TSM"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 1.5,
+          "code": "RR."
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.87,
+          "code": "00700"
+        },
+        {
+          "name": "腾讯控股(ADR)",
+          "ratio": 0.52,
+          "code": "TCEHY"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.33,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 4.72,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.55,
+          "code": "MSFT"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 2.12,
+          "code": "GE"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.1,
+          "code": "META"
+        },
+        {
+          "name": "苹果",
+          "ratio": 1.83,
+          "code": "AAPL"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.5,
+          "code": "BRK_B"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.48,
+          "code": "AMZN"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.19,
+          "code": "TSM"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 1.19,
+          "code": "RR."
+        },
+        {
+          "name": "奈飞",
+          "ratio": 1.17,
+          "code": "NFLX"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.99,
+          "code": "AVGO"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.95,
+          "code": "JPM"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.94,
+          "code": "GOOGL"
+        },
+        {
+          "name": "西门子能源公司",
+          "ratio": 0.83,
+          "code": "ENRGY"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.82,
+          "code": "TSLA"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.73,
+          "code": "V"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.65,
+          "code": "00939"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.64,
+          "code": "00700"
+        },
+        {
+          "name": "菲利普莫里斯国际",
+          "ratio": 0.63,
+          "code": "PM"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.62,
+          "code": "600519"
+        },
+        {
+          "name": "万事达",
+          "ratio": 0.61,
+          "code": "MA"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 0.59,
+          "code": "PLTR"
+        },
+        {
+          "name": "Applovin Corp-A",
+          "ratio": 0.57,
+          "code": "APP"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 0.57,
+          "code": "GEV"
+        },
+        {
+          "name": "KongsbergGruppen公共有限公司",
+          "ratio": 0.57,
+          "code": "KOGNO"
+        },
+        {
+          "name": "美国电话电报(AT&T)",
+          "ratio": 0.54,
+          "code": "T"
+        },
+        {
+          "name": "甲骨文",
+          "ratio": 0.5,
+          "code": "ORCL"
+        },
+        {
+          "name": "艾伯维",
+          "ratio": 0.48,
+          "code": "ABBV"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.48,
+          "code": "01658"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 0.47,
+          "code": "SAPGY"
+        },
+        {
+          "name": "麦克森",
+          "ratio": 0.45,
+          "code": "MCK"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.45,
+          "code": "300750"
+        },
+        {
+          "name": "海德堡材料股份公司",
+          "ratio": 0.44,
+          "code": "HEIGY"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 0.43,
+          "code": "KO"
+        },
+        {
+          "name": "雅培",
+          "ratio": 0.42,
+          "code": "ABT"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 0.42,
+          "code": "UCGIM"
+        },
+        {
+          "name": "思科",
+          "ratio": 0.41,
+          "code": "CSCO"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.38,
+          "code": "LRCX"
+        },
+        {
+          "name": "思爱普",
+          "ratio": 0.37,
+          "code": "SAP"
+        },
+        {
+          "name": "西门子",
+          "ratio": 0.37,
+          "code": "SIEGY"
+        },
+        {
+          "name": "富国银行",
+          "ratio": 0.36,
+          "code": "WFC"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.35,
+          "code": "03328"
+        },
+        {
+          "name": "美国银行",
+          "ratio": 0.35,
+          "code": "BAC"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 0.34,
+          "code": "01810"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.34,
+          "code": "09992"
+        },
+        {
+          "name": "三菱日联金融集团",
+          "ratio": 0.33,
+          "code": "8306"
+        },
+        {
+          "name": "NEC",
+          "ratio": 0.33,
+          "code": "6701"
+        },
+        {
+          "name": "威瑞信",
+          "ratio": 0.31,
+          "code": "VRSN"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.3,
+          "code": "601899"
+        },
+        {
+          "name": "迅达控股有限公司",
+          "ratio": 0.3,
+          "code": "SCHPSE"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.3,
+          "code": "APH"
+        },
+        {
+          "name": "NRG Energy Inc",
+          "ratio": 0.3,
+          "code": "NRG"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.3,
+          "code": "600036"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 0.3,
+          "code": "GILD"
+        },
+        {
+          "name": "天弘科技",
+          "ratio": 0.29,
+          "code": "CLS"
+        },
+        {
+          "name": "BAE系统公司",
+          "ratio": 0.29,
+          "code": "BA."
+        },
+        {
+          "name": "高盛",
+          "ratio": 0.29,
+          "code": "GS"
+        },
+        {
+          "name": "卡地纳健康",
+          "ratio": 0.29,
+          "code": "CAH"
+        },
+        {
+          "name": "SK海力士株式会社",
+          "ratio": 0.29,
+          "code": "HY9HGF"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.28,
+          "code": "00998"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.28,
+          "code": "00857"
+        },
+        {
+          "name": "捷普",
+          "ratio": 0.28,
+          "code": "JBL"
+        },
+        {
+          "name": "腾讯控股(ADR)",
+          "ratio": 0.28,
+          "code": "TCEHY"
+        },
+        {
+          "name": "Spotify Technology SA",
+          "ratio": 0.28,
+          "code": "SPOT"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.28,
+          "code": "COST"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.27,
+          "code": "09988"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.27,
+          "code": "HSBA"
+        },
+        {
+          "name": "法国兴业银行",
+          "ratio": 0.27,
+          "code": "GLE"
+        },
+        {
+          "name": "Howmet Aerospace Inc",
+          "ratio": 0.27,
+          "code": "HWM"
+        },
+        {
+          "name": "优步",
+          "ratio": 0.27,
+          "code": "UBER"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 0.26,
+          "code": "000333"
+        },
+        {
+          "name": "IBM国际商业机器",
+          "ratio": 0.26,
+          "code": "IBM"
+        },
+        {
+          "name": "住友商事株式会社",
+          "ratio": 0.26,
+          "code": "8053"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 0.25,
+          "code": "ZURN"
+        },
+        {
+          "name": "卡朋特科技",
+          "ratio": 0.25,
+          "code": "CRS"
+        },
+        {
+          "name": "财捷",
+          "ratio": 0.25,
+          "code": "INTU"
+        },
+        {
+          "name": "圣戈班集团",
+          "ratio": 0.25,
+          "code": "SGO"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 0.25,
+          "code": "ALV"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 0.25,
+          "code": "SE"
+        },
+        {
+          "name": "Prosus公众有限公司",
+          "ratio": 0.25,
+          "code": "PRXNA"
+        },
+        {
+          "name": "长江电力",
+          "ratio": 0.25,
+          "code": "600900"
+        },
+        {
+          "name": "强生",
+          "ratio": 0.24,
+          "code": "JNJ"
+        },
+        {
+          "name": "三井住友金融集团",
+          "ratio": 0.24,
+          "code": "8316"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 0.24,
+          "code": "AI"
+        },
+        {
+          "name": "美国电塔",
+          "ratio": 0.23,
+          "code": "AMT"
+        },
+        {
+          "name": "前进保险",
+          "ratio": 0.23,
+          "code": "PGR"
+        },
+        {
+          "name": "Cloudflare Inc-A",
+          "ratio": 0.22,
+          "code": "NET"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 0.22,
+          "code": "SAF"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.22,
+          "code": "KLAC"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 0.21,
+          "code": "688981"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 0.21,
+          "code": "002594"
+        },
+        {
+          "name": "Dollarama股份有限公司",
+          "ratio": 0.21,
+          "code": "DOLCT"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.21,
+          "code": "AMD"
+        },
+        {
+          "name": "西维斯健康",
+          "ratio": 0.21,
+          "code": "CVS"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 0.21,
+          "code": "CCH"
+        },
+        {
+          "name": "福克斯-A",
+          "ratio": 0.21,
+          "code": "FOXA"
+        },
+        {
+          "name": "Vistra Corp",
+          "ratio": 0.21,
+          "code": "VST"
+        },
+        {
+          "name": "浦发银行",
+          "ratio": 0.21,
+          "code": "600000"
+        },
+        {
+          "name": "奥驰亚集团",
+          "ratio": 0.2,
+          "code": "MO"
+        },
+        {
+          "name": "雷神技术",
+          "ratio": 0.2,
+          "code": "RTX"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 3.63,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.61,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.59,
+          "code": "MSFT"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 2.48,
+          "code": "BRK_B"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.78,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.54,
+          "code": "META"
+        },
+        {
+          "name": "通用电气(US)",
+          "ratio": 1.32,
+          "code": "GE"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.99,
+          "code": "V"
+        },
+        {
+          "name": "艾伯维",
+          "ratio": 0.95,
+          "code": "ABBV"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.67,
+          "code": "GOOGL"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.44,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 4.76,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.67,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.09,
+          "code": "MSFT"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.82,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.21,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.69,
+          "code": "GOOGL"
+        },
+        {
+          "name": "博通",
+          "ratio": 1.42,
+          "code": "AVGO"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.33,
+          "code": "TSLA"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.28,
+          "code": "TSM"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 0.96,
+          "code": "WMT"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.9,
+          "code": "BRK_B"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.83,
+          "code": "JPM"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.82,
+          "code": "GOOG"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.8,
+          "code": "NFLX"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.6,
+          "code": "600519"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 0.6,
+          "code": "PLTR"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 0.58,
+          "code": "GEV"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.58,
+          "code": "III"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.58,
+          "code": "LLY"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 0.57,
+          "code": "ISRG"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.56,
+          "code": "COST"
+        },
+        {
+          "name": "万事达",
+          "ratio": 0.55,
+          "code": "MA"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 0.53,
+          "code": "RR."
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 0.52,
+          "code": "NOW"
+        },
+        {
+          "name": "KKR & Co Inc",
+          "ratio": 0.5,
+          "code": "KKR"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.49,
+          "code": "00939"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 0.48,
+          "code": "CRM"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.47,
+          "code": "300750"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.47,
+          "code": "601318"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.44,
+          "code": "00857"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.43,
+          "code": "MRVL"
+        },
+        {
+          "name": "西门子能源公司",
+          "ratio": 0.42,
+          "code": "ENRGY"
+        },
+        {
+          "name": "阿西布朗勃法瑞",
+          "ratio": 0.42,
+          "code": "ABBN"
+        },
+        {
+          "name": "美国电话电报(AT&T)",
+          "ratio": 0.42,
+          "code": "T"
+        },
+        {
+          "name": "GoDaddy Inc-A",
+          "ratio": 0.38,
+          "code": "GDDY"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 0.38,
+          "code": "SU"
+        },
+        {
+          "name": "日立公司",
+          "ratio": 0.37,
+          "code": "6501"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.37,
+          "code": "01658"
+        },
+        {
+          "name": "Spotify Technology SA",
+          "ratio": 0.36,
+          "code": "SPOT"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 0.36,
+          "code": "000333"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 0.36,
+          "code": "VRT"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.35,
+          "code": "V"
+        },
+        {
+          "name": "Applovin Corp-A",
+          "ratio": 0.34,
+          "code": "APP"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.33,
+          "code": "00700"
+        },
+        {
+          "name": "Vistra Corp",
+          "ratio": 0.32,
+          "code": "VST"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.32,
+          "code": "00883"
+        },
+        {
+          "name": "伊顿",
+          "ratio": 0.31,
+          "code": "ETN"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.3,
+          "code": "600036"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 0.29,
+          "code": "SAPGY"
+        },
+        {
+          "name": "天弘科技",
+          "ratio": 0.29,
+          "code": "CLS"
+        },
+        {
+          "name": "工商银行",
+          "ratio": 0.29,
+          "code": "601398"
+        },
+        {
+          "name": "Tower半导体",
+          "ratio": 0.28,
+          "code": "TSEM"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.28,
+          "code": "03328"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.28,
+          "code": "601899"
+        },
+        {
+          "name": "美国运通",
+          "ratio": 0.27,
+          "code": "AXP"
+        },
+        {
+          "name": "长江电力",
+          "ratio": 0.26,
+          "code": "600900"
+        },
+        {
+          "name": "美国银行",
+          "ratio": 0.26,
+          "code": "BAC"
+        },
+        {
+          "name": "高盛",
+          "ratio": 0.26,
+          "code": "GS"
+        },
+        {
+          "name": "三菱日联金融集团",
+          "ratio": 0.26,
+          "code": "8306"
+        },
+        {
+          "name": "KongsbergGruppen公共有限公司",
+          "ratio": 0.26,
+          "code": "KOGNO"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.25,
+          "code": "APH"
+        },
+        {
+          "name": "思爱普",
+          "ratio": 0.25,
+          "code": "SAP"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 0.25,
+          "code": "GE"
+        },
+        {
+          "name": "中国联通",
+          "ratio": 0.23,
+          "code": "00762"
+        },
+        {
+          "name": "富国银行",
+          "ratio": 0.23,
+          "code": "WFC"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 0.23,
+          "code": "LULU"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.23,
+          "code": "QCOM"
+        },
+        {
+          "name": "雷神技术",
+          "ratio": 0.23,
+          "code": "RTX"
+        },
+        {
+          "name": "甲骨文",
+          "ratio": 0.23,
+          "code": "ORCL"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.23,
+          "code": "DECK"
+        },
+        {
+          "name": "黑石集团",
+          "ratio": 0.22,
+          "code": "BX"
+        },
+        {
+          "name": "爱立信",
+          "ratio": 0.22,
+          "code": "ERICBSS"
+        },
+        {
+          "name": "浦发银行",
+          "ratio": 0.21,
+          "code": "600000"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.21,
+          "code": "600941"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.21,
+          "code": "01800"
+        },
+        {
+          "name": "三井住友金融集团",
+          "ratio": 0.21,
+          "code": "8316"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 0.21,
+          "code": "601728"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 0.21,
+          "code": "000858"
+        },
+        {
+          "name": "InterDigital Inc",
+          "ratio": 0.21,
+          "code": "IDCC"
+        },
+        {
+          "name": "菲利普莫里斯国际",
+          "ratio": 0.2,
+          "code": "PM"
+        },
+        {
+          "name": "Axon Enterprise Inc",
+          "ratio": 0.2,
+          "code": "AXON"
+        },
+        {
+          "name": "中国石油",
+          "ratio": 0.2,
+          "code": "601857"
+        },
+        {
+          "name": "东方财富",
+          "ratio": 0.2,
+          "code": "300059"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 0.2,
+          "code": "603986"
+        },
+        {
+          "name": "住友商事株式会社",
+          "ratio": 0.2,
+          "code": "8053"
+        },
+        {
+          "name": "AccelleronIndustriesAG",
+          "ratio": 0.2,
+          "code": "ACLNSE"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 0.2,
+          "code": "BARC"
+        },
+        {
+          "name": "费哲金融服务",
+          "ratio": 0.19,
+          "code": "FISV"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 0.19,
+          "code": "DTEGY"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 0.19,
+          "code": "002594"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.19,
+          "code": "601088"
+        },
+        {
+          "name": "诺和诺德公司",
+          "ratio": 0.19,
+          "code": "NOVOBDC"
+        },
+        {
+          "name": "国电南瑞",
+          "ratio": 0.19,
+          "code": "600406"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 0.19,
+          "code": "ANET"
+        },
+        {
+          "name": "伊利股份",
+          "ratio": 0.19,
+          "code": "600887"
+        },
+        {
+          "name": "前进保险",
+          "ratio": 0.18,
+          "code": "PGR"
+        },
+        {
+          "name": "福克斯-B",
+          "ratio": 0.18,
+          "code": "FOX"
+        },
+        {
+          "name": "顺丰控股",
+          "ratio": 0.18,
+          "code": "002352"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.18,
+          "code": "00998"
+        },
+        {
+          "name": "摩托罗拉解决方案",
+          "ratio": 0.18,
+          "code": "MSI"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 5.63,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 4.24,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.8,
+          "code": "MSFT"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.44,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.22,
+          "code": "META"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.58,
+          "code": "TSM"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.58,
+          "code": "GOOGL"
+        },
+        {
+          "name": "礼来",
+          "ratio": 1.39,
+          "code": "LLY"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.33,
+          "code": "BRK_B"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 1.08,
+          "code": "600519"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.22,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 8.2,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.72,
+          "code": "MSFT"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.67,
+          "code": "AAPL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.94,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.76,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.17,
+          "code": "META"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.81,
+          "code": "TSM"
+        },
+        {
+          "name": "礼来",
+          "ratio": 1.7,
+          "code": "LLY"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 1.05,
+          "code": "AMAT"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.94,
+          "code": "00857"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.94,
+          "code": "AVGO"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 0.73,
+          "code": "VRT"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 0.71,
+          "code": "NVO"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 0.7,
+          "code": "GE"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.69,
+          "code": "III"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.67,
+          "code": "KLAC"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.66,
+          "code": "NFLX"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.66,
+          "code": "00883"
+        },
+        {
+          "name": "诺和诺德公司",
+          "ratio": 0.58,
+          "code": "NOVOBDC"
+        },
+        {
+          "name": "阿西布朗勃法瑞",
+          "ratio": 0.55,
+          "code": "ABBN"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.54,
+          "code": "ASML"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.52,
+          "code": "QCOM"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.52,
+          "code": "BRK_B"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.52,
+          "code": "COST"
+        },
+        {
+          "name": "中铁特货",
+          "ratio": 0.51,
+          "code": "001213"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.5,
+          "code": "LRCX"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.48,
+          "code": "00939"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.48,
+          "code": "TSLA"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 0.47,
+          "code": "UCGIM"
+        },
+        {
+          "name": "日立公司",
+          "ratio": 0.47,
+          "code": "6501"
+        },
+        {
+          "name": "NEC",
+          "ratio": 0.46,
+          "code": "6701"
+        },
+        {
+          "name": "税友股份",
+          "ratio": 0.45,
+          "code": "603171"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.44,
+          "code": "JPM"
+        },
+        {
+          "name": "均胜电子",
+          "ratio": 0.43,
+          "code": "600699"
+        },
+        {
+          "name": "深圳机场",
+          "ratio": 0.43,
+          "code": "000089"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 0.42,
+          "code": "CMG"
+        },
+        {
+          "name": "乐鑫科技",
+          "ratio": 0.42,
+          "code": "688018"
+        },
+        {
+          "name": "ASM国际有限公司",
+          "ratio": 0.41,
+          "code": "ASMNA"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 0.41,
+          "code": "SU"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.41,
+          "code": "01658"
+        },
+        {
+          "name": "浙商银行",
+          "ratio": 0.4,
+          "code": "601916"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 0.4,
+          "code": "WMT"
+        },
+        {
+          "name": "阿斯麦控股公司",
+          "ratio": 0.39,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.38,
+          "code": "AMD"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 0.37,
+          "code": "RR."
+        },
+        {
+          "name": "汇顶科技",
+          "ratio": 0.37,
+          "code": "603160"
+        },
+        {
+          "name": "中国中铁",
+          "ratio": 0.36,
+          "code": "00390"
+        },
+        {
+          "name": "伊利股份",
+          "ratio": 0.34,
+          "code": "600887"
+        },
+        {
+          "name": "立达信",
+          "ratio": 0.33,
+          "code": "605365"
+        },
+        {
+          "name": "豪迈科技",
+          "ratio": 0.33,
+          "code": "002595"
+        },
+        {
+          "name": "陕天然气",
+          "ratio": 0.33,
+          "code": "002267"
+        },
+        {
+          "name": "神马股份",
+          "ratio": 0.33,
+          "code": "600810"
+        },
+        {
+          "name": "默沙东",
+          "ratio": 0.32,
+          "code": "MRK"
+        },
+        {
+          "name": "马钢股份",
+          "ratio": 0.32,
+          "code": "600808"
+        },
+        {
+          "name": "慧与",
+          "ratio": 0.31,
+          "code": "HPE"
+        },
+        {
+          "name": "盈峰环境",
+          "ratio": 0.3,
+          "code": "000967"
+        },
+        {
+          "name": "前进保险",
+          "ratio": 0.3,
+          "code": "PGR"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.3,
+          "code": "03328"
+        },
+        {
+          "name": "Constellation Energy Corp",
+          "ratio": 0.29,
+          "code": "CEG"
+        },
+        {
+          "name": "Onto Innovation Inc",
+          "ratio": 0.29,
+          "code": "ONTO"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 0.28,
+          "code": "XOM"
+        },
+        {
+          "name": "三菱日联金融集团",
+          "ratio": 0.28,
+          "code": "8306"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 0.28,
+          "code": "ISRG"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.28,
+          "code": "MU"
+        },
+        {
+          "name": "伊顿",
+          "ratio": 0.28,
+          "code": "ETN"
+        },
+        {
+          "name": "三井住友金融集团",
+          "ratio": 0.28,
+          "code": "8316"
+        },
+        {
+          "name": "超微电脑",
+          "ratio": 0.27,
+          "code": "SMCI"
+        },
+        {
+          "name": "三井物产",
+          "ratio": 0.27,
+          "code": "8031"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.27,
+          "code": "01800"
+        },
+        {
+          "name": "艾德生物",
+          "ratio": 0.26,
+          "code": "300685"
+        },
+        {
+          "name": "KKR & Co Inc",
+          "ratio": 0.26,
+          "code": "KKR"
+        },
+        {
+          "name": "阿波罗全球管理",
+          "ratio": 0.26,
+          "code": "APO"
+        },
+        {
+          "name": "铁龙物流",
+          "ratio": 0.26,
+          "code": "600125"
+        },
+        {
+          "name": "住友商事株式会社",
+          "ratio": 0.25,
+          "code": "8053"
+        },
+        {
+          "name": "新点软件",
+          "ratio": 0.25,
+          "code": "688232"
+        },
+        {
+          "name": "中国联通",
+          "ratio": 0.25,
+          "code": "00762"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.25,
+          "code": "02899"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.25,
+          "code": "GOOG"
+        },
+        {
+          "name": "新安股份",
+          "ratio": 0.25,
+          "code": "600596"
+        },
+        {
+          "name": "大商股份",
+          "ratio": 0.24,
+          "code": "600694"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 0.24,
+          "code": "SAPGY"
+        },
+        {
+          "name": "丰田通商公司",
+          "ratio": 0.24,
+          "code": "8015"
+        },
+        {
+          "name": "富国银行",
+          "ratio": 0.24,
+          "code": "WFC"
+        },
+        {
+          "name": "中国海油",
+          "ratio": 0.24,
+          "code": "600938"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.24,
+          "code": "00700"
+        },
+        {
+          "name": "格力电器",
+          "ratio": 0.24,
+          "code": "000651"
+        },
+        {
+          "name": "建投能源",
+          "ratio": 0.23,
+          "code": "000600"
+        },
+        {
+          "name": "戴尔科技",
+          "ratio": 0.23,
+          "code": "DELL"
+        },
+        {
+          "name": "美国网存",
+          "ratio": 0.23,
+          "code": "NTAP"
+        },
+        {
+          "name": "比亚迪电子",
+          "ratio": 0.23,
+          "code": "00285"
+        },
+        {
+          "name": "苏农银行",
+          "ratio": 0.23,
+          "code": "603323"
+        },
+        {
+          "name": "江铃汽车",
+          "ratio": 0.23,
+          "code": "000550"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.22,
+          "code": "APH"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 0.22,
+          "code": "ANET"
+        },
+        {
+          "name": "丸红",
+          "ratio": 0.22,
+          "code": "8002"
+        },
+        {
+          "name": "海立股份",
+          "ratio": 0.22,
+          "code": "600619"
+        },
+        {
+          "name": "三生国健",
+          "ratio": 0.22,
+          "code": "688336"
+        },
+        {
+          "name": "贵州轮胎",
+          "ratio": 0.22,
+          "code": "000589"
+        },
+        {
+          "name": "新思科技",
+          "ratio": 0.22,
+          "code": "SNPS"
+        },
+        {
+          "name": "中际旭创",
+          "ratio": 0.21,
+          "code": "300308"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 7.16,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 6.3,
+          "code": "MSFT"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.3,
+          "code": "AAPL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.07,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.84,
+          "code": "META"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.99,
+          "code": "AMD"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.95,
+          "code": "GOOGL"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.54,
+          "code": "TSM"
+        },
+        {
+          "name": "礼来",
+          "ratio": 1.5,
+          "code": "LLY"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.66,
+          "code": "ASML"
+        },
+        {
+          "name": "阿斯麦控股公司",
+          "ratio": 0.38,
+          "code": "ASMLNA"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "微软",
+          "ratio": 5.34,
+          "code": "MSFT"
+        },
+        {
+          "name": "苹果",
+          "ratio": 5.01,
+          "code": "AAPL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 3.49,
+          "code": "NVDA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.51,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.25,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.84,
+          "code": "META"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.69,
+          "code": "AMD"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.37,
+          "code": "TSLA"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.18,
+          "code": "TSM"
+        },
+        {
+          "name": "礼来",
+          "ratio": 1.0,
+          "code": "LLY"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.72,
+          "code": "AVGO"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 0.64,
+          "code": "AMAT"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.63,
+          "code": "HSBA"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.62,
+          "code": "NFLX"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.6,
+          "code": "ASML"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 0.55,
+          "code": "GE"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.55,
+          "code": "III"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.54,
+          "code": "00857"
+        },
+        {
+          "name": "ST金顶",
+          "ratio": 0.5,
+          "code": "600678"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.5,
+          "code": "JPM"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 0.49,
+          "code": "SHEL"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 0.46,
+          "code": "NOW"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 0.45,
+          "code": "VRT"
+        },
+        {
+          "name": "三菱商事",
+          "ratio": 0.41,
+          "code": "8058"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.41,
+          "code": "BRK_B"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 0.41,
+          "code": "CRM"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.38,
+          "code": "KLAC"
+        },
+        {
+          "name": "富邦科技",
+          "ratio": 0.38,
+          "code": "300387"
+        },
+        {
+          "name": "瑞银集团",
+          "ratio": 0.38,
+          "code": "UBSG"
+        },
+        {
+          "name": "中南文化",
+          "ratio": 0.37,
+          "code": "002445"
+        },
+        {
+          "name": "广电电气",
+          "ratio": 0.37,
+          "code": "601616"
+        },
+        {
+          "name": "金瑞矿业",
+          "ratio": 0.37,
+          "code": "600714"
+        },
+        {
+          "name": "科隆股份",
+          "ratio": 0.37,
+          "code": "300405"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.37,
+          "code": "00939"
+        },
+        {
+          "name": "常铝股份",
+          "ratio": 0.37,
+          "code": "002160"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 0.36,
+          "code": "ADBE"
+        },
+        {
+          "name": "金牛化工",
+          "ratio": 0.36,
+          "code": "600722"
+        },
+        {
+          "name": "粤桂股份",
+          "ratio": 0.36,
+          "code": "000833"
+        },
+        {
+          "name": "华菱线缆",
+          "ratio": 0.36,
+          "code": "001208"
+        },
+        {
+          "name": "四川美丰",
+          "ratio": 0.36,
+          "code": "000731"
+        },
+        {
+          "name": "中信重工",
+          "ratio": 0.36,
+          "code": "601608"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.36,
+          "code": "COST"
+        },
+        {
+          "name": "吉峰科技",
+          "ratio": 0.36,
+          "code": "300022"
+        },
+        {
+          "name": "丸红",
+          "ratio": 0.36,
+          "code": "8002"
+        },
+        {
+          "name": "国发股份",
+          "ratio": 0.36,
+          "code": "600538"
+        },
+        {
+          "name": "开普检测",
+          "ratio": 0.35,
+          "code": "003008"
+        },
+        {
+          "name": "中远海发",
+          "ratio": 0.35,
+          "code": "601866"
+        },
+        {
+          "name": "驰宏锌锗",
+          "ratio": 0.35,
+          "code": "600497"
+        },
+        {
+          "name": "正丹股份",
+          "ratio": 0.35,
+          "code": "300641"
+        },
+        {
+          "name": "厦门钨业",
+          "ratio": 0.35,
+          "code": "600549"
+        },
+        {
+          "name": "电科院",
+          "ratio": 0.35,
+          "code": "300215"
+        },
+        {
+          "name": "瑞泰科技",
+          "ratio": 0.35,
+          "code": "002066"
+        },
+        {
+          "name": "中国一重",
+          "ratio": 0.35,
+          "code": "601106"
+        },
+        {
+          "name": "通裕重工",
+          "ratio": 0.35,
+          "code": "300185"
+        },
+        {
+          "name": "ST太重",
+          "ratio": 0.35,
+          "code": "600169"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.35,
+          "code": "LRCX"
+        },
+        {
+          "name": "大连重工",
+          "ratio": 0.35,
+          "code": "002204"
+        },
+        {
+          "name": "中铁特货",
+          "ratio": 0.35,
+          "code": "001213"
+        },
+        {
+          "name": "东贝集团",
+          "ratio": 0.35,
+          "code": "601956"
+        },
+        {
+          "name": "瑞丰高材",
+          "ratio": 0.35,
+          "code": "300243"
+        },
+        {
+          "name": "联泰环保",
+          "ratio": 0.35,
+          "code": "603797"
+        },
+        {
+          "name": "新天科技",
+          "ratio": 0.35,
+          "code": "300259"
+        },
+        {
+          "name": "梅雁吉祥",
+          "ratio": 0.35,
+          "code": "600868"
+        },
+        {
+          "name": "九洲集团",
+          "ratio": 0.35,
+          "code": "300040"
+        },
+        {
+          "name": "嘉麟杰",
+          "ratio": 0.34,
+          "code": "002486"
+        },
+        {
+          "name": "上海环境",
+          "ratio": 0.34,
+          "code": "601200"
+        },
+        {
+          "name": "军信股份",
+          "ratio": 0.34,
+          "code": "301109"
+        },
+        {
+          "name": "长青股份",
+          "ratio": 0.34,
+          "code": "002391"
+        },
+        {
+          "name": "设研院",
+          "ratio": 0.34,
+          "code": "300732"
+        },
+        {
+          "name": "开尔新材",
+          "ratio": 0.34,
+          "code": "300234"
+        },
+        {
+          "name": "京源环保",
+          "ratio": 0.34,
+          "code": "688096"
+        },
+        {
+          "name": "永安期货",
+          "ratio": 0.34,
+          "code": "600927"
+        },
+        {
+          "name": "承德露露",
+          "ratio": 0.34,
+          "code": "000848"
+        },
+        {
+          "name": "腾达建设",
+          "ratio": 0.34,
+          "code": "600512"
+        },
+        {
+          "name": "勘设股份",
+          "ratio": 0.34,
+          "code": "603458"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 0.34,
+          "code": "NVO"
+        },
+        {
+          "name": "诺和诺德公司",
+          "ratio": 0.33,
+          "code": "NOVOBDC"
+        },
+        {
+          "name": "国新能源",
+          "ratio": 0.33,
+          "code": "600617"
+        },
+        {
+          "name": "节能国祯",
+          "ratio": 0.33,
+          "code": "300388"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.33,
+          "code": "V"
+        },
+        {
+          "name": "辽宁成大",
+          "ratio": 0.33,
+          "code": "600739"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.33,
+          "code": "INTC"
+        },
+        {
+          "name": "阿西布朗勃法瑞",
+          "ratio": 0.32,
+          "code": "ABBN"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.31,
+          "code": "01658"
+        },
+        {
+          "name": "NEC",
+          "ratio": 0.31,
+          "code": "6701"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 0.3,
+          "code": "CMG"
+        },
+        {
+          "name": "三井物产",
+          "ratio": 0.29,
+          "code": "8031"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.29,
+          "code": "QCOM"
+        },
+        {
+          "name": "丰田通商公司",
+          "ratio": 0.28,
+          "code": "8015"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 0.28,
+          "code": "SANSQ"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.27,
+          "code": "OR"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 0.27,
+          "code": "DTEGY"
+        },
+        {
+          "name": "中国中铁",
+          "ratio": 0.27,
+          "code": "00390"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 0.27,
+          "code": "UCGIM"
+        },
+        {
+          "name": "KKR & Co Inc",
+          "ratio": 0.27,
+          "code": "KKR"
+        },
+        {
+          "name": "第一资本金融",
+          "ratio": 0.27,
+          "code": "COF"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.27,
+          "code": "02899"
+        },
+        {
+          "name": "ASM国际有限公司",
+          "ratio": 0.26,
+          "code": "ASMNA"
+        },
+        {
+          "name": "美国国际集团",
+          "ratio": 0.26,
+          "code": "AIG"
+        },
+        {
+          "name": "普得集团(帕尔迪)",
+          "ratio": 0.26,
+          "code": "PHM"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 4.65,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.38,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 3.54,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.61,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.12,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.62,
+          "code": "META"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.57,
+          "code": "TSLA"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.15,
+          "code": "AMD"
+        },
+        {
+          "name": "台积电",
+          "ratio": 0.96,
+          "code": "TSM"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.81,
+          "code": "LLY"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 6.0,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.8,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 3.5,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.33,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.0,
+          "code": "AMZN"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.67,
+          "code": "TSLA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.47,
+          "code": "META"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.14,
+          "code": "TSM"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.13,
+          "code": "AMD"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 0.7,
+          "code": "AMAT"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.67,
+          "code": "00857"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.65,
+          "code": "AVGO"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.62,
+          "code": "ASML"
+        },
+        {
+          "name": "GE航空航天",
+          "ratio": 0.61,
+          "code": "GE"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.58,
+          "code": "JPM"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.56,
+          "code": "BRK_B"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 0.54,
+          "code": "SHEL"
+        },
+        {
+          "name": "动视暴雪",
+          "ratio": 0.54,
+          "code": "ATVI"
+        },
+        {
+          "name": "三菱商事",
+          "ratio": 0.52,
+          "code": "8058"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.49,
+          "code": "LLY"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.42,
+          "code": "KLAC"
+        },
+        {
+          "name": "甲骨文",
+          "ratio": 0.42,
+          "code": "ORCL"
+        },
+        {
+          "name": "中国中铁",
+          "ratio": 0.4,
+          "code": "00390"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.4,
+          "code": "01658"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.4,
+          "code": "00939"
+        },
+        {
+          "name": "丸红",
+          "ratio": 0.38,
+          "code": "8002"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.36,
+          "code": "COST"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 0.36,
+          "code": "CRM"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 0.36,
+          "code": "NOW"
+        },
+        {
+          "name": "云南铜业",
+          "ratio": 0.36,
+          "code": "000878"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.35,
+          "code": "01800"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.34,
+          "code": "HSBA"
+        },
+        {
+          "name": "烽火通信",
+          "ratio": 0.32,
+          "code": "600498"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.32,
+          "code": "NFLX"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.32,
+          "code": "III"
+        },
+        {
+          "name": "梅赛德斯-奔驰集团",
+          "ratio": 0.32,
+          "code": "MBGGY"
+        },
+        {
+          "name": "铿腾电子",
+          "ratio": 0.3,
+          "code": "CDNS"
+        },
+        {
+          "name": "麦克森",
+          "ratio": 0.3,
+          "code": "MCK"
+        },
+        {
+          "name": "百事",
+          "ratio": 0.29,
+          "code": "PEP"
+        },
+        {
+          "name": "三井物产",
+          "ratio": 0.29,
+          "code": "8031"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.29,
+          "code": "01088"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.28,
+          "code": "LRCX"
+        },
+        {
+          "name": "阿西布朗勃法瑞",
+          "ratio": 0.28,
+          "code": "ABBN"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 0.28,
+          "code": "XOM"
+        },
+        {
+          "name": "英飞凌科技有限公司",
+          "ratio": 0.28,
+          "code": "IFXGY"
+        },
+        {
+          "name": "穆迪",
+          "ratio": 0.28,
+          "code": "MCO"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.27,
+          "code": "MC"
+        },
+        {
+          "name": "HubSpot Inc",
+          "ratio": 0.27,
+          "code": "HUBS"
+        },
+        {
+          "name": "光迅科技",
+          "ratio": 0.26,
+          "code": "002281"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.25,
+          "code": "OR"
+        },
+        {
+          "name": "荷兰银行股份有限公司",
+          "ratio": 0.25,
+          "code": "ABNNA"
+        },
+        {
+          "name": "中国通号",
+          "ratio": 0.25,
+          "code": "688009"
+        },
+        {
+          "name": "默沙东",
+          "ratio": 0.25,
+          "code": "MRK"
+        },
+        {
+          "name": "加拿大皇家银行",
+          "ratio": 0.25,
+          "code": "RYCT"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.25,
+          "code": "BABA"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 0.24,
+          "code": "DTEGY"
+        },
+        {
+          "name": "新兴铸管",
+          "ratio": 0.24,
+          "code": "000778"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.24,
+          "code": "02899"
+        },
+        {
+          "name": "防特网",
+          "ratio": 0.24,
+          "code": "FTNT"
+        },
+        {
+          "name": "西门子",
+          "ratio": 0.24,
+          "code": "SIEGY"
+        },
+        {
+          "name": "SMC",
+          "ratio": 0.24,
+          "code": "6273"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.24,
+          "code": "03328"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 0.23,
+          "code": "TTE"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 0.23,
+          "code": "ISRG"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 0.23,
+          "code": "ADBE"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 0.22,
+          "code": "SAPGY"
+        },
+        {
+          "name": "第一资本金融",
+          "ratio": 0.22,
+          "code": "COF"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 0.22,
+          "code": "SU"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 0.22,
+          "code": "CMG"
+        },
+        {
+          "name": "宝钢股份",
+          "ratio": 0.22,
+          "code": "600019"
+        },
+        {
+          "name": "海油发展",
+          "ratio": 0.22,
+          "code": "600968"
+        },
+        {
+          "name": "波音",
+          "ratio": 0.22,
+          "code": "BA"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.22,
+          "code": "02318"
+        },
+        {
+          "name": "恩智浦半导体",
+          "ratio": 0.22,
+          "code": "NXPI"
+        },
+        {
+          "name": "中国中车",
+          "ratio": 0.22,
+          "code": "601766"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 0.21,
+          "code": "RACE"
+        },
+        {
+          "name": "ASM国际有限公司",
+          "ratio": 0.21,
+          "code": "ASMNA"
+        },
+        {
+          "name": "中国中冶",
+          "ratio": 0.21,
+          "code": "01618"
+        },
+        {
+          "name": "江西铜业股份",
+          "ratio": 0.21,
+          "code": "00358"
+        },
+        {
+          "name": "中国铁建",
+          "ratio": 0.21,
+          "code": "601186"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.21,
+          "code": "COP"
+        },
+        {
+          "name": "中国中冶",
+          "ratio": 0.21,
+          "code": "601618"
+        },
+        {
+          "name": "阿默普莱斯金融",
+          "ratio": 0.21,
+          "code": "AMP"
+        },
+        {
+          "name": "超微电脑",
+          "ratio": 0.21,
+          "code": "SMCI"
+        },
+        {
+          "name": "安盛",
+          "ratio": 0.2,
+          "code": "CS"
+        },
+        {
+          "name": "长虹美菱",
+          "ratio": 0.2,
+          "code": "000521"
+        },
+        {
+          "name": "中国动力",
+          "ratio": 0.2,
+          "code": "600482"
+        },
+        {
+          "name": "中材国际",
+          "ratio": 0.2,
+          "code": "600970"
+        },
+        {
+          "name": "中国中铁",
+          "ratio": 0.2,
+          "code": "601390"
+        },
+        {
+          "name": "基恩士",
+          "ratio": 0.2,
+          "code": "6861"
+        },
+        {
+          "name": "中国交建",
+          "ratio": 0.2,
+          "code": "601800"
+        },
+        {
+          "name": "摩根士丹利",
+          "ratio": 0.2,
+          "code": "MS"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.2,
+          "code": "V"
+        },
+        {
+          "name": "中国建筑",
+          "ratio": 0.2,
+          "code": "601668"
+        },
+        {
+          "name": "康卡斯特",
+          "ratio": 0.2,
+          "code": "CMCSA"
+        },
+        {
+          "name": "埃尼集团",
+          "ratio": 0.2,
+          "code": "ENIIM"
+        },
+        {
+          "name": "住友商事株式会社",
+          "ratio": 0.2,
+          "code": "8053"
+        },
+        {
+          "name": "新华保险",
+          "ratio": 0.2,
+          "code": "01336"
+        },
+        {
+          "name": "中国石化",
+          "ratio": 0.2,
+          "code": "600028"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 0.2,
+          "code": "CVX"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 4.9,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.98,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 2.05,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.38,
+          "code": "GOOGL"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.34,
+          "code": "TSM"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.26,
+          "code": "AMD"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.23,
+          "code": "AMZN"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.19,
+          "code": "TSLA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.97,
+          "code": "META"
+        },
+        {
+          "name": "动视暴雪",
+          "ratio": 0.81,
+          "code": "ATVI"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 3.96,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.54,
+          "code": "MSFT"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 2.57,
+          "code": "BRK_B"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 1.44,
+          "code": "XOM"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 0.99,
+          "code": "STLD"
+        },
+        {
+          "name": "泰克资源",
+          "ratio": 0.84,
+          "code": "TECK"
+        },
+        {
+          "name": "台积电",
+          "ratio": 0.82,
+          "code": "TSM"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.8,
+          "code": "NVDA"
+        },
+        {
+          "name": "开市客",
+          "ratio": 0.79,
+          "code": "COST"
+        },
+        {
+          "name": "动视暴雪",
+          "ratio": 0.74,
+          "code": "ATVI"
+        },
+        {
+          "name": "中国中车",
+          "ratio": 0.72,
+          "code": "601766"
+        },
+        {
+          "name": "通用动力",
+          "ratio": 0.71,
+          "code": "GD"
+        },
+        {
+          "name": "雷神技术",
+          "ratio": 0.67,
+          "code": "RTX"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 0.67,
+          "code": "CNQCT"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.64,
+          "code": "COP"
+        },
+        {
+          "name": "工业富联",
+          "ratio": 0.64,
+          "code": "601138"
+        },
+        {
+          "name": "联合健康",
+          "ratio": 0.61,
+          "code": "UNH"
+        },
+        {
+          "name": "京东方A",
+          "ratio": 0.61,
+          "code": "000725"
+        },
+        {
+          "name": "上海银行",
+          "ratio": 0.6,
+          "code": "601229"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.59,
+          "code": "AMZN"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 0.57,
+          "code": "600016"
+        },
+        {
+          "name": "阿默普莱斯金融",
+          "ratio": 0.57,
+          "code": "AMP"
+        },
+        {
+          "name": "华夏银行",
+          "ratio": 0.57,
+          "code": "600015"
+        },
+        {
+          "name": "北京银行",
+          "ratio": 0.54,
+          "code": "601169"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.54,
+          "code": "GOOGL"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 0.52,
+          "code": "SHEL"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 0.51,
+          "code": "KO"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.51,
+          "code": "AVGO"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 0.51,
+          "code": "CVX"
+        },
+        {
+          "name": "波音",
+          "ratio": 0.5,
+          "code": "BA"
+        },
+        {
+          "name": "摩根大通",
+          "ratio": 0.49,
+          "code": "JPM"
+        },
+        {
+          "name": "光大银行",
+          "ratio": 0.49,
+          "code": "601818"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.48,
+          "code": "LLY"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.48,
+          "code": "BABA"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.46,
+          "code": "TSLA"
+        },
+        {
+          "name": "上汽集团",
+          "ratio": 0.46,
+          "code": "600104"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.45,
+          "code": "00857"
+        },
+        {
+          "name": "浦发银行",
+          "ratio": 0.45,
+          "code": "600000"
+        },
+        {
+          "name": "辉瑞",
+          "ratio": 0.44,
+          "code": "PFE"
+        },
+        {
+          "name": "中信证券",
+          "ratio": 0.44,
+          "code": "600030"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.43,
+          "code": "ASML"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 0.41,
+          "code": "601328"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 0.41,
+          "code": "601728"
+        },
+        {
+          "name": "百时美施贵宝",
+          "ratio": 0.4,
+          "code": "BMY"
+        },
+        {
+          "name": "麦克森",
+          "ratio": 0.4,
+          "code": "MCK"
+        },
+        {
+          "name": "Computershare有限公司",
+          "ratio": 0.4,
+          "code": "CPUAT"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 0.4,
+          "code": "LNG"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.38,
+          "code": "601988"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.37,
+          "code": "META"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.37,
+          "code": "AMD"
+        },
+        {
+          "name": "Dollarama股份有限公司",
+          "ratio": 0.36,
+          "code": "DOLCT"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.36,
+          "code": "01658"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 0.36,
+          "code": "TTE"
+        },
+        {
+          "name": "大秦铁路",
+          "ratio": 0.35,
+          "code": "601006"
+        },
+        {
+          "name": "中国石化",
+          "ratio": 0.35,
+          "code": "600028"
+        },
+        {
+          "name": "三菱商事",
+          "ratio": 0.35,
+          "code": "8058"
+        },
+        {
+          "name": "前进保险",
+          "ratio": 0.35,
+          "code": "PGR"
+        },
+        {
+          "name": "加拿大皇家银行",
+          "ratio": 0.34,
+          "code": "RYCT"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 0.34,
+          "code": "AMAT"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 0.34,
+          "code": "GLEN"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 0.33,
+          "code": "BP"
+        },
+        {
+          "name": "百度",
+          "ratio": 0.33,
+          "code": "BIDU"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.33,
+          "code": "601318"
+        },
+        {
+          "name": "中国中铁",
+          "ratio": 0.32,
+          "code": "00390"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.32,
+          "code": "600519"
+        },
+        {
+          "name": "格力电器",
+          "ratio": 0.32,
+          "code": "000651"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.31,
+          "code": "01800"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.31,
+          "code": "V"
+        },
+        {
+          "name": "欧林",
+          "ratio": 0.31,
+          "code": "OLN"
+        },
+        {
+          "name": "赫斯",
+          "ratio": 0.3,
+          "code": "HES"
+        },
+        {
+          "name": "宝钢股份",
+          "ratio": 0.3,
+          "code": "600019"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.3,
+          "code": "00939"
+        },
+        {
+          "name": "安进",
+          "ratio": 0.3,
+          "code": "AMGN"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.29,
+          "code": "601998"
+        },
+        {
+          "name": "西维斯健康",
+          "ratio": 0.29,
+          "code": "CVS"
+        },
+        {
+          "name": "中国太保",
+          "ratio": 0.29,
+          "code": "601601"
+        },
+        {
+          "name": "Constellation Energy Corp",
+          "ratio": 0.28,
+          "code": "CEG"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.28,
+          "code": "KLAC"
+        },
+        {
+          "name": "莱茵集团",
+          "ratio": 0.28,
+          "code": "RWEGY"
+        },
+        {
+          "name": "万事达",
+          "ratio": 0.28,
+          "code": "MA"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.27,
+          "code": "01088"
+        },
+        {
+          "name": "默沙东",
+          "ratio": 0.27,
+          "code": "MRK"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.27,
+          "code": "HSBA"
+        },
+        {
+          "name": "是德科技",
+          "ratio": 0.27,
+          "code": "KEYS"
+        },
+        {
+          "name": "通用磨坊",
+          "ratio": 0.27,
+          "code": "GIS"
+        },
+        {
+          "name": "兖矿能源",
+          "ratio": 0.26,
+          "code": "01171"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 0.26,
+          "code": "ON"
+        },
+        {
+          "name": "梅赛德斯-奔驰集团",
+          "ratio": 0.26,
+          "code": "MBGGY"
+        },
+        {
+          "name": "长江电力",
+          "ratio": 0.26,
+          "code": "600900"
+        },
+        {
+          "name": "埃尼集团",
+          "ratio": 0.26,
+          "code": "ENIIM"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 0.26,
+          "code": "MCD"
+        },
+        {
+          "name": "甲骨文",
+          "ratio": 0.26,
+          "code": "ORCL"
+        },
+        {
+          "name": "丸红",
+          "ratio": 0.26,
+          "code": "8002"
+        },
+        {
+          "name": "艾伯维",
+          "ratio": 0.25,
+          "code": "ABBV"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 0.25,
+          "code": "000333"
+        },
+        {
+          "name": "耐克",
+          "ratio": 0.25,
+          "code": "NKE"
+        },
+        {
+          "name": "百事",
+          "ratio": 0.25,
+          "code": "PEP"
+        },
+        {
+          "name": "纽柯钢铁",
+          "ratio": 0.25,
+          "code": "NUE"
+        },
+        {
+          "name": "美国国际集团",
+          "ratio": 0.25,
+          "code": "AIG"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.24,
+          "code": "601658"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 5.95,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.94,
+          "code": "MSFT"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.94,
+          "code": "GOOGL"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.71,
+          "code": "TSLA"
+        },
+        {
+          "name": "泰克资源",
+          "ratio": 1.71,
+          "code": "TECK"
+        },
+        {
+          "name": "开市客",
+          "ratio": 1.61,
+          "code": "COST"
+        },
+        {
+          "name": "华能水电",
+          "ratio": 1.41,
+          "code": "600025"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.3,
+          "code": "AMZN"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 1.24,
+          "code": "CNQCT"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 5.29,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.9,
+          "code": "MSFT"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 2.96,
+          "code": "BRK_B"
+        },
+        {
+          "name": "泰克资源",
+          "ratio": 2.01,
+          "code": "TECK"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.8,
+          "code": "GOOGL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.56,
+          "code": "NVDA"
+        },
+        {
+          "name": "开市客",
+          "ratio": 1.38,
+          "code": "COST"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.3,
+          "code": "TSLA"
+        },
+        {
+          "name": "雷神技术",
+          "ratio": 1.28,
+          "code": "RTX"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 1.27,
+          "code": "CNQCT"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 0.88,
+          "code": "STLD"
+        },
+        {
+          "name": "Dollarama股份有限公司",
+          "ratio": 0.83,
+          "code": "DOLCT"
+        },
+        {
+          "name": "通用动力",
+          "ratio": 0.77,
+          "code": "GD"
+        },
+        {
+          "name": "隆基绿能",
+          "ratio": 0.76,
+          "code": "601012"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 0.74,
+          "code": "600809"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.7,
+          "code": "AMZN"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.69,
+          "code": "600519"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 0.69,
+          "code": "XOM"
+        },
+        {
+          "name": "动视暴雪",
+          "ratio": 0.66,
+          "code": "ATVI"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 0.65,
+          "code": "KO"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.61,
+          "code": "AVGO"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.6,
+          "code": "300750"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.6,
+          "code": "AMD"
+        },
+        {
+          "name": "麦克森",
+          "ratio": 0.59,
+          "code": "MCK"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.59,
+          "code": "601088"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 0.57,
+          "code": "LNG"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 0.57,
+          "code": "002594"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 0.56,
+          "code": "601899"
+        },
+        {
+          "name": "Cameco公司",
+          "ratio": 0.55,
+          "code": "CCOCT"
+        },
+        {
+          "name": "Computershare有限公司",
+          "ratio": 0.55,
+          "code": "CPUAT"
+        },
+        {
+          "name": "蒙特利尔银行",
+          "ratio": 0.54,
+          "code": "BMOCT"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.53,
+          "code": "QCOM"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.47,
+          "code": "COP"
+        },
+        {
+          "name": "金禾实业",
+          "ratio": 0.45,
+          "code": "002597"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 0.45,
+          "code": "000858"
+        },
+        {
+          "name": "联合健康",
+          "ratio": 0.42,
+          "code": "UNH"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.41,
+          "code": "00857"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 0.4,
+          "code": "01658"
+        },
+        {
+          "name": "艾伯维",
+          "ratio": 0.39,
+          "code": "ABBV"
+        },
+        {
+          "name": "阿默普莱斯金融",
+          "ratio": 0.39,
+          "code": "AMP"
+        },
+        {
+          "name": "百时美施贵宝",
+          "ratio": 0.38,
+          "code": "BMY"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 0.37,
+          "code": "01610"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.36,
+          "code": "01088"
+        },
+        {
+          "name": "Intact金融公司",
+          "ratio": 0.36,
+          "code": "IFCCT"
+        },
+        {
+          "name": "加拿大皇家银行",
+          "ratio": 0.36,
+          "code": "RYCT"
+        },
+        {
+          "name": "万事达",
+          "ratio": 0.34,
+          "code": "MA"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 0.34,
+          "code": "603259"
+        },
+        {
+          "name": "九洲药业",
+          "ratio": 0.33,
+          "code": "603456"
+        },
+        {
+          "name": "兖矿能源",
+          "ratio": 0.33,
+          "code": "01171"
+        },
+        {
+          "name": "中国中铁",
+          "ratio": 0.33,
+          "code": "00390"
+        },
+        {
+          "name": "泰勒斯电信公司",
+          "ratio": 0.33,
+          "code": "TCT"
+        },
+        {
+          "name": "辉瑞",
+          "ratio": 0.33,
+          "code": "PFE"
+        },
+        {
+          "name": "江苏银行",
+          "ratio": 0.32,
+          "code": "600919"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.32,
+          "code": "ASML"
+        },
+        {
+          "name": "格林美",
+          "ratio": 0.32,
+          "code": "002340"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 0.32,
+          "code": "SHEL"
+        },
+        {
+          "name": "中国秦发",
+          "ratio": 0.32,
+          "code": "00866"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 0.31,
+          "code": "PG"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.31,
+          "code": "HSBA"
+        },
+        {
+          "name": "西维斯健康",
+          "ratio": 0.3,
+          "code": "CVS"
+        },
+        {
+          "name": "中远海控",
+          "ratio": 0.3,
+          "code": "01919"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.3,
+          "code": "01800"
+        },
+        {
+          "name": "美国银行",
+          "ratio": 0.29,
+          "code": "BAC"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 0.29,
+          "code": "01299"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 0.28,
+          "code": "CVX"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.28,
+          "code": "00939"
+        },
+        {
+          "name": "片仔癀",
+          "ratio": 0.28,
+          "code": "600436"
+        },
+        {
+          "name": "三菱商事",
+          "ratio": 0.28,
+          "code": "8058"
+        },
+        {
+          "name": "新大陆",
+          "ratio": 0.27,
+          "code": "000997"
+        },
+        {
+          "name": "长和",
+          "ratio": 0.27,
+          "code": "00001"
+        },
+        {
+          "name": "宝钛股份",
+          "ratio": 0.26,
+          "code": "600456"
+        },
+        {
+          "name": "紫光国微",
+          "ratio": 0.25,
+          "code": "002049"
+        },
+        {
+          "name": "邦吉",
+          "ratio": 0.25,
+          "code": "BG"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.24,
+          "code": "V"
+        },
+        {
+          "name": "欧林",
+          "ratio": 0.24,
+          "code": "OLN"
+        },
+        {
+          "name": "阿彻丹尼尔斯米德兰",
+          "ratio": 0.24,
+          "code": "ADM"
+        },
+        {
+          "name": "中远海控",
+          "ratio": 0.24,
+          "code": "601919"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 0.23,
+          "code": "603986"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 0.23,
+          "code": "FCX"
+        },
+        {
+          "name": "GrainCorp有限公司",
+          "ratio": 0.23,
+          "code": "GNCAT"
+        },
+        {
+          "name": "洋河股份",
+          "ratio": 0.23,
+          "code": "002304"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 0.22,
+          "code": "000568"
+        },
+        {
+          "name": "紫光股份",
+          "ratio": 0.22,
+          "code": "000938"
+        },
+        {
+          "name": "瑞银集团",
+          "ratio": 0.22,
+          "code": "UBSG"
+        },
+        {
+          "name": "丰田汽车",
+          "ratio": 0.22,
+          "code": "7203"
+        },
+        {
+          "name": "东方财富",
+          "ratio": 0.21,
+          "code": "300059"
+        },
+        {
+          "name": "通威股份",
+          "ratio": 0.21,
+          "code": "600438"
+        },
+        {
+          "name": "麦格理集团有限公司",
+          "ratio": 0.21,
+          "code": "MQGAT"
+        },
+        {
+          "name": "爵士制药",
+          "ratio": 0.21,
+          "code": "JAZZ"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.21,
+          "code": "KLAC"
+        },
+        {
+          "name": "惠普",
+          "ratio": 0.21,
+          "code": "HPQ"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.21,
+          "code": "02318"
+        },
+        {
+          "name": "英仕曼集团",
+          "ratio": 0.21,
+          "code": "EMG"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 0.2,
+          "code": "GLEN"
+        },
+        {
+          "name": "第一能源",
+          "ratio": 0.2,
+          "code": "FE"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.2,
+          "code": "MRVL"
+        },
+        {
+          "name": "华润建材科技",
+          "ratio": 0.2,
+          "code": "01313"
+        },
+        {
+          "name": "晶盛机电",
+          "ratio": 0.2,
+          "code": "300316"
+        },
+        {
+          "name": "中航西飞",
+          "ratio": 0.19,
+          "code": "000768"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 0.19,
+          "code": "SCCO"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 5.5,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.88,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 2.58,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.26,
+          "code": "GOOGL"
+        },
+        {
+          "name": "泰克资源",
+          "ratio": 2.2,
+          "code": "TECK"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.72,
+          "code": "TSLA"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 1.35,
+          "code": "STLD"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 1.21,
+          "code": "CNQCT"
+        },
+        {
+          "name": "开市客",
+          "ratio": 1.18,
+          "code": "COST"
+        }
+      ]
+    }
+  ]
+}

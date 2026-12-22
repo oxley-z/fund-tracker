@@ -1,0 +1,1592 @@
+{
+  "_v": 2,
+  "probed_min_year": 2020,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.21,
+          "code": "TSLA"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 6.17,
+          "code": "ON"
+        },
+        {
+          "name": "德州仪器",
+          "ratio": 5.81,
+          "code": "TXN"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 4.42,
+          "code": "MU"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.07,
+          "code": "RACE"
+        },
+        {
+          "name": "德赛西威",
+          "ratio": 4.07,
+          "code": "002920"
+        },
+        {
+          "name": "高通",
+          "ratio": 3.82,
+          "code": "QCOM"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 3.56,
+          "code": "NIO"
+        },
+        {
+          "name": "科达利",
+          "ratio": 3.53,
+          "code": "002850"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 3.53,
+          "code": "HSAI"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 11.73,
+          "code": "TSLA"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 8.49,
+          "code": "ON"
+        },
+        {
+          "name": "德州仪器",
+          "ratio": 6.93,
+          "code": "TXN"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 5.88,
+          "code": "NIO"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 5.77,
+          "code": "RACE"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 5.36,
+          "code": "MU"
+        },
+        {
+          "name": "科达利",
+          "ratio": 4.75,
+          "code": "002850"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 4.23,
+          "code": "601799"
+        },
+        {
+          "name": "玉柴国际",
+          "ratio": 4.04,
+          "code": "CYD"
+        },
+        {
+          "name": "拓普集团",
+          "ratio": 3.72,
+          "code": "601689"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 3.53,
+          "code": "00175"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 3.23,
+          "code": "MRVL"
+        },
+        {
+          "name": "高通",
+          "ratio": 2.86,
+          "code": "QCOM"
+        },
+        {
+          "name": "文远知行",
+          "ratio": 2.7,
+          "code": "WRD"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 2.7,
+          "code": "300750"
+        },
+        {
+          "name": "途虎-W",
+          "ratio": 2.51,
+          "code": "09690"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 2.15,
+          "code": "ADI"
+        },
+        {
+          "name": "Monolithic Power Systems Inc",
+          "ratio": 2.14,
+          "code": "MPWR"
+        },
+        {
+          "name": "恒勃股份",
+          "ratio": 1.72,
+          "code": "301225"
+        },
+        {
+          "name": "微芯科技",
+          "ratio": 1.41,
+          "code": "MCHP"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 1.25,
+          "code": "603997"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 1.02,
+          "code": "300893"
+        },
+        {
+          "name": "优信",
+          "ratio": 0.84,
+          "code": "UXIN"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 0.75,
+          "code": "01316"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 8.83,
+          "code": "TSLA"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 5.97,
+          "code": "NIO"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 5.36,
+          "code": "RACE"
+        },
+        {
+          "name": "文远知行",
+          "ratio": 5.34,
+          "code": "WRD"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 5.31,
+          "code": "ON"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 5.07,
+          "code": "300750"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 5.05,
+          "code": "HSAI"
+        },
+        {
+          "name": "德州仪器",
+          "ratio": 4.61,
+          "code": "TXN"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 4.3,
+          "code": "00175"
+        },
+        {
+          "name": "高通",
+          "ratio": 3.4,
+          "code": "QCOM"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.2,
+          "code": "TSLA"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 5.09,
+          "code": "HSAI"
+        },
+        {
+          "name": "长城汽车",
+          "ratio": 4.47,
+          "code": "02333"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 4.35,
+          "code": "NIO"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 4.29,
+          "code": "300750"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.2,
+          "code": "RACE"
+        },
+        {
+          "name": "伯特利",
+          "ratio": 3.96,
+          "code": "603596"
+        },
+        {
+          "name": "文远知行",
+          "ratio": 3.95,
+          "code": "WRD"
+        },
+        {
+          "name": "高通",
+          "ratio": 3.89,
+          "code": "QCOM"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 3.85,
+          "code": "AZO"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 3.77,
+          "code": "603997"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 3.39,
+          "code": "601799"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 2.7,
+          "code": "ALV"
+        },
+        {
+          "name": "经纬恒润",
+          "ratio": 2.62,
+          "code": "688326"
+        },
+        {
+          "name": "拓普集团",
+          "ratio": 2.47,
+          "code": "601689"
+        },
+        {
+          "name": "途虎-W",
+          "ratio": 2.36,
+          "code": "09690"
+        },
+        {
+          "name": "小鹏汽车",
+          "ratio": 2.3,
+          "code": "XPEV"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 1.96,
+          "code": "300893"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 1.92,
+          "code": "LI"
+        },
+        {
+          "name": "科博达",
+          "ratio": 1.86,
+          "code": "603786"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 1.8,
+          "code": "00175"
+        },
+        {
+          "name": "紫金黄金国际",
+          "ratio": 1.72,
+          "code": "02259"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 1.54,
+          "code": "ON"
+        },
+        {
+          "name": "天岳先进",
+          "ratio": 1.02,
+          "code": "02631"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 0.94,
+          "code": "01316"
+        },
+        {
+          "name": "玉柴国际",
+          "ratio": 0.81,
+          "code": "CYD"
+        },
+        {
+          "name": "阿特斯太阳能",
+          "ratio": 0.54,
+          "code": "CSIQ"
+        },
+        {
+          "name": "GLENCORE-S",
+          "ratio": 0.43,
+          "code": "00805"
+        },
+        {
+          "name": "优信",
+          "ratio": 0.38,
+          "code": "UXIN"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.41,
+          "code": "TSLA"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 8.04,
+          "code": "LI"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 5.95,
+          "code": "HSAI"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 4.92,
+          "code": "300750"
+        },
+        {
+          "name": "长城汽车",
+          "ratio": 4.57,
+          "code": "02333"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 4.54,
+          "code": "AZO"
+        },
+        {
+          "name": "满帮",
+          "ratio": 4.12,
+          "code": "YMM"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 3.58,
+          "code": "603997"
+        },
+        {
+          "name": "高通",
+          "ratio": 3.52,
+          "code": "QCOM"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 3.41,
+          "code": "601799"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "理想汽车",
+          "ratio": 9.29,
+          "code": "LI"
+        },
+        {
+          "name": "小鹏汽车",
+          "ratio": 6.81,
+          "code": "XPEV"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 5.57,
+          "code": "HSAI"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 5.07,
+          "code": "01316"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 4.71,
+          "code": "AZO"
+        },
+        {
+          "name": "满帮",
+          "ratio": 4.5,
+          "code": "YMM"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 4.44,
+          "code": "TSLA"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 4.19,
+          "code": "603997"
+        },
+        {
+          "name": "高通",
+          "ratio": 4.04,
+          "code": "QCOM"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 3.77,
+          "code": "601799"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 3.68,
+          "code": "300750"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 3.6,
+          "code": "AMD"
+        },
+        {
+          "name": "途虎-W",
+          "ratio": 3.13,
+          "code": "09690"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 3.11,
+          "code": "RACE"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 2.84,
+          "code": "ALV"
+        },
+        {
+          "name": "明新旭腾",
+          "ratio": 2.82,
+          "code": "605068"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 2.5,
+          "code": "00175"
+        },
+        {
+          "name": "经纬恒润",
+          "ratio": 2.18,
+          "code": "688326"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 1.97,
+          "code": "300893"
+        },
+        {
+          "name": "极氪",
+          "ratio": 1.94,
+          "code": "ZK"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 1.66,
+          "code": "ON"
+        },
+        {
+          "name": "新泉股份",
+          "ratio": 1.48,
+          "code": "603179"
+        },
+        {
+          "name": "拓普集团",
+          "ratio": 0.98,
+          "code": "601689"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 0.79,
+          "code": "01810"
+        },
+        {
+          "name": "贝克微",
+          "ratio": 0.67,
+          "code": "02149"
+        },
+        {
+          "name": "GLENCORE-S",
+          "ratio": 0.6,
+          "code": "00805"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 0.05,
+          "code": "WOLF"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "小鹏集团",
+          "ratio": 8.66,
+          "code": "XPEV"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 7.9,
+          "code": "LI"
+        },
+        {
+          "name": "满帮",
+          "ratio": 5.08,
+          "code": "YMM"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.08,
+          "code": "TSLA"
+        },
+        {
+          "name": "高通",
+          "ratio": 5.01,
+          "code": "QCOM"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 4.98,
+          "code": "AZO"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 4.62,
+          "code": "01316"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 4.56,
+          "code": "601799"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 4.2,
+          "code": "300750"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 3.91,
+          "code": "RACE"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "小鹏集团",
+          "ratio": 9.37,
+          "code": "XPEV"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 8.69,
+          "code": "TSLA"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 8.15,
+          "code": "LI"
+        },
+        {
+          "name": "高通",
+          "ratio": 6.96,
+          "code": "QCOM"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 5.96,
+          "code": "300750"
+        },
+        {
+          "name": "满帮",
+          "ratio": 4.9,
+          "code": "YMM"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 4.65,
+          "code": "01810"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.33,
+          "code": "RACE"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 3.87,
+          "code": "01316"
+        },
+        {
+          "name": "极氪",
+          "ratio": 3.86,
+          "code": "ZK"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 3.83,
+          "code": "601799"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 3.63,
+          "code": "AZO"
+        },
+        {
+          "name": "途虎-W",
+          "ratio": 2.92,
+          "code": "09690"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 2.66,
+          "code": "603997"
+        },
+        {
+          "name": "豪威集团",
+          "ratio": 2.58,
+          "code": "603501"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 2.19,
+          "code": "HSAI"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 2.12,
+          "code": "ALV"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 2.1,
+          "code": "00175"
+        },
+        {
+          "name": "明新旭腾",
+          "ratio": 2.08,
+          "code": "605068"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 1.92,
+          "code": "300893"
+        },
+        {
+          "name": "经纬恒润",
+          "ratio": 1.83,
+          "code": "688326"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.64,
+          "code": "AMD"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 1.57,
+          "code": "APH"
+        },
+        {
+          "name": "ChargePoint Holdings Inc",
+          "ratio": 1.15,
+          "code": "CHPT"
+        },
+        {
+          "name": "贝克微",
+          "ratio": 1.13,
+          "code": "02149"
+        },
+        {
+          "name": "法拉电子",
+          "ratio": 1.01,
+          "code": "600563"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 0.75,
+          "code": "WOLF"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.91,
+          "code": "TSLA"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 9.22,
+          "code": "XPEV"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 8.5,
+          "code": "LI"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 7.39,
+          "code": "300750"
+        },
+        {
+          "name": "高通",
+          "ratio": 7.24,
+          "code": "QCOM"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 4.47,
+          "code": "AZO"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.45,
+          "code": "RACE"
+        },
+        {
+          "name": "满帮",
+          "ratio": 4.26,
+          "code": "YMM"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 4.05,
+          "code": "601799"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 3.74,
+          "code": "01810"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "高通",
+          "ratio": 8.73,
+          "code": "QCOM"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 7.71,
+          "code": "TSLA"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 6.21,
+          "code": "WOLF"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 5.4,
+          "code": "LI"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 5.35,
+          "code": "XPEV"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 5.34,
+          "code": "300750"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 5.2,
+          "code": "AZO"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 5.17,
+          "code": "RACE"
+        },
+        {
+          "name": "满帮",
+          "ratio": 3.92,
+          "code": "YMM"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 3.51,
+          "code": "01316"
+        },
+        {
+          "name": "豪威集团",
+          "ratio": 3.34,
+          "code": "603501"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 3.11,
+          "code": "601799"
+        },
+        {
+          "name": "途虎-W",
+          "ratio": 2.9,
+          "code": "09690"
+        },
+        {
+          "name": "明新旭腾",
+          "ratio": 2.89,
+          "code": "605068"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 2.61,
+          "code": "01810"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 2.28,
+          "code": "603997"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 2.08,
+          "code": "ALV"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.9,
+          "code": "AMD"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.8,
+          "code": "NVDA"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 1.63,
+          "code": "300893"
+        },
+        {
+          "name": "敏实集团",
+          "ratio": 1.51,
+          "code": "00425"
+        },
+        {
+          "name": "ChargePoint Holdings Inc",
+          "ratio": 1.4,
+          "code": "CHPT"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 1.31,
+          "code": "APH"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 1.11,
+          "code": "ADI"
+        },
+        {
+          "name": "经纬恒润",
+          "ratio": 1.08,
+          "code": "688326"
+        },
+        {
+          "name": "贝克微",
+          "ratio": 0.86,
+          "code": "02149"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 0.82,
+          "code": "HSAI"
+        },
+        {
+          "name": "法拉电子",
+          "ratio": 0.56,
+          "code": "600563"
+        },
+        {
+          "name": "安霸",
+          "ratio": 0.53,
+          "code": "AMBA"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 0.49,
+          "code": "00175"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "理想汽车",
+          "ratio": 7.11,
+          "code": "LI"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 6.58,
+          "code": "WOLF"
+        },
+        {
+          "name": "高通",
+          "ratio": 6.07,
+          "code": "QCOM"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 5.5,
+          "code": "XPEV"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.04,
+          "code": "TSLA"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 4.64,
+          "code": "300750"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.51,
+          "code": "RACE"
+        },
+        {
+          "name": "汽车地带",
+          "ratio": 3.77,
+          "code": "AZO"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 3.56,
+          "code": "01316"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 3.45,
+          "code": "AMD"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.69,
+          "code": "TSLA"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 7.41,
+          "code": "WOLF"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 7.34,
+          "code": "LI"
+        },
+        {
+          "name": "高通",
+          "ratio": 6.72,
+          "code": "QCOM"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 5.8,
+          "code": "XPEV"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.37,
+          "code": "RACE"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 3.1,
+          "code": "01316"
+        },
+        {
+          "name": "豪威集团",
+          "ratio": 3.06,
+          "code": "603501"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 2.82,
+          "code": "300750"
+        },
+        {
+          "name": "明新旭腾",
+          "ratio": 2.63,
+          "code": "605068"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 2.59,
+          "code": "ON"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 2.46,
+          "code": "601799"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 2.14,
+          "code": "300893"
+        },
+        {
+          "name": "道通科技",
+          "ratio": 2.1,
+          "code": "688208"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 2.08,
+          "code": "603997"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 1.71,
+          "code": "ALV"
+        },
+        {
+          "name": "长安汽车",
+          "ratio": 1.57,
+          "code": "000625"
+        },
+        {
+          "name": "法拉电子",
+          "ratio": 1.17,
+          "code": "600563"
+        },
+        {
+          "name": "经纬恒润",
+          "ratio": 1.17,
+          "code": "688326"
+        },
+        {
+          "name": "百度集团-W",
+          "ratio": 1.15,
+          "code": "09888"
+        },
+        {
+          "name": "ChargePoint Holdings Inc",
+          "ratio": 1.15,
+          "code": "CHPT"
+        },
+        {
+          "name": "敏实集团",
+          "ratio": 1.04,
+          "code": "00425"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 1.02,
+          "code": "ADI"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 0.92,
+          "code": "HSAI"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 0.83,
+          "code": "00175"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.51,
+          "code": "APH"
+        },
+        {
+          "name": "贝克微",
+          "ratio": 0.47,
+          "code": "02149"
+        },
+        {
+          "name": "裕太微",
+          "ratio": 0.34,
+          "code": "688515"
+        },
+        {
+          "name": "安霸",
+          "ratio": 0.32,
+          "code": "AMBA"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 0.27,
+          "code": "01810"
+        },
+        {
+          "name": "保隆科技",
+          "ratio": 0.27,
+          "code": "603197"
+        },
+        {
+          "name": "菲利华",
+          "ratio": 0.25,
+          "code": "300395"
+        },
+        {
+          "name": "德赛西威",
+          "ratio": 0.24,
+          "code": "002920"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.1,
+          "code": "TSLA"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 7.19,
+          "code": "XPEV"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 6.98,
+          "code": "LI"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 5.33,
+          "code": "WOLF"
+        },
+        {
+          "name": "高通",
+          "ratio": 4.35,
+          "code": "QCOM"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.14,
+          "code": "RACE"
+        },
+        {
+          "name": "明新旭腾",
+          "ratio": 3.48,
+          "code": "605068"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 3.39,
+          "code": "601799"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 3.12,
+          "code": "ON"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 3.03,
+          "code": "300750"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 8.35,
+          "code": "TSLA"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 7.85,
+          "code": "NVDA"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 7.42,
+          "code": "WOLF"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 6.51,
+          "code": "LI"
+        },
+        {
+          "name": "ChargePoint Holdings Inc",
+          "ratio": 4.84,
+          "code": "CHPT"
+        },
+        {
+          "name": "高通",
+          "ratio": 4.83,
+          "code": "QCOM"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 4.72,
+          "code": "RACE"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 4.67,
+          "code": "XPEV"
+        },
+        {
+          "name": "明新旭腾",
+          "ratio": 3.57,
+          "code": "605068"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 3.29,
+          "code": "ON"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 3.11,
+          "code": "300750"
+        },
+        {
+          "name": "豪威集团",
+          "ratio": 3.09,
+          "code": "603501"
+        },
+        {
+          "name": "松原安全",
+          "ratio": 2.78,
+          "code": "300893"
+        },
+        {
+          "name": "保隆科技",
+          "ratio": 2.7,
+          "code": "603197"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 2.46,
+          "code": "601799"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 2.42,
+          "code": "01316"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 2.05,
+          "code": "603997"
+        },
+        {
+          "name": "道通科技",
+          "ratio": 2.03,
+          "code": "688208"
+        },
+        {
+          "name": "敏实集团",
+          "ratio": 1.59,
+          "code": "00425"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 1.48,
+          "code": "ALV"
+        },
+        {
+          "name": "百度集团-W",
+          "ratio": 1.47,
+          "code": "09888"
+        },
+        {
+          "name": "拓普集团",
+          "ratio": 1.15,
+          "code": "601689"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 1.13,
+          "code": "ADI"
+        },
+        {
+          "name": "德赛西威",
+          "ratio": 1.06,
+          "code": "002920"
+        },
+        {
+          "name": "菱电电控",
+          "ratio": 0.93,
+          "code": "688667"
+        },
+        {
+          "name": "裕太微",
+          "ratio": 0.64,
+          "code": "688515"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.49,
+          "code": "APH"
+        },
+        {
+          "name": "安霸",
+          "ratio": 0.49,
+          "code": "AMBA"
+        },
+        {
+          "name": "法拉电子",
+          "ratio": 0.41,
+          "code": "600563"
+        },
+        {
+          "name": "菲利华",
+          "ratio": 0.36,
+          "code": "300395"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 10.4,
+          "code": "TSLA"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 8.75,
+          "code": "NVDA"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 6.05,
+          "code": "WOLF"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 5.45,
+          "code": "LI"
+        },
+        {
+          "name": "高通",
+          "ratio": 4.57,
+          "code": "QCOM"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 3.88,
+          "code": "RACE"
+        },
+        {
+          "name": "ChargePoint Holdings Inc",
+          "ratio": 3.56,
+          "code": "CHPT"
+        },
+        {
+          "name": "通用汽车",
+          "ratio": 3.28,
+          "code": "GM"
+        },
+        {
+          "name": "旭升集团",
+          "ratio": 3.26,
+          "code": "603305"
+        },
+        {
+          "name": "保隆科技",
+          "ratio": 2.38,
+          "code": "603197"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 5.36,
+          "code": "TSLA"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 3.73,
+          "code": "WOLF"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 3.37,
+          "code": "LI"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 2.32,
+          "code": "NVDA"
+        },
+        {
+          "name": "通用汽车",
+          "ratio": 2.02,
+          "code": "GM"
+        },
+        {
+          "name": "ChargePoint Holdings Inc",
+          "ratio": 2.0,
+          "code": "CHPT"
+        },
+        {
+          "name": "高通",
+          "ratio": 1.65,
+          "code": "QCOM"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 1.57,
+          "code": "01316"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 1.29,
+          "code": "RACE"
+        },
+        {
+          "name": "旭升集团",
+          "ratio": 1.27,
+          "code": "603305"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 1.12,
+          "code": "ON"
+        },
+        {
+          "name": "保隆科技",
+          "ratio": 0.88,
+          "code": "603197"
+        },
+        {
+          "name": "松原股份",
+          "ratio": 0.76,
+          "code": "300893"
+        },
+        {
+          "name": "继峰股份",
+          "ratio": 0.73,
+          "code": "603997"
+        },
+        {
+          "name": "奥托立夫",
+          "ratio": 0.69,
+          "code": "ALV"
+        },
+        {
+          "name": "道通科技",
+          "ratio": 0.62,
+          "code": "688208"
+        },
+        {
+          "name": "韦尔股份",
+          "ratio": 0.52,
+          "code": "603501"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 0.49,
+          "code": "ADI"
+        },
+        {
+          "name": "芯源微",
+          "ratio": 0.39,
+          "code": "688037"
+        },
+        {
+          "name": "安霸",
+          "ratio": 0.25,
+          "code": "AMBA"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 0.23,
+          "code": "APH"
+        }
+      ]
+    }
+  ]
+}

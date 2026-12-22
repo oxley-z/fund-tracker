@@ -1,0 +1,83 @@
+{
+  "date": "2026-09-30",
+  "stock": 85.58,
+  "bond": null,
+  "cash": 6.71,
+  "other": 0.68,
+  "fund": 7.03,
+  "net": 8.74,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "stock": 85.58,
+      "bond": null,
+      "cash": 6.71,
+      "other": 0.68
+    },
+    {
+      "date": "2026-06-30",
+      "stock": 92.84,
+      "bond": null,
+      "cash": 8.3,
+      "other": 0.0
+    },
+    {
+      "date": "2026-03-31",
+      "stock": 79.39,
+      "bond": null,
+      "cash": 13.1,
+      "other": 7.51
+    },
+    {
+      "date": "2025-12-31",
+      "stock": 93.39,
+      "bond": null,
+      "cash": 10.81,
+      "other": 0.0
+    },
+    {
+      "date": "2025-09-30",
+      "stock": 90.82,
+      "bond": null,
+      "cash": 8.03,
+      "other": 1.15
+    },
+    {
+      "date": "2025-06-30",
+      "stock": 85.42,
+      "bond": null,
+      "cash": 13.05,
+      "other": 1.53
+    },
+    {
+      "date": "2025-03-31",
+      "stock": 91.48,
+      "bond": null,
+      "cash": 9.33,
+      "other": 0.0
+    },
+    {
+      "date": "2024-12-31",
+      "stock": 88.59,
+      "bond": null,
+      "cash": 10.39,
+      "other": 1.02
+    },
+    {
+      "date": "2024-09-30",
+      "stock": 89.02,
+      "bond": null,
+      "cash": 7.83,
+      "other": 3.15
+    },
+    {
+      "date": "2024-06-30",
+      "stock": 82.79,
+      "bond": null,
+      "cash": 11.61,
+      "other": 5.6
+    }
+  ],
+  "fetched": "2026-12-19",
+  "_v": 1
+}

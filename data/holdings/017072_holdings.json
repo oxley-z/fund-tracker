@@ -1,0 +1,1382 @@
+{
+  "_v": 2,
+  "probed_min_year": 2022,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Bloom Energy Corp-A",
+          "ratio": 7.13,
+          "code": "BE"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.59,
+          "code": "TSLA"
+        },
+        {
+          "name": "Vicor Corp",
+          "ratio": 5.33,
+          "code": "VICR"
+        },
+        {
+          "name": "Monolithic Power Systems Inc",
+          "ratio": 5.04,
+          "code": "MPWR"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 4.97,
+          "code": "ON"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 4.62,
+          "code": "GEV"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 3.39,
+          "code": "300750"
+        },
+        {
+          "name": "先进能源工业",
+          "ratio": 3.31,
+          "code": "AEIS"
+        },
+        {
+          "name": "中国核电",
+          "ratio": 3.26,
+          "code": "601985"
+        },
+        {
+          "name": "振华股份",
+          "ratio": 2.98,
+          "code": "603067"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Bloom Energy Corp-A",
+          "ratio": 5.84,
+          "code": "BE"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 5.35,
+          "code": "CAT"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 5.13,
+          "code": "GEV"
+        },
+        {
+          "name": "Vicor Corp",
+          "ratio": 4.78,
+          "code": "VICR"
+        },
+        {
+          "name": "Allegro MicroSystems Inc",
+          "ratio": 3.9,
+          "code": "ALGM"
+        },
+        {
+          "name": "杰瑞股份",
+          "ratio": 3.49,
+          "code": "002353"
+        },
+        {
+          "name": "Comfort Systems USA Inc",
+          "ratio": 3.33,
+          "code": "FIX"
+        },
+        {
+          "name": "冰轮环境",
+          "ratio": 3.31,
+          "code": "000811"
+        },
+        {
+          "name": "MasTec Inc",
+          "ratio": 3.16,
+          "code": "MTZ"
+        },
+        {
+          "name": "厦门钨业",
+          "ratio": 3.14,
+          "code": "600549"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 2.98,
+          "code": "VRT"
+        },
+        {
+          "name": "中富电路",
+          "ratio": 2.97,
+          "code": "300814"
+        },
+        {
+          "name": "伟创力",
+          "ratio": 2.76,
+          "code": "FLEX"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 2.68,
+          "code": "TRGP"
+        },
+        {
+          "name": "三环集团",
+          "ratio": 2.61,
+          "code": "300408"
+        },
+        {
+          "name": "Powell Industries Inc",
+          "ratio": 2.42,
+          "code": "POWL"
+        },
+        {
+          "name": "先进能源工业",
+          "ratio": 2.31,
+          "code": "AEIS"
+        },
+        {
+          "name": "欧陆通",
+          "ratio": 2.03,
+          "code": "300870"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 1.96,
+          "code": "300750"
+        },
+        {
+          "name": "SolarEdge Technologies Inc",
+          "ratio": 1.93,
+          "code": "SEDG"
+        },
+        {
+          "name": "多氟多",
+          "ratio": 1.83,
+          "code": "002407"
+        },
+        {
+          "name": "振华股份",
+          "ratio": 1.82,
+          "code": "603067"
+        },
+        {
+          "name": "nVent Electric plc",
+          "ratio": 1.8,
+          "code": "NVT"
+        },
+        {
+          "name": "Generac Holdings Inc",
+          "ratio": 1.76,
+          "code": "GNRC"
+        },
+        {
+          "name": "Monolithic Power Systems Inc",
+          "ratio": 1.7,
+          "code": "MPWR"
+        },
+        {
+          "name": "帕沃英蒂格盛",
+          "ratio": 1.45,
+          "code": "POWI"
+        },
+        {
+          "name": "Navitas Semiconductor Corp",
+          "ratio": 1.36,
+          "code": "NVTS"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 1.35,
+          "code": "WOLF"
+        },
+        {
+          "name": "哈勃集团",
+          "ratio": 1.26,
+          "code": "HUBB"
+        },
+        {
+          "name": "USA Rare Earth Inc",
+          "ratio": 1.12,
+          "code": "USAR"
+        },
+        {
+          "name": "麦格米特",
+          "ratio": 0.9,
+          "code": "002851"
+        },
+        {
+          "name": "阳光电源",
+          "ratio": 0.86,
+          "code": "300274"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 0.66,
+          "code": "ON"
+        },
+        {
+          "name": "康明斯",
+          "ratio": 0.64,
+          "code": "CMI"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 6.49,
+          "code": "GEV"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 6.33,
+          "code": "CAT"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 5.85,
+          "code": "VRT"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 5.6,
+          "code": "300750"
+        },
+        {
+          "name": "先进能源工业",
+          "ratio": 5.06,
+          "code": "AEIS"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 4.36,
+          "code": "LNG"
+        },
+        {
+          "name": "恩捷股份",
+          "ratio": 3.8,
+          "code": "002812"
+        },
+        {
+          "name": "Comfort Systems USA Inc",
+          "ratio": 3.7,
+          "code": "FIX"
+        },
+        {
+          "name": "杰瑞股份",
+          "ratio": 3.52,
+          "code": "002353"
+        },
+        {
+          "name": "MasTec Inc",
+          "ratio": 3.26,
+          "code": "MTZ"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 5.91,
+          "code": "TSLA"
+        },
+        {
+          "name": "第一太阳能",
+          "ratio": 4.74,
+          "code": "FSLR"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 4.35,
+          "code": "GEV"
+        },
+        {
+          "name": "思源电气",
+          "ratio": 3.44,
+          "code": "002028"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 3.34,
+          "code": "CAT"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 3.34,
+          "code": "CCJ"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 3.33,
+          "code": "603993"
+        },
+        {
+          "name": "麦格米特",
+          "ratio": 3.15,
+          "code": "002851"
+        },
+        {
+          "name": "盛新锂能",
+          "ratio": 2.93,
+          "code": "002240"
+        },
+        {
+          "name": "新纪元能源",
+          "ratio": 2.61,
+          "code": "NEE"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 2.47,
+          "code": "VRT"
+        },
+        {
+          "name": "Rivian Automotive Inc-A",
+          "ratio": 2.34,
+          "code": "RIVN"
+        },
+        {
+          "name": "恩捷股份",
+          "ratio": 2.3,
+          "code": "002812"
+        },
+        {
+          "name": "美国雅保",
+          "ratio": 2.18,
+          "code": "ALB"
+        },
+        {
+          "name": "通用汽车",
+          "ratio": 2.03,
+          "code": "GM"
+        },
+        {
+          "name": "MasTec Inc",
+          "ratio": 2.01,
+          "code": "MTZ"
+        },
+        {
+          "name": "厦钨新能",
+          "ratio": 1.91,
+          "code": "688778"
+        },
+        {
+          "name": "江森自控",
+          "ratio": 1.87,
+          "code": "JCI"
+        },
+        {
+          "name": "美国电力",
+          "ratio": 1.83,
+          "code": "AEP"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 1.82,
+          "code": "AA"
+        },
+        {
+          "name": "Bloom Energy Corp-A",
+          "ratio": 1.81,
+          "code": "BE"
+        },
+        {
+          "name": "湖南裕能",
+          "ratio": 1.78,
+          "code": "301358"
+        },
+        {
+          "name": "科士达",
+          "ratio": 1.73,
+          "code": "002518"
+        },
+        {
+          "name": "先进能源工业",
+          "ratio": 1.7,
+          "code": "AEIS"
+        },
+        {
+          "name": "Energy Fuels Inc",
+          "ratio": 1.7,
+          "code": "UUUU"
+        },
+        {
+          "name": "智利矿业化工",
+          "ratio": 1.69,
+          "code": "SQM"
+        },
+        {
+          "name": "Acuity Inc",
+          "ratio": 1.65,
+          "code": "AYI"
+        },
+        {
+          "name": "安森美半导体",
+          "ratio": 1.64,
+          "code": "ON"
+        },
+        {
+          "name": "Vicor Corp",
+          "ratio": 1.6,
+          "code": "VICR"
+        },
+        {
+          "name": "Enphase Energy Inc",
+          "ratio": 1.54,
+          "code": "ENPH"
+        },
+        {
+          "name": "Fluence Energy Inc-A",
+          "ratio": 1.53,
+          "code": "FLNC"
+        },
+        {
+          "name": "阳光电源",
+          "ratio": 1.37,
+          "code": "300274"
+        },
+        {
+          "name": "Nextpower Inc-A",
+          "ratio": 1.27,
+          "code": "NXT"
+        },
+        {
+          "name": "Constellation Energy Corp",
+          "ratio": 1.25,
+          "code": "CEG"
+        },
+        {
+          "name": "艾诺斯",
+          "ratio": 1.22,
+          "code": "ENS"
+        },
+        {
+          "name": "Array Technologies Inc",
+          "ratio": 1.19,
+          "code": "ARRY"
+        },
+        {
+          "name": "欣旺达",
+          "ratio": 1.16,
+          "code": "300207"
+        },
+        {
+          "name": "哈勃集团",
+          "ratio": 0.93,
+          "code": "HUBB"
+        },
+        {
+          "name": "奥玛特科技",
+          "ratio": 0.92,
+          "code": "ORA"
+        },
+        {
+          "name": "天赐材料",
+          "ratio": 0.7,
+          "code": "002709"
+        },
+        {
+          "name": "恒立液压",
+          "ratio": 0.59,
+          "code": "601100"
+        },
+        {
+          "name": "容百科技",
+          "ratio": 0.57,
+          "code": "688005"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.54,
+          "code": "300750"
+        },
+        {
+          "name": "浙江荣泰",
+          "ratio": 0.48,
+          "code": "603119"
+        },
+        {
+          "name": "捷佳伟创",
+          "ratio": 0.45,
+          "code": "300724"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.29,
+          "code": "TSLA"
+        },
+        {
+          "name": "道明尼能源",
+          "ratio": 4.23,
+          "code": "D"
+        },
+        {
+          "name": "共和废品处理",
+          "ratio": 4.03,
+          "code": "RSG"
+        },
+        {
+          "name": "United States Lime & Minerals Inc",
+          "ratio": 3.24,
+          "code": "USLM"
+        },
+        {
+          "name": "埃克西尔能源",
+          "ratio": 3.21,
+          "code": "XEL"
+        },
+        {
+          "name": "通威股份",
+          "ratio": 3.2,
+          "code": "600438"
+        },
+        {
+          "name": "福陆",
+          "ratio": 3.05,
+          "code": "FLR"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 3.04,
+          "code": "CCJ"
+        },
+        {
+          "name": "禾赛",
+          "ratio": 2.89,
+          "code": "HSAI"
+        },
+        {
+          "name": "Herc Holdings Inc",
+          "ratio": 2.89,
+          "code": "HRI"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "江苏神通",
+          "ratio": 9.36,
+          "code": "002438"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 7.23,
+          "code": "TSLA"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 6.54,
+          "code": "CCJ"
+        },
+        {
+          "name": "福陆",
+          "ratio": 6.05,
+          "code": "FLR"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 5.69,
+          "code": "GEV"
+        },
+        {
+          "name": "迪尔",
+          "ratio": 5.09,
+          "code": "DE"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 3.03,
+          "code": "002594"
+        },
+        {
+          "name": "Carrier Global Corp",
+          "ratio": 2.92,
+          "code": "CARR"
+        },
+        {
+          "name": "地平线机器人-W",
+          "ratio": 2.89,
+          "code": "09660"
+        },
+        {
+          "name": "Regal Rexnord Corp",
+          "ratio": 2.86,
+          "code": "RRX"
+        },
+        {
+          "name": "MI 家居",
+          "ratio": 2.76,
+          "code": "MHO"
+        },
+        {
+          "name": "Meritage Homes Corp",
+          "ratio": 2.74,
+          "code": "MTH"
+        },
+        {
+          "name": "United States Lime & Minerals Inc",
+          "ratio": 2.67,
+          "code": "USLM"
+        },
+        {
+          "name": "KB Home",
+          "ratio": 2.65,
+          "code": "KBH"
+        },
+        {
+          "name": "三一重工",
+          "ratio": 2.53,
+          "code": "600031"
+        },
+        {
+          "name": "豪威集团",
+          "ratio": 2.52,
+          "code": "603501"
+        },
+        {
+          "name": "伯特利",
+          "ratio": 2.5,
+          "code": "603596"
+        },
+        {
+          "name": "拓普集团",
+          "ratio": 2.41,
+          "code": "601689"
+        },
+        {
+          "name": "Herc Holdings Inc",
+          "ratio": 2.37,
+          "code": "HRI"
+        },
+        {
+          "name": "花岗岩建筑",
+          "ratio": 1.62,
+          "code": "GVA"
+        },
+        {
+          "name": "福斯",
+          "ratio": 1.16,
+          "code": "FLS"
+        },
+        {
+          "name": "NuScale Power Corp-A",
+          "ratio": 1.01,
+          "code": "SMR"
+        },
+        {
+          "name": "Primoris Services Corp",
+          "ratio": 0.98,
+          "code": "PRIM"
+        },
+        {
+          "name": "金德摩根",
+          "ratio": 0.98,
+          "code": "KMI"
+        },
+        {
+          "name": "江森自控",
+          "ratio": 0.98,
+          "code": "JCI"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 0.97,
+          "code": "TRGP"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 0.97,
+          "code": "WMB"
+        },
+        {
+          "name": "小马智行",
+          "ratio": 0.88,
+          "code": "PONY"
+        },
+        {
+          "name": "Oklo Inc-A",
+          "ratio": 0.88,
+          "code": "OKLO"
+        },
+        {
+          "name": "Energy Fuels Inc",
+          "ratio": 0.68,
+          "code": "UUUU"
+        },
+        {
+          "name": "Uranium Energy Corp",
+          "ratio": 0.61,
+          "code": "UEC"
+        },
+        {
+          "name": "Everus Construction Group Inc",
+          "ratio": 0.58,
+          "code": "ECG"
+        },
+        {
+          "name": "MDU Resources Group Inc",
+          "ratio": 0.53,
+          "code": "MDU"
+        },
+        {
+          "name": "Centrus Energy Corp-A",
+          "ratio": 0.51,
+          "code": "LEU"
+        },
+        {
+          "name": "中国电建",
+          "ratio": 0.43,
+          "code": "601669"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "江苏神通",
+          "ratio": 6.4,
+          "code": "002438"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.04,
+          "code": "TSLA"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 4.67,
+          "code": "002594"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 4.51,
+          "code": "GEV"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 4.4,
+          "code": "CCJ"
+        },
+        {
+          "name": "迪尔",
+          "ratio": 4.33,
+          "code": "DE"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 4.12,
+          "code": "603993"
+        },
+        {
+          "name": "福陆",
+          "ratio": 3.75,
+          "code": "FLR"
+        },
+        {
+          "name": "Carrier Global Corp",
+          "ratio": 3.0,
+          "code": "CARR"
+        },
+        {
+          "name": "江森自控",
+          "ratio": 2.33,
+          "code": "JCI"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 5.69,
+          "code": "GEV"
+        },
+        {
+          "name": "江森自控",
+          "ratio": 5.17,
+          "code": "JCI"
+        },
+        {
+          "name": "江苏神通",
+          "ratio": 4.47,
+          "code": "002438"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 3.92,
+          "code": "603993"
+        },
+        {
+          "name": "Regal Rexnord Corp",
+          "ratio": 3.01,
+          "code": "RRX"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 2.98,
+          "code": "CCJ"
+        },
+        {
+          "name": "福陆",
+          "ratio": 2.97,
+          "code": "FLR"
+        },
+        {
+          "name": "Carrier Global Corp",
+          "ratio": 2.97,
+          "code": "CARR"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.87,
+          "code": "TSLA"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 2.1,
+          "code": "300750"
+        },
+        {
+          "name": "中核科技",
+          "ratio": 2.07,
+          "code": "000777"
+        },
+        {
+          "name": "融发核电",
+          "ratio": 2.01,
+          "code": "002366"
+        },
+        {
+          "name": "应用工业技术",
+          "ratio": 2.0,
+          "code": "AIT"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 2.0,
+          "code": "002594"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 1.98,
+          "code": "WMB"
+        },
+        {
+          "name": "Sterling Infrastructure Inc",
+          "ratio": 1.97,
+          "code": "STRL"
+        },
+        {
+          "name": "花岗岩建筑",
+          "ratio": 1.96,
+          "code": "GVA"
+        },
+        {
+          "name": "United States Lime & Minerals Inc",
+          "ratio": 1.95,
+          "code": "USLM"
+        },
+        {
+          "name": "IES Holdings Inc",
+          "ratio": 1.95,
+          "code": "IESC"
+        },
+        {
+          "name": "Herc Holdings Inc",
+          "ratio": 1.87,
+          "code": "HRI"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 1.86,
+          "code": "01810"
+        },
+        {
+          "name": "Eagle Materials Inc",
+          "ratio": 1.49,
+          "code": "EXP"
+        },
+        {
+          "name": "木勒工业",
+          "ratio": 1.48,
+          "code": "MLI"
+        },
+        {
+          "name": "埃姆科",
+          "ratio": 1.48,
+          "code": "EME"
+        },
+        {
+          "name": "中国电建",
+          "ratio": 1.35,
+          "code": "601669"
+        },
+        {
+          "name": "NRG Energy Inc",
+          "ratio": 1.34,
+          "code": "NRG"
+        },
+        {
+          "name": "Meritage Homes Corp",
+          "ratio": 1.11,
+          "code": "MTH"
+        },
+        {
+          "name": "KBR科技",
+          "ratio": 1.0,
+          "code": "KBR"
+        },
+        {
+          "name": "MI 家居",
+          "ratio": 1.0,
+          "code": "MHO"
+        },
+        {
+          "name": "UGI公用事业",
+          "ratio": 0.99,
+          "code": "UGI"
+        },
+        {
+          "name": "埃创",
+          "ratio": 0.99,
+          "code": "ITRI"
+        },
+        {
+          "name": "Acuity Inc",
+          "ratio": 0.98,
+          "code": "AYI"
+        },
+        {
+          "name": "金德摩根",
+          "ratio": 0.69,
+          "code": "KMI"
+        },
+        {
+          "name": "Talen Energy Corp",
+          "ratio": 0.67,
+          "code": "TLN"
+        },
+        {
+          "name": "TC Energy Corp",
+          "ratio": 0.66,
+          "code": "TRP"
+        },
+        {
+          "name": "Everus Construction Group Inc",
+          "ratio": 0.66,
+          "code": "ECG"
+        },
+        {
+          "name": "World Kinect Corp",
+          "ratio": 0.65,
+          "code": "WKC"
+        },
+        {
+          "name": "夏威夷电力",
+          "ratio": 0.64,
+          "code": "HE"
+        },
+        {
+          "name": "MDU Resources Group Inc",
+          "ratio": 0.62,
+          "code": "MDU"
+        },
+        {
+          "name": "戴康工业",
+          "ratio": 0.62,
+          "code": "DY"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 0.62,
+          "code": "TRGP"
+        },
+        {
+          "name": "Oklo Inc-A",
+          "ratio": 0.59,
+          "code": "OKLO"
+        },
+        {
+          "name": "Uranium Energy Corp",
+          "ratio": 0.57,
+          "code": "UEC"
+        },
+        {
+          "name": "Vistra Corp",
+          "ratio": 0.57,
+          "code": "VST"
+        },
+        {
+          "name": "Energy Fuels Inc",
+          "ratio": 0.53,
+          "code": "UUUU"
+        },
+        {
+          "name": "Centrus Energy Corp-A",
+          "ratio": 0.51,
+          "code": "LEU"
+        },
+        {
+          "name": "NuScale Power Corp-A",
+          "ratio": 0.42,
+          "code": "SMR"
+        },
+        {
+          "name": "Constellation Energy Corp",
+          "ratio": 0.39,
+          "code": "CEG"
+        },
+        {
+          "name": "科佩斯控股",
+          "ratio": 0.28,
+          "code": "KOP"
+        },
+        {
+          "name": "Carvana Co-A",
+          "ratio": 0.24,
+          "code": "CVNA"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 6.11,
+          "code": "GEV"
+        },
+        {
+          "name": "江森自控",
+          "ratio": 4.44,
+          "code": "JCI"
+        },
+        {
+          "name": "Enphase Energy Inc",
+          "ratio": 4.19,
+          "code": "ENPH"
+        },
+        {
+          "name": "华能水电",
+          "ratio": 4.15,
+          "code": "600025"
+        },
+        {
+          "name": "桑普拉能源",
+          "ratio": 3.99,
+          "code": "SRE"
+        },
+        {
+          "name": "许继电气",
+          "ratio": 3.97,
+          "code": "000400"
+        },
+        {
+          "name": "第一太阳能",
+          "ratio": 3.97,
+          "code": "FSLR"
+        },
+        {
+          "name": "Regal Rexnord Corp",
+          "ratio": 3.88,
+          "code": "RRX"
+        },
+        {
+          "name": "Fluence Energy Inc-A",
+          "ratio": 3.81,
+          "code": "FLNC"
+        },
+        {
+          "name": "Nextpower Inc",
+          "ratio": 3.75,
+          "code": "NXT"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "华能水电",
+          "ratio": 5.69,
+          "code": "600025"
+        },
+        {
+          "name": "长江电力",
+          "ratio": 5.55,
+          "code": "600900"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 5.34,
+          "code": "VRT"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 5.31,
+          "code": "GEV"
+        },
+        {
+          "name": "伊顿",
+          "ratio": 4.55,
+          "code": "ETN"
+        },
+        {
+          "name": "第一太阳能",
+          "ratio": 4.24,
+          "code": "FSLR"
+        },
+        {
+          "name": "桑普拉能源",
+          "ratio": 4.15,
+          "code": "SRE"
+        },
+        {
+          "name": "Fluence Energy Inc-A",
+          "ratio": 4.01,
+          "code": "FLNC"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.85,
+          "code": "TSLA"
+        },
+        {
+          "name": "nVent Electric plc",
+          "ratio": 3.32,
+          "code": "NVT"
+        },
+        {
+          "name": "Vistra Corp",
+          "ratio": 3.14,
+          "code": "VST"
+        },
+        {
+          "name": "许继电气",
+          "ratio": 3.13,
+          "code": "000400"
+        },
+        {
+          "name": "国电南瑞",
+          "ratio": 3.05,
+          "code": "600406"
+        },
+        {
+          "name": "太平洋煤气电力",
+          "ratio": 3.01,
+          "code": "PCG"
+        },
+        {
+          "name": "中国电建",
+          "ratio": 2.96,
+          "code": "601669"
+        },
+        {
+          "name": "思源电气",
+          "ratio": 2.85,
+          "code": "002028"
+        },
+        {
+          "name": "埃创",
+          "ratio": 2.18,
+          "code": "ITRI"
+        },
+        {
+          "name": "Atkore Inc",
+          "ratio": 2.16,
+          "code": "ATKR"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 1.94,
+          "code": "01810"
+        },
+        {
+          "name": "哈勃集团",
+          "ratio": 1.76,
+          "code": "HUBB"
+        },
+        {
+          "name": "能源方案",
+          "ratio": 1.74,
+          "code": "ES"
+        },
+        {
+          "name": "派克汉尼汾",
+          "ratio": 1.72,
+          "code": "PH"
+        },
+        {
+          "name": "Constellation Energy Corp",
+          "ratio": 1.66,
+          "code": "CEG"
+        },
+        {
+          "name": "埃克西尔能源",
+          "ratio": 1.48,
+          "code": "XEL"
+        },
+        {
+          "name": "金德摩根",
+          "ratio": 1.14,
+          "code": "KMI"
+        },
+        {
+          "name": "NRG Energy Inc",
+          "ratio": 1.04,
+          "code": "NRG"
+        },
+        {
+          "name": "Clearway Energy Inc-C",
+          "ratio": 0.99,
+          "code": "CWEN"
+        },
+        {
+          "name": "艾默生电气",
+          "ratio": 0.79,
+          "code": "EMR"
+        },
+        {
+          "name": "MYR Group Inc",
+          "ratio": 0.79,
+          "code": "MYRG"
+        },
+        {
+          "name": "平高电气",
+          "ratio": 0.62,
+          "code": "600312"
+        },
+        {
+          "name": "英格索兰",
+          "ratio": 0.57,
+          "code": "IR"
+        },
+        {
+          "name": "Acuity Inc",
+          "ratio": 0.55,
+          "code": "AYI"
+        },
+        {
+          "name": "滨特尔",
+          "ratio": 0.52,
+          "code": "PNR"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 0.47,
+          "code": "000338"
+        },
+        {
+          "name": "雷诺士",
+          "ratio": 0.42,
+          "code": "LII"
+        },
+        {
+          "name": "Sunrun Inc",
+          "ratio": 0.37,
+          "code": "RUN"
+        },
+        {
+          "name": "Enphase Energy Inc",
+          "ratio": 0.28,
+          "code": "ENPH"
+        },
+        {
+          "name": "道明尼能源",
+          "ratio": 0.27,
+          "code": "D"
+        },
+        {
+          "name": "共和废品处理",
+          "ratio": 0.21,
+          "code": "RSG"
+        },
+        {
+          "name": "EQT能源",
+          "ratio": 0.19,
+          "code": "EQT"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "第一太阳能",
+          "ratio": 7.46,
+          "code": "FSLR"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 6.24,
+          "code": "VRT"
+        },
+        {
+          "name": "长江电力",
+          "ratio": 4.98,
+          "code": "600900"
+        },
+        {
+          "name": "nVent Electric plc",
+          "ratio": 4.9,
+          "code": "NVT"
+        },
+        {
+          "name": "Enphase Energy Inc",
+          "ratio": 4.69,
+          "code": "ENPH"
+        },
+        {
+          "name": "哈勃集团",
+          "ratio": 4.69,
+          "code": "HUBB"
+        },
+        {
+          "name": "伊顿",
+          "ratio": 4.65,
+          "code": "ETN"
+        },
+        {
+          "name": "派克汉尼汾",
+          "ratio": 3.94,
+          "code": "PH"
+        },
+        {
+          "name": "埃创",
+          "ratio": 3.64,
+          "code": "ITRI"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 3.0,
+          "code": "603993"
+        }
+      ]
+    }
+  ]
+}

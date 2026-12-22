@@ -1,0 +1,1247 @@
+{
+  "_v": 2,
+  "probed_min_year": 2022,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Protagonist Therapeutics Inc",
+          "ratio": 4.69,
+          "code": "PTGX"
+        },
+        {
+          "name": "Cytokinetics Inc",
+          "ratio": 4.38,
+          "code": "CYTK"
+        },
+        {
+          "name": "Edgewise Therapeutics Inc",
+          "ratio": 4.35,
+          "code": "EWTX"
+        },
+        {
+          "name": "Cogent Biosciences Inc",
+          "ratio": 4.31,
+          "code": "COGT"
+        },
+        {
+          "name": "内克塔治疗",
+          "ratio": 4.25,
+          "code": "NKTR"
+        },
+        {
+          "name": "Krystal Biotech Inc",
+          "ratio": 4.22,
+          "code": "KRYS"
+        },
+        {
+          "name": "Definium Therapeutics Inc",
+          "ratio": 4.22,
+          "code": "DFTX"
+        },
+        {
+          "name": "Spyre Therapeutics Inc",
+          "ratio": 4.15,
+          "code": "SYRE"
+        },
+        {
+          "name": "Oric Pharmaceuticals Inc",
+          "ratio": 4.1,
+          "code": "ORIC"
+        },
+        {
+          "name": "乌龙制药",
+          "ratio": 4.09,
+          "code": "URGN"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Edgewise Therapeutics Inc",
+          "ratio": 4.0,
+          "code": "EWTX"
+        },
+        {
+          "name": "NewAmsterdam Pharma Co NV",
+          "ratio": 3.82,
+          "code": "NAMS"
+        },
+        {
+          "name": "Protagonist Therapeutics Inc",
+          "ratio": 3.78,
+          "code": "PTGX"
+        },
+        {
+          "name": "生化基因",
+          "ratio": 3.4,
+          "code": "BIIB"
+        },
+        {
+          "name": "Denali Therapeutics Inc",
+          "ratio": 3.33,
+          "code": "DNLI"
+        },
+        {
+          "name": "Cogent Biosciences Inc",
+          "ratio": 3.14,
+          "code": "COGT"
+        },
+        {
+          "name": "Ionis Pharmaceuticals Inc",
+          "ratio": 2.48,
+          "code": "IONS"
+        },
+        {
+          "name": "Krystal Biotech Inc",
+          "ratio": 2.43,
+          "code": "KRYS"
+        },
+        {
+          "name": "Cytokinetics Inc",
+          "ratio": 2.43,
+          "code": "CYTK"
+        },
+        {
+          "name": "Oric Pharmaceuticals Inc",
+          "ratio": 2.43,
+          "code": "ORIC"
+        },
+        {
+          "name": "内克塔治疗",
+          "ratio": 2.37,
+          "code": "NKTR"
+        },
+        {
+          "name": "Tenax Therapeutics Inc",
+          "ratio": 2.36,
+          "code": "TENX"
+        },
+        {
+          "name": "EyePoint Inc",
+          "ratio": 2.24,
+          "code": "EYPT"
+        },
+        {
+          "name": "Aquestive Therapeutics Inc",
+          "ratio": 2.04,
+          "code": "AQST"
+        },
+        {
+          "name": "贝达药业",
+          "ratio": 1.92,
+          "code": "300558"
+        },
+        {
+          "name": "众生药业",
+          "ratio": 1.86,
+          "code": "002317"
+        },
+        {
+          "name": "百利天恒",
+          "ratio": 1.82,
+          "code": "688506"
+        },
+        {
+          "name": "科伦药业",
+          "ratio": 1.81,
+          "code": "002422"
+        },
+        {
+          "name": "百奥赛图",
+          "ratio": 1.8,
+          "code": "688796"
+        },
+        {
+          "name": "Savara Inc",
+          "ratio": 1.8,
+          "code": "SVRA"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 1.79,
+          "code": "002821"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.77,
+          "code": "603259"
+        },
+        {
+          "name": "昭衍新药",
+          "ratio": 1.76,
+          "code": "603127"
+        },
+        {
+          "name": "益诺思",
+          "ratio": 1.75,
+          "code": "688710"
+        },
+        {
+          "name": "乌龙制药",
+          "ratio": 1.72,
+          "code": "URGN"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 1.7,
+          "code": "300759"
+        },
+        {
+          "name": "美迪西",
+          "ratio": 1.68,
+          "code": "688202"
+        },
+        {
+          "name": "Pharvaris NV",
+          "ratio": 1.62,
+          "code": "PHVS"
+        },
+        {
+          "name": "Palisade Bio Inc",
+          "ratio": 1.58,
+          "code": "PALI"
+        },
+        {
+          "name": "Taysha Gene Therapies Inc",
+          "ratio": 1.54,
+          "code": "TSHA"
+        },
+        {
+          "name": "Scholar Rock Holding Corp",
+          "ratio": 1.47,
+          "code": "SRRK"
+        },
+        {
+          "name": "Spyre Therapeutics Inc",
+          "ratio": 1.42,
+          "code": "SYRE"
+        },
+        {
+          "name": "Q32 Bio Inc",
+          "ratio": 1.41,
+          "code": "QTTB"
+        },
+        {
+          "name": "Definium Therapeutics Inc",
+          "ratio": 1.32,
+          "code": "DFTX"
+        },
+        {
+          "name": "Arcus Biosciences Inc",
+          "ratio": 1.07,
+          "code": "RCUS"
+        },
+        {
+          "name": "燃石医学",
+          "ratio": 1.06,
+          "code": "BNR"
+        },
+        {
+          "name": "BioNTech SE ADR",
+          "ratio": 1.02,
+          "code": "BNTX"
+        },
+        {
+          "name": "GH Research PLC",
+          "ratio": 0.69,
+          "code": "GHRS"
+        },
+        {
+          "name": "Abivax SA ADR",
+          "ratio": 0.47,
+          "code": "ABVX"
+        },
+        {
+          "name": "Disc Medicine Inc",
+          "ratio": 0.43,
+          "code": "IRON"
+        },
+        {
+          "name": "Monte Rosa Therapeutics Inc",
+          "ratio": 0.4,
+          "code": "GLUE"
+        },
+        {
+          "name": "赛分科技",
+          "ratio": 0.38,
+          "code": "688758"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Edgewise Therapeutics Inc",
+          "ratio": 4.59,
+          "code": "EWTX"
+        },
+        {
+          "name": "Summit Therapeutics Inc",
+          "ratio": 4.52,
+          "code": "SMMT"
+        },
+        {
+          "name": "AnaptysBio Inc",
+          "ratio": 3.97,
+          "code": "ANAB"
+        },
+        {
+          "name": "Celcuity LLC",
+          "ratio": 3.46,
+          "code": "CELC"
+        },
+        {
+          "name": "Protagonist Therapeutics Inc",
+          "ratio": 3.27,
+          "code": "PTGX"
+        },
+        {
+          "name": "内克塔治疗",
+          "ratio": 3.17,
+          "code": "NKTR"
+        },
+        {
+          "name": "BioNTech SE ADR",
+          "ratio": 3.17,
+          "code": "BNTX"
+        },
+        {
+          "name": "NewAmsterdam Pharma Co NV",
+          "ratio": 3.14,
+          "code": "NAMS"
+        },
+        {
+          "name": "Cogent Biosciences Inc",
+          "ratio": 2.86,
+          "code": "COGT"
+        },
+        {
+          "name": "Abivax SA ADR",
+          "ratio": 2.54,
+          "code": "ABVX"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Edgewise Therapeutics Inc",
+          "ratio": 5.04,
+          "code": "EWTX"
+        },
+        {
+          "name": "Taysha Gene Therapies Inc",
+          "ratio": 4.14,
+          "code": "TSHA"
+        },
+        {
+          "name": "AnaptysBio Inc",
+          "ratio": 3.92,
+          "code": "ANAB"
+        },
+        {
+          "name": "Olema Pharmaceuticals Inc",
+          "ratio": 3.41,
+          "code": "OLMA"
+        },
+        {
+          "name": "乌龙制药",
+          "ratio": 3.34,
+          "code": "URGN"
+        },
+        {
+          "name": "Aquestive Therapeutics Inc",
+          "ratio": 2.86,
+          "code": "AQST"
+        },
+        {
+          "name": "GRAIL Inc",
+          "ratio": 2.8,
+          "code": "GRAL"
+        },
+        {
+          "name": "Rhythm Pharmaceuticals Inc",
+          "ratio": 2.76,
+          "code": "RYTM"
+        },
+        {
+          "name": "Emergent BioSolutions Inc",
+          "ratio": 2.73,
+          "code": "EBS"
+        },
+        {
+          "name": "内克塔治疗",
+          "ratio": 2.68,
+          "code": "NKTR"
+        },
+        {
+          "name": "Protagonist Therapeutics Inc",
+          "ratio": 2.64,
+          "code": "PTGX"
+        },
+        {
+          "name": "Zenas BioPharma Inc",
+          "ratio": 2.49,
+          "code": "ZBIO"
+        },
+        {
+          "name": "Kymera Therapeutics Inc",
+          "ratio": 2.46,
+          "code": "KYMR"
+        },
+        {
+          "name": "Xenon制药",
+          "ratio": 2.3,
+          "code": "XENE"
+        },
+        {
+          "name": "Cogent Biosciences Inc",
+          "ratio": 2.17,
+          "code": "COGT"
+        },
+        {
+          "name": "Oculis Holding AG",
+          "ratio": 1.99,
+          "code": "OCS"
+        },
+        {
+          "name": "Ardelyx Inc",
+          "ratio": 1.88,
+          "code": "ARDX"
+        },
+        {
+          "name": "Xencor Inc",
+          "ratio": 1.84,
+          "code": "XNCR"
+        },
+        {
+          "name": "Zymeworks Inc",
+          "ratio": 1.81,
+          "code": "ZYME"
+        },
+        {
+          "name": "甘李药业",
+          "ratio": 1.81,
+          "code": "603087"
+        },
+        {
+          "name": "Scholar Rock Holding Corp",
+          "ratio": 1.72,
+          "code": "SRRK"
+        },
+        {
+          "name": "特宝生物",
+          "ratio": 1.7,
+          "code": "688278"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 1.69,
+          "code": "300759"
+        },
+        {
+          "name": "华康洁净",
+          "ratio": 1.67,
+          "code": "301235"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.66,
+          "code": "603259"
+        },
+        {
+          "name": "微电生理",
+          "ratio": 1.64,
+          "code": "688351"
+        },
+        {
+          "name": "百利天恒",
+          "ratio": 1.63,
+          "code": "688506"
+        },
+        {
+          "name": "Abivax SA ADR",
+          "ratio": 1.56,
+          "code": "ABVX"
+        },
+        {
+          "name": "Arcus Biosciences Inc",
+          "ratio": 1.52,
+          "code": "RCUS"
+        },
+        {
+          "name": "佰仁医疗",
+          "ratio": 1.52,
+          "code": "688198"
+        },
+        {
+          "name": "Corcept Therapeutics Inc",
+          "ratio": 1.4,
+          "code": "CORT"
+        },
+        {
+          "name": "恒瑞医药",
+          "ratio": 1.19,
+          "code": "600276"
+        },
+        {
+          "name": "Cytokinetics Inc",
+          "ratio": 1.18,
+          "code": "CYTK"
+        },
+        {
+          "name": "Palisade Bio Inc",
+          "ratio": 1.1,
+          "code": "PALI"
+        },
+        {
+          "name": "Celcuity LLC",
+          "ratio": 1.07,
+          "code": "CELC"
+        },
+        {
+          "name": "澳华内镜",
+          "ratio": 1.04,
+          "code": "688212"
+        },
+        {
+          "name": "Viridian Therapeutics Inc",
+          "ratio": 0.94,
+          "code": "VRDN"
+        },
+        {
+          "name": "我武生物",
+          "ratio": 0.94,
+          "code": "300357"
+        },
+        {
+          "name": "阳光诺和",
+          "ratio": 0.89,
+          "code": "688621"
+        },
+        {
+          "name": "Apogee Therapeutics Inc",
+          "ratio": 0.89,
+          "code": "APGE"
+        },
+        {
+          "name": "NewAmsterdam Pharma Co NV",
+          "ratio": 0.88,
+          "code": "NAMS"
+        },
+        {
+          "name": "奥浦迈",
+          "ratio": 0.88,
+          "code": "688293"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 0.83,
+          "code": "688016"
+        },
+        {
+          "name": "Revolution Medicines Inc",
+          "ratio": 0.82,
+          "code": "RVMD"
+        },
+        {
+          "name": "Organogenesis Holdings Inc-A",
+          "ratio": 0.79,
+          "code": "ORGO"
+        },
+        {
+          "name": "燃石医学",
+          "ratio": 0.76,
+          "code": "BNR"
+        },
+        {
+          "name": "欧林生物",
+          "ratio": 0.75,
+          "code": "688319"
+        },
+        {
+          "name": "Erasca Inc",
+          "ratio": 0.71,
+          "code": "ERAS"
+        },
+        {
+          "name": "Summit Therapeutics Inc",
+          "ratio": 0.68,
+          "code": "SMMT"
+        },
+        {
+          "name": "益诺思",
+          "ratio": 0.66,
+          "code": "688710"
+        },
+        {
+          "name": "BridgeBio Pharma Inc",
+          "ratio": 0.63,
+          "code": "BBIO"
+        },
+        {
+          "name": "EyePoint Inc",
+          "ratio": 0.58,
+          "code": "EYPT"
+        },
+        {
+          "name": "Corvus Pharmaceuticals Inc",
+          "ratio": 0.5,
+          "code": "CRVS"
+        },
+        {
+          "name": "迪哲医药",
+          "ratio": 0.38,
+          "code": "688192"
+        },
+        {
+          "name": "Mereo BioPharma Group plc ADR",
+          "ratio": 0.35,
+          "code": "MREO"
+        },
+        {
+          "name": "Pharvaris NV",
+          "ratio": 0.21,
+          "code": "PHVS"
+        },
+        {
+          "name": "Kura Oncology Inc",
+          "ratio": 0.16,
+          "code": "KURA"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Cidara Therapeutics Inc",
+          "ratio": 5.93,
+          "code": "CDTX"
+        },
+        {
+          "name": "AnaptysBio Inc",
+          "ratio": 5.53,
+          "code": "ANAB"
+        },
+        {
+          "name": "Taysha Gene Therapies Inc",
+          "ratio": 4.88,
+          "code": "TSHA"
+        },
+        {
+          "name": "GRAIL Inc",
+          "ratio": 4.49,
+          "code": "GRAL"
+        },
+        {
+          "name": "乌龙制药",
+          "ratio": 4.32,
+          "code": "URGN"
+        },
+        {
+          "name": "Xencor Inc",
+          "ratio": 4.28,
+          "code": "XNCR"
+        },
+        {
+          "name": "Olema Pharmaceuticals Inc",
+          "ratio": 4.08,
+          "code": "OLMA"
+        },
+        {
+          "name": "内克塔治疗",
+          "ratio": 3.81,
+          "code": "NKTR"
+        },
+        {
+          "name": "Zymeworks Inc",
+          "ratio": 3.55,
+          "code": "ZYME"
+        },
+        {
+          "name": "Erasca Inc",
+          "ratio": 3.42,
+          "code": "ERAS"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "信达生物",
+          "ratio": 8.78,
+          "code": "01801"
+        },
+        {
+          "name": "科伦博泰生物-B",
+          "ratio": 7.76,
+          "code": "06990"
+        },
+        {
+          "name": "宜明昂科-B",
+          "ratio": 6.64,
+          "code": "01541"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 5.97,
+          "code": "01672"
+        },
+        {
+          "name": "来凯医药-B",
+          "ratio": 5.81,
+          "code": "02105"
+        },
+        {
+          "name": "诚益通",
+          "ratio": 4.82,
+          "code": "300430"
+        },
+        {
+          "name": "华大智造",
+          "ratio": 4.68,
+          "code": "688114"
+        },
+        {
+          "name": "润达医疗",
+          "ratio": 4.59,
+          "code": "603108"
+        },
+        {
+          "name": "和铂医药-B",
+          "ratio": 4.47,
+          "code": "02142"
+        },
+        {
+          "name": "迈威生物",
+          "ratio": 4.08,
+          "code": "688062"
+        },
+        {
+          "name": "归创通桥",
+          "ratio": 3.84,
+          "code": "02190"
+        },
+        {
+          "name": "复宏汉霖",
+          "ratio": 3.83,
+          "code": "02696"
+        },
+        {
+          "name": "诺诚健华",
+          "ratio": 3.45,
+          "code": "09969"
+        },
+        {
+          "name": "华领医药-B",
+          "ratio": 3.41,
+          "code": "02552"
+        },
+        {
+          "name": "爱朋医疗",
+          "ratio": 3.1,
+          "code": "300753"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 2.33,
+          "code": "688266"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 2.03,
+          "code": "01093"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 1.95,
+          "code": "01530"
+        },
+        {
+          "name": "GRAIL Inc",
+          "ratio": 1.86,
+          "code": "GRAL"
+        },
+        {
+          "name": "Tempus AI Inc-A",
+          "ratio": 1.17,
+          "code": "TEM"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "润达医疗",
+          "ratio": 4.48,
+          "code": "603108"
+        },
+        {
+          "name": "Illumina Inc",
+          "ratio": 4.28,
+          "code": "ILMN"
+        },
+        {
+          "name": "*ST益通",
+          "ratio": 4.22,
+          "code": "300430"
+        },
+        {
+          "name": "Tempus AI Inc-A",
+          "ratio": 4.2,
+          "code": "TEM"
+        },
+        {
+          "name": "华大智造",
+          "ratio": 4.18,
+          "code": "688114"
+        },
+        {
+          "name": "晶泰控股",
+          "ratio": 4.17,
+          "code": "02228"
+        },
+        {
+          "name": "Doximity Inc-A",
+          "ratio": 4.04,
+          "code": "DOCS"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 3.97,
+          "code": "06160"
+        },
+        {
+          "name": "金域医学",
+          "ratio": 3.89,
+          "code": "603882"
+        },
+        {
+          "name": "美年健康",
+          "ratio": 3.88,
+          "code": "002044"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱博医疗",
+          "ratio": 8.51,
+          "code": "688050"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 8.03,
+          "code": "ISRG"
+        },
+        {
+          "name": "佰仁医疗",
+          "ratio": 7.69,
+          "code": "688198"
+        },
+        {
+          "name": "波士顿科学",
+          "ratio": 4.83,
+          "code": "BSX"
+        },
+        {
+          "name": "瑞思迈",
+          "ratio": 4.69,
+          "code": "RMD"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 4.03,
+          "code": "01801"
+        },
+        {
+          "name": "Illumina Inc",
+          "ratio": 3.65,
+          "code": "ILMN"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 3.6,
+          "code": "06990"
+        },
+        {
+          "name": "德康医疗",
+          "ratio": 3.54,
+          "code": "DXCM"
+        },
+        {
+          "name": "Akero Therapeutics Inc",
+          "ratio": 3.01,
+          "code": "AKRO"
+        },
+        {
+          "name": "翰森制药",
+          "ratio": 2.54,
+          "code": "03692"
+        },
+        {
+          "name": "爱德华兹生命科学",
+          "ratio": 2.45,
+          "code": "EW"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 2.25,
+          "code": "02268"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 2.18,
+          "code": "603259"
+        },
+        {
+          "name": "Alnylam Pharmaceuticals Inc",
+          "ratio": 2.14,
+          "code": "ALNY"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 1.98,
+          "code": "688266"
+        },
+        {
+          "name": "福泰制药",
+          "ratio": 1.84,
+          "code": "VRTX"
+        },
+        {
+          "name": "百时美施贵宝",
+          "ratio": 1.77,
+          "code": "BMY"
+        },
+        {
+          "name": "argenx SE ADR",
+          "ratio": 1.75,
+          "code": "ARGX"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 1.56,
+          "code": "01099"
+        },
+        {
+          "name": "惠泰医疗",
+          "ratio": 1.48,
+          "code": "688617"
+        },
+        {
+          "name": "特宝生物",
+          "ratio": 1.45,
+          "code": "688278"
+        },
+        {
+          "name": "京新药业",
+          "ratio": 1.42,
+          "code": "002020"
+        },
+        {
+          "name": "英科医疗",
+          "ratio": 1.4,
+          "code": "300677"
+        },
+        {
+          "name": "贝达药业",
+          "ratio": 1.28,
+          "code": "300558"
+        },
+        {
+          "name": "史赛克",
+          "ratio": 1.03,
+          "code": "SYK"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 1.01,
+          "code": "688016"
+        },
+        {
+          "name": "益方生物",
+          "ratio": 0.53,
+          "code": "688382"
+        },
+        {
+          "name": "石药创新",
+          "ratio": 0.42,
+          "code": "300765"
+        },
+        {
+          "name": "Summit Therapeutics Inc",
+          "ratio": 0.3,
+          "code": "SMMT"
+        },
+        {
+          "name": "热景生物",
+          "ratio": 0.25,
+          "code": "688068"
+        },
+        {
+          "name": "浩欧博",
+          "ratio": 0.15,
+          "code": "688656"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "恒瑞医药",
+          "ratio": 9.18,
+          "code": "600276"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 7.67,
+          "code": "688266"
+        },
+        {
+          "name": "礼来",
+          "ratio": 7.14,
+          "code": "LLY"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 6.04,
+          "code": "ISRG"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 4.77,
+          "code": "688235"
+        },
+        {
+          "name": "爱博医疗",
+          "ratio": 4.76,
+          "code": "688050"
+        },
+        {
+          "name": "强生",
+          "ratio": 4.53,
+          "code": "JNJ"
+        },
+        {
+          "name": "瑞思迈",
+          "ratio": 4.51,
+          "code": "RMD"
+        },
+        {
+          "name": "联合健康",
+          "ratio": 4.25,
+          "code": "UNH"
+        },
+        {
+          "name": "波士顿科学",
+          "ratio": 4.22,
+          "code": "BSX"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "礼来",
+          "ratio": 9.98,
+          "code": "LLY"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 9.51,
+          "code": "NVO"
+        },
+        {
+          "name": "阿斯利康",
+          "ratio": 8.1,
+          "code": "AZN"
+        },
+        {
+          "name": "开立医疗",
+          "ratio": 7.57,
+          "code": "300633"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 6.03,
+          "code": "06990"
+        },
+        {
+          "name": "佰仁医疗",
+          "ratio": 5.66,
+          "code": "688198"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 5.11,
+          "code": "ISRG"
+        },
+        {
+          "name": "迈瑞医疗",
+          "ratio": 4.64,
+          "code": "300760"
+        },
+        {
+          "name": "波士顿科学",
+          "ratio": 3.5,
+          "code": "BSX"
+        },
+        {
+          "name": "史赛克",
+          "ratio": 3.48,
+          "code": "SYK"
+        },
+        {
+          "name": "爱德华兹生命科学",
+          "ratio": 3.15,
+          "code": "EW"
+        },
+        {
+          "name": "君实生物",
+          "ratio": 2.08,
+          "code": "688180"
+        },
+        {
+          "name": "福泰制药",
+          "ratio": 1.86,
+          "code": "VRTX"
+        },
+        {
+          "name": "默沙东",
+          "ratio": 1.86,
+          "code": "MRK"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 1.73,
+          "code": "688266"
+        },
+        {
+          "name": "强生",
+          "ratio": 1.66,
+          "code": "JNJ"
+        },
+        {
+          "name": "HCA Healthcare Inc",
+          "ratio": 1.46,
+          "code": "HCA"
+        },
+        {
+          "name": "联合健康",
+          "ratio": 1.45,
+          "code": "UNH"
+        },
+        {
+          "name": "Akero Therapeutics Inc",
+          "ratio": 1.33,
+          "code": "AKRO"
+        },
+        {
+          "name": "诺华制药",
+          "ratio": 1.21,
+          "code": "NVS"
+        },
+        {
+          "name": "瑞思迈",
+          "ratio": 1.09,
+          "code": "RMD"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 1.07,
+          "code": "01801"
+        },
+        {
+          "name": "乐普生物",
+          "ratio": 1.03,
+          "code": "02157"
+        },
+        {
+          "name": "艾力斯",
+          "ratio": 0.76,
+          "code": "688578"
+        },
+        {
+          "name": "89bio Inc",
+          "ratio": 0.68,
+          "code": "ETNB"
+        },
+        {
+          "name": "Terns Pharmaceuticals Inc",
+          "ratio": 0.12,
+          "code": "TERN"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "益丰药房",
+          "ratio": 7.78,
+          "code": "603939"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 7.14,
+          "code": "06990"
+        },
+        {
+          "name": "礼来",
+          "ratio": 6.17,
+          "code": "LLY"
+        },
+        {
+          "name": "爱博医疗",
+          "ratio": 6.04,
+          "code": "688050"
+        },
+        {
+          "name": "Illumina Inc",
+          "ratio": 4.57,
+          "code": "ILMN"
+        },
+        {
+          "name": "艾利科技",
+          "ratio": 3.64,
+          "code": "ALGN"
+        },
+        {
+          "name": "安进",
+          "ratio": 3.0,
+          "code": "AMGN"
+        },
+        {
+          "name": "直觉外科",
+          "ratio": 2.92,
+          "code": "ISRG"
+        },
+        {
+          "name": "泰格医药",
+          "ratio": 2.91,
+          "code": "300347"
+        },
+        {
+          "name": "瑞思迈",
+          "ratio": 2.75,
+          "code": "RMD"
+        }
+      ]
+    }
+  ]
+}

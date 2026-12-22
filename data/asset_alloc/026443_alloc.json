@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-30",
+  "stock": 93.96,
+  "bond": null,
+  "cash": 6.11,
+  "other": 0.0,
+  "fund": null,
+  "net": 0.17,
+  "periods": [
+    {
+      "date": "2026-09-30",
+      "stock": 93.96,
+      "bond": null,
+      "cash": 6.11,
+      "other": 0.0
+    },
+    {
+      "date": "2026-06-30",
+      "stock": 92.78,
+      "bond": null,
+      "cash": 6.94,
+      "other": 0.28
+    }
+  ],
+  "fetched": "2026-12-19",
+  "_v": 1
+}

@@ -1,0 +1,4637 @@
+{
+  "_v": 2,
+  "probed_min_year": 2013,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 9.46,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.87,
+          "code": "00700"
+        },
+        {
+          "name": "新东方",
+          "ratio": 6.52,
+          "code": "EDU"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.45,
+          "code": "MSFT"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 4.57,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 4.53,
+          "code": "AMZN"
+        },
+        {
+          "name": "网易",
+          "ratio": 4.51,
+          "code": "09999"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 4.29,
+          "code": "GOOG"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 4.17,
+          "code": "INTC"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.02,
+          "code": "09988"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.98,
+          "code": "PDD"
+        },
+        {
+          "name": "网易",
+          "ratio": 2.85,
+          "code": "NTES"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 2.42,
+          "code": "BABA"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 8.45,
+          "code": "TAL"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 7.83,
+          "code": "INTC"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.98,
+          "code": "00700"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 6.94,
+          "code": "AMD"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.49,
+          "code": "EDU"
+        },
+        {
+          "name": "网易",
+          "ratio": 4.83,
+          "code": "09999"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 4.83,
+          "code": "GOOGL"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 4.53,
+          "code": "GOOG"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.96,
+          "code": "PDD"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 3.57,
+          "code": "09988"
+        },
+        {
+          "name": "网易",
+          "ratio": 3.06,
+          "code": "NTES"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.93,
+          "code": "META"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 2.81,
+          "code": "RERE"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.72,
+          "code": "AMZN"
+        },
+        {
+          "name": "英矽智能",
+          "ratio": 2.1,
+          "code": "03696"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 2.08,
+          "code": "NVDA"
+        },
+        {
+          "name": "Snowflake Inc",
+          "ratio": 1.85,
+          "code": "SNOW"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 1.82,
+          "code": "03690"
+        },
+        {
+          "name": "SpaceX",
+          "ratio": 1.56,
+          "code": "SPCX"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.55,
+          "code": "MSFT"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.51,
+          "code": "BEKE"
+        },
+        {
+          "name": "有赞",
+          "ratio": 1.43,
+          "code": "06051"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 1.24,
+          "code": "02423"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 1.22,
+          "code": "09626"
+        },
+        {
+          "name": "知乎",
+          "ratio": 0.68,
+          "code": "ZH"
+        },
+        {
+          "name": "鸣鸣很忙",
+          "ratio": 0.41,
+          "code": "01768"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 9.5,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.44,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 7.32,
+          "code": "09988"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 6.72,
+          "code": "FUTU"
+        },
+        {
+          "name": "新东方",
+          "ratio": 6.4,
+          "code": "EDU"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 5.02,
+          "code": "PDD"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 4.23,
+          "code": "GOOG"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 4.15,
+          "code": "RERE"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 3.85,
+          "code": "09999"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 3.68,
+          "code": "GOOGL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 3.26,
+          "code": "NVDA"
+        },
+        {
+          "name": "网易",
+          "ratio": 2.53,
+          "code": "NTES"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.36,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 8.91,
+          "code": "09988"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.84,
+          "code": "TAL"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 7.01,
+          "code": "FUTU"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.4,
+          "code": "EDU"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 5.09,
+          "code": "CRM"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 4.24,
+          "code": "09999"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 4.07,
+          "code": "RERE"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 4.02,
+          "code": "GOOG"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 3.48,
+          "code": "JOYY"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 3.47,
+          "code": "GOOGL"
+        },
+        {
+          "name": "携程",
+          "ratio": 3.07,
+          "code": "TCOM"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.9,
+          "code": "PDD"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.82,
+          "code": "META"
+        },
+        {
+          "name": "MongoDB Inc-A",
+          "ratio": 2.51,
+          "code": "MDB"
+        },
+        {
+          "name": "老虎证券",
+          "ratio": 2.45,
+          "code": "TIGR"
+        },
+        {
+          "name": "有赞",
+          "ratio": 2.41,
+          "code": "08083"
+        },
+        {
+          "name": "财捷",
+          "ratio": 2.26,
+          "code": "INTU"
+        },
+        {
+          "name": "英矽智能",
+          "ratio": 1.57,
+          "code": "03696"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 1.48,
+          "code": "09626"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.34,
+          "code": "BEKE"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.24,
+          "code": "MSFT"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 1.14,
+          "code": "02423"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 1.05,
+          "code": "NOW"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 10.74,
+          "code": "09988"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 10.07,
+          "code": "00700"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.79,
+          "code": "TAL"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 6.53,
+          "code": "FUTU"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 4.81,
+          "code": "PDD"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.58,
+          "code": "EDU"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 4.11,
+          "code": "09999"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 3.84,
+          "code": "IQ"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 3.11,
+          "code": "RERE"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 2.74,
+          "code": "GOOG"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.37,
+          "code": "GOOGL"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.45,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 8.96,
+          "code": "09988"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.16,
+          "code": "TAL"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 5.89,
+          "code": "01810"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 5.18,
+          "code": "03690"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.74,
+          "code": "EDU"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 4.72,
+          "code": "FUTU"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 4.08,
+          "code": "IQ"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.88,
+          "code": "PDD"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 3.7,
+          "code": "09999"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 3.54,
+          "code": "RERE"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 3.2,
+          "code": "09901"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 2.92,
+          "code": "CRM"
+        },
+        {
+          "name": "高途",
+          "ratio": 2.82,
+          "code": "GOTU"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.82,
+          "code": "META"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 2.71,
+          "code": "BEKE"
+        },
+        {
+          "name": "携程",
+          "ratio": 2.69,
+          "code": "TCOM"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 2.46,
+          "code": "01024"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 2.08,
+          "code": "02423"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 2.03,
+          "code": "GOOG"
+        },
+        {
+          "name": "顺丰同城",
+          "ratio": 1.52,
+          "code": "09699"
+        },
+        {
+          "name": "耀才证券金融",
+          "ratio": 1.47,
+          "code": "01428"
+        },
+        {
+          "name": "伯克希尔哈撒韦-A",
+          "ratio": 1.11,
+          "code": "BRK_A"
+        },
+        {
+          "name": "理想汽车-W",
+          "ratio": 1.04,
+          "code": "02015"
+        },
+        {
+          "name": "叮咚买菜",
+          "ratio": 0.47,
+          "code": "DDL"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 10.14,
+          "code": "09988"
+        },
+        {
+          "name": "好未来",
+          "ratio": 10.14,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.05,
+          "code": "00700"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 5.01,
+          "code": "IQ"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 4.69,
+          "code": "01810"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 4.31,
+          "code": "01024"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 4.21,
+          "code": "PDD"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.04,
+          "code": "EDU"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 3.76,
+          "code": "FUTU"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 2.95,
+          "code": "BEKE"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 2.69,
+          "code": "09901"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 2.25,
+          "code": "02423"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 9.77,
+          "code": "TAL"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 8.32,
+          "code": "03690"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.25,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 7.12,
+          "code": "09988"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 6.92,
+          "code": "PDD"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.29,
+          "code": "MSFT"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.08,
+          "code": "EDU"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 4.26,
+          "code": "CRM"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 4.18,
+          "code": "IQ"
+        },
+        {
+          "name": "大健云仓",
+          "ratio": 3.87,
+          "code": "GCT"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 3.81,
+          "code": "BEKE"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 3.42,
+          "code": "FUTU"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 3.39,
+          "code": "09901"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.23,
+          "code": "META"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 2.88,
+          "code": "09961"
+        },
+        {
+          "name": "携程",
+          "ratio": 2.84,
+          "code": "TCOM"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 2.78,
+          "code": "RERE"
+        },
+        {
+          "name": "网易",
+          "ratio": 2.21,
+          "code": "09999"
+        },
+        {
+          "name": "伯克希尔哈撒韦-A",
+          "ratio": 0.94,
+          "code": "BRK_A"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.88,
+          "code": "BABA"
+        },
+        {
+          "name": "达达",
+          "ratio": 0.75,
+          "code": "DADA"
+        },
+        {
+          "name": "高途",
+          "ratio": 0.72,
+          "code": "GOTU"
+        },
+        {
+          "name": "叮咚买菜",
+          "ratio": 0.68,
+          "code": "DDL"
+        },
+        {
+          "name": "地平线机器人-W",
+          "ratio": 0.25,
+          "code": "09660"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 10.79,
+          "code": "03690"
+        },
+        {
+          "name": "好未来",
+          "ratio": 9.45,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.07,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 7.16,
+          "code": "PDD"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 7.08,
+          "code": "09988"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 4.6,
+          "code": "01024"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.48,
+          "code": "EDU"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.02,
+          "code": "MSFT"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 3.92,
+          "code": "IQ"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 3.19,
+          "code": "09901"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 1.95,
+          "code": "09961"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 1.91,
+          "code": "BABA"
+        },
+        {
+          "name": "携程",
+          "ratio": 1.83,
+          "code": "TCOM"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.56,
+          "code": "00700"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 9.17,
+          "code": "03690"
+        },
+        {
+          "name": "好未来",
+          "ratio": 9.07,
+          "code": "TAL"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 7.52,
+          "code": "PDD"
+        },
+        {
+          "name": "高途",
+          "ratio": 6.62,
+          "code": "GOTU"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 5.35,
+          "code": "IQ"
+        },
+        {
+          "name": "大健云仓",
+          "ratio": 5.04,
+          "code": "GCT"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.81,
+          "code": "09988"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.45,
+          "code": "MSFT"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 4.23,
+          "code": "BABA"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 4.1,
+          "code": "01024"
+        },
+        {
+          "name": "新东方",
+          "ratio": 3.82,
+          "code": "EDU"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 2.32,
+          "code": "BEKE"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 2.22,
+          "code": "FUTU"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.2,
+          "code": "META"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 1.78,
+          "code": "09626"
+        },
+        {
+          "name": "百度",
+          "ratio": 1.68,
+          "code": "BIDU"
+        },
+        {
+          "name": "百度集团-W",
+          "ratio": 1.01,
+          "code": "09888"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 0.84,
+          "code": "BILI"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 0.71,
+          "code": "VIPS"
+        },
+        {
+          "name": "伯克希尔哈撒韦-A",
+          "ratio": 0.67,
+          "code": "BRK_A"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 0.52,
+          "code": "RERE"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "高途",
+          "ratio": 9.18,
+          "code": "GOTU"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 8.83,
+          "code": "03690"
+        },
+        {
+          "name": "好未来",
+          "ratio": 7.97,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.69,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 6.81,
+          "code": "PDD"
+        },
+        {
+          "name": "新东方",
+          "ratio": 6.44,
+          "code": "EDU"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 6.4,
+          "code": "IQ"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.48,
+          "code": "MSFT"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 5.43,
+          "code": "01024"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.63,
+          "code": "09988"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.57,
+          "code": "BABA"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 2.52,
+          "code": "09901"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "高途",
+          "ratio": 9.41,
+          "code": "GOTU"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.9,
+          "code": "TAL"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 8.61,
+          "code": "PDD"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.47,
+          "code": "00700"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 5.47,
+          "code": "IQ"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.46,
+          "code": "EDU"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 5.01,
+          "code": "01024"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.0,
+          "code": "09988"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.92,
+          "code": "MSFT"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.8,
+          "code": "03690"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.83,
+          "code": "BABA"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 3.3,
+          "code": "BZ"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 2.98,
+          "code": "09626"
+        },
+        {
+          "name": "百度集团-W",
+          "ratio": 2.62,
+          "code": "09888"
+        },
+        {
+          "name": "百度",
+          "ratio": 2.47,
+          "code": "BIDU"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 2.05,
+          "code": "09901"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 1.87,
+          "code": "BILI"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.84,
+          "code": "BEKE"
+        },
+        {
+          "name": "苹果",
+          "ratio": 1.64,
+          "code": "AAPL"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 1.15,
+          "code": "FUTU"
+        },
+        {
+          "name": "Monolithic Power Systems Inc",
+          "ratio": 1.08,
+          "code": "MPWR"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 1.01,
+          "code": "VIPS"
+        },
+        {
+          "name": "伯克希尔哈撒韦-A",
+          "ratio": 0.62,
+          "code": "BRK_A"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.56,
+          "code": "NVDA"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 0.48,
+          "code": "00268"
+        },
+        {
+          "name": "微盟集团",
+          "ratio": 0.38,
+          "code": "02013"
+        },
+        {
+          "name": "同道猎聘",
+          "ratio": 0.15,
+          "code": "06100"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 10.99,
+          "code": "TAL"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 9.21,
+          "code": "PDD"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.3,
+          "code": "00700"
+        },
+        {
+          "name": "高途",
+          "ratio": 7.47,
+          "code": "GOTU"
+        },
+        {
+          "name": "新东方",
+          "ratio": 6.42,
+          "code": "EDU"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 6.33,
+          "code": "01024"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.08,
+          "code": "03690"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.71,
+          "code": "09988"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 3.67,
+          "code": "09626"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 3.45,
+          "code": "IQ"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 3.4,
+          "code": "09901"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.15,
+          "code": "BABA"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 2.25,
+          "code": "BILI"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.57,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 7.59,
+          "code": "PDD"
+        },
+        {
+          "name": "新东方",
+          "ratio": 7.02,
+          "code": "EDU"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.91,
+          "code": "03690"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 5.74,
+          "code": "01024"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 5.47,
+          "code": "NVDA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 4.77,
+          "code": "TAL"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.75,
+          "code": "09988"
+        },
+        {
+          "name": "高途",
+          "ratio": 4.2,
+          "code": "GOTU"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 3.4,
+          "code": "BZ"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.23,
+          "code": "BABA"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 3.1,
+          "code": "IQ"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 2.8,
+          "code": "03888"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 2.33,
+          "code": "09901"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.32,
+          "code": "GOOGL"
+        },
+        {
+          "name": "百度集团-W",
+          "ratio": 2.19,
+          "code": "09888"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 1.99,
+          "code": "AMD"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.92,
+          "code": "BEKE"
+        },
+        {
+          "name": "苹果",
+          "ratio": 1.88,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.76,
+          "code": "MSFT"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 1.47,
+          "code": "00268"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 1.46,
+          "code": "BILI"
+        },
+        {
+          "name": "微盟集团",
+          "ratio": 1.25,
+          "code": "02013"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.98,
+          "code": "09618"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 0.84,
+          "code": "09626"
+        },
+        {
+          "name": "伯克希尔哈撒韦-A",
+          "ratio": 0.67,
+          "code": "BRK_A"
+        },
+        {
+          "name": "同道猎聘",
+          "ratio": 0.34,
+          "code": "06100"
+        },
+        {
+          "name": "阅文集团",
+          "ratio": 0.13,
+          "code": "00772"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.56,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 7.17,
+          "code": "PDD"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.96,
+          "code": "03690"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 5.91,
+          "code": "FUTU"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.9,
+          "code": "EDU"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 5.56,
+          "code": "01024"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 5.05,
+          "code": "09988"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 4.65,
+          "code": "03888"
+        },
+        {
+          "name": "好未来",
+          "ratio": 4.42,
+          "code": "TAL"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 3.53,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.41,
+          "code": "BABA"
+        },
+        {
+          "name": "京东",
+          "ratio": 1.95,
+          "code": "JD"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 0.5,
+          "code": "09901"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "拼多多",
+          "ratio": 9.4,
+          "code": "PDD"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.65,
+          "code": "00700"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 8.4,
+          "code": "03690"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 6.83,
+          "code": "01024"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.52,
+          "code": "EDU"
+        },
+        {
+          "name": "好未来",
+          "ratio": 5.04,
+          "code": "TAL"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 4.81,
+          "code": "FUTU"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 4.72,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 4.53,
+          "code": "09988"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 4.11,
+          "code": "BZ"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 3.28,
+          "code": "03888"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.05,
+          "code": "BABA"
+        },
+        {
+          "name": "京东",
+          "ratio": 2.59,
+          "code": "JD"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 2.1,
+          "code": "00268"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 2.05,
+          "code": "BILI"
+        },
+        {
+          "name": "东方甄选",
+          "ratio": 1.81,
+          "code": "01797"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 1.65,
+          "code": "09888"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.61,
+          "code": "BEKE"
+        },
+        {
+          "name": "理想汽车-W",
+          "ratio": 1.59,
+          "code": "02015"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 1.53,
+          "code": "IQ"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 1.2,
+          "code": "09626"
+        },
+        {
+          "name": "苹果",
+          "ratio": 1.12,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.11,
+          "code": "MSFT"
+        },
+        {
+          "name": "微盟集团",
+          "ratio": 0.99,
+          "code": "02013"
+        },
+        {
+          "name": "伯克希尔哈撒韦-A",
+          "ratio": 0.54,
+          "code": "BRK_A"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.5,
+          "code": "TSLA"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 0.49,
+          "code": "09901"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.42,
+          "code": "NVDA"
+        },
+        {
+          "name": "阅文集团",
+          "ratio": 0.11,
+          "code": "00772"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.09,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "拼多多",
+          "ratio": 9.2,
+          "code": "PDD"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 9.17,
+          "code": "03690"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.49,
+          "code": "00700"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 7.26,
+          "code": "BEKE"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 5.11,
+          "code": "FUTU"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 4.91,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 4.71,
+          "code": "09988"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.41,
+          "code": "EDU"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 4.12,
+          "code": "01024"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 3.95,
+          "code": "BZ"
+        },
+        {
+          "name": "京东",
+          "ratio": 2.69,
+          "code": "JD"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 2.67,
+          "code": "BABA"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 0.39,
+          "code": "09901"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 8.43,
+          "code": "03690"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.58,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 7.13,
+          "code": "PDD"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 5.84,
+          "code": "BEKE"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 5.61,
+          "code": "FUTU"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 5.31,
+          "code": "09988"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 4.96,
+          "code": "01024"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 4.9,
+          "code": "09618"
+        },
+        {
+          "name": "BOSS直聘",
+          "ratio": 4.82,
+          "code": "BZ"
+        },
+        {
+          "name": "哔哩哔哩-SW",
+          "ratio": 4.73,
+          "code": "09626"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 4.18,
+          "code": "IQ"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 2.98,
+          "code": "BABA"
+        },
+        {
+          "name": "京东",
+          "ratio": 2.69,
+          "code": "JD"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 2.56,
+          "code": "02382"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.02,
+          "code": "MSFT"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 1.98,
+          "code": "09888"
+        },
+        {
+          "name": "苹果",
+          "ratio": 1.79,
+          "code": "AAPL"
+        },
+        {
+          "name": "理想汽车-W",
+          "ratio": 1.53,
+          "code": "02015"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.26,
+          "code": "GOOGL"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.24,
+          "code": "TSLA"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.19,
+          "code": "NVDA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.11,
+          "code": "AMZN"
+        },
+        {
+          "name": "财捷",
+          "ratio": 1.01,
+          "code": "INTU"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 1.0,
+          "code": "NOW"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 0.96,
+          "code": "ADBE"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 0.87,
+          "code": "CRM"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.85,
+          "code": "META"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.75,
+          "code": "ASML"
+        },
+        {
+          "name": "微盟集团",
+          "ratio": 0.72,
+          "code": "02013"
+        },
+        {
+          "name": "阅文集团",
+          "ratio": 0.13,
+          "code": "00772"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.09,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 11.14,
+          "code": "NVDA"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 10.35,
+          "code": "TSLA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 10.18,
+          "code": "AMZN"
+        },
+        {
+          "name": "苹果",
+          "ratio": 9.9,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 9.85,
+          "code": "MSFT"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.69,
+          "code": "GOOGL"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.78,
+          "code": "ASML"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 4.08,
+          "code": "CRM"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 3.83,
+          "code": "ADBE"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.99,
+          "code": "00700"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 10.28,
+          "code": "AAPL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.65,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 9.48,
+          "code": "MSFT"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.23,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 8.37,
+          "code": "AMZN"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 8.16,
+          "code": "TSLA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 7.79,
+          "code": "META"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 6.02,
+          "code": "ADBE"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.53,
+          "code": "ASML"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 3.98,
+          "code": "RBLX"
+        },
+        {
+          "name": "Shopify Inc-A",
+          "ratio": 1.6,
+          "code": "SHOP"
+        },
+        {
+          "name": "财捷",
+          "ratio": 1.24,
+          "code": "INTU"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 1.22,
+          "code": "02382"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 1.0,
+          "code": "NOW"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.1,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "谷歌-A",
+          "ratio": 10.08,
+          "code": "GOOGL"
+        },
+        {
+          "name": "微软",
+          "ratio": 10.05,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.94,
+          "code": "NVDA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.76,
+          "code": "AMZN"
+        },
+        {
+          "name": "苹果",
+          "ratio": 9.7,
+          "code": "AAPL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 9.31,
+          "code": "META"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 9.3,
+          "code": "CRM"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 7.8,
+          "code": "TSLA"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 7.24,
+          "code": "ADBE"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.11,
+          "code": "ASML"
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 10.42,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.94,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.1,
+          "code": "AMZN"
+        },
+        {
+          "name": "微软",
+          "ratio": 8.82,
+          "code": "MSFT"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.57,
+          "code": "00700"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 8.49,
+          "code": "META"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 8.31,
+          "code": "BABA"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 7.56,
+          "code": "03690"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 7.46,
+          "code": "CRM"
+        },
+        {
+          "name": "苹果",
+          "ratio": 6.69,
+          "code": "AAPL"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 2.57,
+          "code": "02382"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.38,
+          "code": "TSLA"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 0.89,
+          "code": "NOW"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.78,
+          "code": "PDD"
+        },
+        {
+          "name": "好未来",
+          "ratio": 0.51,
+          "code": "TAL"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 0.5,
+          "code": "BILI"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.41,
+          "code": "002415"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 0.15,
+          "code": "01024"
+        },
+        {
+          "name": "哈三联",
+          "ratio": 0.01,
+          "code": "002900"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 10.12,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.95,
+          "code": "GOOGL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.47,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 8.79,
+          "code": "BABA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 8.67,
+          "code": "AMZN"
+        },
+        {
+          "name": "微软",
+          "ratio": 8.13,
+          "code": "MSFT"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 7.61,
+          "code": "META"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 7.44,
+          "code": "03690"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 6.85,
+          "code": "CRM"
+        },
+        {
+          "name": "好未来",
+          "ratio": 5.34,
+          "code": "TAL"
+        }
+      ]
+    },
+    {
+      "date": "2020年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "现在服务公司",
+          "ratio": 10.25,
+          "code": "NOW"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.79,
+          "code": "GOOGL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.72,
+          "code": "NVDA"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 9.68,
+          "code": "ADBE"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 9.46,
+          "code": "META"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.21,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.09,
+          "code": "AMZN"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 8.95,
+          "code": "CRM"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 7.8,
+          "code": "BABA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 6.12,
+          "code": "TAL"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 1.63,
+          "code": "02382"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.31,
+          "code": "TSLA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.99,
+          "code": "AAPL"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.83,
+          "code": "MSFT"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.28,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2020年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "赛富时",
+          "ratio": 9.88,
+          "code": "CRM"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.85,
+          "code": "NVDA"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.63,
+          "code": "BABA"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 9.28,
+          "code": "ADBE"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 8.87,
+          "code": "META"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 8.83,
+          "code": "NOW"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 8.6,
+          "code": "AMZN"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.17,
+          "code": "00700"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 8.0,
+          "code": "GOOGL"
+        },
+        {
+          "name": "好未来",
+          "ratio": 6.37,
+          "code": "TAL"
+        }
+      ]
+    },
+    {
+      "date": "2020年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 10.64,
+          "code": "AMZN"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 10.63,
+          "code": "ADBE"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 10.47,
+          "code": "00700"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 10.27,
+          "code": "CRM"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.52,
+          "code": "BABA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.42,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 9.34,
+          "code": "META"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 8.68,
+          "code": "NOW"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 8.14,
+          "code": "NVDA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 4.39,
+          "code": "TAL"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 1.37,
+          "code": "02382"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 1.24,
+          "code": "300232"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.18,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2020年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 11.03,
+          "code": "AMZN"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 10.18,
+          "code": "ADBE"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 10.13,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.86,
+          "code": "BABA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.26,
+          "code": "GOOGL"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 9.07,
+          "code": "CRM"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 9.03,
+          "code": "META"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 7.05,
+          "code": "NOW"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 6.49,
+          "code": "NVDA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 3.93,
+          "code": "TAL"
+        }
+      ]
+    },
+    {
+      "date": "2019年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.87,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 10.41,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 10.24,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 10.16,
+          "code": "META"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 10.09,
+          "code": "ADBE"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 9.95,
+          "code": "CRM"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.56,
+          "code": "BABA"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 5.68,
+          "code": "NOW"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 4.74,
+          "code": "NVDA"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 3.45,
+          "code": "300232"
+        },
+        {
+          "name": "好未来",
+          "ratio": 1.94,
+          "code": "TAL"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 1.39,
+          "code": "02382"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.94,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2019年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "谷歌-A",
+          "ratio": 10.51,
+          "code": "GOOGL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 10.35,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.96,
+          "code": "AMZN"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.93,
+          "code": "BABA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 9.92,
+          "code": "META"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 9.85,
+          "code": "CRM"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 9.62,
+          "code": "ADBE"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 5.2,
+          "code": "NOW"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 3.57,
+          "code": "NVDA"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 3.17,
+          "code": "300232"
+        }
+      ]
+    },
+    {
+      "date": "2019年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 10.26,
+          "code": "META"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.73,
+          "code": "AMZN"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 9.73,
+          "code": "NOW"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 9.68,
+          "code": "CRM"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.61,
+          "code": "BABA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.59,
+          "code": "00700"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 9.4,
+          "code": "ADBE"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 5.82,
+          "code": "NVDA"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 3.01,
+          "code": "300232"
+        },
+        {
+          "name": "好未来",
+          "ratio": 1.35,
+          "code": "TAL"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.73,
+          "code": "02382"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.71,
+          "code": "002415"
+        }
+      ]
+    },
+    {
+      "date": "2019年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 10.04,
+          "code": "META"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.95,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.88,
+          "code": "AMZN"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.84,
+          "code": "BABA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.7,
+          "code": "GOOGL"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 9.04,
+          "code": "CRM"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 7.82,
+          "code": "NOW"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 7.61,
+          "code": "ADBE"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 7.4,
+          "code": "NVDA"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 3.38,
+          "code": "300232"
+        }
+      ]
+    },
+    {
+      "date": "2018年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.79,
+          "code": "00700"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.72,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.4,
+          "code": "AMZN"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.32,
+          "code": "BABA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 8.91,
+          "code": "META"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 8.82,
+          "code": "CRM"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 7.29,
+          "code": "ADBE"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 6.37,
+          "code": "NOW"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 6.21,
+          "code": "NVDA"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 5.02,
+          "code": "BGNE"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 2.5,
+          "code": "300232"
+        },
+        {
+          "name": "好未来",
+          "ratio": 0.95,
+          "code": "TAL"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 0.67,
+          "code": "002415"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.64,
+          "code": "02382"
+        }
+      ]
+    },
+    {
+      "date": "2018年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 10.22,
+          "code": "NVDA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 9.8,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 8.78,
+          "code": "GOOGL"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 8.75,
+          "code": "BABA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 8.74,
+          "code": "META"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.7,
+          "code": "00700"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 8.0,
+          "code": "CRM"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 6.79,
+          "code": "ADBE"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 5.47,
+          "code": "NOW"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 4.82,
+          "code": "BGNE"
+        }
+      ]
+    },
+    {
+      "date": "2018年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 10.03,
+          "code": "AMZN"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.9,
+          "code": "00700"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 9.69,
+          "code": "META"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.32,
+          "code": "NVDA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 9.27,
+          "code": "TAL"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.25,
+          "code": "BABA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 7.7,
+          "code": "GOOGL"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 5.76,
+          "code": "ADBE"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.97,
+          "code": "EDU"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 4.03,
+          "code": "BGNE"
+        },
+        {
+          "name": "大华股份",
+          "ratio": 2.68,
+          "code": "002236"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 2.56,
+          "code": "300232"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 2.21,
+          "code": "002415"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.98,
+          "code": "02382"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 0.73,
+          "code": "BILI"
+        },
+        {
+          "name": "中国新华教育",
+          "ratio": 0.24,
+          "code": "02779"
+        },
+        {
+          "name": "微博",
+          "ratio": 0.23,
+          "code": "WB"
+        },
+        {
+          "name": "大族激光",
+          "ratio": 0.21,
+          "code": "002008"
+        }
+      ]
+    },
+    {
+      "date": "2018年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 10.07,
+          "code": "NVDA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.49,
+          "code": "00700"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.96,
+          "code": "TAL"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 8.87,
+          "code": "BABA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 7.87,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 7.34,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 6.52,
+          "code": "GOOGL"
+        },
+        {
+          "name": "百度",
+          "ratio": 5.93,
+          "code": "BIDU"
+        },
+        {
+          "name": "奥多比",
+          "ratio": 4.7,
+          "code": "ADBE"
+        },
+        {
+          "name": "微博",
+          "ratio": 4.62,
+          "code": "WB"
+        }
+      ]
+    },
+    {
+      "date": "2017年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 8.93,
+          "code": "NVDA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.74,
+          "code": "00700"
+        },
+        {
+          "name": "新东方",
+          "ratio": 7.49,
+          "code": "EDU"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 7.23,
+          "code": "BABA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 6.66,
+          "code": "META"
+        },
+        {
+          "name": "百度",
+          "ratio": 6.39,
+          "code": "BIDU"
+        },
+        {
+          "name": "好未来",
+          "ratio": 6.23,
+          "code": "TAL"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 5.75,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 5.52,
+          "code": "AMZN"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.23,
+          "code": "TSLA"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 3.76,
+          "code": "300232"
+        },
+        {
+          "name": "三安光电",
+          "ratio": 3.26,
+          "code": "600703"
+        },
+        {
+          "name": "大华股份",
+          "ratio": 2.59,
+          "code": "002236"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 2.5,
+          "code": "002415"
+        },
+        {
+          "name": "中颖电子",
+          "ratio": 2.03,
+          "code": "300327"
+        },
+        {
+          "name": "瑞声科技",
+          "ratio": 1.68,
+          "code": "02018"
+        },
+        {
+          "name": "微博",
+          "ratio": 1.09,
+          "code": "WB"
+        },
+        {
+          "name": "大族激光",
+          "ratio": 0.98,
+          "code": "002008"
+        },
+        {
+          "name": "京东",
+          "ratio": 0.87,
+          "code": "JD"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.61,
+          "code": "HTHT"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.54,
+          "code": "02382"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 0.49,
+          "code": "ANET"
+        },
+        {
+          "name": "京东方A",
+          "ratio": 0.37,
+          "code": "000725"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 0.36,
+          "code": "00981"
+        },
+        {
+          "name": "Universal Display Corp",
+          "ratio": 0.36,
+          "code": "OLED"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 0.19,
+          "code": "00696"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 0.06,
+          "code": "300017"
+        },
+        {
+          "name": "深南电路",
+          "ratio": 0.01,
+          "code": "002916"
+        },
+        {
+          "name": "德赛西威",
+          "ratio": 0.01,
+          "code": "002920"
+        }
+      ]
+    },
+    {
+      "date": "2017年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 9.69,
+          "code": "TAL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 7.97,
+          "code": "NVDA"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 6.84,
+          "code": "BABA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.84,
+          "code": "00700"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 6.3,
+          "code": "02382"
+        },
+        {
+          "name": "微博",
+          "ratio": 5.88,
+          "code": "WB"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.41,
+          "code": "TSLA"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.25,
+          "code": "EDU"
+        },
+        {
+          "name": "百度",
+          "ratio": 4.91,
+          "code": "BIDU"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 4.16,
+          "code": "300232"
+        }
+      ]
+    },
+    {
+      "date": "2017年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "挚文集团",
+          "ratio": 8.95,
+          "code": "MOMO"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 8.47,
+          "code": "NVDA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 7.96,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.47,
+          "code": "00700"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 6.59,
+          "code": "TSLA"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 6.3,
+          "code": "02382"
+        },
+        {
+          "name": "微博",
+          "ratio": 6.06,
+          "code": "WB"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 5.66,
+          "code": "300232"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.14,
+          "code": "EDU"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 5.14,
+          "code": "BABA"
+        },
+        {
+          "name": "中颖电子",
+          "ratio": 3.66,
+          "code": "300327"
+        },
+        {
+          "name": "海康威视",
+          "ratio": 3.26,
+          "code": "002415"
+        },
+        {
+          "name": "IGG",
+          "ratio": 3.21,
+          "code": "00799"
+        },
+        {
+          "name": "携程",
+          "ratio": 2.1,
+          "code": "TCOM"
+        },
+        {
+          "name": "京东",
+          "ratio": 2.04,
+          "code": "JD"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.02,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.97,
+          "code": "META"
+        },
+        {
+          "name": "长盈精密",
+          "ratio": 1.46,
+          "code": "300115"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.21,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Universal Display Corp",
+          "ratio": 0.57,
+          "code": "OLED"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.49,
+          "code": "AMD"
+        },
+        {
+          "name": "易车",
+          "ratio": 0.37,
+          "code": "BITA"
+        },
+        {
+          "name": "丘钛科技",
+          "ratio": 0.26,
+          "code": "01478"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 0.23,
+          "code": "00696"
+        },
+        {
+          "name": "顺网科技",
+          "ratio": 0.21,
+          "code": "300113"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 0.19,
+          "code": "300017"
+        },
+        {
+          "name": "绿盟科技",
+          "ratio": 0.17,
+          "code": "300369"
+        },
+        {
+          "name": "法拉电子",
+          "ratio": 0.13,
+          "code": "600563"
+        },
+        {
+          "name": "光迅科技",
+          "ratio": 0.09,
+          "code": "002281"
+        },
+        {
+          "name": "同有科技",
+          "ratio": 0.08,
+          "code": "300302"
+        },
+        {
+          "name": "菲尼萨网络通信",
+          "ratio": 0.07,
+          "code": "FNSR"
+        },
+        {
+          "name": "金财互联",
+          "ratio": 0.06,
+          "code": "002530"
+        }
+      ]
+    },
+    {
+      "date": "2017年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "挚文集团",
+          "ratio": 9.57,
+          "code": "MOMO"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 8.59,
+          "code": "AMD"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 8.42,
+          "code": "NVDA"
+        },
+        {
+          "name": "中颖电子",
+          "ratio": 7.78,
+          "code": "300327"
+        },
+        {
+          "name": "好未来",
+          "ratio": 7.49,
+          "code": "TAL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.46,
+          "code": "00700"
+        },
+        {
+          "name": "IGG",
+          "ratio": 6.24,
+          "code": "00799"
+        },
+        {
+          "name": "微博",
+          "ratio": 5.87,
+          "code": "WB"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 5.86,
+          "code": "300232"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 5.55,
+          "code": "02382"
+        }
+      ]
+    },
+    {
+      "date": "2016年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 8.79,
+          "code": "NVDA"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 7.98,
+          "code": "AMD"
+        },
+        {
+          "name": "中颖电子",
+          "ratio": 7.21,
+          "code": "300327"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 6.42,
+          "code": "300232"
+        },
+        {
+          "name": "菲尼萨网络通信",
+          "ratio": 5.89,
+          "code": "FNSR"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.88,
+          "code": "00700"
+        },
+        {
+          "name": "NeoPhotonics Corp",
+          "ratio": 5.67,
+          "code": "NPTN"
+        },
+        {
+          "name": "挚文集团",
+          "ratio": 5.51,
+          "code": "MOMO"
+        },
+        {
+          "name": "远方信息",
+          "ratio": 5.39,
+          "code": "300306"
+        },
+        {
+          "name": "好未来",
+          "ratio": 5.25,
+          "code": "TAL"
+        },
+        {
+          "name": "易车",
+          "ratio": 2.84,
+          "code": "BITA"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 2.36,
+          "code": "02382"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 1.85,
+          "code": "300017"
+        },
+        {
+          "name": "微博",
+          "ratio": 1.82,
+          "code": "WB"
+        },
+        {
+          "name": "长盈精密",
+          "ratio": 1.8,
+          "code": "300115"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.8,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.72,
+          "code": "META"
+        },
+        {
+          "name": "顺网科技",
+          "ratio": 1.39,
+          "code": "300113"
+        },
+        {
+          "name": "天源迪科",
+          "ratio": 1.35,
+          "code": "300047"
+        },
+        {
+          "name": "绿盟科技",
+          "ratio": 1.32,
+          "code": "300369"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 1.32,
+          "code": "BABA"
+        },
+        {
+          "name": "携程",
+          "ratio": 1.2,
+          "code": "TCOM"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.19,
+          "code": "GOOGL"
+        },
+        {
+          "name": "京东",
+          "ratio": 1.14,
+          "code": "JD"
+        },
+        {
+          "name": "莱宝高科",
+          "ratio": 1.12,
+          "code": "002106"
+        },
+        {
+          "name": "硕贝德",
+          "ratio": 0.69,
+          "code": "300322"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.64,
+          "code": "TSLA"
+        },
+        {
+          "name": "光迅科技",
+          "ratio": 0.41,
+          "code": "002281"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 0.38,
+          "code": "00696"
+        },
+        {
+          "name": "Acacia Communications Inc",
+          "ratio": 0.37,
+          "code": "ACIA"
+        },
+        {
+          "name": "蓝汛",
+          "ratio": 0.23,
+          "code": "CCIH"
+        },
+        {
+          "name": "金财互联",
+          "ratio": 0.21,
+          "code": "002530"
+        },
+        {
+          "name": "南大光电",
+          "ratio": 0.2,
+          "code": "300346"
+        },
+        {
+          "name": "长飞光纤光缆",
+          "ratio": 0.17,
+          "code": "06869"
+        },
+        {
+          "name": "丘钛科技",
+          "ratio": 0.15,
+          "code": "01478"
+        },
+        {
+          "name": "一汽富维",
+          "ratio": 0.14,
+          "code": "600742"
+        },
+        {
+          "name": "健民集团",
+          "ratio": 0.14,
+          "code": "600976"
+        },
+        {
+          "name": "同有科技",
+          "ratio": 0.11,
+          "code": "300302"
+        },
+        {
+          "name": "华星创业",
+          "ratio": 0.09,
+          "code": "300025"
+        },
+        {
+          "name": "天孚通信",
+          "ratio": 0.07,
+          "code": "300394"
+        },
+        {
+          "name": "台基股份",
+          "ratio": 0.05,
+          "code": "300046"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 0.05,
+          "code": "00400"
+        },
+        {
+          "name": "精测电子",
+          "ratio": 0.04,
+          "code": "300567"
+        },
+        {
+          "name": "莱迪思半导体",
+          "ratio": 0.02,
+          "code": "LSCC"
+        },
+        {
+          "name": "昂纳科技集团",
+          "ratio": 0.01,
+          "code": "00877"
+        },
+        {
+          "name": "东土科技",
+          "ratio": 0.01,
+          "code": "300353"
+        }
+      ]
+    },
+    {
+      "date": "2016年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "莱迪思半导体",
+          "ratio": 7.5,
+          "code": "LSCC"
+        },
+        {
+          "name": "中颖电子",
+          "ratio": 6.99,
+          "code": "300327"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 6.58,
+          "code": "300232"
+        },
+        {
+          "name": "易车",
+          "ratio": 6.35,
+          "code": "BITA"
+        },
+        {
+          "name": "挚文集团",
+          "ratio": 5.78,
+          "code": "MOMO"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.66,
+          "code": "00700"
+        },
+        {
+          "name": "远方信息",
+          "ratio": 5.58,
+          "code": "300306"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 5.32,
+          "code": "AMD"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 5.28,
+          "code": "NVDA"
+        },
+        {
+          "name": "微博",
+          "ratio": 5.15,
+          "code": "WB"
+        }
+      ]
+    },
+    {
+      "date": "2016年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中颖电子",
+          "ratio": 8.76,
+          "code": "300327"
+        },
+        {
+          "name": "莱迪思半导体",
+          "ratio": 6.73,
+          "code": "LSCC"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 5.98,
+          "code": "300232"
+        },
+        {
+          "name": "易车",
+          "ratio": 5.21,
+          "code": "BITA"
+        },
+        {
+          "name": "远方信息",
+          "ratio": 4.76,
+          "code": "300306"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 4.4,
+          "code": "00700"
+        },
+        {
+          "name": "携程",
+          "ratio": 3.98,
+          "code": "TCOM"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.59,
+          "code": "META"
+        },
+        {
+          "name": "顺网科技",
+          "ratio": 3.45,
+          "code": "300113"
+        },
+        {
+          "name": "微博",
+          "ratio": 3.43,
+          "code": "WB"
+        },
+        {
+          "name": "凯撒文化",
+          "ratio": 3.4,
+          "code": "002425"
+        },
+        {
+          "name": "绿盟科技",
+          "ratio": 3.37,
+          "code": "300369"
+        },
+        {
+          "name": "京东",
+          "ratio": 3.12,
+          "code": "JD"
+        },
+        {
+          "name": "台基股份",
+          "ratio": 2.83,
+          "code": "300046"
+        },
+        {
+          "name": "融捷股份",
+          "ratio": 2.67,
+          "code": "002192"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.59,
+          "code": "AMZN"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 2.27,
+          "code": "300017"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 1.92,
+          "code": "BABA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.7,
+          "code": "GOOGL"
+        },
+        {
+          "name": "安泰科技",
+          "ratio": 1.53,
+          "code": "000969"
+        },
+        {
+          "name": "高伟达",
+          "ratio": 1.51,
+          "code": "300465"
+        },
+        {
+          "name": "悦航阳光",
+          "ratio": 1.24,
+          "code": "ANTE"
+        },
+        {
+          "name": "天源迪科",
+          "ratio": 1.24,
+          "code": "300047"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.03,
+          "code": "TSLA"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 1.02,
+          "code": "00400"
+        },
+        {
+          "name": "东土科技",
+          "ratio": 0.96,
+          "code": "300353"
+        },
+        {
+          "name": "乐视退",
+          "ratio": 0.77,
+          "code": "300104"
+        },
+        {
+          "name": "好未来",
+          "ratio": 0.75,
+          "code": "TAL"
+        },
+        {
+          "name": "南大光电",
+          "ratio": 0.67,
+          "code": "300346"
+        },
+        {
+          "name": "东方通",
+          "ratio": 0.67,
+          "code": "300379"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 0.64,
+          "code": "00696"
+        },
+        {
+          "name": "苏大维格",
+          "ratio": 0.52,
+          "code": "300331"
+        },
+        {
+          "name": "蓝汛",
+          "ratio": 0.47,
+          "code": "CCIH"
+        },
+        {
+          "name": "川大智胜",
+          "ratio": 0.41,
+          "code": "002253"
+        },
+        {
+          "name": "全通教育",
+          "ratio": 0.37,
+          "code": "300359"
+        },
+        {
+          "name": "途牛",
+          "ratio": 0.31,
+          "code": "TOUR"
+        },
+        {
+          "name": "汉威科技",
+          "ratio": 0.31,
+          "code": "300007"
+        },
+        {
+          "name": "浩丰科技",
+          "ratio": 0.21,
+          "code": "300419"
+        },
+        {
+          "name": "上海新阳",
+          "ratio": 0.18,
+          "code": "300236"
+        },
+        {
+          "name": "万里扬",
+          "ratio": 0.14,
+          "code": "002434"
+        },
+        {
+          "name": "同有科技",
+          "ratio": 0.13,
+          "code": "300302"
+        },
+        {
+          "name": "华金资本",
+          "ratio": 0.05,
+          "code": "000532"
+        },
+        {
+          "name": "创意信息",
+          "ratio": 0.04,
+          "code": "300366"
+        }
+      ]
+    },
+    {
+      "date": "2016年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中颖电子",
+          "ratio": 7.28,
+          "code": "300327"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 6.09,
+          "code": "BABA"
+        },
+        {
+          "name": "莱迪思半导体",
+          "ratio": 5.7,
+          "code": "LSCC"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 5.29,
+          "code": "300232"
+        },
+        {
+          "name": "京东",
+          "ratio": 5.19,
+          "code": "JD"
+        },
+        {
+          "name": "携程",
+          "ratio": 4.29,
+          "code": "TCOM"
+        },
+        {
+          "name": "顺网科技",
+          "ratio": 4.17,
+          "code": "300113"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 4.13,
+          "code": "GOOGL"
+        },
+        {
+          "name": "凯撒文化",
+          "ratio": 3.98,
+          "code": "002425"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.98,
+          "code": "00700"
+        }
+      ]
+    },
+    {
+      "date": "2015年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "顺网科技",
+          "ratio": 5.88,
+          "code": "300113"
+        },
+        {
+          "name": "京东",
+          "ratio": 5.63,
+          "code": "JD"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 5.58,
+          "code": "BABA"
+        },
+        {
+          "name": "洲明科技",
+          "ratio": 5.13,
+          "code": "300232"
+        },
+        {
+          "name": "中颖电子",
+          "ratio": 4.82,
+          "code": "300327"
+        },
+        {
+          "name": "莱迪思半导体",
+          "ratio": 4.63,
+          "code": "LSCC"
+        },
+        {
+          "name": "携程",
+          "ratio": 4.0,
+          "code": "TCOM"
+        },
+        {
+          "name": "东方网络",
+          "ratio": 3.61,
+          "code": "002175"
+        },
+        {
+          "name": "凯撒文化",
+          "ratio": 3.48,
+          "code": "002425"
+        },
+        {
+          "name": "绿盟科技",
+          "ratio": 3.38,
+          "code": "300369"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.77,
+          "code": "00700"
+        },
+        {
+          "name": "融捷股份",
+          "ratio": 2.2,
+          "code": "002192"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.19,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.92,
+          "code": "META"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 1.85,
+          "code": "300017"
+        },
+        {
+          "name": "悦航阳光",
+          "ratio": 1.81,
+          "code": "ANTE"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 1.73,
+          "code": "NFLX"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.68,
+          "code": "GOOGL"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 1.67,
+          "code": "00696"
+        },
+        {
+          "name": "台基股份",
+          "ratio": 1.5,
+          "code": "300046"
+        },
+        {
+          "name": "通达股份",
+          "ratio": 1.45,
+          "code": "002560"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 1.34,
+          "code": "00400"
+        },
+        {
+          "name": "网龙",
+          "ratio": 1.32,
+          "code": "00777"
+        },
+        {
+          "name": "长电科技",
+          "ratio": 1.27,
+          "code": "600584"
+        },
+        {
+          "name": "川大智胜",
+          "ratio": 1.24,
+          "code": "002253"
+        },
+        {
+          "name": "易车",
+          "ratio": 1.22,
+          "code": "BITA"
+        },
+        {
+          "name": "瑞丰高材",
+          "ratio": 1.18,
+          "code": "300243"
+        },
+        {
+          "name": "58同城",
+          "ratio": 1.14,
+          "code": "WUBA"
+        },
+        {
+          "name": "浩丰科技",
+          "ratio": 1.01,
+          "code": "300419"
+        },
+        {
+          "name": "华星创业",
+          "ratio": 1.0,
+          "code": "300025"
+        },
+        {
+          "name": "天源迪科",
+          "ratio": 0.97,
+          "code": "300047"
+        },
+        {
+          "name": "高伟达",
+          "ratio": 0.95,
+          "code": "300465"
+        },
+        {
+          "name": "欢瑞世纪",
+          "ratio": 0.81,
+          "code": "000892"
+        },
+        {
+          "name": "乐视退",
+          "ratio": 0.78,
+          "code": "300104"
+        },
+        {
+          "name": "红相股份",
+          "ratio": 0.76,
+          "code": "300427"
+        },
+        {
+          "name": "中国大冶有色金属",
+          "ratio": 0.67,
+          "code": "00661"
+        },
+        {
+          "name": "慧聪集团",
+          "ratio": 0.66,
+          "code": "02280"
+        },
+        {
+          "name": "蓝汛",
+          "ratio": 0.53,
+          "code": "CCIH"
+        },
+        {
+          "name": "众信旅游",
+          "ratio": 0.53,
+          "code": "002707"
+        },
+        {
+          "name": "途牛",
+          "ratio": 0.52,
+          "code": "TOUR"
+        },
+        {
+          "name": "海兰信",
+          "ratio": 0.46,
+          "code": "300065"
+        },
+        {
+          "name": "ST凯撒",
+          "ratio": 0.46,
+          "code": "000796"
+        },
+        {
+          "name": "暴风退",
+          "ratio": 0.44,
+          "code": "300431"
+        },
+        {
+          "name": "京新药业",
+          "ratio": 0.36,
+          "code": "002020"
+        },
+        {
+          "name": "湘邮科技",
+          "ratio": 0.36,
+          "code": "600476"
+        },
+        {
+          "name": "二六三",
+          "ratio": 0.35,
+          "code": "002467"
+        },
+        {
+          "name": "威帝股份",
+          "ratio": 0.34,
+          "code": "603023"
+        },
+        {
+          "name": "上海新阳",
+          "ratio": 0.34,
+          "code": "300236"
+        },
+        {
+          "name": "三联虹普",
+          "ratio": 0.28,
+          "code": "300384"
+        },
+        {
+          "name": "聚美优品",
+          "ratio": 0.27,
+          "code": "JMEI"
+        },
+        {
+          "name": "引力传媒",
+          "ratio": 0.23,
+          "code": "603598"
+        },
+        {
+          "name": "信息发展",
+          "ratio": 0.22,
+          "code": "300469"
+        },
+        {
+          "name": "莱美药业",
+          "ratio": 0.2,
+          "code": "300006"
+        },
+        {
+          "name": "三五互联",
+          "ratio": 0.18,
+          "code": "300051"
+        },
+        {
+          "name": "浪潮软件",
+          "ratio": 0.17,
+          "code": "600756"
+        },
+        {
+          "name": "德赛电池",
+          "ratio": 0.15,
+          "code": "000049"
+        },
+        {
+          "name": "四方精创",
+          "ratio": 0.14,
+          "code": "300468"
+        },
+        {
+          "name": "浩云科技",
+          "ratio": 0.13,
+          "code": "300448"
+        },
+        {
+          "name": "同有科技",
+          "ratio": 0.13,
+          "code": "300302"
+        },
+        {
+          "name": "思美传媒",
+          "ratio": 0.13,
+          "code": "002712"
+        },
+        {
+          "name": "宜通世纪",
+          "ratio": 0.12,
+          "code": "300310"
+        },
+        {
+          "name": "东方通",
+          "ratio": 0.12,
+          "code": "300379"
+        },
+        {
+          "name": "真视通",
+          "ratio": 0.12,
+          "code": "002771"
+        },
+        {
+          "name": "太极实业",
+          "ratio": 0.11,
+          "code": "600667"
+        },
+        {
+          "name": "盛路通信",
+          "ratio": 0.11,
+          "code": "002446"
+        },
+        {
+          "name": "南威软件",
+          "ratio": 0.1,
+          "code": "603636"
+        },
+        {
+          "name": "通化东宝",
+          "ratio": 0.09,
+          "code": "600867"
+        },
+        {
+          "name": "黄河旋风",
+          "ratio": 0.08,
+          "code": "600172"
+        },
+        {
+          "name": "ST奥马",
+          "ratio": 0.08,
+          "code": "002668"
+        },
+        {
+          "name": "创业慧康",
+          "ratio": 0.08,
+          "code": "300451"
+        },
+        {
+          "name": "长春高新",
+          "ratio": 0.08,
+          "code": "000661"
+        },
+        {
+          "name": "神思电子",
+          "ratio": 0.07,
+          "code": "300479"
+        },
+        {
+          "name": "恒华科技",
+          "ratio": 0.07,
+          "code": "300365"
+        },
+        {
+          "name": "创意信息",
+          "ratio": 0.05,
+          "code": "300366"
+        },
+        {
+          "name": "美亚柏科",
+          "ratio": 0.04,
+          "code": "300188"
+        },
+        {
+          "name": "空港股份",
+          "ratio": 0.01,
+          "code": "600463"
+        }
+      ]
+    },
+    {
+      "date": "2015年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴",
+          "ratio": 4.74,
+          "code": "BABA"
+        },
+        {
+          "name": "顺网科技",
+          "ratio": 4.35,
+          "code": "300113"
+        },
+        {
+          "name": "华东医药",
+          "ratio": 4.16,
+          "code": "000963"
+        },
+        {
+          "name": "京东",
+          "ratio": 3.21,
+          "code": "JD"
+        },
+        {
+          "name": "比亚迪",
+          "ratio": 2.44,
+          "code": "002594"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 2.36,
+          "code": "300017"
+        },
+        {
+          "name": "京新药业",
+          "ratio": 2.11,
+          "code": "002020"
+        },
+        {
+          "name": "悦航阳光",
+          "ratio": 2.04,
+          "code": "ANTE"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.94,
+          "code": "AMZN"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.91,
+          "code": "00700"
+        }
+      ]
+    },
+    {
+      "date": "2015年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "暴风退",
+          "ratio": 5.12,
+          "code": "300431"
+        },
+        {
+          "name": "皖通科技",
+          "ratio": 4.77,
+          "code": "002331"
+        },
+        {
+          "name": "乐视退",
+          "ratio": 3.61,
+          "code": "300104"
+        },
+        {
+          "name": "绿盟科技",
+          "ratio": 3.22,
+          "code": "300369"
+        },
+        {
+          "name": "赛轮轮胎",
+          "ratio": 2.59,
+          "code": "601058"
+        },
+        {
+          "name": "上海钢联",
+          "ratio": 2.58,
+          "code": "300226"
+        },
+        {
+          "name": "顺网科技",
+          "ratio": 2.56,
+          "code": "300113"
+        },
+        {
+          "name": "信雅达",
+          "ratio": 2.47,
+          "code": "600571"
+        },
+        {
+          "name": "创业慧康",
+          "ratio": 2.3,
+          "code": "300451"
+        },
+        {
+          "name": "启明星辰",
+          "ratio": 2.07,
+          "code": "002439"
+        },
+        {
+          "name": "东方通",
+          "ratio": 2.06,
+          "code": "300379"
+        },
+        {
+          "name": "百纳千成",
+          "ratio": 2.04,
+          "code": "300291"
+        },
+        {
+          "name": "中科金财",
+          "ratio": 2.03,
+          "code": "002657"
+        },
+        {
+          "name": "赢时胜",
+          "ratio": 1.93,
+          "code": "300377"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.87,
+          "code": "00700"
+        },
+        {
+          "name": "金证股份",
+          "ratio": 1.76,
+          "code": "600446"
+        },
+        {
+          "name": "阳光电源",
+          "ratio": 1.71,
+          "code": "300274"
+        },
+        {
+          "name": "登云股份",
+          "ratio": 1.69,
+          "code": "002715"
+        },
+        {
+          "name": "苏试试验",
+          "ratio": 1.64,
+          "code": "300416"
+        },
+        {
+          "name": "金固股份",
+          "ratio": 1.58,
+          "code": "002488"
+        },
+        {
+          "name": "新开普",
+          "ratio": 1.57,
+          "code": "300248"
+        },
+        {
+          "name": "朗姿股份",
+          "ratio": 1.53,
+          "code": "002612"
+        },
+        {
+          "name": "数知退",
+          "ratio": 1.5,
+          "code": "300038"
+        },
+        {
+          "name": "同有科技",
+          "ratio": 1.48,
+          "code": "300302"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 1.36,
+          "code": "00696"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 1.33,
+          "code": "00400"
+        },
+        {
+          "name": "网龙",
+          "ratio": 1.31,
+          "code": "00777"
+        },
+        {
+          "name": "慧聪集团",
+          "ratio": 1.24,
+          "code": "02280"
+        },
+        {
+          "name": "网宿科技",
+          "ratio": 1.22,
+          "code": "300017"
+        },
+        {
+          "name": "浩丰科技",
+          "ratio": 1.18,
+          "code": "300419"
+        },
+        {
+          "name": "悦航阳光",
+          "ratio": 1.04,
+          "code": "ANTE"
+        },
+        {
+          "name": "天壕环境",
+          "ratio": 0.95,
+          "code": "300332"
+        },
+        {
+          "name": "携程",
+          "ratio": 0.93,
+          "code": "TCOM"
+        },
+        {
+          "name": "智美体育",
+          "ratio": 0.91,
+          "code": "01661"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.91,
+          "code": "YY"
+        },
+        {
+          "name": "奇虎360",
+          "ratio": 0.89,
+          "code": "QIHU"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 0.86,
+          "code": "03888"
+        },
+        {
+          "name": "元征科技",
+          "ratio": 0.84,
+          "code": "02488"
+        },
+        {
+          "name": "京东",
+          "ratio": 0.81,
+          "code": "JD"
+        },
+        {
+          "name": "蓝汛",
+          "ratio": 0.8,
+          "code": "CCIH"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.79,
+          "code": "BABA"
+        },
+        {
+          "name": "酷派集团",
+          "ratio": 0.79,
+          "code": "02369"
+        },
+        {
+          "name": "新浪",
+          "ratio": 0.76,
+          "code": "SINA"
+        },
+        {
+          "name": "58同城",
+          "ratio": 0.73,
+          "code": "WUBA"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 0.64,
+          "code": "00268"
+        },
+        {
+          "name": "微博",
+          "ratio": 0.61,
+          "code": "WB"
+        }
+      ]
+    }
+  ]
+}

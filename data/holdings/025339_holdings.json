@@ -1,0 +1,662 @@
+{
+  "_v": 2,
+  "probed_min_year": 2023,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "闪迪",
+          "ratio": 1.27,
+          "code": "SNDK"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.81,
+          "code": "INTC"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.68,
+          "code": "MRVL"
+        },
+        {
+          "name": "Bloom Energy Corp-A",
+          "ratio": 0.65,
+          "code": "BE"
+        },
+        {
+          "name": "澜起科技",
+          "ratio": 0.61,
+          "code": "06809"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 0.6,
+          "code": "01888"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.56,
+          "code": "AMD"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.54,
+          "code": "MU"
+        },
+        {
+          "name": "CrowdStrike Holdings Inc-A",
+          "ratio": 0.53,
+          "code": "CRWD"
+        },
+        {
+          "name": "金斯瑞生物-一千",
+          "ratio": 0.49,
+          "code": "01548"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "闪迪",
+          "ratio": 1.69,
+          "code": "SNDK"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 1.13,
+          "code": "01888"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.93,
+          "code": "MU"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.75,
+          "code": "INTC"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.72,
+          "code": "MRVL"
+        },
+        {
+          "name": "华虹宏力",
+          "ratio": 0.71,
+          "code": "01347"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.63,
+          "code": "AMD"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.4,
+          "code": "LRCX"
+        },
+        {
+          "name": "太阳诱电",
+          "ratio": 0.38,
+          "code": "6976"
+        },
+        {
+          "name": "澜起科技",
+          "ratio": 0.37,
+          "code": "06809"
+        },
+        {
+          "name": "Arm Holdings plc ADR",
+          "ratio": 0.35,
+          "code": "ARM"
+        },
+        {
+          "name": "ASMPT",
+          "ratio": 0.33,
+          "code": "00522"
+        },
+        {
+          "name": "长飞光纤光缆",
+          "ratio": 0.3,
+          "code": "06869"
+        },
+        {
+          "name": "CrowdStrike Holdings Inc-A",
+          "ratio": 0.3,
+          "code": "CRWD"
+        },
+        {
+          "name": "大金重工",
+          "ratio": 0.29,
+          "code": "01081"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 0.28,
+          "code": "03986"
+        },
+        {
+          "name": "壁仞科技",
+          "ratio": 0.28,
+          "code": "06082"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.28,
+          "code": "QCOM"
+        },
+        {
+          "name": "天数智芯",
+          "ratio": 0.28,
+          "code": "09903"
+        },
+        {
+          "name": "Lumentum Holdings Inc",
+          "ratio": 0.26,
+          "code": "LITE"
+        },
+        {
+          "name": "台积电",
+          "ratio": 0.25,
+          "code": "TSM"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.25,
+          "code": "AMZN"
+        },
+        {
+          "name": "五矿资源",
+          "ratio": 0.23,
+          "code": "01208"
+        },
+        {
+          "name": "中远海能",
+          "ratio": 0.23,
+          "code": "01138"
+        },
+        {
+          "name": "灵宝黄金",
+          "ratio": 0.21,
+          "code": "03330"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.19,
+          "code": "GOOGL"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.16,
+          "code": "09961"
+        },
+        {
+          "name": "顺丰同城",
+          "ratio": 0.15,
+          "code": "09699"
+        },
+        {
+          "name": "金风科技",
+          "ratio": 0.15,
+          "code": "02208"
+        },
+        {
+          "name": "钧达股份",
+          "ratio": 0.13,
+          "code": "02865"
+        },
+        {
+          "name": "华泰证券",
+          "ratio": 0.13,
+          "code": "06886"
+        },
+        {
+          "name": "Robinhood Markets Inc-A",
+          "ratio": 0.12,
+          "code": "HOOD"
+        },
+        {
+          "name": "佳鑫国际资源",
+          "ratio": 0.11,
+          "code": "03858"
+        },
+        {
+          "name": "Centrus Energy Corp-A",
+          "ratio": 0.09,
+          "code": "LEU"
+        },
+        {
+          "name": "龙蟠科技",
+          "ratio": 0.07,
+          "code": "02465"
+        },
+        {
+          "name": "万国黄金集团",
+          "ratio": 0.05,
+          "code": "03939"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.05,
+          "code": "AAPL"
+        },
+        {
+          "name": "Coinbase Global Inc-A",
+          "ratio": 0.03,
+          "code": "COIN"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.02,
+          "code": "NVDA"
+        },
+        {
+          "name": "Reddit Inc-A",
+          "ratio": 0.02,
+          "code": "RDDT"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.02,
+          "code": "09992"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.01,
+          "code": "09988"
+        },
+        {
+          "name": "极兔速递-W",
+          "ratio": 0.01,
+          "code": "01519"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.01,
+          "code": "AVGO"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.01,
+          "code": "MSFT"
+        },
+        {
+          "name": "SharpLink Inc",
+          "ratio": 0.01,
+          "code": "SBET"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 0.01,
+          "code": "00981"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "闪迪",
+          "ratio": 0.59,
+          "code": "SNDK"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.5,
+          "code": "01088"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.49,
+          "code": "00883"
+        },
+        {
+          "name": "中远海能",
+          "ratio": 0.47,
+          "code": "01138"
+        },
+        {
+          "name": "灵宝黄金",
+          "ratio": 0.43,
+          "code": "03330"
+        },
+        {
+          "name": "金风科技",
+          "ratio": 0.36,
+          "code": "02208"
+        },
+        {
+          "name": "Arm Holdings plc ADR",
+          "ratio": 0.35,
+          "code": "ARM"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.35,
+          "code": "AVGO"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.34,
+          "code": "MU"
+        },
+        {
+          "name": "赣锋锂业",
+          "ratio": 0.33,
+          "code": "01772"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "谷歌-A",
+          "ratio": 0.48,
+          "code": "GOOGL"
+        },
+        {
+          "name": "五矿资源",
+          "ratio": 0.47,
+          "code": "01208"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.43,
+          "code": "MU"
+        },
+        {
+          "name": "台积电",
+          "ratio": 0.41,
+          "code": "TSM"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.41,
+          "code": "AVGO"
+        },
+        {
+          "name": "中国宏桥",
+          "ratio": 0.41,
+          "code": "01378"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.4,
+          "code": "NVDA"
+        },
+        {
+          "name": "招金矿业",
+          "ratio": 0.4,
+          "code": "01818"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 0.39,
+          "code": "SNDK"
+        },
+        {
+          "name": "万国黄金集团",
+          "ratio": 0.37,
+          "code": "03939"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.36,
+          "code": "09988"
+        },
+        {
+          "name": "金风科技",
+          "ratio": 0.36,
+          "code": "02208"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.35,
+          "code": "AMD"
+        },
+        {
+          "name": "Reddit Inc-A",
+          "ratio": 0.3,
+          "code": "RDDT"
+        },
+        {
+          "name": "CrowdStrike Holdings Inc-A",
+          "ratio": 0.29,
+          "code": "CRWD"
+        },
+        {
+          "name": "Snowflake Inc",
+          "ratio": 0.24,
+          "code": "SNOW"
+        },
+        {
+          "name": "莱纳建筑-A",
+          "ratio": 0.23,
+          "code": "LEN"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.2,
+          "code": "QCOM"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.19,
+          "code": "AAPL"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.18,
+          "code": "09961"
+        },
+        {
+          "name": "Robinhood Markets Inc-A",
+          "ratio": 0.18,
+          "code": "HOOD"
+        },
+        {
+          "name": "霍顿房屋",
+          "ratio": 0.17,
+          "code": "DHI"
+        },
+        {
+          "name": "Centrus Energy Corp-A",
+          "ratio": 0.17,
+          "code": "LEU"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.15,
+          "code": "MSFT"
+        },
+        {
+          "name": "华虹半导体",
+          "ratio": 0.15,
+          "code": "01347"
+        },
+        {
+          "name": "极兔速递-W",
+          "ratio": 0.13,
+          "code": "01519"
+        },
+        {
+          "name": "中国太平",
+          "ratio": 0.12,
+          "code": "00966"
+        },
+        {
+          "name": "融创中国",
+          "ratio": 0.11,
+          "code": "01918"
+        },
+        {
+          "name": "力勤资源",
+          "ratio": 0.1,
+          "code": "02245"
+        },
+        {
+          "name": "遇见小面",
+          "ratio": 0.1,
+          "code": "02408"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 0.09,
+          "code": "01810"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 0.09,
+          "code": "09626"
+        },
+        {
+          "name": "MONGOL MINING",
+          "ratio": 0.09,
+          "code": "00975"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.07,
+          "code": "09992"
+        },
+        {
+          "name": "连连数字",
+          "ratio": 0.06,
+          "code": "02598"
+        },
+        {
+          "name": "上海复旦",
+          "ratio": 0.06,
+          "code": "01385"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 0.06,
+          "code": "09888"
+        },
+        {
+          "name": "Coinbase Global Inc-A",
+          "ratio": 0.06,
+          "code": "COIN"
+        },
+        {
+          "name": "中国龙工",
+          "ratio": 0.05,
+          "code": "03339"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 0.05,
+          "code": "01888"
+        },
+        {
+          "name": "世纪互联",
+          "ratio": 0.05,
+          "code": "VNET"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 0.05,
+          "code": "02268"
+        },
+        {
+          "name": "汇聚科技",
+          "ratio": 0.05,
+          "code": "01729"
+        },
+        {
+          "name": "金力永磁",
+          "ratio": 0.04,
+          "code": "06680"
+        },
+        {
+          "name": "维立志博-B",
+          "ratio": 0.04,
+          "code": "09887"
+        },
+        {
+          "name": "和铂医药-B",
+          "ratio": 0.04,
+          "code": "02142"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 0.04,
+          "code": "00763"
+        },
+        {
+          "name": "SharpLink Inc",
+          "ratio": 0.02,
+          "code": "SBET"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 0.01,
+          "code": "00981"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.6,
+          "code": "09988"
+        },
+        {
+          "name": "招金矿业",
+          "ratio": 0.53,
+          "code": "01818"
+        },
+        {
+          "name": "五矿资源",
+          "ratio": 0.42,
+          "code": "01208"
+        },
+        {
+          "name": "金风科技",
+          "ratio": 0.38,
+          "code": "02208"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.36,
+          "code": "09961"
+        },
+        {
+          "name": "莱纳建筑-A",
+          "ratio": 0.33,
+          "code": "LEN"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.33,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.32,
+          "code": "AAPL"
+        },
+        {
+          "name": "Snowflake Inc",
+          "ratio": 0.32,
+          "code": "SNOW"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.31,
+          "code": "GOOGL"
+        }
+      ]
+    }
+  ]
+}

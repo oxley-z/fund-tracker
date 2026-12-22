@@ -1,0 +1,67 @@
+{
+  "_v": 2,
+  "probed_min_year": 2024,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 1.37,
+          "code": "AAPL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.35,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.28,
+          "code": "MSFT"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.7,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.68,
+          "code": "GOOGL"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.63,
+          "code": "GOOG"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.56,
+          "code": "AVGO"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.53,
+          "code": "MU"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.44,
+          "code": "AMD"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.28,
+          "code": "INTC"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 0.19,
+          "code": "PLTR"
+        }
+      ]
+    }
+  ]
+}

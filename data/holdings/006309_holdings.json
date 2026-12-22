@@ -1,0 +1,6472 @@
+{
+  "_v": 2,
+  "probed_min_year": 2016,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 9.88,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 6.8,
+          "code": "GOOGL"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 5.02,
+          "code": "HD"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.0,
+          "code": "MSFT"
+        },
+        {
+          "name": "开市客",
+          "ratio": 4.86,
+          "code": "COST"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 4.75,
+          "code": "META"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 4.3,
+          "code": "KO"
+        },
+        {
+          "name": "菲利普莫里斯国际",
+          "ratio": 3.46,
+          "code": "PM"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.45,
+          "code": "PDD"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 3.18,
+          "code": "MCD"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 3.17,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 9.72,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 6.7,
+          "code": "GOOGL"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 5.32,
+          "code": "HD"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 4.86,
+          "code": "WMT"
+        },
+        {
+          "name": "开市客",
+          "ratio": 4.32,
+          "code": "COST"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 3.81,
+          "code": "BTI"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 3.53,
+          "code": "MCD"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 3.27,
+          "code": "RACE"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 3.11,
+          "code": "KO"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.8,
+          "code": "META"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 2.65,
+          "code": "INTC"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 2.61,
+          "code": "GOOG"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.29,
+          "code": "TSM"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 2.17,
+          "code": "00981"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 1.93,
+          "code": "MU"
+        },
+        {
+          "name": "高通",
+          "ratio": 1.79,
+          "code": "QCOM"
+        },
+        {
+          "name": "GE Vernova Inc",
+          "ratio": 1.69,
+          "code": "GEV"
+        },
+        {
+          "name": "新秀丽",
+          "ratio": 1.56,
+          "code": "01910"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 1.35,
+          "code": "PG"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 1.12,
+          "code": "ASML"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 1.06,
+          "code": "TJX"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 1.01,
+          "code": "PDD"
+        },
+        {
+          "name": "亚朵",
+          "ratio": 0.94,
+          "code": "ATAT"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.88,
+          "code": "MRVL"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.7,
+          "code": "DECK"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.67,
+          "code": "03750"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.66,
+          "code": "LLY"
+        },
+        {
+          "name": "金浔资源",
+          "ratio": 0.58,
+          "code": "03636"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.58,
+          "code": "00883"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 0.56,
+          "code": "HLT"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.55,
+          "code": "BABA"
+        },
+        {
+          "name": "中远海能",
+          "ratio": 0.55,
+          "code": "01138"
+        },
+        {
+          "name": "聚水潭",
+          "ratio": 0.54,
+          "code": "06687"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 0.51,
+          "code": "02120"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 0.49,
+          "code": "09987"
+        },
+        {
+          "name": "鸣鸣很忙",
+          "ratio": 0.48,
+          "code": "01768"
+        },
+        {
+          "name": "银河娱乐",
+          "ratio": 0.45,
+          "code": "00027"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 0.45,
+          "code": "00291"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.37,
+          "code": "MSFT"
+        },
+        {
+          "name": "西锐",
+          "ratio": 0.37,
+          "code": "02507"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 0.35,
+          "code": "CFR"
+        },
+        {
+          "name": "喜力(ADR)",
+          "ratio": 0.32,
+          "code": "HEINY"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.29,
+          "code": "NFLX"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 0.25,
+          "code": "DEO"
+        },
+        {
+          "name": "开云集团（Kering）",
+          "ratio": 0.23,
+          "code": "KER"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.15,
+          "code": "03968"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 0.07,
+          "code": "RCL"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.06,
+          "code": "V"
+        },
+        {
+          "name": "林清轩",
+          "ratio": 0.05,
+          "code": "02657"
+        },
+        {
+          "name": "新思科技",
+          "ratio": 0.05,
+          "code": "SNPS"
+        },
+        {
+          "name": "创新实业",
+          "ratio": 0.04,
+          "code": "02788"
+        },
+        {
+          "name": "非凡领越",
+          "ratio": 0.04,
+          "code": "00933"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.02,
+          "code": "SBUX"
+        },
+        {
+          "name": "克里斯汀·迪奥",
+          "ratio": 0.01,
+          "code": "CDI"
+        },
+        {
+          "name": "腾讯音乐",
+          "ratio": 0.01,
+          "code": "TME"
+        },
+        {
+          "name": "Moncler SpA",
+          "ratio": 0.01,
+          "code": "MONCIM"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英美烟草",
+          "ratio": 7.08,
+          "code": "BTI"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 5.53,
+          "code": "GOOGL"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 4.92,
+          "code": "HD"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 4.23,
+          "code": "KO"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.6,
+          "code": "BABA"
+        },
+        {
+          "name": "李宁",
+          "ratio": 3.29,
+          "code": "02331"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 3.26,
+          "code": "RACE"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.18,
+          "code": "COST"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 3.17,
+          "code": "MCD"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 3.1,
+          "code": "TJX"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 2.33,
+          "code": "09988"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.54,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "谷歌-A",
+          "ratio": 7.37,
+          "code": "GOOGL"
+        },
+        {
+          "name": "紫金黄金国际",
+          "ratio": 5.39,
+          "code": "02259"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 5.08,
+          "code": "HD"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 4.58,
+          "code": "BTI"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.91,
+          "code": "AMZN"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 3.62,
+          "code": "RACE"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.33,
+          "code": "BABA"
+        },
+        {
+          "name": "耐克",
+          "ratio": 3.27,
+          "code": "NKE"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 2.85,
+          "code": "09961"
+        },
+        {
+          "name": "万物新生",
+          "ratio": 2.56,
+          "code": "RERE"
+        },
+        {
+          "name": "新思科技",
+          "ratio": 2.49,
+          "code": "SNPS"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.42,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 2.38,
+          "code": "GOOG"
+        },
+        {
+          "name": "徽商银行",
+          "ratio": 2.15,
+          "code": "03698"
+        },
+        {
+          "name": "西锐",
+          "ratio": 1.94,
+          "code": "02507"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 1.92,
+          "code": "CFR"
+        },
+        {
+          "name": "劳氏",
+          "ratio": 1.77,
+          "code": "LOW"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 1.76,
+          "code": "PDD"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 1.53,
+          "code": "09606"
+        },
+        {
+          "name": "开市客",
+          "ratio": 1.38,
+          "code": "COST"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 1.26,
+          "code": "01913"
+        },
+        {
+          "name": "十月稻田",
+          "ratio": 1.16,
+          "code": "09676"
+        },
+        {
+          "name": "聚水潭",
+          "ratio": 1.08,
+          "code": "06687"
+        },
+        {
+          "name": "携程",
+          "ratio": 1.05,
+          "code": "TCOM"
+        },
+        {
+          "name": "绿茶集团",
+          "ratio": 1.03,
+          "code": "06831"
+        },
+        {
+          "name": "威富",
+          "ratio": 0.59,
+          "code": "VFC"
+        },
+        {
+          "name": "中远海运国际",
+          "ratio": 0.59,
+          "code": "00517"
+        },
+        {
+          "name": "亚玛芬体育",
+          "ratio": 0.56,
+          "code": "AS"
+        },
+        {
+          "name": "Booking Holdings",
+          "ratio": 0.56,
+          "code": "BKNG"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.53,
+          "code": "DECK"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 0.51,
+          "code": "02120"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.43,
+          "code": "AAPL"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 0.42,
+          "code": "FUTU"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.39,
+          "code": "HTHT"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 0.38,
+          "code": "HLT"
+        },
+        {
+          "name": "喜力(ADR)",
+          "ratio": 0.24,
+          "code": "HEINY"
+        },
+        {
+          "name": "开云集团（Kering）",
+          "ratio": 0.23,
+          "code": "KER"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 0.21,
+          "code": "DEO"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 0.14,
+          "code": "PG"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.05,
+          "code": "V"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.04,
+          "code": "MC"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 0.01,
+          "code": "RMS"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.01,
+          "code": "SBUX"
+        },
+        {
+          "name": "克里斯汀·迪奥",
+          "ratio": 0.01,
+          "code": "CDI"
+        },
+        {
+          "name": "Moncler SpA",
+          "ratio": 0.01,
+          "code": "MONCIM"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 9.19,
+          "code": "AMZN"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 6.75,
+          "code": "BTI"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.87,
+          "code": "09988"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 4.28,
+          "code": "HD"
+        },
+        {
+          "name": "紫金黄金国际",
+          "ratio": 3.95,
+          "code": "02259"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.81,
+          "code": "BABA"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 3.62,
+          "code": "09606"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 3.5,
+          "code": "CFR"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.28,
+          "code": "COST"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 3.23,
+          "code": "RCL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.22,
+          "code": "META"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 9.75,
+          "code": "AMZN"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 6.77,
+          "code": "09992"
+        },
+        {
+          "name": "老铺黄金",
+          "ratio": 5.38,
+          "code": "06181"
+        },
+        {
+          "name": "亚玛芬体育",
+          "ratio": 3.63,
+          "code": "AS"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.63,
+          "code": "HD"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 3.56,
+          "code": "RCL"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.48,
+          "code": "RMS"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.37,
+          "code": "META"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.3,
+          "code": "COST"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 3.11,
+          "code": "BTI"
+        },
+        {
+          "name": "Tapestry Inc",
+          "ratio": 2.37,
+          "code": "TPR"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 2.29,
+          "code": "01913"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.2,
+          "code": "03690"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 1.88,
+          "code": "09606"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 1.55,
+          "code": "01769"
+        },
+        {
+          "name": "思摩尔国际",
+          "ratio": 1.46,
+          "code": "06969"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 1.31,
+          "code": "CMG"
+        },
+        {
+          "name": "劳氏",
+          "ratio": 1.22,
+          "code": "LOW"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 1.11,
+          "code": "09961"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 1.04,
+          "code": "09987"
+        },
+        {
+          "name": "周大福",
+          "ratio": 1.02,
+          "code": "01929"
+        },
+        {
+          "name": "安踏体育",
+          "ratio": 0.96,
+          "code": "02020"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.91,
+          "code": "00700"
+        },
+        {
+          "name": "耐克",
+          "ratio": 0.85,
+          "code": "NKE"
+        },
+        {
+          "name": "阿迪达斯(ADR)",
+          "ratio": 0.82,
+          "code": "ADDYY"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 0.8,
+          "code": "06690"
+        },
+        {
+          "name": "卓越教育集团",
+          "ratio": 0.71,
+          "code": "03978"
+        },
+        {
+          "name": "锅圈",
+          "ratio": 0.71,
+          "code": "02517"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.7,
+          "code": "09988"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 0.68,
+          "code": "TJX"
+        },
+        {
+          "name": "毛戈平",
+          "ratio": 0.59,
+          "code": "01318"
+        },
+        {
+          "name": "西锐",
+          "ratio": 0.59,
+          "code": "02507"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 0.57,
+          "code": "09626"
+        },
+        {
+          "name": "蜜雪集团",
+          "ratio": 0.52,
+          "code": "02097"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.51,
+          "code": "NFLX"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 0.46,
+          "code": "DEO"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 0.46,
+          "code": "01928"
+        },
+        {
+          "name": "大麦娱乐",
+          "ratio": 0.45,
+          "code": "01060"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.45,
+          "code": "DECK"
+        },
+        {
+          "name": "喜力(ADR)",
+          "ratio": 0.44,
+          "code": "HEINY"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 0.44,
+          "code": "02120"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.38,
+          "code": "HTHT"
+        },
+        {
+          "name": "迅雷",
+          "ratio": 0.34,
+          "code": "XNET"
+        },
+        {
+          "name": "威富",
+          "ratio": 0.33,
+          "code": "VFC"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 0.3,
+          "code": "CFR"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 0.3,
+          "code": "HLT"
+        },
+        {
+          "name": "卡罗特",
+          "ratio": 0.29,
+          "code": "02549"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 0.29,
+          "code": "RACE"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 0.29,
+          "code": "02423"
+        },
+        {
+          "name": "波司登",
+          "ratio": 0.28,
+          "code": "03998"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.28,
+          "code": "AAPL"
+        },
+        {
+          "name": "九兴控股",
+          "ratio": 0.26,
+          "code": "01836"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 0.25,
+          "code": "01179"
+        },
+        {
+          "name": "潼关黄金",
+          "ratio": 0.24,
+          "code": "00340"
+        },
+        {
+          "name": "星座品牌-A",
+          "ratio": 0.24,
+          "code": "STZ"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 0.23,
+          "code": "LULU"
+        },
+        {
+          "name": "霸王茶姬",
+          "ratio": 0.23,
+          "code": "CHA"
+        },
+        {
+          "name": "京东方精电",
+          "ratio": 0.22,
+          "code": "00710"
+        },
+        {
+          "name": "361度",
+          "ratio": 0.16,
+          "code": "01361"
+        },
+        {
+          "name": "开云集团（Kering）",
+          "ratio": 0.12,
+          "code": "KER"
+        },
+        {
+          "name": "江南布衣",
+          "ratio": 0.09,
+          "code": "03306"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.05,
+          "code": "09618"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.04,
+          "code": "V"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.02,
+          "code": "MC"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.01,
+          "code": "SBUX"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 0.01,
+          "code": "PG"
+        },
+        {
+          "name": "上美股份",
+          "ratio": 0.01,
+          "code": "02145"
+        },
+        {
+          "name": "克里斯汀·迪奥",
+          "ratio": 0.01,
+          "code": "CDI"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 9.82,
+          "code": "AMZN"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.56,
+          "code": "00700"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 5.94,
+          "code": "HD"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.91,
+          "code": "RMS"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.8,
+          "code": "AAPL"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.61,
+          "code": "COST"
+        },
+        {
+          "name": "亚玛芬体育",
+          "ratio": 3.54,
+          "code": "AS"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 3.42,
+          "code": "PG"
+        },
+        {
+          "name": "毛戈平",
+          "ratio": 3.24,
+          "code": "01318"
+        },
+        {
+          "name": "安踏体育",
+          "ratio": 2.7,
+          "code": "02020"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 10.22,
+          "code": "AMZN"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 5.38,
+          "code": "HD"
+        },
+        {
+          "name": "苹果",
+          "ratio": 4.97,
+          "code": "AAPL"
+        },
+        {
+          "name": "亚玛芬体育",
+          "ratio": 4.05,
+          "code": "AS"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 3.76,
+          "code": "CMG"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.57,
+          "code": "COST"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.39,
+          "code": "RMS"
+        },
+        {
+          "name": "毛戈平",
+          "ratio": 3.33,
+          "code": "01318"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 3.22,
+          "code": "ONON"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.12,
+          "code": "TSLA"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.76,
+          "code": "TSM"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.7,
+          "code": "00700"
+        },
+        {
+          "name": "阿迪达斯(ADR)",
+          "ratio": 2.58,
+          "code": "ADDYY"
+        },
+        {
+          "name": "劳氏",
+          "ratio": 2.56,
+          "code": "LOW"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 2.5,
+          "code": "RCL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.47,
+          "code": "META"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 2.46,
+          "code": "09988"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 2.33,
+          "code": "CFR"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 2.09,
+          "code": "WMT"
+        },
+        {
+          "name": "Booking Holdings",
+          "ratio": 2.04,
+          "code": "BKNG"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 2.02,
+          "code": "HLT"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 1.94,
+          "code": "01913"
+        },
+        {
+          "name": "耐克",
+          "ratio": 1.48,
+          "code": "NKE"
+        },
+        {
+          "name": "威富",
+          "ratio": 1.37,
+          "code": "VFC"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.22,
+          "code": "MSFT"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 1.16,
+          "code": "KO"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 0.94,
+          "code": "02120"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 0.76,
+          "code": "RACE"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 0.7,
+          "code": "PG"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 0.69,
+          "code": "MCD"
+        },
+        {
+          "name": "百事",
+          "ratio": 0.66,
+          "code": "PEP"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 0.64,
+          "code": "TJX"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 0.56,
+          "code": "DEO"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 0.55,
+          "code": "01773"
+        },
+        {
+          "name": "达美乐比萨",
+          "ratio": 0.54,
+          "code": "DPZ"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.51,
+          "code": "09618"
+        },
+        {
+          "name": "卡罗特",
+          "ratio": 0.48,
+          "code": "02549"
+        },
+        {
+          "name": "嘉年华邮轮",
+          "ratio": 0.43,
+          "code": "CCL"
+        },
+        {
+          "name": "Affirm Holdings Inc-A",
+          "ratio": 0.36,
+          "code": "AFRM"
+        },
+        {
+          "name": "喜力(ADR)",
+          "ratio": 0.34,
+          "code": "HEINY"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.33,
+          "code": "NFLX"
+        },
+        {
+          "name": "哈莫尼黄金",
+          "ratio": 0.31,
+          "code": "HMY"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 0.29,
+          "code": "02423"
+        },
+        {
+          "name": "维京游轮",
+          "ratio": 0.28,
+          "code": "VIK"
+        },
+        {
+          "name": "Snowflake Inc",
+          "ratio": 0.27,
+          "code": "SNOW"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.26,
+          "code": "MC"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 0.24,
+          "code": "DASH"
+        },
+        {
+          "name": "Wayfair Inc-A",
+          "ratio": 0.24,
+          "code": "W"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 0.24,
+          "code": "01179"
+        },
+        {
+          "name": "特步国际",
+          "ratio": 0.23,
+          "code": "01368"
+        },
+        {
+          "name": "中国黄金国际",
+          "ratio": 0.19,
+          "code": "02099"
+        },
+        {
+          "name": "理想汽车-W",
+          "ratio": 0.19,
+          "code": "02015"
+        },
+        {
+          "name": "塔吉特",
+          "ratio": 0.18,
+          "code": "TGT"
+        },
+        {
+          "name": "固特异轮胎橡胶",
+          "ratio": 0.16,
+          "code": "GT"
+        },
+        {
+          "name": "斯凯奇",
+          "ratio": 0.14,
+          "code": "SKX"
+        },
+        {
+          "name": "开云集团（Kering）",
+          "ratio": 0.13,
+          "code": "KER"
+        },
+        {
+          "name": "赫兹租车",
+          "ratio": 0.12,
+          "code": "HTZ"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 0.12,
+          "code": "FUTU"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.1,
+          "code": "GOOG"
+        },
+        {
+          "name": "卫龙美味",
+          "ratio": 0.1,
+          "code": "09985"
+        },
+        {
+          "name": "多邻国",
+          "ratio": 0.1,
+          "code": "DUOL"
+        },
+        {
+          "name": "江南布衣",
+          "ratio": 0.09,
+          "code": "03306"
+        },
+        {
+          "name": "雅诗兰黛",
+          "ratio": 0.07,
+          "code": "EL"
+        },
+        {
+          "name": "迪士尼",
+          "ratio": 0.05,
+          "code": "DIS"
+        },
+        {
+          "name": "德州公路酒吧",
+          "ratio": 0.05,
+          "code": "TXRH"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 0.04,
+          "code": "01769"
+        },
+        {
+          "name": "凯悦酒店",
+          "ratio": 0.04,
+          "code": "H"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.03,
+          "code": "V"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.03,
+          "code": "DECK"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.02,
+          "code": "AVGO"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.01,
+          "code": "03690"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.01,
+          "code": "SBUX"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.01,
+          "code": "HTHT"
+        },
+        {
+          "name": "克里斯汀·迪奥",
+          "ratio": 0.01,
+          "code": "CDI"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 8.57,
+          "code": "AMZN"
+        },
+        {
+          "name": "苹果",
+          "ratio": 5.05,
+          "code": "AAPL"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 4.98,
+          "code": "HD"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 4.04,
+          "code": "PG"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.95,
+          "code": "RMS"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 3.76,
+          "code": "CMG"
+        },
+        {
+          "name": "阿迪达斯(ADR)",
+          "ratio": 3.64,
+          "code": "ADDYY"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.59,
+          "code": "COST"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 2.93,
+          "code": "ONON"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 2.8,
+          "code": "CFR"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 8.93,
+          "code": "AMZN"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 4.89,
+          "code": "PG"
+        },
+        {
+          "name": "苹果",
+          "ratio": 4.88,
+          "code": "AAPL"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 4.17,
+          "code": "RMS"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 4.08,
+          "code": "CMG"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.79,
+          "code": "COST"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 3.43,
+          "code": "ONON"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.29,
+          "code": "HD"
+        },
+        {
+          "name": "阿迪达斯(ADR)",
+          "ratio": 3.07,
+          "code": "ADDYY"
+        },
+        {
+          "name": "Moncler股份有限公司",
+          "ratio": 2.91,
+          "code": "MONCIM"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.74,
+          "code": "TSM"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 2.72,
+          "code": "06990"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.63,
+          "code": "META"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.58,
+          "code": "TSLA"
+        },
+        {
+          "name": "新东方",
+          "ratio": 2.46,
+          "code": "EDU"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 2.4,
+          "code": "01913"
+        },
+        {
+          "name": "劳氏",
+          "ratio": 2.2,
+          "code": "LOW"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 1.86,
+          "code": "CFR"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 1.82,
+          "code": "NFLX"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 1.74,
+          "code": "BABA"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 1.73,
+          "code": "RCL"
+        },
+        {
+          "name": "达美乐比萨",
+          "ratio": 1.59,
+          "code": "DPZ"
+        },
+        {
+          "name": "耐克",
+          "ratio": 1.56,
+          "code": "NKE"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 1.09,
+          "code": "02120"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.03,
+          "code": "00700"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 1.02,
+          "code": "HLT"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 1.0,
+          "code": "MU"
+        },
+        {
+          "name": "亚玛芬体育",
+          "ratio": 0.94,
+          "code": "AS"
+        },
+        {
+          "name": "好未来",
+          "ratio": 0.93,
+          "code": "TAL"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 0.84,
+          "code": "MCD"
+        },
+        {
+          "name": "Booking Holdings",
+          "ratio": 0.82,
+          "code": "BKNG"
+        },
+        {
+          "name": "迪士尼",
+          "ratio": 0.8,
+          "code": "DIS"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 0.76,
+          "code": "01773"
+        },
+        {
+          "name": "喜力(ADR)",
+          "ratio": 0.71,
+          "code": "HEINY"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 0.65,
+          "code": "RACE"
+        },
+        {
+          "name": "塔吉特",
+          "ratio": 0.61,
+          "code": "TGT"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.36,
+          "code": "MC"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 0.35,
+          "code": "LULU"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.3,
+          "code": "NVDA"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.26,
+          "code": "SBUX"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 0.22,
+          "code": "DEO"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 0.19,
+          "code": "KO"
+        },
+        {
+          "name": "开云集团（Kering）",
+          "ratio": 0.17,
+          "code": "KER"
+        },
+        {
+          "name": "嘉年华邮轮",
+          "ratio": 0.15,
+          "code": "CCL"
+        },
+        {
+          "name": "ZIM Integrated Shipping Services Ltd",
+          "ratio": 0.15,
+          "code": "ZIM"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.15,
+          "code": "OR"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 0.14,
+          "code": "DASH"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 0.1,
+          "code": "TJX"
+        },
+        {
+          "name": "泉峰控股",
+          "ratio": 0.1,
+          "code": "02285"
+        },
+        {
+          "name": "PVH Corp",
+          "ratio": 0.09,
+          "code": "PVH"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 0.09,
+          "code": "NESN"
+        },
+        {
+          "name": "卫龙美味",
+          "ratio": 0.07,
+          "code": "09985"
+        },
+        {
+          "name": "江南布衣",
+          "ratio": 0.07,
+          "code": "03306"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 0.05,
+          "code": "WMT"
+        },
+        {
+          "name": "德州公路酒吧",
+          "ratio": 0.04,
+          "code": "TXRH"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 0.03,
+          "code": "01769"
+        },
+        {
+          "name": "凯悦酒店",
+          "ratio": 0.03,
+          "code": "H"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.03,
+          "code": "MSFT"
+        },
+        {
+          "name": "百事",
+          "ratio": 0.03,
+          "code": "PEP"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.02,
+          "code": "V"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.02,
+          "code": "DECK"
+        },
+        {
+          "name": "克里斯汀·迪奥",
+          "ratio": 0.01,
+          "code": "CDI"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.01,
+          "code": "HTHT"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 8.37,
+          "code": "AMZN"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 4.33,
+          "code": "RMS"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 4.06,
+          "code": "CMG"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 3.84,
+          "code": "PG"
+        },
+        {
+          "name": "阿迪达斯(ADR)",
+          "ratio": 3.25,
+          "code": "ADDYY"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.14,
+          "code": "HD"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 3.03,
+          "code": "ONON"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.01,
+          "code": "COST"
+        },
+        {
+          "name": "Moncler股份有限公司",
+          "ratio": 2.88,
+          "code": "MONCIM"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.85,
+          "code": "TSLA"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 8.19,
+          "code": "AMZN"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 5.6,
+          "code": "TSLA"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 3.89,
+          "code": "PG"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.72,
+          "code": "RMS"
+        },
+        {
+          "name": "耐克",
+          "ratio": 3.66,
+          "code": "NKE"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.28,
+          "code": "HD"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 3.22,
+          "code": "CMG"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.14,
+          "code": "COST"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 3.11,
+          "code": "ONON"
+        },
+        {
+          "name": "Moncler股份有限公司",
+          "ratio": 2.86,
+          "code": "MONCIM"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 2.76,
+          "code": "WMT"
+        },
+        {
+          "name": "达乐",
+          "ratio": 2.63,
+          "code": "DG"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 2.47,
+          "code": "CFR"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 2.42,
+          "code": "06990"
+        },
+        {
+          "name": "劳氏",
+          "ratio": 2.36,
+          "code": "LOW"
+        },
+        {
+          "name": "可口可乐",
+          "ratio": 2.19,
+          "code": "KO"
+        },
+        {
+          "name": "Academy Sports and Outdoors Inc",
+          "ratio": 1.61,
+          "code": "ASO"
+        },
+        {
+          "name": "北极星",
+          "ratio": 1.57,
+          "code": "PII"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 1.45,
+          "code": "01610"
+        },
+        {
+          "name": "ULTA美妆",
+          "ratio": 1.45,
+          "code": "ULTA"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 1.42,
+          "code": "02120"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 1.28,
+          "code": "NESN"
+        },
+        {
+          "name": "塔吉特",
+          "ratio": 1.15,
+          "code": "TGT"
+        },
+        {
+          "name": "喜力(ADR)",
+          "ratio": 1.08,
+          "code": "HEINY"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 1.08,
+          "code": "MCD"
+        },
+        {
+          "name": "百事",
+          "ratio": 1.07,
+          "code": "PEP"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.98,
+          "code": "DECK"
+        },
+        {
+          "name": "迪士尼",
+          "ratio": 0.95,
+          "code": "DIS"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.89,
+          "code": "NFLX"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 0.88,
+          "code": "DEO"
+        },
+        {
+          "name": "吉登运动服",
+          "ratio": 0.85,
+          "code": "GIL"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.81,
+          "code": "SBUX"
+        },
+        {
+          "name": "DavideCampari米兰股份公司",
+          "ratio": 0.8,
+          "code": "CPRIM"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 0.74,
+          "code": "RCL"
+        },
+        {
+          "name": "Bath & Body Works Inc",
+          "ratio": 0.73,
+          "code": "BBWI"
+        },
+        {
+          "name": "美元树",
+          "ratio": 0.72,
+          "code": "DLTR"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 0.7,
+          "code": "01913"
+        },
+        {
+          "name": "达美乐比萨",
+          "ratio": 0.68,
+          "code": "DPZ"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 0.68,
+          "code": "02256"
+        },
+        {
+          "name": "卡骆驰",
+          "ratio": 0.64,
+          "code": "CROX"
+        },
+        {
+          "name": "斯凯奇",
+          "ratio": 0.57,
+          "code": "SKX"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 0.54,
+          "code": "IQ"
+        },
+        {
+          "name": "泰森食品",
+          "ratio": 0.53,
+          "code": "TSN"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.51,
+          "code": "MSFT"
+        },
+        {
+          "name": "法拉利",
+          "ratio": 0.5,
+          "code": "RACE"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 0.5,
+          "code": "HLT"
+        },
+        {
+          "name": "嘉年华邮轮",
+          "ratio": 0.48,
+          "code": "CCL"
+        },
+        {
+          "name": "亿客行",
+          "ratio": 0.44,
+          "code": "EXPE"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 0.44,
+          "code": "DASH"
+        },
+        {
+          "name": "亚朵",
+          "ratio": 0.41,
+          "code": "ATAT"
+        },
+        {
+          "name": "Booking Holdings",
+          "ratio": 0.37,
+          "code": "BKNG"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 0.37,
+          "code": "RBLX"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.35,
+          "code": "MC"
+        },
+        {
+          "name": "台积电",
+          "ratio": 0.33,
+          "code": "TSM"
+        },
+        {
+          "name": "Yum! Brands Inc",
+          "ratio": 0.26,
+          "code": "YUM"
+        },
+        {
+          "name": "PayPal Holdings Inc",
+          "ratio": 0.26,
+          "code": "PYPL"
+        },
+        {
+          "name": "满帮",
+          "ratio": 0.23,
+          "code": "YMM"
+        },
+        {
+          "name": "威富",
+          "ratio": 0.21,
+          "code": "VFC"
+        },
+        {
+          "name": "卫龙美味",
+          "ratio": 0.2,
+          "code": "09985"
+        },
+        {
+          "name": "开云集团（Kering）",
+          "ratio": 0.19,
+          "code": "KER"
+        },
+        {
+          "name": "李维斯",
+          "ratio": 0.19,
+          "code": "LEVI"
+        },
+        {
+          "name": "Zoom通讯",
+          "ratio": 0.15,
+          "code": "ZM"
+        },
+        {
+          "name": "星座品牌-A",
+          "ratio": 0.15,
+          "code": "STZ"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.14,
+          "code": "PDD"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 0.13,
+          "code": "WOLF"
+        },
+        {
+          "name": "泉峰控股",
+          "ratio": 0.12,
+          "code": "02285"
+        },
+        {
+          "name": "Remy Cointreau",
+          "ratio": 0.11,
+          "code": "RCO"
+        },
+        {
+          "name": "德视佳",
+          "ratio": 0.09,
+          "code": "01846"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 0.08,
+          "code": "TJX"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.08,
+          "code": "00667"
+        },
+        {
+          "name": "叮咚买菜",
+          "ratio": 0.07,
+          "code": "DDL"
+        },
+        {
+          "name": "Rambus Inc",
+          "ratio": 0.06,
+          "code": "RMBS"
+        },
+        {
+          "name": "维珍妮",
+          "ratio": 0.04,
+          "code": "02199"
+        },
+        {
+          "name": "美丽田园医疗健康",
+          "ratio": 0.04,
+          "code": "02373"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.04,
+          "code": "OR"
+        },
+        {
+          "name": "奇富科技-S",
+          "ratio": 0.04,
+          "code": "03660"
+        },
+        {
+          "name": "Unity Software Inc",
+          "ratio": 0.03,
+          "code": "U"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 0.03,
+          "code": "LULU"
+        },
+        {
+          "name": "凯悦酒店",
+          "ratio": 0.03,
+          "code": "H"
+        },
+        {
+          "name": "同道猎聘",
+          "ratio": 0.03,
+          "code": "06100"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.02,
+          "code": "V"
+        },
+        {
+          "name": "雅诗兰黛",
+          "ratio": 0.01,
+          "code": "EL"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 0.01,
+          "code": "02238"
+        },
+        {
+          "name": "雍禾医疗",
+          "ratio": 0.01,
+          "code": "02279"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.01,
+          "code": "META"
+        },
+        {
+          "name": "克里斯汀·迪奥",
+          "ratio": 0.01,
+          "code": "CDI"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 0.01,
+          "code": "XPEV"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 9.27,
+          "code": "AMZN"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.81,
+          "code": "RMS"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.52,
+          "code": "TSLA"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.23,
+          "code": "HD"
+        },
+        {
+          "name": "开市客",
+          "ratio": 2.85,
+          "code": "COST"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 2.82,
+          "code": "PG"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 2.73,
+          "code": "CMG"
+        },
+        {
+          "name": "Moncler股份有限公司",
+          "ratio": 2.41,
+          "code": "MONCIM"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 2.33,
+          "code": "LULU"
+        },
+        {
+          "name": "帝亚吉欧(ADR)",
+          "ratio": 2.29,
+          "code": "DEO"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 8.6,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 6.73,
+          "code": "AMZN"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 4.01,
+          "code": "ONON"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.52,
+          "code": "RMS"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.49,
+          "code": "TSLA"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 3.23,
+          "code": "LULU"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.15,
+          "code": "HD"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 2.8,
+          "code": "CMG"
+        },
+        {
+          "name": "开市客",
+          "ratio": 2.71,
+          "code": "COST"
+        },
+        {
+          "name": "Moncler股份有限公司",
+          "ratio": 2.69,
+          "code": "MONCIM"
+        },
+        {
+          "name": "嘉年华邮轮",
+          "ratio": 2.13,
+          "code": "CCL"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 2.13,
+          "code": "01610"
+        },
+        {
+          "name": "PayPal Holdings Inc",
+          "ratio": 2.0,
+          "code": "PYPL"
+        },
+        {
+          "name": "台积电",
+          "ratio": 1.86,
+          "code": "TSM"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 1.73,
+          "code": "DASH"
+        },
+        {
+          "name": "耐克",
+          "ratio": 1.63,
+          "code": "NKE"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 1.58,
+          "code": "MC"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 1.57,
+          "code": "00291"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 1.51,
+          "code": "STAA"
+        },
+        {
+          "name": "ULTA美妆",
+          "ratio": 1.5,
+          "code": "ULTA"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.32,
+          "code": "MSFT"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 1.16,
+          "code": "RBLX"
+        },
+        {
+          "name": "塔吉特",
+          "ratio": 1.05,
+          "code": "TGT"
+        },
+        {
+          "name": "斯凯奇",
+          "ratio": 1.03,
+          "code": "SKX"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 0.93,
+          "code": "02120"
+        },
+        {
+          "name": "MercadoLibre Inc",
+          "ratio": 0.93,
+          "code": "MELI"
+        },
+        {
+          "name": "亚朵",
+          "ratio": 0.89,
+          "code": "ATAT"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.88,
+          "code": "META"
+        },
+        {
+          "name": "达乐",
+          "ratio": 0.85,
+          "code": "DG"
+        },
+        {
+          "name": "新秀丽",
+          "ratio": 0.84,
+          "code": "01910"
+        },
+        {
+          "name": "满帮",
+          "ratio": 0.82,
+          "code": "YMM"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 0.75,
+          "code": "01913"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 0.74,
+          "code": "01024"
+        },
+        {
+          "name": "Shopify Inc-A",
+          "ratio": 0.74,
+          "code": "SHOP"
+        },
+        {
+          "name": "皇家加勒比邮轮",
+          "ratio": 0.7,
+          "code": "RCL"
+        },
+        {
+          "name": "美元树",
+          "ratio": 0.65,
+          "code": "DLTR"
+        },
+        {
+          "name": "吉登运动服",
+          "ratio": 0.6,
+          "code": "GIL"
+        },
+        {
+          "name": "星巴克",
+          "ratio": 0.6,
+          "code": "SBUX"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 0.55,
+          "code": "CFR"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.55,
+          "code": "NFLX"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 0.5,
+          "code": "IQ"
+        },
+        {
+          "name": "加拿大鹅",
+          "ratio": 0.49,
+          "code": "GOOS"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 0.47,
+          "code": "SE"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.42,
+          "code": "BABA"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.4,
+          "code": "NVDA"
+        },
+        {
+          "name": "达美乐比萨",
+          "ratio": 0.4,
+          "code": "DPZ"
+        },
+        {
+          "name": "阿迪达斯(ADR)",
+          "ratio": 0.4,
+          "code": "ADDYY"
+        },
+        {
+          "name": "中国科培",
+          "ratio": 0.38,
+          "code": "01890"
+        },
+        {
+          "name": "卡骆驰",
+          "ratio": 0.38,
+          "code": "CROX"
+        },
+        {
+          "name": "劳氏",
+          "ratio": 0.37,
+          "code": "LOW"
+        },
+        {
+          "name": "美丽田园医疗健康",
+          "ratio": 0.37,
+          "code": "02373"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 0.36,
+          "code": "00168"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.35,
+          "code": "06169"
+        },
+        {
+          "name": "九毛九",
+          "ratio": 0.35,
+          "code": "09922"
+        },
+        {
+          "name": "Unity Software Inc",
+          "ratio": 0.32,
+          "code": "U"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 0.32,
+          "code": "ZTO"
+        },
+        {
+          "name": "特步国际",
+          "ratio": 0.31,
+          "code": "01368"
+        },
+        {
+          "name": "迪士尼",
+          "ratio": 0.29,
+          "code": "DIS"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.29,
+          "code": "DECK"
+        },
+        {
+          "name": "星座品牌-A",
+          "ratio": 0.29,
+          "code": "STZ"
+        },
+        {
+          "name": "卫龙美味",
+          "ratio": 0.25,
+          "code": "09985"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.25,
+          "code": "GOOG"
+        },
+        {
+          "name": "中教控股",
+          "ratio": 0.23,
+          "code": "00839"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 0.22,
+          "code": "HLT"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 0.22,
+          "code": "02273"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 0.21,
+          "code": "09987"
+        },
+        {
+          "name": "克罗格",
+          "ratio": 0.21,
+          "code": "KR"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 0.17,
+          "code": "02319"
+        },
+        {
+          "name": "罗斯百货",
+          "ratio": 0.16,
+          "code": "ROST"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 0.15,
+          "code": "WOLF"
+        },
+        {
+          "name": "泉峰控股",
+          "ratio": 0.14,
+          "code": "02285"
+        },
+        {
+          "name": "Zoom通讯",
+          "ratio": 0.13,
+          "code": "ZM"
+        },
+        {
+          "name": "叮咚买菜",
+          "ratio": 0.13,
+          "code": "DDL"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.13,
+          "code": "09992"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.12,
+          "code": "00883"
+        },
+        {
+          "name": "Yum! Brands Inc",
+          "ratio": 0.11,
+          "code": "YUM"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 0.1,
+          "code": "02367"
+        },
+        {
+          "name": "珍酒李渡",
+          "ratio": 0.1,
+          "code": "06979"
+        },
+        {
+          "name": "周大福",
+          "ratio": 0.1,
+          "code": "01929"
+        },
+        {
+          "name": "涪陵榨菜",
+          "ratio": 0.09,
+          "code": "002507"
+        },
+        {
+          "name": "Capri Holdings Ltd",
+          "ratio": 0.09,
+          "code": "CPRI"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.08,
+          "code": "00667"
+        },
+        {
+          "name": "德视佳",
+          "ratio": 0.08,
+          "code": "01846"
+        },
+        {
+          "name": "The TJX Companies Inc",
+          "ratio": 0.07,
+          "code": "TJX"
+        },
+        {
+          "name": "海信家电",
+          "ratio": 0.07,
+          "code": "00921"
+        },
+        {
+          "name": "奇富科技-S",
+          "ratio": 0.06,
+          "code": "03660"
+        },
+        {
+          "name": "维珍妮",
+          "ratio": 0.06,
+          "code": "02199"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 0.06,
+          "code": "06078"
+        },
+        {
+          "name": "保利物业",
+          "ratio": 0.06,
+          "code": "06049"
+        },
+        {
+          "name": "欧康维视生物-B",
+          "ratio": 0.05,
+          "code": "01477"
+        },
+        {
+          "name": "Rambus Inc",
+          "ratio": 0.05,
+          "code": "RMBS"
+        },
+        {
+          "name": "达势股份",
+          "ratio": 0.05,
+          "code": "01405"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 0.05,
+          "code": "02219"
+        },
+        {
+          "name": "新东方",
+          "ratio": 0.04,
+          "code": "EDU"
+        },
+        {
+          "name": "同道猎聘",
+          "ratio": 0.04,
+          "code": "06100"
+        },
+        {
+          "name": "Farfetch Ltd-A",
+          "ratio": 0.04,
+          "code": "FTCH"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.04,
+          "code": "PDD"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.03,
+          "code": "OR"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 0.03,
+          "code": "01458"
+        },
+        {
+          "name": "永达汽车",
+          "ratio": 0.03,
+          "code": "03669"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 7.96,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 7.18,
+          "code": "AMZN"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 3.45,
+          "code": "LULU"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.37,
+          "code": "COST"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.17,
+          "code": "RMS"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.03,
+          "code": "HD"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 2.81,
+          "code": "CMG"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 2.8,
+          "code": "ONON"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 2.69,
+          "code": "00291"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 2.5,
+          "code": "09988"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.49,
+          "code": "BABA"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 5.92,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.67,
+          "code": "09988"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 5.6,
+          "code": "AMZN"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 5.19,
+          "code": "IQ"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.9,
+          "code": "PDD"
+        },
+        {
+          "name": "开市客",
+          "ratio": 3.12,
+          "code": "COST"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 3.02,
+          "code": "RMS"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 2.75,
+          "code": "LULU"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 2.69,
+          "code": "HD"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 2.26,
+          "code": "09901"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 1.96,
+          "code": "00168"
+        },
+        {
+          "name": "李宁",
+          "ratio": 1.93,
+          "code": "02331"
+        },
+        {
+          "name": "波司登",
+          "ratio": 1.9,
+          "code": "03998"
+        },
+        {
+          "name": "特步国际",
+          "ratio": 1.7,
+          "code": "01368"
+        },
+        {
+          "name": "Bath & Body Works Inc",
+          "ratio": 1.3,
+          "code": "BBWI"
+        },
+        {
+          "name": "中国科培",
+          "ratio": 1.3,
+          "code": "01890"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 1.27,
+          "code": "01179"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 1.13,
+          "code": "02120"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 1.1,
+          "code": "01610"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 0.95,
+          "code": "01951"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 0.81,
+          "code": "02273"
+        },
+        {
+          "name": "雍禾医疗",
+          "ratio": 0.79,
+          "code": "02279"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 0.77,
+          "code": "DECK"
+        },
+        {
+          "name": "塔吉特",
+          "ratio": 0.77,
+          "code": "TGT"
+        },
+        {
+          "name": "Booking Holdings",
+          "ratio": 0.76,
+          "code": "BKNG"
+        },
+        {
+          "name": "耐克",
+          "ratio": 0.76,
+          "code": "NKE"
+        },
+        {
+          "name": "叮咚买菜",
+          "ratio": 0.75,
+          "code": "DDL"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 0.74,
+          "code": "00388"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.72,
+          "code": "HTHT"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 0.71,
+          "code": "02313"
+        },
+        {
+          "name": "Wolfspeed Inc",
+          "ratio": 0.71,
+          "code": "WOLF"
+        },
+        {
+          "name": "昂跑",
+          "ratio": 0.7,
+          "code": "ONON"
+        },
+        {
+          "name": "海信家电",
+          "ratio": 0.7,
+          "code": "00921"
+        },
+        {
+          "name": "中教控股",
+          "ratio": 0.68,
+          "code": "00839"
+        },
+        {
+          "name": "迪士尼",
+          "ratio": 0.67,
+          "code": "DIS"
+        },
+        {
+          "name": "ULTA美妆",
+          "ratio": 0.66,
+          "code": "ULTA"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 0.65,
+          "code": "09626"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 0.64,
+          "code": "00291"
+        },
+        {
+          "name": "美元树",
+          "ratio": 0.61,
+          "code": "DLTR"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 0.59,
+          "code": "01024"
+        },
+        {
+          "name": "Shopify Inc-A",
+          "ratio": 0.59,
+          "code": "SHOP"
+        },
+        {
+          "name": "海信家电",
+          "ratio": 0.58,
+          "code": "000921"
+        },
+        {
+          "name": "新东方",
+          "ratio": 0.57,
+          "code": "EDU"
+        },
+        {
+          "name": "斯凯奇",
+          "ratio": 0.57,
+          "code": "SKX"
+        },
+        {
+          "name": "中通快递-W",
+          "ratio": 0.54,
+          "code": "02057"
+        },
+        {
+          "name": "呷哺呷哺",
+          "ratio": 0.51,
+          "code": "00520"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 0.49,
+          "code": "02219"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.47,
+          "code": "OR"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.47,
+          "code": "00941"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.46,
+          "code": "META"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 0.44,
+          "code": "01928"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 0.43,
+          "code": "DASH"
+        },
+        {
+          "name": "佳发教育",
+          "ratio": 0.42,
+          "code": "300559"
+        },
+        {
+          "name": "维达国际",
+          "ratio": 0.41,
+          "code": "03331"
+        },
+        {
+          "name": "泉峰控股",
+          "ratio": 0.4,
+          "code": "02285"
+        },
+        {
+          "name": "同程旅行",
+          "ratio": 0.4,
+          "code": "00780"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.39,
+          "code": "06821"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 0.39,
+          "code": "02162"
+        },
+        {
+          "name": "满帮",
+          "ratio": 0.37,
+          "code": "YMM"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 0.36,
+          "code": "00696"
+        },
+        {
+          "name": "携程",
+          "ratio": 0.34,
+          "code": "TCOM"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 0.34,
+          "code": "BILI"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.32,
+          "code": "09961"
+        },
+        {
+          "name": "希尔顿酒店",
+          "ratio": 0.31,
+          "code": "HLT"
+        },
+        {
+          "name": "Unity Software Inc",
+          "ratio": 0.31,
+          "code": "U"
+        },
+        {
+          "name": "玖龙纸业",
+          "ratio": 0.3,
+          "code": "02689"
+        },
+        {
+          "name": "时代天使",
+          "ratio": 0.3,
+          "code": "06699"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 0.29,
+          "code": "BEKE"
+        },
+        {
+          "name": "Capri Holdings Ltd",
+          "ratio": 0.29,
+          "code": "CPRI"
+        },
+        {
+          "name": "中国海外发展",
+          "ratio": 0.27,
+          "code": "00688"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.26,
+          "code": "GOOG"
+        },
+        {
+          "name": "泰格医药",
+          "ratio": 0.26,
+          "code": "03347"
+        },
+        {
+          "name": "爱彼迎",
+          "ratio": 0.24,
+          "code": "ABNB"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 0.23,
+          "code": "01209"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 0.23,
+          "code": "03759"
+        },
+        {
+          "name": "CMB.TECH NV",
+          "ratio": 0.23,
+          "code": "CMBT"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 0.22,
+          "code": "09987"
+        },
+        {
+          "name": "达美乐比萨",
+          "ratio": 0.21,
+          "code": "DPZ"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 0.21,
+          "code": "RBLX"
+        },
+        {
+          "name": "加拿大鹅",
+          "ratio": 0.21,
+          "code": "GOOS"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 0.21,
+          "code": "02319"
+        },
+        {
+          "name": "澳博控股",
+          "ratio": 0.21,
+          "code": "00880"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 0.2,
+          "code": "601728"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.18,
+          "code": "TSLA"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.17,
+          "code": "V"
+        },
+        {
+          "name": "罗斯百货",
+          "ratio": 0.17,
+          "code": "ROST"
+        },
+        {
+          "name": "拉夫劳伦",
+          "ratio": 0.16,
+          "code": "RL"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.15,
+          "code": "06169"
+        },
+        {
+          "name": "Zoom通讯",
+          "ratio": 0.14,
+          "code": "ZM"
+        },
+        {
+          "name": "香格里拉(亚洲)",
+          "ratio": 0.13,
+          "code": "00069"
+        },
+        {
+          "name": "新濠博亚娱乐",
+          "ratio": 0.12,
+          "code": "MLCO"
+        },
+        {
+          "name": "洪九果品",
+          "ratio": 0.11,
+          "code": "06689"
+        },
+        {
+          "name": "周大福",
+          "ratio": 0.11,
+          "code": "01929"
+        },
+        {
+          "name": "赛生药业",
+          "ratio": 0.11,
+          "code": "06600"
+        },
+        {
+          "name": "涪陵榨菜",
+          "ratio": 0.11,
+          "code": "002507"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.11,
+          "code": "00883"
+        },
+        {
+          "name": "九毛九",
+          "ratio": 0.1,
+          "code": "09922"
+        },
+        {
+          "name": "心动公司",
+          "ratio": 0.1,
+          "code": "02400"
+        },
+        {
+          "name": "德视佳",
+          "ratio": 0.1,
+          "code": "01846"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 0.09,
+          "code": "CMG"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "亚马逊",
+          "ratio": 6.22,
+          "code": "AMZN"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 5.59,
+          "code": "03690"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.76,
+          "code": "TSLA"
+        },
+        {
+          "name": "家得宝",
+          "ratio": 3.04,
+          "code": "HD"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 2.9,
+          "code": "LULU"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 2.74,
+          "code": "RMS"
+        },
+        {
+          "name": "开市客",
+          "ratio": 2.59,
+          "code": "COST"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 2.58,
+          "code": "PG"
+        },
+        {
+          "name": "耐克",
+          "ratio": 2.54,
+          "code": "NKE"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 2.46,
+          "code": "OR"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 7.15,
+          "code": "03690"
+        },
+        {
+          "name": "李宁",
+          "ratio": 6.62,
+          "code": "02331"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 4.07,
+          "code": "600519"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 3.84,
+          "code": "00168"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 3.15,
+          "code": "LI"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 2.81,
+          "code": "RMS"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.61,
+          "code": "PDD"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.6,
+          "code": "AMZN"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 2.51,
+          "code": "LULU"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.42,
+          "code": "TSLA"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 2.31,
+          "code": "00291"
+        },
+        {
+          "name": "舍得酒业",
+          "ratio": 2.23,
+          "code": "600702"
+        },
+        {
+          "name": "网易",
+          "ratio": 2.12,
+          "code": "09999"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 2.06,
+          "code": "000858"
+        },
+        {
+          "name": "古井贡酒",
+          "ratio": 2.05,
+          "code": "000596"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 2.02,
+          "code": "01024"
+        },
+        {
+          "name": "波司登",
+          "ratio": 1.97,
+          "code": "03998"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.93,
+          "code": "02359"
+        },
+        {
+          "name": "中国海外发展",
+          "ratio": 1.85,
+          "code": "00688"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 1.79,
+          "code": "09618"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 1.67,
+          "code": "06690"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 1.59,
+          "code": "BILI"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 1.56,
+          "code": "01928"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 1.55,
+          "code": "600809"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 1.25,
+          "code": "00388"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 1.22,
+          "code": "000568"
+        },
+        {
+          "name": "特步国际",
+          "ratio": 1.21,
+          "code": "01368"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 1.2,
+          "code": "02120"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 1.12,
+          "code": "ZTO"
+        },
+        {
+          "name": "永升服务",
+          "ratio": 1.11,
+          "code": "01995"
+        },
+        {
+          "name": "雍禾医疗",
+          "ratio": 1.1,
+          "code": "02279"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 1.04,
+          "code": "01610"
+        },
+        {
+          "name": "理想汽车-W",
+          "ratio": 1.03,
+          "code": "02015"
+        },
+        {
+          "name": "海伦司",
+          "ratio": 0.98,
+          "code": "09869"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 0.96,
+          "code": "XPEV"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.87,
+          "code": "00941"
+        },
+        {
+          "name": "中国飞鹤",
+          "ratio": 0.81,
+          "code": "06186"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.8,
+          "code": "00883"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 0.66,
+          "code": "01179"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.56,
+          "code": "600941"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 0.55,
+          "code": "01951"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.53,
+          "code": "HTHT"
+        },
+        {
+          "name": "爱尔眼科",
+          "ratio": 0.44,
+          "code": "300015"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 0.42,
+          "code": "02219"
+        },
+        {
+          "name": "银河娱乐",
+          "ratio": 0.41,
+          "code": "00027"
+        },
+        {
+          "name": "墨式烧烤",
+          "ratio": 0.41,
+          "code": "CMG"
+        },
+        {
+          "name": "海信家电",
+          "ratio": 0.39,
+          "code": "00921"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.39,
+          "code": "06821"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 0.39,
+          "code": "02273"
+        },
+        {
+          "name": "Booking Holdings",
+          "ratio": 0.37,
+          "code": "BKNG"
+        },
+        {
+          "name": "JS环球生活",
+          "ratio": 0.37,
+          "code": "01691"
+        },
+        {
+          "name": "满帮",
+          "ratio": 0.34,
+          "code": "YMM"
+        },
+        {
+          "name": "罗斯百货",
+          "ratio": 0.33,
+          "code": "ROST"
+        },
+        {
+          "name": "分众传媒",
+          "ratio": 0.32,
+          "code": "002027"
+        },
+        {
+          "name": "敏华控股",
+          "ratio": 0.3,
+          "code": "01999"
+        },
+        {
+          "name": "阜丰集团",
+          "ratio": 0.3,
+          "code": "00546"
+        },
+        {
+          "name": "中通快递-W",
+          "ratio": 0.3,
+          "code": "02057"
+        },
+        {
+          "name": "耐克",
+          "ratio": 0.28,
+          "code": "NKE"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.27,
+          "code": "03968"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 0.26,
+          "code": "03759"
+        },
+        {
+          "name": "长城汽车",
+          "ratio": 0.24,
+          "code": "02333"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.22,
+          "code": "09961"
+        },
+        {
+          "name": "携程",
+          "ratio": 0.22,
+          "code": "TCOM"
+        },
+        {
+          "name": "泰格医药",
+          "ratio": 0.21,
+          "code": "03347"
+        },
+        {
+          "name": "中国联塑",
+          "ratio": 0.2,
+          "code": "02128"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 0.2,
+          "code": "02319"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 0.19,
+          "code": "01209"
+        },
+        {
+          "name": "欧康维视生物-B",
+          "ratio": 0.18,
+          "code": "01477"
+        },
+        {
+          "name": "加拿大鹅",
+          "ratio": 0.17,
+          "code": "GOOS"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.16,
+          "code": "09988"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 0.16,
+          "code": "601728"
+        },
+        {
+          "name": "永达汽车",
+          "ratio": 0.15,
+          "code": "03669"
+        },
+        {
+          "name": "中国海油",
+          "ratio": 0.14,
+          "code": "600938"
+        },
+        {
+          "name": "泉峰控股",
+          "ratio": 0.13,
+          "code": "02285"
+        },
+        {
+          "name": "涪陵榨菜",
+          "ratio": 0.13,
+          "code": "002507"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 0.12,
+          "code": "02269"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 0.11,
+          "code": "03613"
+        },
+        {
+          "name": "德视佳",
+          "ratio": 0.11,
+          "code": "01846"
+        },
+        {
+          "name": "同程旅行",
+          "ratio": 0.11,
+          "code": "00780"
+        },
+        {
+          "name": "兖矿能源",
+          "ratio": 0.11,
+          "code": "01171"
+        },
+        {
+          "name": "统一企业中国",
+          "ratio": 0.1,
+          "code": "00220"
+        },
+        {
+          "name": "维珍妮",
+          "ratio": 0.1,
+          "code": "02199"
+        },
+        {
+          "name": "福耀玻璃",
+          "ratio": 0.1,
+          "code": "03606"
+        },
+        {
+          "name": "爱彼迎",
+          "ratio": 0.08,
+          "code": "ABNB"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.08,
+          "code": "01666"
+        },
+        {
+          "name": "爱帝宫",
+          "ratio": 0.06,
+          "code": "00286"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 0.06,
+          "code": "01458"
+        },
+        {
+          "name": "哔哩哔哩-W",
+          "ratio": 0.05,
+          "code": "09626"
+        },
+        {
+          "name": "时代天使",
+          "ratio": 0.05,
+          "code": "06699"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 0.04,
+          "code": "09888"
+        },
+        {
+          "name": "军信股份",
+          "ratio": 0.03,
+          "code": "301109"
+        },
+        {
+          "name": "凌云光",
+          "ratio": 0.03,
+          "code": "688400"
+        },
+        {
+          "name": "顺丰控股",
+          "ratio": 0.03,
+          "code": "002352"
+        },
+        {
+          "name": "中科环保",
+          "ratio": 0.03,
+          "code": "301175"
+        },
+        {
+          "name": "*ST元道",
+          "ratio": 0.02,
+          "code": "301139"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.02,
+          "code": "06169"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 0.02,
+          "code": "02238"
+        },
+        {
+          "name": "普瑞眼科",
+          "ratio": 0.02,
+          "code": "301239"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.02,
+          "code": "00667"
+        },
+        {
+          "name": "金科服务",
+          "ratio": 0.02,
+          "code": "09666"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 5.29,
+          "code": "03690"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 4.46,
+          "code": "09618"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 3.93,
+          "code": "600519"
+        },
+        {
+          "name": "李宁",
+          "ratio": 3.51,
+          "code": "02331"
+        },
+        {
+          "name": "沃尔玛",
+          "ratio": 3.39,
+          "code": "WMT"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 3.38,
+          "code": "00168"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.33,
+          "code": "TSLA"
+        },
+        {
+          "name": "爱马仕国际公司",
+          "ratio": 3.2,
+          "code": "RMSFP"
+        },
+        {
+          "name": "宝洁",
+          "ratio": 3.09,
+          "code": "PG"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.04,
+          "code": "AMZN"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 7.02,
+          "code": "03690"
+        },
+        {
+          "name": "奈雪的茶",
+          "ratio": 6.45,
+          "code": "02150"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 4.79,
+          "code": "PDD"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 4.1,
+          "code": "600519"
+        },
+        {
+          "name": "网易",
+          "ratio": 3.69,
+          "code": "NTES"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.01,
+          "code": "AMZN"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 2.97,
+          "code": "00291"
+        },
+        {
+          "name": "雍禾医疗",
+          "ratio": 2.76,
+          "code": "02279"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.68,
+          "code": "TSLA"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 2.12,
+          "code": "600809"
+        },
+        {
+          "name": "酒鬼酒",
+          "ratio": 2.05,
+          "code": "000799"
+        },
+        {
+          "name": "雅迪控股",
+          "ratio": 2.04,
+          "code": "01585"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 1.92,
+          "code": "06098"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.87,
+          "code": "00700"
+        },
+        {
+          "name": "LVMHORD",
+          "ratio": 1.85,
+          "code": "MCFP"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 1.75,
+          "code": "00168"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 1.73,
+          "code": "02273"
+        },
+        {
+          "name": "李宁",
+          "ratio": 1.69,
+          "code": "02331"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 1.68,
+          "code": "01211"
+        },
+        {
+          "name": "先瑞达医疗-B",
+          "ratio": 1.58,
+          "code": "06669"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 1.53,
+          "code": "09992"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 1.44,
+          "code": "02120"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 1.37,
+          "code": "06690"
+        },
+        {
+          "name": "波司登",
+          "ratio": 1.35,
+          "code": "03998"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 1.32,
+          "code": "ZTO"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 1.29,
+          "code": "000568"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 1.27,
+          "code": "09618"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 1.27,
+          "code": "09999"
+        },
+        {
+          "name": "华住",
+          "ratio": 1.17,
+          "code": "HTHT"
+        },
+        {
+          "name": "舍得酒业",
+          "ratio": 1.15,
+          "code": "600702"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 1.13,
+          "code": "LULU"
+        },
+        {
+          "name": "满帮",
+          "ratio": 1.12,
+          "code": "YMM"
+        },
+        {
+          "name": "Mirati Therapeutics Inc",
+          "ratio": 1.12,
+          "code": "MRTX"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 1.06,
+          "code": "BILI"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.97,
+          "code": "06821"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 0.92,
+          "code": "01024"
+        },
+        {
+          "name": "爱帝宫",
+          "ratio": 0.83,
+          "code": "00286"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 0.81,
+          "code": "02155"
+        },
+        {
+          "name": "小鹏汽车-W",
+          "ratio": 0.76,
+          "code": "09868"
+        },
+        {
+          "name": "中通快递-SW",
+          "ratio": 0.64,
+          "code": "02057"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 0.63,
+          "code": "01548"
+        },
+        {
+          "name": "福耀玻璃",
+          "ratio": 0.63,
+          "code": "03606"
+        },
+        {
+          "name": "绿城管理控股",
+          "ratio": 0.56,
+          "code": "09979"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 0.53,
+          "code": "600941"
+        },
+        {
+          "name": "旭辉永升服务",
+          "ratio": 0.48,
+          "code": "01995"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 0.47,
+          "code": "01458"
+        },
+        {
+          "name": "时代电气",
+          "ratio": 0.46,
+          "code": "03898"
+        },
+        {
+          "name": "理想汽车",
+          "ratio": 0.45,
+          "code": "LI"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 0.43,
+          "code": "BEKE"
+        },
+        {
+          "name": "心动公司",
+          "ratio": 0.42,
+          "code": "02400"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 0.4,
+          "code": "01209"
+        },
+        {
+          "name": "Zoom Video通讯",
+          "ratio": 0.37,
+          "code": "ZM"
+        },
+        {
+          "name": "安能物流",
+          "ratio": 0.3,
+          "code": "09956"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 0.29,
+          "code": "06078"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 0.25,
+          "code": "02219"
+        },
+        {
+          "name": "JS环球生活",
+          "ratio": 0.24,
+          "code": "01691"
+        },
+        {
+          "name": "同程旅行",
+          "ratio": 0.24,
+          "code": "00780"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 0.22,
+          "code": "NIO"
+        },
+        {
+          "name": "欧康维视生物-B",
+          "ratio": 0.21,
+          "code": "01477"
+        },
+        {
+          "name": "中国中免",
+          "ratio": 0.2,
+          "code": "601888"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 0.18,
+          "code": "688235"
+        },
+        {
+          "name": "昭衍新药",
+          "ratio": 0.16,
+          "code": "06127"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 0.13,
+          "code": "01316"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 0.12,
+          "code": "601728"
+        },
+        {
+          "name": "维珍妮",
+          "ratio": 0.1,
+          "code": "02199"
+        },
+        {
+          "name": "康方生物-B",
+          "ratio": 0.1,
+          "code": "09926"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 0.1,
+          "code": "SE"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 0.09,
+          "code": "01773"
+        },
+        {
+          "name": "新风医疗",
+          "ratio": 0.09,
+          "code": "NFH"
+        },
+        {
+          "name": "盛美上海",
+          "ratio": 0.08,
+          "code": "688082"
+        },
+        {
+          "name": "禾迈股份",
+          "ratio": 0.08,
+          "code": "688032"
+        },
+        {
+          "name": "广汇宝信",
+          "ratio": 0.05,
+          "code": "01293"
+        },
+        {
+          "name": "诺唯赞",
+          "ratio": 0.05,
+          "code": "688105"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 0.05,
+          "code": "DASH"
+        },
+        {
+          "name": "时代天使",
+          "ratio": 0.03,
+          "code": "06699"
+        },
+        {
+          "name": "炬光科技",
+          "ratio": 0.03,
+          "code": "688167"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.03,
+          "code": "06169"
+        },
+        {
+          "name": "国芯科技",
+          "ratio": 0.02,
+          "code": "688262"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.02,
+          "code": "00667"
+        },
+        {
+          "name": "海伦司",
+          "ratio": 0.01,
+          "code": "09869"
+        },
+        {
+          "name": "沪农商行",
+          "ratio": 0.01,
+          "code": "601825"
+        },
+        {
+          "name": "迪阿股份",
+          "ratio": 0.01,
+          "code": "301177"
+        },
+        {
+          "name": "招标股份",
+          "ratio": 0.01,
+          "code": "301136"
+        },
+        {
+          "name": "永安期货",
+          "ratio": 0.01,
+          "code": "600927"
+        },
+        {
+          "name": "华依科技",
+          "ratio": 0.01,
+          "code": "688071"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "奈雪的茶",
+          "ratio": 6.33,
+          "code": "02150"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 5.84,
+          "code": "SE"
+        },
+        {
+          "name": "李宁",
+          "ratio": 4.65,
+          "code": "02331"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 4.58,
+          "code": "00700"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 4.41,
+          "code": "600809"
+        },
+        {
+          "name": "LVMH ORD",
+          "ratio": 3.78,
+          "code": "MCFP"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.1,
+          "code": "03690"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.01,
+          "code": "TSLA"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 2.9,
+          "code": "DASH"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 2.86,
+          "code": "LULU"
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "李宁",
+          "ratio": 10.25,
+          "code": "02331"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 5.88,
+          "code": "600809"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 4.05,
+          "code": "PDD"
+        },
+        {
+          "name": "百润股份",
+          "ratio": 3.89,
+          "code": "002568"
+        },
+        {
+          "name": "LVMH ORD",
+          "ratio": 3.63,
+          "code": "MCFP"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 3.59,
+          "code": "SE"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 3.56,
+          "code": "LULU"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 3.21,
+          "code": "BILI"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.12,
+          "code": "META"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.05,
+          "code": "03690"
+        },
+        {
+          "name": "爱美客",
+          "ratio": 3.03,
+          "code": "300896"
+        },
+        {
+          "name": "中国中免",
+          "ratio": 2.92,
+          "code": "601888"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.9,
+          "code": "00700"
+        },
+        {
+          "name": "安踏体育",
+          "ratio": 2.77,
+          "code": "02020"
+        },
+        {
+          "name": "东方海外国际",
+          "ratio": 2.65,
+          "code": "00316"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 2.4,
+          "code": "ZTO"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 2.31,
+          "code": "600519"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 2.17,
+          "code": "000858"
+        },
+        {
+          "name": "DoorDash Inc-A",
+          "ratio": 1.73,
+          "code": "DASH"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 1.54,
+          "code": "AMZN"
+        },
+        {
+          "name": "洋河股份",
+          "ratio": 1.36,
+          "code": "002304"
+        },
+        {
+          "name": "酒鬼酒",
+          "ratio": 1.29,
+          "code": "000799"
+        },
+        {
+          "name": "欧普康视",
+          "ratio": 1.17,
+          "code": "300595"
+        },
+        {
+          "name": "涪陵榨菜",
+          "ratio": 1.02,
+          "code": "002507"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.85,
+          "code": "09992"
+        },
+        {
+          "name": "福莱特玻璃",
+          "ratio": 0.67,
+          "code": "06865"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 0.57,
+          "code": "FUTU"
+        },
+        {
+          "name": "诺诚健华-B",
+          "ratio": 0.49,
+          "code": "09969"
+        },
+        {
+          "name": "喜临门",
+          "ratio": 0.38,
+          "code": "603008"
+        },
+        {
+          "name": "JS环球生活",
+          "ratio": 0.38,
+          "code": "01691"
+        },
+        {
+          "name": "爱尔眼科",
+          "ratio": 0.33,
+          "code": "300015"
+        },
+        {
+          "name": "绿城管理控股",
+          "ratio": 0.3,
+          "code": "09979"
+        },
+        {
+          "name": "信义光能",
+          "ratio": 0.3,
+          "code": "00968"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.28,
+          "code": "TSLA"
+        },
+        {
+          "name": "安井食品",
+          "ratio": 0.27,
+          "code": "603345"
+        },
+        {
+          "name": "波司登",
+          "ratio": 0.27,
+          "code": "03998"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 0.25,
+          "code": "01209"
+        },
+        {
+          "name": "金山办公",
+          "ratio": 0.22,
+          "code": "688111"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 0.19,
+          "code": "01024"
+        },
+        {
+          "name": "华熙生物",
+          "ratio": 0.14,
+          "code": "688363"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 0.12,
+          "code": "02269"
+        },
+        {
+          "name": "新宝股份",
+          "ratio": 0.12,
+          "code": "002705"
+        },
+        {
+          "name": "珀莱雅",
+          "ratio": 0.11,
+          "code": "603605"
+        },
+        {
+          "name": "安琪酵母",
+          "ratio": 0.1,
+          "code": "600298"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 0.1,
+          "code": "000568"
+        },
+        {
+          "name": "康宁医院",
+          "ratio": 0.09,
+          "code": "02120"
+        },
+        {
+          "name": "贝泰妮",
+          "ratio": 0.09,
+          "code": "300957"
+        },
+        {
+          "name": "帝欧家居",
+          "ratio": 0.08,
+          "code": "002798"
+        },
+        {
+          "name": "旭辉永升服务",
+          "ratio": 0.07,
+          "code": "01995"
+        },
+        {
+          "name": "心通医疗-B",
+          "ratio": 0.06,
+          "code": "02160"
+        },
+        {
+          "name": "石头科技",
+          "ratio": 0.05,
+          "code": "688169"
+        },
+        {
+          "name": "新风医疗",
+          "ratio": 0.04,
+          "code": "NFH"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.04,
+          "code": "06169"
+        },
+        {
+          "name": "中望软件",
+          "ratio": 0.04,
+          "code": "688083"
+        },
+        {
+          "name": "敏华控股",
+          "ratio": 0.04,
+          "code": "01999"
+        },
+        {
+          "name": "三只松鼠",
+          "ratio": 0.04,
+          "code": "300783"
+        },
+        {
+          "name": "同程旅行",
+          "ratio": 0.03,
+          "code": "00780"
+        },
+        {
+          "name": "京东",
+          "ratio": 0.03,
+          "code": "JD"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.03,
+          "code": "YY"
+        },
+        {
+          "name": "铁建重工",
+          "ratio": 0.03,
+          "code": "688425"
+        },
+        {
+          "name": "圣湘生物",
+          "ratio": 0.03,
+          "code": "688289"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.02,
+          "code": "09618"
+        },
+        {
+          "name": "立高食品",
+          "ratio": 0.02,
+          "code": "300973"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.02,
+          "code": "00667"
+        },
+        {
+          "name": "电气风电",
+          "ratio": 0.02,
+          "code": "688660"
+        },
+        {
+          "name": "纳微科技",
+          "ratio": 0.02,
+          "code": "688690"
+        },
+        {
+          "name": "新益昌",
+          "ratio": 0.01,
+          "code": "688383"
+        },
+        {
+          "name": "金龙鱼",
+          "ratio": 0.01,
+          "code": "300999"
+        },
+        {
+          "name": "百克生物",
+          "ratio": 0.01,
+          "code": "688276"
+        },
+        {
+          "name": "诺泰生物",
+          "ratio": 0.01,
+          "code": "688076"
+        },
+        {
+          "name": "威高骨科",
+          "ratio": 0.01,
+          "code": "688161"
+        },
+        {
+          "name": "凯立新材",
+          "ratio": 0.01,
+          "code": "688269"
+        },
+        {
+          "name": "百洋医药",
+          "ratio": 0.01,
+          "code": "301015"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 0.01,
+          "code": "RBLX"
+        },
+        {
+          "name": "昭衍新药",
+          "ratio": 0.01,
+          "code": "06127"
+        },
+        {
+          "name": "博力威",
+          "ratio": 0.01,
+          "code": "688345"
+        },
+        {
+          "name": "利和兴",
+          "ratio": 0.01,
+          "code": "301013"
+        },
+        {
+          "name": "蓝特光学",
+          "ratio": 0.01,
+          "code": "688127"
+        },
+        {
+          "name": "呈和科技",
+          "ratio": 0.01,
+          "code": "688625"
+        },
+        {
+          "name": "瑞华泰",
+          "ratio": 0.01,
+          "code": "688323"
+        },
+        {
+          "name": "和林微纳",
+          "ratio": 0.01,
+          "code": "688661"
+        },
+        {
+          "name": "气派科技",
+          "ratio": 0.01,
+          "code": "688216"
+        },
+        {
+          "name": "普联软件",
+          "ratio": 0.01,
+          "code": "300996"
+        },
+        {
+          "name": "阳光诺和",
+          "ratio": 0.01,
+          "code": "688621"
+        },
+        {
+          "name": "财达证券",
+          "ratio": 0.01,
+          "code": "600906"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.63,
+          "code": "00700"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 9.52,
+          "code": "600519"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 9.26,
+          "code": "000858"
+        },
+        {
+          "name": "中国中免",
+          "ratio": 5.62,
+          "code": "601888"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 5.08,
+          "code": "PDD"
+        },
+        {
+          "name": "分众传媒",
+          "ratio": 4.9,
+          "code": "002027"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 4.78,
+          "code": "600809"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 4.68,
+          "code": "YY"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 3.89,
+          "code": "VIPS"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 3.71,
+          "code": "BILI"
+        }
+      ]
+    },
+    {
+      "date": "2020年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国中免",
+          "ratio": 6.43,
+          "code": "601888"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.77,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 4.87,
+          "code": "PDD"
+        },
+        {
+          "name": "分众传媒",
+          "ratio": 4.7,
+          "code": "002027"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 4.42,
+          "code": "BILI"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 3.95,
+          "code": "600519"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 3.81,
+          "code": "01810"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.68,
+          "code": "TSLA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.65,
+          "code": "AAPL"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.56,
+          "code": "03690"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.36,
+          "code": "AMZN"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 3.27,
+          "code": "000858"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 2.98,
+          "code": "000568"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 2.83,
+          "code": "01773"
+        },
+        {
+          "name": "敏华控股",
+          "ratio": 2.29,
+          "code": "01999"
+        },
+        {
+          "name": "长城汽车",
+          "ratio": 2.22,
+          "code": "02333"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 2.14,
+          "code": "VIPS"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 2.04,
+          "code": "600809"
+        },
+        {
+          "name": "宋城演艺",
+          "ratio": 1.88,
+          "code": "300144"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 1.84,
+          "code": "YY"
+        },
+        {
+          "name": "华夏视听教育",
+          "ratio": 1.63,
+          "code": "01981"
+        },
+        {
+          "name": "伊利股份",
+          "ratio": 1.61,
+          "code": "600887"
+        },
+        {
+          "name": "波司登",
+          "ratio": 1.4,
+          "code": "03998"
+        },
+        {
+          "name": "李宁",
+          "ratio": 1.31,
+          "code": "02331"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 1.26,
+          "code": "000333"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 1.2,
+          "code": "601318"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 1.2,
+          "code": "01801"
+        },
+        {
+          "name": "良信股份",
+          "ratio": 0.95,
+          "code": "002706"
+        },
+        {
+          "name": "人瑞人才",
+          "ratio": 0.81,
+          "code": "06919"
+        },
+        {
+          "name": "锦江酒店",
+          "ratio": 0.8,
+          "code": "600754"
+        },
+        {
+          "name": "石头科技",
+          "ratio": 0.76,
+          "code": "688169"
+        },
+        {
+          "name": "绿城管理控股",
+          "ratio": 0.66,
+          "code": "09979"
+        },
+        {
+          "name": "思摩尔国际",
+          "ratio": 0.52,
+          "code": "06969"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 0.47,
+          "code": "09992"
+        },
+        {
+          "name": "爱美客",
+          "ratio": 0.43,
+          "code": "300896"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 0.31,
+          "code": "01209"
+        },
+        {
+          "name": "农夫山泉",
+          "ratio": 0.31,
+          "code": "09633"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 0.29,
+          "code": "300750"
+        },
+        {
+          "name": "金山办公",
+          "ratio": 0.29,
+          "code": "688111"
+        },
+        {
+          "name": "安克创新",
+          "ratio": 0.24,
+          "code": "300866"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 0.24,
+          "code": "00175"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 0.24,
+          "code": "09901"
+        },
+        {
+          "name": "新宝股份",
+          "ratio": 0.24,
+          "code": "002705"
+        },
+        {
+          "name": "VESYNC",
+          "ratio": 0.23,
+          "code": "02148"
+        },
+        {
+          "name": "爱帝宫",
+          "ratio": 0.22,
+          "code": "00286"
+        },
+        {
+          "name": "美兰空港",
+          "ratio": 0.22,
+          "code": "00357"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 0.15,
+          "code": "01458"
+        },
+        {
+          "name": "帝欧家居",
+          "ratio": 0.14,
+          "code": "002798"
+        },
+        {
+          "name": "青岛啤酒",
+          "ratio": 0.13,
+          "code": "600600"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 0.12,
+          "code": "06078"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 0.1,
+          "code": "01769"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 0.09,
+          "code": "600690"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 0.09,
+          "code": "300122"
+        },
+        {
+          "name": "旭辉永升服务",
+          "ratio": 0.09,
+          "code": "01995"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.05,
+          "code": "06169"
+        },
+        {
+          "name": "新风医疗",
+          "ratio": 0.05,
+          "code": "NFH"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.04,
+          "code": "00667"
+        },
+        {
+          "name": "中信博",
+          "ratio": 0.04,
+          "code": "688408"
+        },
+        {
+          "name": "圣湘生物",
+          "ratio": 0.04,
+          "code": "688289"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 0.03,
+          "code": "09618"
+        },
+        {
+          "name": "江航装备",
+          "ratio": 0.03,
+          "code": "688586"
+        },
+        {
+          "name": "金龙鱼",
+          "ratio": 0.02,
+          "code": "300999"
+        },
+        {
+          "name": "瑞丰新材",
+          "ratio": 0.02,
+          "code": "300910"
+        },
+        {
+          "name": "宏力达",
+          "ratio": 0.02,
+          "code": "688330"
+        },
+        {
+          "name": "正帆科技",
+          "ratio": 0.01,
+          "code": "688596"
+        },
+        {
+          "name": "利扬芯片",
+          "ratio": 0.01,
+          "code": "688135"
+        },
+        {
+          "name": "仲景食品",
+          "ratio": 0.01,
+          "code": "300908"
+        },
+        {
+          "name": "狄耐克",
+          "ratio": 0.01,
+          "code": "300884"
+        },
+        {
+          "name": "凯龙高科",
+          "ratio": 0.01,
+          "code": "300912"
+        },
+        {
+          "name": "芯海科技",
+          "ratio": 0.01,
+          "code": "688595"
+        },
+        {
+          "name": "蓝特光学",
+          "ratio": 0.01,
+          "code": "688127"
+        },
+        {
+          "name": "奥来德",
+          "ratio": 0.01,
+          "code": "688378"
+        },
+        {
+          "name": "康泰医学",
+          "ratio": 0.01,
+          "code": "300869"
+        }
+      ]
+    },
+    {
+      "date": "2020年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 8.48,
+          "code": "03690"
+        },
+        {
+          "name": "中国中免",
+          "ratio": 6.88,
+          "code": "601888"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 6.06,
+          "code": "600519"
+        },
+        {
+          "name": "分众传媒",
+          "ratio": 4.93,
+          "code": "002027"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 4.12,
+          "code": "BABA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 4.08,
+          "code": "00700"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 3.84,
+          "code": "BILI"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.83,
+          "code": "AMZN"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 3.61,
+          "code": "01769"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 3.38,
+          "code": "01773"
+        }
+      ]
+    },
+    {
+      "date": "2020年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国中免",
+          "ratio": 5.97,
+          "code": "601888"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 5.57,
+          "code": "03690"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 5.51,
+          "code": "01773"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.28,
+          "code": "00700"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 3.82,
+          "code": "600519"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 3.8,
+          "code": "AMZN"
+        },
+        {
+          "name": "旭辉永升服务",
+          "ratio": 3.71,
+          "code": "01995"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 3.68,
+          "code": "BABA"
+        },
+        {
+          "name": "高途",
+          "ratio": 3.61,
+          "code": "GOTU"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 3.6,
+          "code": "BILI"
+        },
+        {
+          "name": "亚盛医药-B",
+          "ratio": 3.23,
+          "code": "06855"
+        },
+        {
+          "name": "北控城市资源",
+          "ratio": 3.17,
+          "code": "03718"
+        },
+        {
+          "name": "华海药业",
+          "ratio": 2.81,
+          "code": "600521"
+        },
+        {
+          "name": "宋城演艺",
+          "ratio": 2.69,
+          "code": "300144"
+        },
+        {
+          "name": "分众传媒",
+          "ratio": 2.31,
+          "code": "002027"
+        },
+        {
+          "name": "南极电商",
+          "ratio": 2.02,
+          "code": "002127"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 1.8,
+          "code": "ZTO"
+        },
+        {
+          "name": "好未来",
+          "ratio": 1.75,
+          "code": "TAL"
+        },
+        {
+          "name": "威高股份",
+          "ratio": 1.57,
+          "code": "01066"
+        },
+        {
+          "name": "保利物业",
+          "ratio": 1.53,
+          "code": "06049"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.5,
+          "code": "TSLA"
+        },
+        {
+          "name": "网易",
+          "ratio": 1.3,
+          "code": "NTES"
+        },
+        {
+          "name": "沛嘉医疗-B",
+          "ratio": 1.21,
+          "code": "09996"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.19,
+          "code": "META"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 1.11,
+          "code": "PDD"
+        },
+        {
+          "name": "康基医疗",
+          "ratio": 1.09,
+          "code": "09997"
+        },
+        {
+          "name": "京东",
+          "ratio": 0.94,
+          "code": "JD"
+        },
+        {
+          "name": "山东药玻",
+          "ratio": 0.91,
+          "code": "600529"
+        },
+        {
+          "name": "江山欧派",
+          "ratio": 0.9,
+          "code": "603208"
+        },
+        {
+          "name": "我武生物",
+          "ratio": 0.8,
+          "code": "300357"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 0.75,
+          "code": "600809"
+        },
+        {
+          "name": "时代邻里",
+          "ratio": 0.69,
+          "code": "09928"
+        },
+        {
+          "name": "雅诗兰黛",
+          "ratio": 0.67,
+          "code": "EL"
+        },
+        {
+          "name": "耐克",
+          "ratio": 0.67,
+          "code": "NKE"
+        },
+        {
+          "name": "安图生物",
+          "ratio": 0.65,
+          "code": "603658"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 0.65,
+          "code": "000858"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 0.65,
+          "code": "688016"
+        },
+        {
+          "name": "华住",
+          "ratio": 0.61,
+          "code": "HTHT"
+        },
+        {
+          "name": "李宁",
+          "ratio": 0.59,
+          "code": "02331"
+        },
+        {
+          "name": "康泰生物",
+          "ratio": 0.53,
+          "code": "300601"
+        },
+        {
+          "name": "爱尔眼科",
+          "ratio": 0.5,
+          "code": "300015"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 0.46,
+          "code": "300122"
+        },
+        {
+          "name": "移卡",
+          "ratio": 0.42,
+          "code": "09923"
+        },
+        {
+          "name": "PayPal Holdings Inc",
+          "ratio": 0.41,
+          "code": "PYPL"
+        },
+        {
+          "name": "建业新生活",
+          "ratio": 0.4,
+          "code": "09983"
+        },
+        {
+          "name": "裕同科技",
+          "ratio": 0.39,
+          "code": "002831"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 0.38,
+          "code": "06098"
+        },
+        {
+          "name": "人瑞人才",
+          "ratio": 0.21,
+          "code": "06919"
+        },
+        {
+          "name": "上海家化",
+          "ratio": 0.17,
+          "code": "600315"
+        },
+        {
+          "name": "山河药辅",
+          "ratio": 0.15,
+          "code": "300452"
+        },
+        {
+          "name": "爱帝宫",
+          "ratio": 0.14,
+          "code": "00286"
+        },
+        {
+          "name": "宇华教育",
+          "ratio": 0.12,
+          "code": "06169"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 0.09,
+          "code": "NIO"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.08,
+          "code": "00667"
+        },
+        {
+          "name": "锦江酒店",
+          "ratio": 0.07,
+          "code": "600754"
+        },
+        {
+          "name": "新东方",
+          "ratio": 0.07,
+          "code": "EDU"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 0.05,
+          "code": "01769"
+        },
+        {
+          "name": "九毛九",
+          "ratio": 0.02,
+          "code": "09922"
+        }
+      ]
+    },
+    {
+      "date": "2020年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 6.38,
+          "code": "00700"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 6.14,
+          "code": "AMZN"
+        },
+        {
+          "name": "旭辉永升服务",
+          "ratio": 5.14,
+          "code": "01995"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 5.09,
+          "code": "BABA"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.19,
+          "code": "03690"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 4.03,
+          "code": "BILI"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 3.94,
+          "code": "600519"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 3.75,
+          "code": "ZTO"
+        },
+        {
+          "name": "高途",
+          "ratio": 3.63,
+          "code": "GOTU"
+        },
+        {
+          "name": "耐克",
+          "ratio": 3.58,
+          "code": "NKE"
+        }
+      ]
+    },
+    {
+      "date": "2019年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴",
+          "ratio": 7.82,
+          "code": "BABA"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 7.13,
+          "code": "600519"
+        },
+        {
+          "name": "宋城演艺",
+          "ratio": 6.53,
+          "code": "300144"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 4.97,
+          "code": "00700"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.79,
+          "code": "03690"
+        },
+        {
+          "name": "恒瑞医药",
+          "ratio": 3.67,
+          "code": "600276"
+        },
+        {
+          "name": "耐克",
+          "ratio": 3.35,
+          "code": "NKE"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.35,
+          "code": "META"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 3.26,
+          "code": "000858"
+        },
+        {
+          "name": "李宁",
+          "ratio": 3.02,
+          "code": "02331"
+        },
+        {
+          "name": "招商积余",
+          "ratio": 2.99,
+          "code": "001914"
+        },
+        {
+          "name": "好未来",
+          "ratio": 2.0,
+          "code": "TAL"
+        },
+        {
+          "name": "迈瑞医疗",
+          "ratio": 1.98,
+          "code": "300760"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 1.91,
+          "code": "BILI"
+        },
+        {
+          "name": "立讯精密",
+          "ratio": 1.83,
+          "code": "002475"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.8,
+          "code": "603259"
+        },
+        {
+          "name": "中国飞鹤",
+          "ratio": 1.68,
+          "code": "06186"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 1.65,
+          "code": "MCD"
+        },
+        {
+          "name": "华住",
+          "ratio": 1.57,
+          "code": "HTHT"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 1.56,
+          "code": "YUMC"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 1.45,
+          "code": "06098"
+        },
+        {
+          "name": "金域医学",
+          "ratio": 1.27,
+          "code": "603882"
+        },
+        {
+          "name": "高途",
+          "ratio": 1.2,
+          "code": "GOTU"
+        },
+        {
+          "name": "万宝盛华",
+          "ratio": 1.17,
+          "code": "02180"
+        },
+        {
+          "name": "安踏体育",
+          "ratio": 1.13,
+          "code": "02020"
+        },
+        {
+          "name": "今世缘",
+          "ratio": 1.06,
+          "code": "603369"
+        },
+        {
+          "name": "天立国际控股",
+          "ratio": 0.96,
+          "code": "01773"
+        },
+        {
+          "name": "中通快递",
+          "ratio": 0.94,
+          "code": "ZTO"
+        },
+        {
+          "name": "海大集团",
+          "ratio": 0.93,
+          "code": "002311"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.93,
+          "code": "GOOG"
+        },
+        {
+          "name": "心动公司",
+          "ratio": 0.9,
+          "code": "02400"
+        },
+        {
+          "name": "加拿大鹅",
+          "ratio": 0.7,
+          "code": "GOOS"
+        },
+        {
+          "name": "旭辉永升服务",
+          "ratio": 0.51,
+          "code": "01995"
+        },
+        {
+          "name": "古井贡酒",
+          "ratio": 0.5,
+          "code": "000596"
+        },
+        {
+          "name": "康泰生物",
+          "ratio": 0.5,
+          "code": "300601"
+        },
+        {
+          "name": "中国中免",
+          "ratio": 0.49,
+          "code": "601888"
+        },
+        {
+          "name": "江山欧派",
+          "ratio": 0.47,
+          "code": "603208"
+        },
+        {
+          "name": "安图生物",
+          "ratio": 0.42,
+          "code": "603658"
+        },
+        {
+          "name": "波司登",
+          "ratio": 0.36,
+          "code": "03998"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.33,
+          "code": "00667"
+        },
+        {
+          "name": "人瑞人才",
+          "ratio": 0.29,
+          "code": "06919"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.22,
+          "code": "YY"
+        },
+        {
+          "name": "达美乐比萨(US)",
+          "ratio": 0.18,
+          "code": "DPZ"
+        }
+      ]
+    },
+    {
+      "date": "2019年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴",
+          "ratio": 8.2,
+          "code": "BABA"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 7.85,
+          "code": "600519"
+        },
+        {
+          "name": "波司登",
+          "ratio": 5.6,
+          "code": "03998"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 5.06,
+          "code": "AMZN"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.97,
+          "code": "00700"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.87,
+          "code": "META"
+        },
+        {
+          "name": "耐克",
+          "ratio": 3.77,
+          "code": "NKE"
+        },
+        {
+          "name": "上海机场",
+          "ratio": 3.72,
+          "code": "600009"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 3.66,
+          "code": "000858"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 3.5,
+          "code": "MCD"
+        }
+      ]
+    },
+    {
+      "date": "2019年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 9.25,
+          "code": "600519"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 9.25,
+          "code": "000858"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 7.82,
+          "code": "BABA"
+        },
+        {
+          "name": "上海机场",
+          "ratio": 7.11,
+          "code": "600009"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 5.65,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 4.13,
+          "code": "META"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 3.51,
+          "code": "MCD"
+        },
+        {
+          "name": "耐克",
+          "ratio": 3.25,
+          "code": "NKE"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 3.03,
+          "code": "000333"
+        },
+        {
+          "name": "中航善达",
+          "ratio": 2.84,
+          "code": "000043"
+        },
+        {
+          "name": "波司登",
+          "ratio": 2.81,
+          "code": "03998"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 2.71,
+          "code": "601318"
+        },
+        {
+          "name": "恒瑞医药",
+          "ratio": 2.58,
+          "code": "600276"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.36,
+          "code": "YUMC"
+        },
+        {
+          "name": "宋城演艺",
+          "ratio": 2.26,
+          "code": "300144"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.2,
+          "code": "00700"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 2.04,
+          "code": "01316"
+        },
+        {
+          "name": "华住",
+          "ratio": 1.83,
+          "code": "HTHT"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 1.76,
+          "code": "PDD"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 1.56,
+          "code": "06098"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 1.35,
+          "code": "BILI"
+        },
+        {
+          "name": "中炬高新",
+          "ratio": 1.05,
+          "code": "600872"
+        },
+        {
+          "name": "永辉超市",
+          "ratio": 0.99,
+          "code": "601933"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.97,
+          "code": "GOOG"
+        },
+        {
+          "name": "特步国际",
+          "ratio": 0.96,
+          "code": "01368"
+        },
+        {
+          "name": "加拿大鹅",
+          "ratio": 0.94,
+          "code": "GOOS"
+        },
+        {
+          "name": "网易",
+          "ratio": 0.91,
+          "code": "NTES"
+        },
+        {
+          "name": "科锐国际",
+          "ratio": 0.7,
+          "code": "300662"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.7,
+          "code": "YY"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 0.55,
+          "code": "600809"
+        },
+        {
+          "name": "顺鑫农业",
+          "ratio": 0.55,
+          "code": "000860"
+        },
+        {
+          "name": "涪陵榨菜",
+          "ratio": 0.53,
+          "code": "002507"
+        },
+        {
+          "name": "古井贡酒",
+          "ratio": 0.53,
+          "code": "000596"
+        },
+        {
+          "name": "中国东方教育",
+          "ratio": 0.35,
+          "code": "00667"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 0.3,
+          "code": "IQ"
+        },
+        {
+          "name": "李宁",
+          "ratio": 0.01,
+          "code": "02331"
+        }
+      ]
+    },
+    {
+      "date": "2019年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 9.11,
+          "code": "600519"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 8.94,
+          "code": "000858"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 6.68,
+          "code": "BABA"
+        },
+        {
+          "name": "今世缘",
+          "ratio": 5.82,
+          "code": "603369"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 5.52,
+          "code": "AMZN"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 4.51,
+          "code": "601318"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 4.07,
+          "code": "06098"
+        },
+        {
+          "name": "永辉超市",
+          "ratio": 3.63,
+          "code": "601933"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.44,
+          "code": "META"
+        },
+        {
+          "name": "麦当劳",
+          "ratio": 3.18,
+          "code": "MCD"
+        }
+      ]
+    },
+    {
+      "date": "2018年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "永辉超市",
+          "ratio": 3.59,
+          "code": "601933"
+        },
+        {
+          "name": "益丰药房",
+          "ratio": 3.33,
+          "code": "603939"
+        },
+        {
+          "name": "云南白药",
+          "ratio": 1.41,
+          "code": "000538"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.28,
+          "code": "META"
+        },
+        {
+          "name": "恒瑞医药",
+          "ratio": 0.91,
+          "code": "600276"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 0.81,
+          "code": "601318"
+        },
+        {
+          "name": "五谷磨房",
+          "ratio": 0.71,
+          "code": "01837"
+        },
+        {
+          "name": "科锐国际",
+          "ratio": 0.44,
+          "code": "300662"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.44,
+          "code": "GOOG"
+        },
+        {
+          "name": "涪陵榨菜",
+          "ratio": 0.43,
+          "code": "002507"
+        },
+        {
+          "name": "网易",
+          "ratio": 0.39,
+          "code": "NTES"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 0.3,
+          "code": "02328"
+        },
+        {
+          "name": "万科A",
+          "ratio": 0.22,
+          "code": "000002"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.21,
+          "code": "MSFT"
+        },
+        {
+          "name": "索菲亚",
+          "ratio": 0.2,
+          "code": "002572"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 0.18,
+          "code": "000333"
+        },
+        {
+          "name": "登海种业",
+          "ratio": 0.11,
+          "code": "002041"
+        },
+        {
+          "name": "天坛生物",
+          "ratio": 0.11,
+          "code": "600161"
+        },
+        {
+          "name": "枫叶教育",
+          "ratio": 0.1,
+          "code": "01317"
+        },
+        {
+          "name": "山东药玻",
+          "ratio": 0.07,
+          "code": "600529"
+        },
+        {
+          "name": "三七互娱",
+          "ratio": 0.05,
+          "code": "002555"
+        },
+        {
+          "name": "仙琚制药",
+          "ratio": 0.05,
+          "code": "002332"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.04,
+          "code": "002821"
+        }
+      ]
+    }
+  ]
+}

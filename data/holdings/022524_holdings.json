@@ -1,0 +1,772 @@
+{
+  "_v": 2,
+  "probed_min_year": 2022,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Vingroup合股公司",
+          "ratio": 8.46,
+          "code": "VN000000VIC9"
+        },
+        {
+          "name": "和发集团股份公司",
+          "ratio": 7.98,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "FPT公司",
+          "ratio": 6.98,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "MobileWorld投资公司",
+          "ratio": 6.16,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "Vietnam Technologicaland Commercial Joint Stock Bank",
+          "ratio": 5.8,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "西贡财禄商业股份制银行",
+          "ratio": 5.79,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "军队商业银行股份公司",
+          "ratio": 5.43,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "Vinhomes股份有限公司",
+          "ratio": 5.39,
+          "code": "VN000000VHM0"
+        },
+        {
+          "name": "Masan集团股份公司",
+          "ratio": 4.6,
+          "code": "VN000000MSN4"
+        },
+        {
+          "name": "Vietnam Prosperity Joint Stock Commercial Bank",
+          "ratio": 4.36,
+          "code": "VN000000VPB6"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "和发集团股份公司",
+          "ratio": 8.65,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "Vingroup JSC",
+          "ratio": 7.81,
+          "code": "VN000000VIC9"
+        },
+        {
+          "name": "移动世界投资公司",
+          "ratio": 6.44,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "FPT公司",
+          "ratio": 6.39,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "西贡财禄商业股份制银行",
+          "ratio": 6.37,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "军队商业银行股份公司",
+          "ratio": 5.99,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "Vinhomes JSC",
+          "ratio": 5.55,
+          "code": "VN000000VHM0"
+        },
+        {
+          "name": "Vietnam Technological&Commercial Joint Stock Bank",
+          "ratio": 5.51,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "Vietnam Prosperity JSC Bank",
+          "ratio": 4.74,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "Masan Group Corp",
+          "ratio": 4.35,
+          "code": "VN000000MSN4"
+        },
+        {
+          "name": "亚洲商业银行股份有限公司",
+          "ratio": 3.97,
+          "code": "VN000000ACB8"
+        },
+        {
+          "name": "胡志明市发展股份制商业银行",
+          "ratio": 3.67,
+          "code": "VN000000HDB1"
+        },
+        {
+          "name": "越南外商贸易股份银行",
+          "ratio": 2.94,
+          "code": "VN000000VCB4"
+        },
+        {
+          "name": "越南乳制品股份有限公司",
+          "ratio": 2.47,
+          "code": "VN000000VNM8"
+        },
+        {
+          "name": "越南工商股份银行",
+          "ratio": 2.43,
+          "code": "VN000000CTG7"
+        },
+        {
+          "name": "越捷航空公司",
+          "ratio": 2.41,
+          "code": "VN000000VJC7"
+        },
+        {
+          "name": "Fortune Vietnam Joint Stock Commercial Bank",
+          "ratio": 2.3,
+          "code": "VN000000LPB7"
+        },
+        {
+          "name": "西贡证券公司",
+          "ratio": 2.28,
+          "code": "VN000000SSI1"
+        },
+        {
+          "name": "NamLong投资公司",
+          "ratio": 1.91,
+          "code": "VN000000NLG1"
+        },
+        {
+          "name": "Vincom Retail JS C",
+          "ratio": 1.74,
+          "code": "VN000000VRE6"
+        },
+        {
+          "name": "越南投资发展银行",
+          "ratio": 1.05,
+          "code": "VN000000BID9"
+        },
+        {
+          "name": "Tien Phong Commercial Joint Stock Bank",
+          "ratio": 0.91,
+          "code": "VN000000TPB0"
+        },
+        {
+          "name": "越南资本证券公司",
+          "ratio": 0.79,
+          "code": "VN000000VCI9"
+        },
+        {
+          "name": "西贡-河内商业合股银行",
+          "ratio": 0.73,
+          "code": "VN000000SHB9"
+        },
+        {
+          "name": "Vinpearl JSC",
+          "ratio": 0.57,
+          "code": "VN000000VPL5"
+        },
+        {
+          "name": "越南石油天然气股份公司",
+          "ratio": 0.29,
+          "code": "VN000000GAS3"
+        },
+        {
+          "name": "Petrovietnam Refiningand Petrochemical Corp",
+          "ratio": 0.2,
+          "code": "VN000000BSR8"
+        },
+        {
+          "name": "Vietnam International Commercial JSB",
+          "ratio": 0.11,
+          "code": "VN000000VIB1"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "和发集团",
+          "ratio": 8.91,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "军队股份制商业银行",
+          "ratio": 7.65,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "移动世界投资公司",
+          "ratio": 7.5,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "FPT公司",
+          "ratio": 6.99,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "越南繁荣银行",
+          "ratio": 6.46,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "西贡商信贸易股份银行",
+          "ratio": 5.83,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "Masan Group Corp",
+          "ratio": 5.03,
+          "code": "VN000000MSN4"
+        },
+        {
+          "name": "越南工商股份制商业银行",
+          "ratio": 4.64,
+          "code": "VN000000CTG7"
+        },
+        {
+          "name": "越南科技商业银行",
+          "ratio": 4.63,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "Vingroup JSC",
+          "ratio": 4.6,
+          "code": "VN000000VIC9"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "FPT公司",
+          "ratio": 7.86,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "和发集团",
+          "ratio": 7.6,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "移动世界投资公司",
+          "ratio": 7.58,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "越南繁荣银行",
+          "ratio": 6.91,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "军队股份制商业银行",
+          "ratio": 6.37,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "Vinhomes JSC",
+          "ratio": 6.15,
+          "code": "VN000000VHM0"
+        },
+        {
+          "name": "Masan Group Corp",
+          "ratio": 5.2,
+          "code": "VN000000MSN4"
+        },
+        {
+          "name": "越南科技商业银行",
+          "ratio": 4.92,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "越南工商股份制商业银行",
+          "ratio": 4.64,
+          "code": "VN000000CTG7"
+        },
+        {
+          "name": "胡志明市发展股份制商业银行",
+          "ratio": 4.1,
+          "code": "VN000000HDB1"
+        },
+        {
+          "name": "Vingroup JSC",
+          "ratio": 4.0,
+          "code": "VN000000VIC9"
+        },
+        {
+          "name": "西贡商信贸易股份银行",
+          "ratio": 3.81,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "亚洲商业银行",
+          "ratio": 3.33,
+          "code": "VN000000ACB8"
+        },
+        {
+          "name": "Vietnam Dairy Products JSC",
+          "ratio": 2.61,
+          "code": "VN000000VNM8"
+        },
+        {
+          "name": "Vietjet Aviation J SC",
+          "ratio": 2.14,
+          "code": "VN000000VJC7"
+        },
+        {
+          "name": "西贡证券公司",
+          "ratio": 2.12,
+          "code": "VN000000SSI1"
+        },
+        {
+          "name": "纳龙投资有限公司",
+          "ratio": 1.91,
+          "code": "VN000000NLG1"
+        },
+        {
+          "name": "Vincom Retail JS C",
+          "ratio": 1.81,
+          "code": "VN000000VRE6"
+        },
+        {
+          "name": "越南外贸股份商业银行",
+          "ratio": 1.61,
+          "code": "VN000000VCB4"
+        },
+        {
+          "name": "天峰商业银行",
+          "ratio": 1.18,
+          "code": "VN000000TPB0"
+        },
+        {
+          "name": "Ho Chi Minh City Securities Corp",
+          "ratio": 0.81,
+          "code": "VN000000HCM0"
+        },
+        {
+          "name": "Fortune Vietnam Joint Stock Commercial Bank",
+          "ratio": 0.79,
+          "code": "VN000000LPB7"
+        },
+        {
+          "name": "Saigon-Hanoi Commercial Joint Stock Bank",
+          "ratio": 0.69,
+          "code": "VN000000SHB9"
+        },
+        {
+          "name": "KhangDien房地产",
+          "ratio": 0.62,
+          "code": "VN000000KDH2"
+        },
+        {
+          "name": "越南资本证券公司",
+          "ratio": 0.6,
+          "code": "VN000000VCI9"
+        },
+        {
+          "name": "越南投资发展银行",
+          "ratio": 0.42,
+          "code": "VN000000BID9"
+        },
+        {
+          "name": "DucGiang化工",
+          "ratio": 0.29,
+          "code": "VN000000DGC1"
+        },
+        {
+          "name": "Vietnam International Commercial JSB",
+          "ratio": 0.1,
+          "code": "VN000000VIB1"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "越南繁荣银行",
+          "ratio": 8.18,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "军队股份制商业银行",
+          "ratio": 8.09,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "和发集团",
+          "ratio": 7.95,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "移动世界投资公司",
+          "ratio": 6.2,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "FPT公司",
+          "ratio": 6.12,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "西贡商信贸易股份银行",
+          "ratio": 5.55,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "胡志明市发展股份制商业银行",
+          "ratio": 5.21,
+          "code": "VN000000HDB1"
+        },
+        {
+          "name": "越南科技商业银行",
+          "ratio": 4.82,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "Vingroup JSC",
+          "ratio": 4.74,
+          "code": "VN000000VIC9"
+        },
+        {
+          "name": "Vinhomes JSC",
+          "ratio": 4.72,
+          "code": "VN000000VHM0"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "和发集团",
+          "ratio": 8.89,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "FPT公司",
+          "ratio": 7.79,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "军队股份制商业银行",
+          "ratio": 7.44,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "胡志明市发展股份制商业银行",
+          "ratio": 7.1,
+          "code": "VN000000HDB1"
+        },
+        {
+          "name": "越南工商股份制商业银行",
+          "ratio": 6.71,
+          "code": "VN000000CTG7"
+        },
+        {
+          "name": "西贡商信贸易股份银行",
+          "ratio": 6.16,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "越南外贸股份商业银行",
+          "ratio": 5.57,
+          "code": "VN000000VCB4"
+        },
+        {
+          "name": "越南繁荣银行",
+          "ratio": 5.45,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "移动世界投资公司",
+          "ratio": 5.4,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "KhangDien房地产",
+          "ratio": 4.66,
+          "code": "VN000000KDH2"
+        },
+        {
+          "name": "越南资本证券公司",
+          "ratio": 4.47,
+          "code": "VN000000VCI9"
+        },
+        {
+          "name": "西贡证券公司",
+          "ratio": 3.82,
+          "code": "VN000000SSI1"
+        },
+        {
+          "name": "纳龙投资有限公司",
+          "ratio": 3.42,
+          "code": "VN000000NLG1"
+        },
+        {
+          "name": "亚洲商业银行",
+          "ratio": 2.69,
+          "code": "VN000000ACB8"
+        },
+        {
+          "name": "DucGiang化工",
+          "ratio": 2.26,
+          "code": "VN000000DGC1"
+        },
+        {
+          "name": "越南科技商业银行",
+          "ratio": 2.18,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "Vinhomes JSC",
+          "ratio": 1.28,
+          "code": "VN000000VHM0"
+        },
+        {
+          "name": "Gemadept",
+          "ratio": 1.09,
+          "code": "VN000000GMD0"
+        },
+        {
+          "name": "天峰商业银行",
+          "ratio": 1.06,
+          "code": "VN000000TPB0"
+        },
+        {
+          "name": "Ho Chi Minh City Securities Corp",
+          "ratio": 1.04,
+          "code": "VN000000HCM0"
+        },
+        {
+          "name": "越南投资发展银行",
+          "ratio": 0.97,
+          "code": "VN000000BID9"
+        },
+        {
+          "name": "PhatDat房地产开发公司",
+          "ratio": 0.8,
+          "code": "VN000000PDR0"
+        },
+        {
+          "name": "IDICO Corp JSC",
+          "ratio": 0.15,
+          "code": "VN000000IDC7"
+        },
+        {
+          "name": "Vietnam International Commercial JSB",
+          "ratio": 0.06,
+          "code": "VN000000VIB1"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "军队股份制商业银行",
+          "ratio": 8.37,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "胡志明市发展股份制商业银行",
+          "ratio": 8.34,
+          "code": "VN000000HDB1"
+        },
+        {
+          "name": "越南繁荣银行",
+          "ratio": 7.59,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "越南工商股份制商业银行",
+          "ratio": 7.57,
+          "code": "VN000000CTG7"
+        },
+        {
+          "name": "越南外贸股份商业银行",
+          "ratio": 6.93,
+          "code": "VN000000VCB4"
+        },
+        {
+          "name": "FPT公司",
+          "ratio": 6.84,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "和发集团",
+          "ratio": 6.13,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "西贡证券公司",
+          "ratio": 6.12,
+          "code": "VN000000SSI1"
+        },
+        {
+          "name": "西贡商信贸易股份银行",
+          "ratio": 5.92,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "KhangDien房地产",
+          "ratio": 4.55,
+          "code": "VN000000KDH2"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "FPT公司",
+          "ratio": 8.71,
+          "code": "VN000000FPT1"
+        },
+        {
+          "name": "越南外贸股份商业银行",
+          "ratio": 7.58,
+          "code": "VN000000VCB4"
+        },
+        {
+          "name": "胡志明市发展股份制商业银行",
+          "ratio": 7.33,
+          "code": "VN000000HDB1"
+        },
+        {
+          "name": "越南繁荣银行",
+          "ratio": 7.16,
+          "code": "VN000000VPB6"
+        },
+        {
+          "name": "军队股份制商业银行",
+          "ratio": 6.96,
+          "code": "VN000000MBB5"
+        },
+        {
+          "name": "越南工商股份制商业银行",
+          "ratio": 6.56,
+          "code": "VN000000CTG7"
+        },
+        {
+          "name": "西贡商信贸易股份银行",
+          "ratio": 6.53,
+          "code": "VN000000STB4"
+        },
+        {
+          "name": "西贡证券公司",
+          "ratio": 6.43,
+          "code": "VN000000SSI1"
+        },
+        {
+          "name": "和发集团",
+          "ratio": 6.08,
+          "code": "VN000000HPG4"
+        },
+        {
+          "name": "移动世界投资公司",
+          "ratio": 5.67,
+          "code": "VN000000MWG0"
+        },
+        {
+          "name": "KhangDien房地产",
+          "ratio": 4.41,
+          "code": "VN000000KDH2"
+        },
+        {
+          "name": "越南投资发展银行",
+          "ratio": 2.97,
+          "code": "VN000000BID9"
+        },
+        {
+          "name": "越南资本证券公司",
+          "ratio": 2.95,
+          "code": "VN000000VCI9"
+        },
+        {
+          "name": "Gemadept公司",
+          "ratio": 2.54,
+          "code": "VN000000GMD0"
+        },
+        {
+          "name": "纳龙投资有限公司",
+          "ratio": 2.23,
+          "code": "VN000000NLG1"
+        },
+        {
+          "name": "DucGiang化工",
+          "ratio": 1.96,
+          "code": "VN000000DGC1"
+        },
+        {
+          "name": "Ho Chi Minh City Securities Corp",
+          "ratio": 1.69,
+          "code": "VN000000HCM0"
+        },
+        {
+          "name": "越南科技商业银行",
+          "ratio": 1.35,
+          "code": "VN000000TCB8"
+        },
+        {
+          "name": "天峰商业银行",
+          "ratio": 1.32,
+          "code": "VN000000TPB0"
+        },
+        {
+          "name": "越南永环",
+          "ratio": 0.91,
+          "code": "VN000000VHC1"
+        },
+        {
+          "name": "PhatDat房地产开发公司",
+          "ratio": 0.73,
+          "code": "VN000000PDR0"
+        },
+        {
+          "name": "亚洲商业银行",
+          "ratio": 0.61,
+          "code": "VN000000ACB8"
+        },
+        {
+          "name": "越南海事商业股份银行",
+          "ratio": 0.32,
+          "code": "VN000000MSB9"
+        },
+        {
+          "name": "VNDIRECT证券股份公司",
+          "ratio": 0.31,
+          "code": "VN000000VND7"
+        },
+        {
+          "name": "Vietnam International Commercial JSB",
+          "ratio": 0.05,
+          "code": "VN000000VIB1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3382 @@
+{
+  "_v": 2,
+  "probed_min_year": 2019,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三生制药",
+          "ratio": 9.83,
+          "code": "01530"
+        },
+        {
+          "name": "海思科",
+          "ratio": 9.37,
+          "code": "002653"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 8.64,
+          "code": "688266"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 4.51,
+          "code": "01672"
+        },
+        {
+          "name": "ArriVent BioPharma Inc",
+          "ratio": 4.35,
+          "code": "AVBP"
+        },
+        {
+          "name": "Oric Pharmaceuticals Inc",
+          "ratio": 4.27,
+          "code": "ORIC"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 3.65,
+          "code": "03933"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.17,
+          "code": "01801"
+        },
+        {
+          "name": "剂泰科技-P",
+          "ratio": 3.13,
+          "code": "07666"
+        },
+        {
+          "name": "劲方医药-B",
+          "ratio": 2.99,
+          "code": "02595"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "海思科",
+          "ratio": 10.81,
+          "code": "002653"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 10.14,
+          "code": "688266"
+        },
+        {
+          "name": "艾力斯",
+          "ratio": 6.84,
+          "code": "688578"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 6.77,
+          "code": "01530"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 5.51,
+          "code": "02162"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 4.98,
+          "code": "01672"
+        },
+        {
+          "name": "Erasca Inc",
+          "ratio": 4.07,
+          "code": "ERAS"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 3.38,
+          "code": "03933"
+        },
+        {
+          "name": "Oric Pharmaceuticals Inc",
+          "ratio": 3.01,
+          "code": "ORIC"
+        },
+        {
+          "name": "Denali Therapeutics Inc",
+          "ratio": 2.85,
+          "code": "DNLI"
+        },
+        {
+          "name": "方舟生物医药",
+          "ratio": 2.64,
+          "code": "ORKA"
+        },
+        {
+          "name": "BioNTech SE ADR",
+          "ratio": 2.58,
+          "code": "BNTX"
+        },
+        {
+          "name": "天辰生物-B",
+          "ratio": 2.58,
+          "code": "01779"
+        },
+        {
+          "name": "ArriVent BioPharma Inc",
+          "ratio": 2.57,
+          "code": "AVBP"
+        },
+        {
+          "name": "Abivax SA ADR",
+          "ratio": 2.47,
+          "code": "ABVX"
+        },
+        {
+          "name": "剂泰科技-P",
+          "ratio": 2.28,
+          "code": "07666"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.25,
+          "code": "01801"
+        },
+        {
+          "name": "Legend Biotech Corp ADR",
+          "ratio": 2.14,
+          "code": "LEGN"
+        },
+        {
+          "name": "劲方医药-B",
+          "ratio": 2.08,
+          "code": "02595"
+        },
+        {
+          "name": "来凯医药-B",
+          "ratio": 1.65,
+          "code": "02105"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 1.43,
+          "code": "02256"
+        },
+        {
+          "name": "Summit Therapeutics Inc",
+          "ratio": 1.35,
+          "code": "SMMT"
+        },
+        {
+          "name": "天演药业",
+          "ratio": 1.17,
+          "code": "ADAG"
+        },
+        {
+          "name": "EyePoint Inc",
+          "ratio": 1.06,
+          "code": "EYPT"
+        },
+        {
+          "name": "宜明昂科-B",
+          "ratio": 1.03,
+          "code": "01541"
+        },
+        {
+          "name": "康宁杰瑞制药-B",
+          "ratio": 0.82,
+          "code": "09966"
+        },
+        {
+          "name": "先科电子",
+          "ratio": 0.75,
+          "code": "SMTC"
+        },
+        {
+          "name": "加科思-B",
+          "ratio": 0.56,
+          "code": "01167"
+        },
+        {
+          "name": "英矽智能",
+          "ratio": 0.47,
+          "code": "03696"
+        },
+        {
+          "name": "荃信生物-B",
+          "ratio": 0.42,
+          "code": "02509"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 0.4,
+          "code": "00013"
+        },
+        {
+          "name": "Palisade Bio Inc",
+          "ratio": 0.33,
+          "code": "PALI"
+        },
+        {
+          "name": "礼邦医药-B",
+          "ratio": 0.01,
+          "code": "09637"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "泽璟制药",
+          "ratio": 9.36,
+          "code": "688266"
+        },
+        {
+          "name": "海思科",
+          "ratio": 8.57,
+          "code": "002653"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 8.15,
+          "code": "01530"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 6.11,
+          "code": "01672"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 4.78,
+          "code": "06160"
+        },
+        {
+          "name": "来凯医药-B",
+          "ratio": 4.55,
+          "code": "02105"
+        },
+        {
+          "name": "劲方医药-B",
+          "ratio": 4.35,
+          "code": "02595"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 4.34,
+          "code": "01801"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 3.8,
+          "code": "03933"
+        },
+        {
+          "name": "Abivax SA ADR",
+          "ratio": 3.04,
+          "code": "ABVX"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三生制药",
+          "ratio": 9.34,
+          "code": "01530"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 7.21,
+          "code": "06160"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 6.44,
+          "code": "688266"
+        },
+        {
+          "name": "海思科",
+          "ratio": 6.16,
+          "code": "002653"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 5.56,
+          "code": "01672"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 5.37,
+          "code": "03933"
+        },
+        {
+          "name": "百奥赛图-B",
+          "ratio": 5.35,
+          "code": "02315"
+        },
+        {
+          "name": "来凯医药-B",
+          "ratio": 4.82,
+          "code": "02105"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 4.68,
+          "code": "01681"
+        },
+        {
+          "name": "劲方医药-B",
+          "ratio": 3.9,
+          "code": "02595"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.68,
+          "code": "01801"
+        },
+        {
+          "name": "悦康药业",
+          "ratio": 3.25,
+          "code": "688658"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 3.08,
+          "code": "002821"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 2.74,
+          "code": "09606"
+        },
+        {
+          "name": "马应龙",
+          "ratio": 2.4,
+          "code": "600993"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 2.27,
+          "code": "02256"
+        },
+        {
+          "name": "复宏汉霖",
+          "ratio": 1.76,
+          "code": "02696"
+        },
+        {
+          "name": "先声药业",
+          "ratio": 1.67,
+          "code": "02096"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 1.65,
+          "code": "02162"
+        },
+        {
+          "name": "BioNTech SE ADR",
+          "ratio": 1.37,
+          "code": "BNTX"
+        },
+        {
+          "name": "和铂医药-B",
+          "ratio": 0.98,
+          "code": "02142"
+        },
+        {
+          "name": "荃信生物-B",
+          "ratio": 0.72,
+          "code": "02509"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 0.69,
+          "code": "01858"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 0.56,
+          "code": "02268"
+        },
+        {
+          "name": "英矽智能",
+          "ratio": 0.52,
+          "code": "03696"
+        },
+        {
+          "name": "天演药业",
+          "ratio": 0.48,
+          "code": "ADAG"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 0.46,
+          "code": "02171"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 0.34,
+          "code": "00013"
+        },
+        {
+          "name": "Legend Biotech Corp ADR",
+          "ratio": 0.33,
+          "code": "LEGN"
+        },
+        {
+          "name": "康宁杰瑞制药-B",
+          "ratio": 0.3,
+          "code": "09966"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 0.22,
+          "code": "02219"
+        },
+        {
+          "name": "微创医疗",
+          "ratio": 0.2,
+          "code": "00853"
+        },
+        {
+          "name": "宜明昂科-B",
+          "ratio": 0.16,
+          "code": "01541"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "劲方医药-B",
+          "ratio": 6.24,
+          "code": "02595"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 5.16,
+          "code": "01681"
+        },
+        {
+          "name": "复宏汉霖",
+          "ratio": 5.05,
+          "code": "02696"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 4.39,
+          "code": "01672"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 4.24,
+          "code": "01801"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 4.0,
+          "code": "01530"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 4.0,
+          "code": "02256"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 3.27,
+          "code": "09606"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 3.06,
+          "code": "688266"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 2.85,
+          "code": "02359"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 0.77,
+          "code": "603259"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三生制药",
+          "ratio": 10.06,
+          "code": "01530"
+        },
+        {
+          "name": "复宏汉霖",
+          "ratio": 6.57,
+          "code": "02696"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 6.31,
+          "code": "01672"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 4.56,
+          "code": "01681"
+        },
+        {
+          "name": "科伦博泰生物-B",
+          "ratio": 3.82,
+          "code": "06990"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.39,
+          "code": "01801"
+        },
+        {
+          "name": "一品红",
+          "ratio": 3.08,
+          "code": "300723"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 3.08,
+          "code": "09606"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 3.03,
+          "code": "02256"
+        },
+        {
+          "name": "益方生物",
+          "ratio": 2.83,
+          "code": "688382"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 2.6,
+          "code": "688266"
+        },
+        {
+          "name": "马应龙",
+          "ratio": 2.27,
+          "code": "600993"
+        },
+        {
+          "name": "布鲁可",
+          "ratio": 2.21,
+          "code": "00325"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 2.03,
+          "code": "02359"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 1.99,
+          "code": "00013"
+        },
+        {
+          "name": "再鼎医药",
+          "ratio": 1.95,
+          "code": "09688"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 1.91,
+          "code": "000333"
+        },
+        {
+          "name": "翰森制药",
+          "ratio": 1.53,
+          "code": "03692"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 1.44,
+          "code": "02268"
+        },
+        {
+          "name": "来凯医药-B",
+          "ratio": 1.41,
+          "code": "02105"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 1.39,
+          "code": "02219"
+        },
+        {
+          "name": "康哲药业",
+          "ratio": 1.3,
+          "code": "00867"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 1.19,
+          "code": "600285"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 1.06,
+          "code": "09992"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 1.04,
+          "code": "02367"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 1.03,
+          "code": "300181"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 0.96,
+          "code": "06160"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 0.96,
+          "code": "02171"
+        },
+        {
+          "name": "三星医疗",
+          "ratio": 0.92,
+          "code": "601567"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 0.91,
+          "code": "02162"
+        },
+        {
+          "name": "古茗",
+          "ratio": 0.88,
+          "code": "01364"
+        },
+        {
+          "name": "基石药业-B",
+          "ratio": 0.84,
+          "code": "02616"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 0.77,
+          "code": "02273"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 0.76,
+          "code": "01858"
+        },
+        {
+          "name": "Legend Biotech Corp ADR",
+          "ratio": 0.74,
+          "code": "LEGN"
+        },
+        {
+          "name": "新诺威",
+          "ratio": 0.71,
+          "code": "300765"
+        },
+        {
+          "name": "BioNTech SE ADR",
+          "ratio": 0.69,
+          "code": "BNTX"
+        },
+        {
+          "name": "亚辉龙",
+          "ratio": 0.62,
+          "code": "688575"
+        },
+        {
+          "name": "济川药业",
+          "ratio": 0.6,
+          "code": "600566"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.57,
+          "code": "06821"
+        },
+        {
+          "name": "新产业",
+          "ratio": 0.52,
+          "code": "300832"
+        },
+        {
+          "name": "国药一致",
+          "ratio": 0.52,
+          "code": "000028"
+        },
+        {
+          "name": "Verastem Inc",
+          "ratio": 0.45,
+          "code": "VSTM"
+        },
+        {
+          "name": "和黄医药(US ADR)",
+          "ratio": 0.42,
+          "code": "HCM"
+        },
+        {
+          "name": "美敦力",
+          "ratio": 0.4,
+          "code": "MDT"
+        },
+        {
+          "name": "九强生物",
+          "ratio": 0.38,
+          "code": "300406"
+        },
+        {
+          "name": "国药股份",
+          "ratio": 0.33,
+          "code": "600511"
+        },
+        {
+          "name": "九安医疗",
+          "ratio": 0.31,
+          "code": "002432"
+        },
+        {
+          "name": "Summit Therapeutics Inc",
+          "ratio": 0.28,
+          "code": "SMMT"
+        },
+        {
+          "name": "健之佳",
+          "ratio": 0.27,
+          "code": "605266"
+        },
+        {
+          "name": "兴齐眼药",
+          "ratio": 0.25,
+          "code": "300573"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.2,
+          "code": "01666"
+        },
+        {
+          "name": "华海药业",
+          "ratio": 0.19,
+          "code": "600521"
+        },
+        {
+          "name": "绿茶集团",
+          "ratio": 0.16,
+          "code": "06831"
+        },
+        {
+          "name": "NovoCure Ltd",
+          "ratio": 0.12,
+          "code": "NVCR"
+        },
+        {
+          "name": "中国抗体-B",
+          "ratio": 0.07,
+          "code": "03681"
+        },
+        {
+          "name": "时代天使",
+          "ratio": 0.07,
+          "code": "06699"
+        },
+        {
+          "name": "康方生物",
+          "ratio": 0.04,
+          "code": "09926"
+        },
+        {
+          "name": "医脉通",
+          "ratio": 0.02,
+          "code": "02192"
+        },
+        {
+          "name": "IFBH",
+          "ratio": 0.01,
+          "code": "06603"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "歌礼制药-B",
+          "ratio": 6.94,
+          "code": "01672"
+        },
+        {
+          "name": "科伦博泰生物-B",
+          "ratio": 6.13,
+          "code": "06990"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 6.02,
+          "code": "01530"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 5.86,
+          "code": "02367"
+        },
+        {
+          "name": "复宏汉霖",
+          "ratio": 5.34,
+          "code": "02696"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 4.64,
+          "code": "01681"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 3.21,
+          "code": "09992"
+        },
+        {
+          "name": "再鼎医药",
+          "ratio": 2.97,
+          "code": "09688"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 2.97,
+          "code": "688266"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 2.97,
+          "code": "02256"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "巨子生物",
+          "ratio": 6.41,
+          "code": "02367"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 6.12,
+          "code": "01681"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 4.38,
+          "code": "02273"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 3.92,
+          "code": "06990"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 3.03,
+          "code": "00013"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 2.55,
+          "code": "02162"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 2.36,
+          "code": "09992"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 2.3,
+          "code": "01530"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.25,
+          "code": "02219"
+        },
+        {
+          "name": "三星电气",
+          "ratio": 2.23,
+          "code": "601567"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 2.09,
+          "code": "000333"
+        },
+        {
+          "name": "华利集团",
+          "ratio": 2.0,
+          "code": "300979"
+        },
+        {
+          "name": "Legend Biotech Corp ADR",
+          "ratio": 1.94,
+          "code": "LEGN"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 1.85,
+          "code": "600285"
+        },
+        {
+          "name": "京东",
+          "ratio": 1.72,
+          "code": "JD"
+        },
+        {
+          "name": "马应龙",
+          "ratio": 1.67,
+          "code": "600993"
+        },
+        {
+          "name": "益方生物",
+          "ratio": 1.55,
+          "code": "688382"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 1.45,
+          "code": "300181"
+        },
+        {
+          "name": "孩之宝",
+          "ratio": 1.31,
+          "code": "HAS"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 1.25,
+          "code": "06160"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 1.22,
+          "code": "03690"
+        },
+        {
+          "name": "网易云音乐",
+          "ratio": 1.17,
+          "code": "09899"
+        },
+        {
+          "name": "亚辉龙",
+          "ratio": 1.07,
+          "code": "688575"
+        },
+        {
+          "name": "济川药业",
+          "ratio": 1.06,
+          "code": "600566"
+        },
+        {
+          "name": "波司登",
+          "ratio": 1.04,
+          "code": "03998"
+        },
+        {
+          "name": "新产业",
+          "ratio": 1.03,
+          "code": "300832"
+        },
+        {
+          "name": "毛戈平",
+          "ratio": 0.98,
+          "code": "01318"
+        },
+        {
+          "name": "国药一致",
+          "ratio": 0.97,
+          "code": "000028"
+        },
+        {
+          "name": "泽璟制药",
+          "ratio": 0.95,
+          "code": "688266"
+        },
+        {
+          "name": "基石药业-B",
+          "ratio": 0.93,
+          "code": "02616"
+        },
+        {
+          "name": "石头科技",
+          "ratio": 0.89,
+          "code": "688169"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 0.89,
+          "code": "01672"
+        },
+        {
+          "name": "Akero Therapeutics Inc",
+          "ratio": 0.87,
+          "code": "AKRO"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 0.86,
+          "code": "01858"
+        },
+        {
+          "name": "亚玛芬体育",
+          "ratio": 0.73,
+          "code": "AS"
+        },
+        {
+          "name": "和黄医药(ADR)",
+          "ratio": 0.65,
+          "code": "HCM"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 0.63,
+          "code": "02268"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 0.63,
+          "code": "NVO"
+        },
+        {
+          "name": "国药股份",
+          "ratio": 0.62,
+          "code": "600511"
+        },
+        {
+          "name": "九强生物",
+          "ratio": 0.57,
+          "code": "300406"
+        },
+        {
+          "name": "云顶新耀",
+          "ratio": 0.55,
+          "code": "01952"
+        },
+        {
+          "name": "健之佳",
+          "ratio": 0.47,
+          "code": "605266"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 0.46,
+          "code": "02256"
+        },
+        {
+          "name": "健帆生物",
+          "ratio": 0.43,
+          "code": "300529"
+        },
+        {
+          "name": "上海医药",
+          "ratio": 0.42,
+          "code": "02607"
+        },
+        {
+          "name": "CRISPR Therapeutics AG",
+          "ratio": 0.41,
+          "code": "CRSP"
+        },
+        {
+          "name": "兴齐眼药",
+          "ratio": 0.39,
+          "code": "300573"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.35,
+          "code": "01666"
+        },
+        {
+          "name": "NovoCure Ltd",
+          "ratio": 0.31,
+          "code": "NVCR"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 0.28,
+          "code": "03759"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 0.27,
+          "code": "STAA"
+        },
+        {
+          "name": "康哲药业",
+          "ratio": 0.25,
+          "code": "00867"
+        },
+        {
+          "name": "翰森制药",
+          "ratio": 0.23,
+          "code": "03692"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "康臣药业",
+          "ratio": 5.1,
+          "code": "01681"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 4.71,
+          "code": "02162"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 4.54,
+          "code": "06990"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 4.33,
+          "code": "02273"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 3.97,
+          "code": "00013"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 3.59,
+          "code": "02367"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.06,
+          "code": "03690"
+        },
+        {
+          "name": "Legend Biotech Corp ADR",
+          "ratio": 2.91,
+          "code": "LEGN"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.33,
+          "code": "02219"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 2.29,
+          "code": "600285"
+        },
+        {
+          "name": "和黄医药(ADR)",
+          "ratio": 0.75,
+          "code": "HCM"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "巨子生物",
+          "ratio": 4.63,
+          "code": "02367"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 4.09,
+          "code": "00013"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 3.39,
+          "code": "01681"
+        },
+        {
+          "name": "三星电气",
+          "ratio": 3.35,
+          "code": "601567"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 3.11,
+          "code": "NVO"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.56,
+          "code": "PDD"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 2.5,
+          "code": "02162"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 2.39,
+          "code": "600285"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.2,
+          "code": "02219"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 2.17,
+          "code": "02155"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.17,
+          "code": "01801"
+        },
+        {
+          "name": "济川药业",
+          "ratio": 2.01,
+          "code": "600566"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 1.99,
+          "code": "09992"
+        },
+        {
+          "name": "翰森制药",
+          "ratio": 1.82,
+          "code": "03692"
+        },
+        {
+          "name": "新东方",
+          "ratio": 1.77,
+          "code": "EDU"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 1.71,
+          "code": "06160"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 1.64,
+          "code": "06990"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 1.59,
+          "code": "000333"
+        },
+        {
+          "name": "Legend Biotech Corp ADR",
+          "ratio": 1.5,
+          "code": "LEGN"
+        },
+        {
+          "name": "亚辉龙",
+          "ratio": 1.47,
+          "code": "688575"
+        },
+        {
+          "name": "和黄医药(ADR)",
+          "ratio": 1.24,
+          "code": "HCM"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 1.23,
+          "code": "01858"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 1.15,
+          "code": "STAA"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 1.03,
+          "code": "300181"
+        },
+        {
+          "name": "查尔斯河",
+          "ratio": 1.0,
+          "code": "CRL"
+        },
+        {
+          "name": "国药一致",
+          "ratio": 1.0,
+          "code": "000028"
+        },
+        {
+          "name": "健之佳",
+          "ratio": 0.93,
+          "code": "605266"
+        },
+        {
+          "name": "新产业",
+          "ratio": 0.92,
+          "code": "300832"
+        },
+        {
+          "name": "渝农商行",
+          "ratio": 0.85,
+          "code": "601077"
+        },
+        {
+          "name": "Madrigal Pharmaceuticals Inc",
+          "ratio": 0.81,
+          "code": "MDGL"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 0.73,
+          "code": "03759"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 0.7,
+          "code": "600519"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 0.69,
+          "code": "ONC"
+        },
+        {
+          "name": "再鼎医药",
+          "ratio": 0.66,
+          "code": "09688"
+        },
+        {
+          "name": "江南布衣",
+          "ratio": 0.66,
+          "code": "03306"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 0.62,
+          "code": "688016"
+        },
+        {
+          "name": "九强生物",
+          "ratio": 0.61,
+          "code": "300406"
+        },
+        {
+          "name": "荣昌生物",
+          "ratio": 0.61,
+          "code": "09995"
+        },
+        {
+          "name": "CRISPR Therapeutics AG",
+          "ratio": 0.52,
+          "code": "CRSP"
+        },
+        {
+          "name": "国药股份",
+          "ratio": 0.52,
+          "code": "600511"
+        },
+        {
+          "name": "Akero Therapeutics Inc",
+          "ratio": 0.51,
+          "code": "AKRO"
+        },
+        {
+          "name": "澳华内镜",
+          "ratio": 0.48,
+          "code": "688212"
+        },
+        {
+          "name": "迈威生物",
+          "ratio": 0.45,
+          "code": "688062"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 0.44,
+          "code": "01530"
+        },
+        {
+          "name": "礼来",
+          "ratio": 0.44,
+          "code": "LLY"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 0.44,
+          "code": "06078"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 0.43,
+          "code": "LULU"
+        },
+        {
+          "name": "华利集团",
+          "ratio": 0.41,
+          "code": "300979"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 0.39,
+          "code": "02171"
+        },
+        {
+          "name": "健帆生物",
+          "ratio": 0.37,
+          "code": "300529"
+        },
+        {
+          "name": "药明巨诺-B",
+          "ratio": 0.36,
+          "code": "02126"
+        },
+        {
+          "name": "派林生物",
+          "ratio": 0.36,
+          "code": "000403"
+        },
+        {
+          "name": "石四药集团",
+          "ratio": 0.35,
+          "code": "02005"
+        },
+        {
+          "name": "威高股份",
+          "ratio": 0.35,
+          "code": "01066"
+        },
+        {
+          "name": "重药控股",
+          "ratio": 0.33,
+          "code": "000950"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.31,
+          "code": "01666"
+        },
+        {
+          "name": "拱东医疗",
+          "ratio": 0.27,
+          "code": "605369"
+        },
+        {
+          "name": "现代牙科",
+          "ratio": 0.25,
+          "code": "03600"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.23,
+          "code": "00700"
+        },
+        {
+          "name": "NovoCure Ltd",
+          "ratio": 0.17,
+          "code": "NVCR"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 0.1,
+          "code": "02256"
+        },
+        {
+          "name": "老铺黄金",
+          "ratio": 0.07,
+          "code": "06181"
+        },
+        {
+          "name": "神威药业",
+          "ratio": 0.01,
+          "code": "02877"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "和黄医药",
+          "ratio": 5.19,
+          "code": "00013"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 4.2,
+          "code": "09961"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 3.59,
+          "code": "02219"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 3.49,
+          "code": "02367"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 2.88,
+          "code": "02155"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 2.75,
+          "code": "NVO"
+        },
+        {
+          "name": "三星电气",
+          "ratio": 2.7,
+          "code": "601567"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 2.66,
+          "code": "01681"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 2.63,
+          "code": "06990"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 1.85,
+          "code": "06160"
+        },
+        {
+          "name": "和黄医药(ADR)",
+          "ratio": 1.2,
+          "code": "HCM"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 0.74,
+          "code": "ONC"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "巨子生物",
+          "ratio": 4.86,
+          "code": "02367"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 4.85,
+          "code": "02155"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 3.77,
+          "code": "02219"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.53,
+          "code": "01801"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 3.43,
+          "code": "00013"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 2.56,
+          "code": "01099"
+        },
+        {
+          "name": "新产业",
+          "ratio": 2.16,
+          "code": "300832"
+        },
+        {
+          "name": "三星电气",
+          "ratio": 2.06,
+          "code": "601567"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 1.98,
+          "code": "01681"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 1.94,
+          "code": "600285"
+        },
+        {
+          "name": "济川药业",
+          "ratio": 1.84,
+          "code": "600566"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 1.84,
+          "code": "600519"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 1.82,
+          "code": "03759"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 1.72,
+          "code": "01951"
+        },
+        {
+          "name": "健之佳",
+          "ratio": 1.65,
+          "code": "605266"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 1.63,
+          "code": "01858"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 1.5,
+          "code": "PDD"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 1.4,
+          "code": "00570"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 1.25,
+          "code": "000333"
+        },
+        {
+          "name": "昊海生物科技",
+          "ratio": 1.19,
+          "code": "06826"
+        },
+        {
+          "name": "兆科眼科-B",
+          "ratio": 1.18,
+          "code": "06622"
+        },
+        {
+          "name": "一心堂",
+          "ratio": 1.16,
+          "code": "002727"
+        },
+        {
+          "name": "海信家电",
+          "ratio": 1.1,
+          "code": "000921"
+        },
+        {
+          "name": "威高股份",
+          "ratio": 1.08,
+          "code": "01066"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 1.0,
+          "code": "06160"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 0.99,
+          "code": "02269"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 0.98,
+          "code": "02171"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 0.91,
+          "code": "01672"
+        },
+        {
+          "name": "大参林",
+          "ratio": 0.84,
+          "code": "603233"
+        },
+        {
+          "name": "国药一致",
+          "ratio": 0.83,
+          "code": "000028"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 0.79,
+          "code": "01177"
+        },
+        {
+          "name": "科伦博泰生物",
+          "ratio": 0.76,
+          "code": "06990"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 0.76,
+          "code": "688016"
+        },
+        {
+          "name": "九强生物",
+          "ratio": 0.7,
+          "code": "300406"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 0.69,
+          "code": "STAA"
+        },
+        {
+          "name": "澳华内镜",
+          "ratio": 0.69,
+          "code": "688212"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 0.67,
+          "code": "300181"
+        },
+        {
+          "name": "口子窖",
+          "ratio": 0.62,
+          "code": "603589"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 0.58,
+          "code": "300122"
+        },
+        {
+          "name": "CRISPR Therapeutics AG",
+          "ratio": 0.56,
+          "code": "CRSP"
+        },
+        {
+          "name": "东阳光长江药业",
+          "ratio": 0.54,
+          "code": "01558"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 0.49,
+          "code": "02162"
+        },
+        {
+          "name": "迈威生物",
+          "ratio": 0.47,
+          "code": "688062"
+        },
+        {
+          "name": "国药股份",
+          "ratio": 0.45,
+          "code": "600511"
+        },
+        {
+          "name": "药明巨诺-B",
+          "ratio": 0.39,
+          "code": "02126"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.37,
+          "code": "01666"
+        },
+        {
+          "name": "拱东医疗",
+          "ratio": 0.35,
+          "code": "605369"
+        },
+        {
+          "name": "派林生物",
+          "ratio": 0.34,
+          "code": "000403"
+        },
+        {
+          "name": "联化科技",
+          "ratio": 0.34,
+          "code": "002250"
+        },
+        {
+          "name": "康基医疗",
+          "ratio": 0.32,
+          "code": "09997"
+        },
+        {
+          "name": "赛生药业",
+          "ratio": 0.32,
+          "code": "06600"
+        },
+        {
+          "name": "重药控股",
+          "ratio": 0.31,
+          "code": "000950"
+        },
+        {
+          "name": "微创心通-B",
+          "ratio": 0.28,
+          "code": "02160"
+        },
+        {
+          "name": "新桥生物",
+          "ratio": 0.25,
+          "code": "NBP"
+        },
+        {
+          "name": "安踏体育",
+          "ratio": 0.22,
+          "code": "02020"
+        },
+        {
+          "name": "华领医药-B",
+          "ratio": 0.2,
+          "code": "02552"
+        },
+        {
+          "name": "NovoCure Ltd",
+          "ratio": 0.13,
+          "code": "NVCR"
+        },
+        {
+          "name": "和誉-B",
+          "ratio": 0.1,
+          "code": "02256"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "森松国际",
+          "ratio": 5.44,
+          "code": "02155"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 4.32,
+          "code": "02367"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 3.42,
+          "code": "02219"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.06,
+          "code": "01801"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 2.76,
+          "code": "01099"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 2.13,
+          "code": "00013"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 2.08,
+          "code": "03759"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 2.05,
+          "code": "01681"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 2.02,
+          "code": "300181"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 1.98,
+          "code": "02269"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "森松国际",
+          "ratio": 5.9,
+          "code": "02155"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 3.72,
+          "code": "02219"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 3.34,
+          "code": "02367"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 2.87,
+          "code": "01099"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 2.7,
+          "code": "02269"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.29,
+          "code": "01801"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.24,
+          "code": "PDD"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 2.17,
+          "code": "300181"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 2.07,
+          "code": "01681"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 2.05,
+          "code": "600519"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 2.03,
+          "code": "01858"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 1.99,
+          "code": "01951"
+        },
+        {
+          "name": "威高股份",
+          "ratio": 1.91,
+          "code": "01066"
+        },
+        {
+          "name": "伊利股份",
+          "ratio": 1.82,
+          "code": "600887"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 1.74,
+          "code": "03759"
+        },
+        {
+          "name": "健之佳",
+          "ratio": 1.65,
+          "code": "605266"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 1.62,
+          "code": "02171"
+        },
+        {
+          "name": "济川药业",
+          "ratio": 1.57,
+          "code": "600566"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 1.56,
+          "code": "00570"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 1.51,
+          "code": "600285"
+        },
+        {
+          "name": "美的集团",
+          "ratio": 1.24,
+          "code": "000333"
+        },
+        {
+          "name": "一心堂",
+          "ratio": 1.22,
+          "code": "002727"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 1.18,
+          "code": "00013"
+        },
+        {
+          "name": "三星电气",
+          "ratio": 1.17,
+          "code": "601567"
+        },
+        {
+          "name": "国药一致",
+          "ratio": 1.15,
+          "code": "000028"
+        },
+        {
+          "name": "迈威生物",
+          "ratio": 1.12,
+          "code": "688062"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 1.1,
+          "code": "STAA"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 1.1,
+          "code": "01672"
+        },
+        {
+          "name": "兆科眼科-B",
+          "ratio": 1.03,
+          "code": "06622"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 0.94,
+          "code": "01548"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 0.92,
+          "code": "06160"
+        },
+        {
+          "name": "昊海生物科技",
+          "ratio": 0.89,
+          "code": "06826"
+        },
+        {
+          "name": "大参林",
+          "ratio": 0.87,
+          "code": "603233"
+        },
+        {
+          "name": "CRISPR Therapeutics AG",
+          "ratio": 0.87,
+          "code": "CRSP"
+        },
+        {
+          "name": "九强生物",
+          "ratio": 0.79,
+          "code": "300406"
+        },
+        {
+          "name": "澳华内镜",
+          "ratio": 0.69,
+          "code": "688212"
+        },
+        {
+          "name": "安踏体育",
+          "ratio": 0.68,
+          "code": "02020"
+        },
+        {
+          "name": "医思健康",
+          "ratio": 0.67,
+          "code": "02138"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 0.65,
+          "code": "688016"
+        },
+        {
+          "name": "新产业",
+          "ratio": 0.61,
+          "code": "300832"
+        },
+        {
+          "name": "国药股份",
+          "ratio": 0.56,
+          "code": "600511"
+        },
+        {
+          "name": "联化科技",
+          "ratio": 0.46,
+          "code": "002250"
+        },
+        {
+          "name": "环球医疗",
+          "ratio": 0.46,
+          "code": "02666"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.41,
+          "code": "01666"
+        },
+        {
+          "name": "重药控股",
+          "ratio": 0.39,
+          "code": "000950"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 0.38,
+          "code": "300122"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 0.38,
+          "code": "02162"
+        },
+        {
+          "name": "新桥生物",
+          "ratio": 0.37,
+          "code": "NBP"
+        },
+        {
+          "name": "东阳光长江药业",
+          "ratio": 0.36,
+          "code": "01558"
+        },
+        {
+          "name": "康基医疗",
+          "ratio": 0.35,
+          "code": "09997"
+        },
+        {
+          "name": "NovoCure Ltd",
+          "ratio": 0.35,
+          "code": "NVCR"
+        },
+        {
+          "name": "拱东医疗",
+          "ratio": 0.32,
+          "code": "605369"
+        },
+        {
+          "name": "微创心通-B",
+          "ratio": 0.28,
+          "code": "02160"
+        },
+        {
+          "name": "荣昌生物",
+          "ratio": 0.27,
+          "code": "09995"
+        },
+        {
+          "name": "华领医药-B",
+          "ratio": 0.16,
+          "code": "02552"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "森松国际",
+          "ratio": 7.18,
+          "code": "02155"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 5.21,
+          "code": "02269"
+        },
+        {
+          "name": "蓝晓科技",
+          "ratio": 3.88,
+          "code": "300487"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 3.55,
+          "code": "02219"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.28,
+          "code": "01801"
+        },
+        {
+          "name": "新产业",
+          "ratio": 2.25,
+          "code": "300832"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 2.22,
+          "code": "02171"
+        },
+        {
+          "name": "佐力药业",
+          "ratio": 2.14,
+          "code": "300181"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 2.12,
+          "code": "01858"
+        },
+        {
+          "name": "健民集团",
+          "ratio": 2.08,
+          "code": "600976"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 6.86,
+          "code": "600519"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 6.44,
+          "code": "02155"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 5.28,
+          "code": "02669"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 4.67,
+          "code": "00168"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 4.41,
+          "code": "02269"
+        },
+        {
+          "name": "威高股份",
+          "ratio": 2.79,
+          "code": "01066"
+        },
+        {
+          "name": "蓝晓科技",
+          "ratio": 2.7,
+          "code": "300487"
+        },
+        {
+          "name": "荣昌生物-B",
+          "ratio": 2.51,
+          "code": "09995"
+        },
+        {
+          "name": "医思健康",
+          "ratio": 2.48,
+          "code": "02138"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.47,
+          "code": "02219"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 2.34,
+          "code": "300122"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.2,
+          "code": "PDD"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 1.93,
+          "code": "03759"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 1.87,
+          "code": "01951"
+        },
+        {
+          "name": "恩华药业",
+          "ratio": 1.78,
+          "code": "002262"
+        },
+        {
+          "name": "健之佳",
+          "ratio": 1.75,
+          "code": "605266"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.66,
+          "code": "603259"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 1.63,
+          "code": "02171"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 1.56,
+          "code": "00013"
+        },
+        {
+          "name": "新产业",
+          "ratio": 1.34,
+          "code": "300832"
+        },
+        {
+          "name": "高伟电子",
+          "ratio": 1.32,
+          "code": "01415"
+        },
+        {
+          "name": "威高骨科",
+          "ratio": 1.26,
+          "code": "688161"
+        },
+        {
+          "name": "济川药业",
+          "ratio": 1.23,
+          "code": "600566"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 1.23,
+          "code": "00570"
+        },
+        {
+          "name": "一心堂",
+          "ratio": 1.22,
+          "code": "002727"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 1.13,
+          "code": "03690"
+        },
+        {
+          "name": "三星医疗",
+          "ratio": 1.05,
+          "code": "601567"
+        },
+        {
+          "name": "健民集团",
+          "ratio": 1.04,
+          "code": "600976"
+        },
+        {
+          "name": "东方财富",
+          "ratio": 1.03,
+          "code": "300059"
+        },
+        {
+          "name": "羚锐制药",
+          "ratio": 0.95,
+          "code": "600285"
+        },
+        {
+          "name": "大参林",
+          "ratio": 0.86,
+          "code": "603233"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 0.82,
+          "code": "STAA"
+        },
+        {
+          "name": "安图生物",
+          "ratio": 0.81,
+          "code": "603658"
+        },
+        {
+          "name": "诺辉健康",
+          "ratio": 0.7,
+          "code": "06606"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 0.69,
+          "code": "03613"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 0.69,
+          "code": "01177"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 0.65,
+          "code": "01548"
+        },
+        {
+          "name": "华润医药",
+          "ratio": 0.63,
+          "code": "03320"
+        },
+        {
+          "name": "新华医疗",
+          "ratio": 0.58,
+          "code": "600587"
+        },
+        {
+          "name": "联化科技",
+          "ratio": 0.57,
+          "code": "002250"
+        },
+        {
+          "name": "心脉医疗",
+          "ratio": 0.57,
+          "code": "688016"
+        },
+        {
+          "name": "振德医疗",
+          "ratio": 0.55,
+          "code": "603301"
+        },
+        {
+          "name": "苏试试验",
+          "ratio": 0.44,
+          "code": "300416"
+        },
+        {
+          "name": "康臣药业",
+          "ratio": 0.35,
+          "code": "01681"
+        },
+        {
+          "name": "艾隆科技",
+          "ratio": 0.3,
+          "code": "688329"
+        },
+        {
+          "name": "春立医疗",
+          "ratio": 0.3,
+          "code": "01858"
+        },
+        {
+          "name": "东阳光药",
+          "ratio": 0.28,
+          "code": "01558"
+        },
+        {
+          "name": "采纳股份",
+          "ratio": 0.28,
+          "code": "301122"
+        },
+        {
+          "name": "天境生物",
+          "ratio": 0.11,
+          "code": "IMAB"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 8.43,
+          "code": "600519"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 6.13,
+          "code": "02155"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.86,
+          "code": "03690"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 4.67,
+          "code": "00168"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 4.59,
+          "code": "02669"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 3.2,
+          "code": "000568"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 3.1,
+          "code": "02269"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 2.35,
+          "code": "300122"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.24,
+          "code": "02219"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 2.23,
+          "code": "02273"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 7.14,
+          "code": "600519"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 5.66,
+          "code": "03759"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 4.86,
+          "code": "02155"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 4.66,
+          "code": "02669"
+        },
+        {
+          "name": "李宁",
+          "ratio": 3.7,
+          "code": "02331"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 3.44,
+          "code": "00168"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 3.32,
+          "code": "000568"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 3.2,
+          "code": "600809"
+        },
+        {
+          "name": "长春高新",
+          "ratio": 2.93,
+          "code": "000661"
+        },
+        {
+          "name": "洽洽食品",
+          "ratio": 2.82,
+          "code": "002557"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.81,
+          "code": "02219"
+        },
+        {
+          "name": "智飞生物",
+          "ratio": 2.74,
+          "code": "300122"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 2.24,
+          "code": "00941"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 1.99,
+          "code": "000858"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.8,
+          "code": "603259"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 1.63,
+          "code": "06821"
+        },
+        {
+          "name": "宁德时代",
+          "ratio": 1.54,
+          "code": "300750"
+        },
+        {
+          "name": "洋河股份",
+          "ratio": 1.47,
+          "code": "002304"
+        },
+        {
+          "name": "伊利股份",
+          "ratio": 1.44,
+          "code": "600887"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 1.39,
+          "code": "02269"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 1.35,
+          "code": "01801"
+        },
+        {
+          "name": "奕瑞科技",
+          "ratio": 1.17,
+          "code": "688301"
+        },
+        {
+          "name": "东方财富",
+          "ratio": 1.15,
+          "code": "300059"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 1.06,
+          "code": "DECK"
+        },
+        {
+          "name": "鱼跃医疗",
+          "ratio": 1.05,
+          "code": "002223"
+        },
+        {
+          "name": "华润置地",
+          "ratio": 1.03,
+          "code": "01109"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 1.02,
+          "code": "00570"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 1.01,
+          "code": "03968"
+        },
+        {
+          "name": "华东医药",
+          "ratio": 0.99,
+          "code": "000963"
+        },
+        {
+          "name": "三星医疗",
+          "ratio": 0.98,
+          "code": "601567"
+        },
+        {
+          "name": "福耀玻璃",
+          "ratio": 0.96,
+          "code": "600660"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 0.94,
+          "code": "01951"
+        },
+        {
+          "name": "荣昌生物-B",
+          "ratio": 0.93,
+          "code": "09995"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 0.92,
+          "code": "02359"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.87,
+          "code": "600036"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 0.87,
+          "code": "09988"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 0.85,
+          "code": "03613"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 0.8,
+          "code": "YUMC"
+        },
+        {
+          "name": "星宇股份",
+          "ratio": 0.7,
+          "code": "601799"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.68,
+          "code": "03690"
+        },
+        {
+          "name": "红日药业",
+          "ratio": 0.63,
+          "code": "300026"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 0.61,
+          "code": "06690"
+        },
+        {
+          "name": "医思健康",
+          "ratio": 0.59,
+          "code": "02138"
+        },
+        {
+          "name": "新东方",
+          "ratio": 0.56,
+          "code": "EDU"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 0.53,
+          "code": "02238"
+        },
+        {
+          "name": "创科实业",
+          "ratio": 0.46,
+          "code": "00669"
+        },
+        {
+          "name": "长城汽车",
+          "ratio": 0.4,
+          "code": "02333"
+        },
+        {
+          "name": "康华生物",
+          "ratio": 0.37,
+          "code": "300841"
+        },
+        {
+          "name": "康师傅控股",
+          "ratio": 0.34,
+          "code": "00322"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 0.27,
+          "code": "02273"
+        },
+        {
+          "name": "天境生物",
+          "ratio": 0.25,
+          "code": "IMAB"
+        },
+        {
+          "name": "兴齐眼药",
+          "ratio": 0.22,
+          "code": "300573"
+        },
+        {
+          "name": "福元医药",
+          "ratio": 0.02,
+          "code": "601089"
+        },
+        {
+          "name": "慕思股份",
+          "ratio": 0.01,
+          "code": "001323"
+        },
+        {
+          "name": "康诺亚-B",
+          "ratio": 0.01,
+          "code": "02162"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 7.62,
+          "code": "600519"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 5.77,
+          "code": "02155"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 5.38,
+          "code": "02669"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 4.28,
+          "code": "00941"
+        },
+        {
+          "name": "李宁",
+          "ratio": 3.84,
+          "code": "02331"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 3.31,
+          "code": "03759"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 3.01,
+          "code": "603259"
+        },
+        {
+          "name": "洽洽食品",
+          "ratio": 2.68,
+          "code": "002557"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 2.67,
+          "code": "02219"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 2.29,
+          "code": "000568"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.79,
+          "code": "02359"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "贵州茅台",
+          "ratio": 7.44,
+          "code": "600519"
+        },
+        {
+          "name": "朝聚眼科",
+          "ratio": 6.7,
+          "code": "02219"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 5.37,
+          "code": "01548"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 5.34,
+          "code": "02155"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 4.69,
+          "code": "603259"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 4.46,
+          "code": "STAA"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 3.66,
+          "code": "03759"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 3.65,
+          "code": "02669"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 3.54,
+          "code": "02359"
+        },
+        {
+          "name": "五粮液",
+          "ratio": 3.26,
+          "code": "000858"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 3.06,
+          "code": "01458"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 3.05,
+          "code": "02269"
+        },
+        {
+          "name": "山西汾酒",
+          "ratio": 2.65,
+          "code": "600809"
+        },
+        {
+          "name": "荣昌生物-B",
+          "ratio": 2.52,
+          "code": "09995"
+        },
+        {
+          "name": "东方财富",
+          "ratio": 2.49,
+          "code": "300059"
+        },
+        {
+          "name": "艾利科技",
+          "ratio": 2.25,
+          "code": "ALGN"
+        },
+        {
+          "name": "医思健康",
+          "ratio": 2.03,
+          "code": "02138"
+        },
+        {
+          "name": "奕瑞科技",
+          "ratio": 2.0,
+          "code": "688301"
+        },
+        {
+          "name": "泸州老窖",
+          "ratio": 1.95,
+          "code": "000568"
+        },
+        {
+          "name": "德克斯户外",
+          "ratio": 1.18,
+          "code": "DECK"
+        },
+        {
+          "name": "爱博医疗",
+          "ratio": 1.17,
+          "code": "688050"
+        },
+        {
+          "name": "爱尔眼科",
+          "ratio": 0.85,
+          "code": "300015"
+        },
+        {
+          "name": "金域医学",
+          "ratio": 0.75,
+          "code": "603882"
+        },
+        {
+          "name": "华利集团",
+          "ratio": 0.59,
+          "code": "300979"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 0.54,
+          "code": "06078"
+        },
+        {
+          "name": "皓元医药",
+          "ratio": 0.44,
+          "code": "688131"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 0.41,
+          "code": "03613"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 0.38,
+          "code": "02171"
+        },
+        {
+          "name": "亚盛医药-B",
+          "ratio": 0.34,
+          "code": "06855"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 0.33,
+          "code": "01801"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.14,
+          "code": "06821"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.09,
+          "code": "002821"
+        },
+        {
+          "name": "现代牙科",
+          "ratio": 0.08,
+          "code": "03600"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 0.01,
+          "code": "VIPS"
+        },
+        {
+          "name": "昭衍新药",
+          "ratio": 0.01,
+          "code": "06127"
+        },
+        {
+          "name": "司太立",
+          "ratio": 0.01,
+          "code": "603520"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "朝聚眼科",
+          "ratio": 8.08,
+          "code": "02219"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 5.81,
+          "code": "600519"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 5.04,
+          "code": "03759"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 4.99,
+          "code": "02669"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 4.95,
+          "code": "02269"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 4.61,
+          "code": "02155"
+        },
+        {
+          "name": "荣昌生物-B",
+          "ratio": 4.34,
+          "code": "09995"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 4.25,
+          "code": "02359"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 4.16,
+          "code": "01548"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 4.03,
+          "code": "603259"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 3.66,
+          "code": "01458"
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "海吉亚医疗",
+          "ratio": 7.39,
+          "code": "06078"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 7.1,
+          "code": "600519"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 6.6,
+          "code": "01801"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.87,
+          "code": "00700"
+        },
+        {
+          "name": "迈瑞医疗",
+          "ratio": 5.18,
+          "code": "300760"
+        },
+        {
+          "name": "中海物业",
+          "ratio": 4.7,
+          "code": "02669"
+        },
+        {
+          "name": "荣昌生物-B",
+          "ratio": 4.26,
+          "code": "09995"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 4.11,
+          "code": "03759"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 4.02,
+          "code": "02359"
+        },
+        {
+          "name": "科济药业-B",
+          "ratio": 3.91,
+          "code": "02171"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 3.83,
+          "code": "SE"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 3.68,
+          "code": "00291"
+        },
+        {
+          "name": "医思健康",
+          "ratio": 3.17,
+          "code": "02138"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 3.16,
+          "code": "01458"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 3.0,
+          "code": "02155"
+        },
+        {
+          "name": "康宁杰瑞制药-B",
+          "ratio": 2.41,
+          "code": "09966"
+        },
+        {
+          "name": "桃李面包",
+          "ratio": 2.22,
+          "code": "603866"
+        },
+        {
+          "name": "大参林",
+          "ratio": 2.15,
+          "code": "603233"
+        },
+        {
+          "name": "时代天使",
+          "ratio": 2.14,
+          "code": "06699"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 2.13,
+          "code": "STAA"
+        },
+        {
+          "name": "爱尔眼科",
+          "ratio": 1.98,
+          "code": "300015"
+        },
+        {
+          "name": "司太立",
+          "ratio": 1.6,
+          "code": "603520"
+        },
+        {
+          "name": "先声药业",
+          "ratio": 1.51,
+          "code": "02096"
+        },
+        {
+          "name": "亚盛医药-B",
+          "ratio": 1.27,
+          "code": "06855"
+        },
+        {
+          "name": "爱康医疗",
+          "ratio": 0.84,
+          "code": "01789"
+        },
+        {
+          "name": "方达控股",
+          "ratio": 0.51,
+          "code": "01521"
+        },
+        {
+          "name": "华夏视听教育",
+          "ratio": 0.48,
+          "code": "01981"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 0.21,
+          "code": "02313"
+        },
+        {
+          "name": "昭衍新药",
+          "ratio": 0.1,
+          "code": "06127"
+        },
+        {
+          "name": "现代牙科",
+          "ratio": 0.07,
+          "code": "03600"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 0.02,
+          "code": "VIPS"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.25,
+          "code": "00700"
+        },
+        {
+          "name": "贵州茅台",
+          "ratio": 7.54,
+          "code": "600519"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 6.2,
+          "code": "01801"
+        },
+        {
+          "name": "迈瑞医疗",
+          "ratio": 5.85,
+          "code": "300760"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 5.48,
+          "code": "02359"
+        },
+        {
+          "name": "荣昌生物-B",
+          "ratio": 5.34,
+          "code": "09995"
+        },
+        {
+          "name": "海尔智家",
+          "ratio": 4.87,
+          "code": "06690"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 4.15,
+          "code": "06078"
+        },
+        {
+          "name": "康希诺生物",
+          "ratio": 4.11,
+          "code": "06185"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 3.85,
+          "code": "02313"
+        }
+      ]
+    }
+  ]
+}

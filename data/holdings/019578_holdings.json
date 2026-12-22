@@ -1,0 +1,2247 @@
+{
+  "_v": 2,
+  "probed_min_year": 2021,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "纽蒙特",
+          "ratio": 5.25,
+          "code": "NEM"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 4.33,
+          "code": "XOM"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.78,
+          "code": "SHEL"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 3.64,
+          "code": "BHP"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 3.5,
+          "code": "VLO"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 3.49,
+          "code": "MPC"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 3.11,
+          "code": "FCX"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 3.08,
+          "code": "RIO"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 2.58,
+          "code": "SCCO"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.57,
+          "code": "KGC"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 4.98,
+          "code": "XOM"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 4.35,
+          "code": "NEM"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 4.17,
+          "code": "SHEL"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 3.56,
+          "code": "RIO"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 3.52,
+          "code": "VLO"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 3.4,
+          "code": "FCX"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 3.38,
+          "code": "BHP"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 3.03,
+          "code": "MPC"
+        },
+        {
+          "name": "CANADIAN NATURAL RESOURCES",
+          "ratio": 2.95,
+          "code": "CNQ"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.63,
+          "code": "TTE"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 2.59,
+          "code": "TRGP"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.55,
+          "code": "KGC"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 2.55,
+          "code": "EOG"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 2.46,
+          "code": "SCCO"
+        },
+        {
+          "name": "SUNCOR ENERGY INC",
+          "ratio": 2.38,
+          "code": "SU"
+        },
+        {
+          "name": "AGNICO EAGLE MINES LTD",
+          "ratio": 2.37,
+          "code": "AEM"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 2.27,
+          "code": "WMB"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 1.99,
+          "code": "LNG"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 1.96,
+          "code": "WPM"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 1.84,
+          "code": "STLD"
+        },
+        {
+          "name": "IMPERIAL OIL LTD",
+          "ratio": 1.76,
+          "code": "IMO"
+        },
+        {
+          "name": "安托法加斯塔公司",
+          "ratio": 1.63,
+          "code": "ANTO"
+        },
+        {
+          "name": "CENOVUS ENERGY INC",
+          "ratio": 1.45,
+          "code": "CVE"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 1.44,
+          "code": "CVX"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 1.31,
+          "code": "PBR"
+        },
+        {
+          "name": "泰克资源",
+          "ratio": 1.26,
+          "code": "TECK"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.21,
+          "code": "02899"
+        },
+        {
+          "name": "金田",
+          "ratio": 1.14,
+          "code": "GFI"
+        },
+        {
+          "name": "OMV AG",
+          "ratio": 1.1,
+          "code": "OMV"
+        },
+        {
+          "name": "巴里克矿业",
+          "ratio": 1.09,
+          "code": "B"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 1.07,
+          "code": "COP"
+        },
+        {
+          "name": "EQT能源",
+          "ratio": 0.97,
+          "code": "EQT"
+        },
+        {
+          "name": "Hudbay Minerals Inc",
+          "ratio": 0.97,
+          "code": "HBM"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 0.92,
+          "code": "CCJ"
+        },
+        {
+          "name": "PLS Group Ltd",
+          "ratio": 0.86,
+          "code": "PLS"
+        },
+        {
+          "name": "AngloGold Ashanti plc",
+          "ratio": 0.86,
+          "code": "AU"
+        },
+        {
+          "name": "GALP ENERGIA SGPS SA",
+          "ratio": 0.76,
+          "code": "GALP"
+        },
+        {
+          "name": "山脉资源",
+          "ratio": 0.75,
+          "code": "RRC"
+        },
+        {
+          "name": "Scorpio Tankers Inc",
+          "ratio": 0.72,
+          "code": "STNG"
+        },
+        {
+          "name": "国际石油开发帝石",
+          "ratio": 0.69,
+          "code": "1605"
+        },
+        {
+          "name": "Diamondback Energy Inc",
+          "ratio": 0.65,
+          "code": "FANG"
+        },
+        {
+          "name": "FIRST QUANTUM MINERALS(CA LIST)",
+          "ratio": 0.63,
+          "code": "FM"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 0.58,
+          "code": "AA"
+        },
+        {
+          "name": "Phillips 66",
+          "ratio": 0.57,
+          "code": "PSX"
+        },
+        {
+          "name": "LUNDIN MINING CORP",
+          "ratio": 0.57,
+          "code": "LUN"
+        },
+        {
+          "name": "NORSK HYDRO ASA",
+          "ratio": 0.57,
+          "code": "NHY"
+        },
+        {
+          "name": "LYNAS RARE EARTHS LTD",
+          "ratio": 0.55,
+          "code": "LYC"
+        },
+        {
+          "name": "布埃纳文图拉开采",
+          "ratio": 0.54,
+          "code": "BVN"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 0.53,
+          "code": "GLEN"
+        },
+        {
+          "name": "弗雷斯尼洛",
+          "ratio": 0.52,
+          "code": "FRES"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 0.52,
+          "code": "03993"
+        },
+        {
+          "name": "SOUTH BOW CORP",
+          "ratio": 0.51,
+          "code": "SOBO"
+        },
+        {
+          "name": "Frontline plc",
+          "ratio": 0.51,
+          "code": "FRO"
+        },
+        {
+          "name": "JX ADVANCED METALS CORP",
+          "ratio": 0.51,
+          "code": "5016"
+        },
+        {
+          "name": "TAMARACK VALLEY ENERGY LTD",
+          "ratio": 0.5,
+          "code": "TVE"
+        },
+        {
+          "name": "BOLIDEN AB",
+          "ratio": 0.49,
+          "code": "BOL"
+        },
+        {
+          "name": "阿帕奇石油",
+          "ratio": 0.45,
+          "code": "APA"
+        },
+        {
+          "name": "ATHABASCA OIL CORP",
+          "ratio": 0.44,
+          "code": "ATH"
+        },
+        {
+          "name": "ENDEAVOUR MINING PLC",
+          "ratio": 0.44,
+          "code": "EDV"
+        },
+        {
+          "name": "DOWA HOLDINGS CO LTD",
+          "ratio": 0.42,
+          "code": "5714"
+        },
+        {
+          "name": "Eneos Holdings Inc",
+          "ratio": 0.42,
+          "code": "5020"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.4,
+          "code": "GTT"
+        },
+        {
+          "name": "VALTERRA PLATINUM LIMITED",
+          "ratio": 0.34,
+          "code": "VAL"
+        },
+        {
+          "name": "PEYTO EXPLORATI ON&DEV CORP",
+          "ratio": 0.34,
+          "code": "PEY"
+        },
+        {
+          "name": "PERSEUS MINING LTD",
+          "ratio": 0.32,
+          "code": "PRU"
+        },
+        {
+          "name": "Permian Resources Corp-A",
+          "ratio": 0.32,
+          "code": "PR"
+        },
+        {
+          "name": "住友金属矿山",
+          "ratio": 0.25,
+          "code": "5713"
+        },
+        {
+          "name": "MP Materials Corp-A",
+          "ratio": 0.25,
+          "code": "MP"
+        },
+        {
+          "name": "Mitsui Mining and Smelting Co.",
+          "ratio": 0.2,
+          "code": "5706"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 5.63,
+          "code": "XOM"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 3.82,
+          "code": "NEM"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.82,
+          "code": "SHEL"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 3.65,
+          "code": "VLO"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 3.44,
+          "code": "CNQ"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.04,
+          "code": "TTE"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 2.63,
+          "code": "MPC"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 2.62,
+          "code": "PBR"
+        },
+        {
+          "name": "阿哥尼可老鹰矿场有限公司",
+          "ratio": 2.6,
+          "code": "AEM"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.56,
+          "code": "KGC"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 4.44,
+          "code": "XOM"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 4.18,
+          "code": "NEM"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 3.85,
+          "code": "02899"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.52,
+          "code": "SHEL"
+        },
+        {
+          "name": "AGNICO EAGLE MINES LTD",
+          "ratio": 3.33,
+          "code": "AEM"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 3.16,
+          "code": "KGC"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 2.6,
+          "code": "VLO"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 2.56,
+          "code": "SCCO"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 2.51,
+          "code": "RIO"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 2.43,
+          "code": "03993"
+        },
+        {
+          "name": "中国宏桥",
+          "ratio": 2.37,
+          "code": "01378"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 2.31,
+          "code": "WMB"
+        },
+        {
+          "name": "安托法加斯塔公司",
+          "ratio": 2.25,
+          "code": "ANTO"
+        },
+        {
+          "name": "巴里克矿业",
+          "ratio": 2.24,
+          "code": "B"
+        },
+        {
+          "name": "CANADIAN NATURAL RESOURCES",
+          "ratio": 2.24,
+          "code": "CNQ"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 2.23,
+          "code": "WPM"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 2.17,
+          "code": "BHP"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.08,
+          "code": "TTE"
+        },
+        {
+          "name": "金田",
+          "ratio": 1.89,
+          "code": "GFI"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 1.65,
+          "code": "EOG"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 1.6,
+          "code": "MPC"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 1.29,
+          "code": "FCX"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 1.29,
+          "code": "STLD"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 1.29,
+          "code": "PBR"
+        },
+        {
+          "name": "IMPERIAL OIL LTD",
+          "ratio": 1.24,
+          "code": "IMO"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 1.23,
+          "code": "CVX"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 1.22,
+          "code": "TRGP"
+        },
+        {
+          "name": "SUNCOR ENERGY INC",
+          "ratio": 1.18,
+          "code": "SU"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 1.17,
+          "code": "AA"
+        },
+        {
+          "name": "AngloGold Ashanti plc",
+          "ratio": 1.16,
+          "code": "AU"
+        },
+        {
+          "name": "PLS Group Ltd",
+          "ratio": 1.1,
+          "code": "PLS"
+        },
+        {
+          "name": "国际石油开发帝石",
+          "ratio": 1.07,
+          "code": "1605"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 1.0,
+          "code": "LNG"
+        },
+        {
+          "name": "BOLIDEN AB",
+          "ratio": 0.96,
+          "code": "BOL"
+        },
+        {
+          "name": "LUNDIN MINING CORP",
+          "ratio": 0.89,
+          "code": "LUN"
+        },
+        {
+          "name": "Alamos Gold Inc-A",
+          "ratio": 0.79,
+          "code": "AGI"
+        },
+        {
+          "name": "EQT能源",
+          "ratio": 0.75,
+          "code": "EQT"
+        },
+        {
+          "name": "OMV AG",
+          "ratio": 0.7,
+          "code": "OMV"
+        },
+        {
+          "name": "VALTERRA PLATINUM LIMITED",
+          "ratio": 0.68,
+          "code": "VAL"
+        },
+        {
+          "name": "Hudbay Minerals Inc",
+          "ratio": 0.63,
+          "code": "HBM"
+        },
+        {
+          "name": "山脉资源",
+          "ratio": 0.63,
+          "code": "RRC"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 0.62,
+          "code": "CCJ"
+        },
+        {
+          "name": "赫克拉矿业",
+          "ratio": 0.62,
+          "code": "HL"
+        },
+        {
+          "name": "GALP ENERGIA SGPS SA",
+          "ratio": 0.59,
+          "code": "GALP"
+        },
+        {
+          "name": "Diamondback Energy Inc",
+          "ratio": 0.59,
+          "code": "FANG"
+        },
+        {
+          "name": "CENOVUS ENERGY INC",
+          "ratio": 0.58,
+          "code": "CVE"
+        },
+        {
+          "name": "PERSEUS MINING LTD",
+          "ratio": 0.56,
+          "code": "PRU"
+        },
+        {
+          "name": "IMPALA PLATINUM HOLDINGS LTD",
+          "ratio": 0.55,
+          "code": "IMP"
+        },
+        {
+          "name": "Sibanye Stillwater Ltd ADR",
+          "ratio": 0.53,
+          "code": "SBSW"
+        },
+        {
+          "name": "NORSK HYDRO ASA",
+          "ratio": 0.52,
+          "code": "NHY"
+        },
+        {
+          "name": "FIRST QUANTUM MINERALS(CA LIST)",
+          "ratio": 0.5,
+          "code": "FM"
+        },
+        {
+          "name": "弗雷斯尼洛",
+          "ratio": 0.47,
+          "code": "FRES"
+        },
+        {
+          "name": "ENDEAVOUR MINING PLC",
+          "ratio": 0.37,
+          "code": "EDV"
+        },
+        {
+          "name": "LYNAS RARE EARTHS LTD",
+          "ratio": 0.37,
+          "code": "LYC"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.32,
+          "code": "GTT"
+        },
+        {
+          "name": "Scorpio Tankers Inc",
+          "ratio": 0.31,
+          "code": "STNG"
+        },
+        {
+          "name": "PEYTO EXPLORATI ON&DEV CORP",
+          "ratio": 0.3,
+          "code": "PEY"
+        },
+        {
+          "name": "Baker Hughes Co-A",
+          "ratio": 0.3,
+          "code": "BKR"
+        },
+        {
+          "name": "Frontline plc",
+          "ratio": 0.3,
+          "code": "FRO"
+        },
+        {
+          "name": "ATHABASCA OIL CORP",
+          "ratio": 0.29,
+          "code": "ATH"
+        },
+        {
+          "name": "Coterra Energy Inc",
+          "ratio": 0.27,
+          "code": "CTRA"
+        },
+        {
+          "name": "ILUKA RESOURCES LTD",
+          "ratio": 0.2,
+          "code": "ILU"
+        },
+        {
+          "name": "LUNDIN GOLD INC",
+          "ratio": 0.19,
+          "code": "LUG"
+        },
+        {
+          "name": "OCEANAGOL D CORP",
+          "ratio": 0.14,
+          "code": "OGC"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 3.84,
+          "code": "XOM"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 3.8,
+          "code": "NEM"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 3.74,
+          "code": "KGC"
+        },
+        {
+          "name": "阿哥尼可老鹰矿场有限公司",
+          "ratio": 3.58,
+          "code": "AEM"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 3.3,
+          "code": "WPM"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.2,
+          "code": "SHEL"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 3.01,
+          "code": "02899"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 2.96,
+          "code": "VLO"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 2.77,
+          "code": "BHP"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 2.66,
+          "code": "WMB"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 5.92,
+          "code": "XOM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 4.77,
+          "code": "RIO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.93,
+          "code": "SHEL"
+        },
+        {
+          "name": "AGNICO EAGLE MINES LTD",
+          "ratio": 3.36,
+          "code": "AEM"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 3.2,
+          "code": "WPM"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 3.05,
+          "code": "SCCO"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.77,
+          "code": "TTE"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.74,
+          "code": "KGC"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 2.48,
+          "code": "NEM"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 2.42,
+          "code": "MPC"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 2.41,
+          "code": "GLEN"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 2.4,
+          "code": "EOG"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 2.36,
+          "code": "WMB"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 2.31,
+          "code": "VLO"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 2.27,
+          "code": "BHP"
+        },
+        {
+          "name": "CANADIAN NATURAL RESOURCES",
+          "ratio": 2.2,
+          "code": "CNQ"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 2.12,
+          "code": "FCX"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 2.05,
+          "code": "02899"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 2.04,
+          "code": "PBR"
+        },
+        {
+          "name": "安托法加斯塔公司",
+          "ratio": 1.82,
+          "code": "ANTO"
+        },
+        {
+          "name": "Franco-Nevada Corp",
+          "ratio": 1.61,
+          "code": "FNV"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 1.57,
+          "code": "STLD"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 1.47,
+          "code": "LNG"
+        },
+        {
+          "name": "金田",
+          "ratio": 1.46,
+          "code": "GFI"
+        },
+        {
+          "name": "ENBRIDGE INC",
+          "ratio": 1.42,
+          "code": "ENB"
+        },
+        {
+          "name": "NORTHERN STAR RESOURCES LTD",
+          "ratio": 1.41,
+          "code": "NST"
+        },
+        {
+          "name": "EQT能源",
+          "ratio": 1.37,
+          "code": "EQT"
+        },
+        {
+          "name": "AngloGold Ashanti plc",
+          "ratio": 1.19,
+          "code": "AU"
+        },
+        {
+          "name": "Alamos Gold Inc-A",
+          "ratio": 1.17,
+          "code": "AGI"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 1.16,
+          "code": "TRGP"
+        },
+        {
+          "name": "山脉资源",
+          "ratio": 1.05,
+          "code": "RRC"
+        },
+        {
+          "name": "TC ENERGY CORP",
+          "ratio": 0.96,
+          "code": "TRP"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 0.95,
+          "code": "AA"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 0.93,
+          "code": "CCJ"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 0.9,
+          "code": "BHP"
+        },
+        {
+          "name": "BOLIDEN AB",
+          "ratio": 0.89,
+          "code": "BOL"
+        },
+        {
+          "name": "GALP ENERGIA SGPS SA",
+          "ratio": 0.87,
+          "code": "GALP"
+        },
+        {
+          "name": "IMPALA PLATINUM HOLDINGS LTD",
+          "ratio": 0.86,
+          "code": "IMP"
+        },
+        {
+          "name": "OMV AG",
+          "ratio": 0.86,
+          "code": "OMV"
+        },
+        {
+          "name": "SUNCOR ENERGY INC",
+          "ratio": 0.84,
+          "code": "SU"
+        },
+        {
+          "name": "中国宏桥",
+          "ratio": 0.8,
+          "code": "01378"
+        },
+        {
+          "name": "Coterra Energy Inc",
+          "ratio": 0.79,
+          "code": "CTRA"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 0.77,
+          "code": "CVX"
+        },
+        {
+          "name": "IMPERIAL OIL LTD",
+          "ratio": 0.73,
+          "code": "IMO"
+        },
+        {
+          "name": "VALTERRA PLATINUM LIMITED",
+          "ratio": 0.72,
+          "code": "VAL"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.66,
+          "code": "GTT"
+        },
+        {
+          "name": "哈莫尼黄金",
+          "ratio": 0.55,
+          "code": "HMY"
+        },
+        {
+          "name": "印度瑞来斯实业",
+          "ratio": 0.51,
+          "code": "RIGD"
+        },
+        {
+          "name": "ARC RESOURCES LTD",
+          "ratio": 0.47,
+          "code": "ARX"
+        },
+        {
+          "name": "LUNDIN MINING CORP",
+          "ratio": 0.46,
+          "code": "LUN"
+        },
+        {
+          "name": "LUNDIN GOLD INC",
+          "ratio": 0.46,
+          "code": "LUG"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 0.44,
+          "code": "03993"
+        },
+        {
+          "name": "PERSEUS MINING LTD",
+          "ratio": 0.41,
+          "code": "PRU"
+        },
+        {
+          "name": "Antero Resources Corp",
+          "ratio": 0.39,
+          "code": "AR"
+        },
+        {
+          "name": "PEYTO EXPLORATI ON&DEV CORP",
+          "ratio": 0.39,
+          "code": "PEY"
+        },
+        {
+          "name": "Vista Energy SAB de CV ADR",
+          "ratio": 0.39,
+          "code": "VIST"
+        },
+        {
+          "name": "SM Energy Co",
+          "ratio": 0.38,
+          "code": "SM"
+        },
+        {
+          "name": "Baker Hughes Co-A",
+          "ratio": 0.37,
+          "code": "BKR"
+        },
+        {
+          "name": "FIRST QUANTUM MINERALS(CA LIST)",
+          "ratio": 0.36,
+          "code": "FM"
+        },
+        {
+          "name": "ATHABASCA OIL CORP",
+          "ratio": 0.34,
+          "code": "ATH"
+        },
+        {
+          "name": "Frontline plc",
+          "ratio": 0.31,
+          "code": "FRO"
+        },
+        {
+          "name": "PRAIRIESK Y ROYALTY LTD",
+          "ratio": 0.29,
+          "code": "PSK"
+        },
+        {
+          "name": "勇士煤业",
+          "ratio": 0.27,
+          "code": "HCC"
+        },
+        {
+          "name": "Scorpio Tankers Inc",
+          "ratio": 0.25,
+          "code": "STNG"
+        },
+        {
+          "name": "OCEANAGOL D CORP",
+          "ratio": 0.19,
+          "code": "OGC"
+        },
+        {
+          "name": "ILUKA RESOURCES LTD",
+          "ratio": 0.16,
+          "code": "ILU"
+        },
+        {
+          "name": "CAPSTONE COPPER CORP",
+          "ratio": 0.12,
+          "code": "CS"
+        },
+        {
+          "name": "LYNAS RARE EARTHS LTD",
+          "ratio": 0.09,
+          "code": "LYC"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 8.49,
+          "code": "XOM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 5.24,
+          "code": "RIO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 4.42,
+          "code": "SHEL"
+        },
+        {
+          "name": "阿哥尼可老鹰矿场有限公司",
+          "ratio": 3.91,
+          "code": "AEM"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 3.56,
+          "code": "WPM"
+        },
+        {
+          "name": "TotalEnergies SE ADR",
+          "ratio": 3.16,
+          "code": "TTE"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 2.74,
+          "code": "TRGP"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 2.67,
+          "code": "SCCO"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.56,
+          "code": "KGC"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 2.42,
+          "code": "BHP"
+        },
+        {
+          "name": "BHP GROUP LIMITED ORD NPV (DI)",
+          "ratio": 0.99,
+          "code": "BHP"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 7.83,
+          "code": "XOM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 5.59,
+          "code": "RIO"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 4.55,
+          "code": "FCX"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 4.07,
+          "code": "SHEL"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.84,
+          "code": "TTE"
+        },
+        {
+          "name": "CANADIAN NATURAL RESOURCES",
+          "ratio": 2.79,
+          "code": "CNQ"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 2.77,
+          "code": "GLEN"
+        },
+        {
+          "name": "AGNICO EAGLE MINES LTD",
+          "ratio": 2.7,
+          "code": "AEM"
+        },
+        {
+          "name": "BHP GROUP LTD",
+          "ratio": 2.65,
+          "code": "BHP"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 2.57,
+          "code": "WMB"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 2.53,
+          "code": "TRGP"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 2.42,
+          "code": "EOG"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 2.39,
+          "code": "WPM"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 2.39,
+          "code": "MPC"
+        },
+        {
+          "name": "FORTESCUE LTD",
+          "ratio": 2.37,
+          "code": "FMG"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 2.17,
+          "code": "VLO"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 2.09,
+          "code": "SCCO"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.0,
+          "code": "KGC"
+        },
+        {
+          "name": "NORTHERN STAR RESOURCES LTD",
+          "ratio": 1.84,
+          "code": "NST"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.59,
+          "code": "02899"
+        },
+        {
+          "name": "BOLIDEN AB",
+          "ratio": 1.57,
+          "code": "BOL"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 1.5,
+          "code": "LNG"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 1.47,
+          "code": "PBR"
+        },
+        {
+          "name": "金田",
+          "ratio": 1.44,
+          "code": "GFI"
+        },
+        {
+          "name": "Alamos Gold Inc-A",
+          "ratio": 1.4,
+          "code": "AGI"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 1.29,
+          "code": "NEM"
+        },
+        {
+          "name": "欧尼克",
+          "ratio": 1.28,
+          "code": "OKE"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 1.23,
+          "code": "CVX"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 1.17,
+          "code": "STLD"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 1.08,
+          "code": "BHP"
+        },
+        {
+          "name": "EQT能源",
+          "ratio": 0.96,
+          "code": "EQT"
+        },
+        {
+          "name": "GALP ENERGI A SGPS SA",
+          "ratio": 0.93,
+          "code": "GALP"
+        },
+        {
+          "name": "LUNDIN MINING CORP",
+          "ratio": 0.93,
+          "code": "LUN"
+        },
+        {
+          "name": "山脉资源",
+          "ratio": 0.89,
+          "code": "RRC"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 0.87,
+          "code": "AA"
+        },
+        {
+          "name": "PEMBINA PIPELIN E CORP",
+          "ratio": 0.83,
+          "code": "PPL"
+        },
+        {
+          "name": "TC ENERGY CORP",
+          "ratio": 0.82,
+          "code": "TRP"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.8,
+          "code": "COP"
+        },
+        {
+          "name": "勇士煤业",
+          "ratio": 0.76,
+          "code": "HCC"
+        },
+        {
+          "name": "AngloGold Ashanti plc",
+          "ratio": 0.75,
+          "code": "AU"
+        },
+        {
+          "name": "卡梅科",
+          "ratio": 0.61,
+          "code": "CCJ"
+        },
+        {
+          "name": "CAPSTONE COPPER CORP",
+          "ratio": 0.59,
+          "code": "CS"
+        },
+        {
+          "name": "IMPERIA L OIL LTD",
+          "ratio": 0.59,
+          "code": "IMO"
+        },
+        {
+          "name": "PRAIRIE SKY ROYALTY LTD",
+          "ratio": 0.59,
+          "code": "PSK"
+        },
+        {
+          "name": "IMPALA PLATINU M HOLDINGS LTD",
+          "ratio": 0.58,
+          "code": "IMP"
+        },
+        {
+          "name": "Texas Pacific Land Corp",
+          "ratio": 0.57,
+          "code": "TPL"
+        },
+        {
+          "name": "Franco-Nevada Corp",
+          "ratio": 0.53,
+          "code": "FNV"
+        },
+        {
+          "name": "FIRST QUANTU M MINERA LS(CA LIST)",
+          "ratio": 0.52,
+          "code": "FM"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.52,
+          "code": "GTT"
+        },
+        {
+          "name": "ATHABASCA OIL CORP",
+          "ratio": 0.41,
+          "code": "ATH"
+        },
+        {
+          "name": "MEG ENERGY CORP",
+          "ratio": 0.37,
+          "code": "MEG"
+        },
+        {
+          "name": "哈莫尼黄金",
+          "ratio": 0.28,
+          "code": "HMY"
+        },
+        {
+          "name": "SOUTHBOW CORP",
+          "ratio": 0.13,
+          "code": "SOBO"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 8.03,
+          "code": "XOM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 5.89,
+          "code": "RIO"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 5.28,
+          "code": "FCX"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 4.44,
+          "code": "SHEL"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 4.24,
+          "code": "NEM"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.67,
+          "code": "TTE"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 3.15,
+          "code": "BHP"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 3.04,
+          "code": "GLEN"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 2.7,
+          "code": "EOG"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 2.66,
+          "code": "CNQ"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 1.34,
+          "code": "BHP"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 8.11,
+          "code": "XOM"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 5.82,
+          "code": "FCX"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 5.59,
+          "code": "RIO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 5.1,
+          "code": "SHEL"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.95,
+          "code": "TTE"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 2.87,
+          "code": "BHP"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 2.84,
+          "code": "CNQ"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 2.79,
+          "code": "EOG"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 2.61,
+          "code": "NEM"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 2.57,
+          "code": "AAL"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 2.32,
+          "code": "COP"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 2.18,
+          "code": "KGC"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 2.18,
+          "code": "GLEN"
+        },
+        {
+          "name": "AGNICO EAGLE MINES LTD",
+          "ratio": 2.14,
+          "code": "AEM"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 2.01,
+          "code": "TRGP"
+        },
+        {
+          "name": "NORTHE RN STAR RESOUR CES LTD",
+          "ratio": 1.86,
+          "code": "NST"
+        },
+        {
+          "name": "金田",
+          "ratio": 1.85,
+          "code": "GFI"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 1.85,
+          "code": "MPC"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 1.81,
+          "code": "WMB"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 1.63,
+          "code": "VLO"
+        },
+        {
+          "name": "FORTES CUE LTD",
+          "ratio": 1.54,
+          "code": "FMG"
+        },
+        {
+          "name": "Phillips 66",
+          "ratio": 1.49,
+          "code": "PSX"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 1.45,
+          "code": "WPM"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.43,
+          "code": "02899"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 1.43,
+          "code": "PBR"
+        },
+        {
+          "name": "Diamondback Energy Inc",
+          "ratio": 1.38,
+          "code": "FANG"
+        },
+        {
+          "name": "BOLIDEN AB",
+          "ratio": 1.38,
+          "code": "BOL"
+        },
+        {
+          "name": "SOUTH3 2 LTD",
+          "ratio": 1.26,
+          "code": "S32"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 1.26,
+          "code": "STLD"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 1.24,
+          "code": "LNG"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 1.19,
+          "code": "CVX"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 1.14,
+          "code": "BHP"
+        },
+        {
+          "name": "GALP ENERGI A SGPS SA",
+          "ratio": 1.12,
+          "code": "GALP"
+        },
+        {
+          "name": "Alamos Gold Inc-A",
+          "ratio": 1.1,
+          "code": "AGI"
+        },
+        {
+          "name": "NORSK HYDRO ASA",
+          "ratio": 1.08,
+          "code": "NHY"
+        },
+        {
+          "name": "LUNDIN MINING CORP",
+          "ratio": 0.96,
+          "code": "LUN"
+        },
+        {
+          "name": "AngloGold Ashanti plc",
+          "ratio": 0.93,
+          "code": "AU"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 0.93,
+          "code": "AA"
+        },
+        {
+          "name": "IMPALA PLATINU M HOLDIN GS LTD",
+          "ratio": 0.77,
+          "code": "IMP"
+        },
+        {
+          "name": "MEG ENERGY CORP",
+          "ratio": 0.76,
+          "code": "MEG"
+        },
+        {
+          "name": "SM Energy Co",
+          "ratio": 0.73,
+          "code": "SM"
+        },
+        {
+          "name": "勇士煤业",
+          "ratio": 0.73,
+          "code": "HCC"
+        },
+        {
+          "name": "山脉资源",
+          "ratio": 0.68,
+          "code": "RRC"
+        },
+        {
+          "name": "PRAIRIE SKY ROYALT Y LTD",
+          "ratio": 0.53,
+          "code": "PSK"
+        },
+        {
+          "name": "HF Sinclair Corp",
+          "ratio": 0.49,
+          "code": "DINO"
+        },
+        {
+          "name": "FIRST QUANTU M MINERA LS (CA LIST)",
+          "ratio": 0.49,
+          "code": "FM"
+        },
+        {
+          "name": "TOURM ALINE OIL CORP",
+          "ratio": 0.49,
+          "code": "TOU"
+        },
+        {
+          "name": "Scorpio Tankers Inc",
+          "ratio": 0.47,
+          "code": "STNG"
+        },
+        {
+          "name": "ATHABA SCA OIL CORP",
+          "ratio": 0.46,
+          "code": "ATH"
+        },
+        {
+          "name": "LABRAD OR IRON ORE ROYALT Y CO",
+          "ratio": 0.45,
+          "code": "LIF"
+        },
+        {
+          "name": "瓦卢雷克",
+          "ratio": 0.45,
+          "code": "VK"
+        },
+        {
+          "name": "ILUKA RESOUR CES LTD",
+          "ratio": 0.43,
+          "code": "ILU"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.35,
+          "code": "GTT"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 8.77,
+          "code": "XOM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 6.59,
+          "code": "RIO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 5.48,
+          "code": "SHEL"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 5.29,
+          "code": "FCX"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 4.01,
+          "code": "TTE"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 3.06,
+          "code": "EOG"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 2.93,
+          "code": "BHP"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 2.62,
+          "code": "MPC"
+        },
+        {
+          "name": "加拿大自然资源有限公司",
+          "ratio": 2.42,
+          "code": "CNQ"
+        },
+        {
+          "name": "淡水河谷",
+          "ratio": 2.39,
+          "code": "VALE"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 2.08,
+          "code": "BHP"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 7.53,
+          "code": "XOM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 7.48,
+          "code": "RIO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 5.44,
+          "code": "SHEL"
+        },
+        {
+          "name": "淡水河谷",
+          "ratio": 4.91,
+          "code": "VALE"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 4.4,
+          "code": "FCX"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.97,
+          "code": "TTE"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 3.82,
+          "code": "BHP"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 2.92,
+          "code": "EOG"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 2.86,
+          "code": "BHP"
+        },
+        {
+          "name": "NorthernStar资源有限公司",
+          "ratio": 2.48,
+          "code": "NST"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 2.27,
+          "code": "BP."
+        },
+        {
+          "name": "FORTES CUE LTD",
+          "ratio": 2.25,
+          "code": "FMG"
+        },
+        {
+          "name": "泰克资源",
+          "ratio": 2.18,
+          "code": "TECK"
+        },
+        {
+          "name": "CANADI AN NATURA L RESOUR CES",
+          "ratio": 2.11,
+          "code": "CNQ"
+        },
+        {
+          "name": "金田",
+          "ratio": 1.87,
+          "code": "GFI"
+        },
+        {
+          "name": "AGNICO EAGLE MINES LTD",
+          "ratio": 1.87,
+          "code": "AEM"
+        },
+        {
+          "name": "瓦莱罗能源",
+          "ratio": 1.77,
+          "code": "VLO"
+        },
+        {
+          "name": "雪佛龙",
+          "ratio": 1.75,
+          "code": "CVX"
+        },
+        {
+          "name": "NORSK HYDRO ASA",
+          "ratio": 1.73,
+          "code": "NHY"
+        },
+        {
+          "name": "惠顿贵金属",
+          "ratio": 1.68,
+          "code": "WPM"
+        },
+        {
+          "name": "巴西石油",
+          "ratio": 1.59,
+          "code": "PBR"
+        },
+        {
+          "name": "威廉姆斯",
+          "ratio": 1.51,
+          "code": "WMB"
+        },
+        {
+          "name": "金罗斯黄金",
+          "ratio": 1.5,
+          "code": "KGC"
+        },
+        {
+          "name": "马拉松原油",
+          "ratio": 1.48,
+          "code": "MPC"
+        },
+        {
+          "name": "GRUPO MEXICO SAB DE CV-SER B",
+          "ratio": 1.48,
+          "code": "GMEXICOB"
+        },
+        {
+          "name": "AKER BP ASA",
+          "ratio": 1.42,
+          "code": "AKRBP"
+        },
+        {
+          "name": "Kosmos Energy Ltd",
+          "ratio": 1.24,
+          "code": "KOS"
+        },
+        {
+          "name": "Targa Resources Corp",
+          "ratio": 1.22,
+          "code": "TRGP"
+        },
+        {
+          "name": "Cheniere Energy Inc",
+          "ratio": 1.1,
+          "code": "LNG"
+        },
+        {
+          "name": "Franco-Nevada Corp",
+          "ratio": 1.08,
+          "code": "FNV"
+        },
+        {
+          "name": "Equinor ASA",
+          "ratio": 1.01,
+          "code": "EQNR"
+        },
+        {
+          "name": "BOLIDE N AB",
+          "ratio": 0.98,
+          "code": "BOL"
+        },
+        {
+          "name": "Diamondback Energy Inc",
+          "ratio": 0.93,
+          "code": "FANG"
+        },
+        {
+          "name": "CENOVU S ENERGY INC",
+          "ratio": 0.9,
+          "code": "CVE"
+        },
+        {
+          "name": "TOURM ALINE OIL CORP",
+          "ratio": 0.79,
+          "code": "TOU"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.74,
+          "code": "COP"
+        },
+        {
+          "name": "LUNDIN MINING CORP",
+          "ratio": 0.71,
+          "code": "LUN"
+        },
+        {
+          "name": "AngloGold Ashanti plc",
+          "ratio": 0.69,
+          "code": "AU"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 0.68,
+          "code": "AAL"
+        },
+        {
+          "name": "Steel Dynamics Inc",
+          "ratio": 0.68,
+          "code": "STLD"
+        },
+        {
+          "name": "MEG ENERGY CORP",
+          "ratio": 0.65,
+          "code": "MEG"
+        },
+        {
+          "name": "LABRAD OR IRONOREROYALTY CO",
+          "ratio": 0.6,
+          "code": "LIF"
+        },
+        {
+          "name": "NESTE OYJ",
+          "ratio": 0.59,
+          "code": "NESTE"
+        },
+        {
+          "name": "纽蒙特",
+          "ratio": 0.59,
+          "code": "NEM"
+        },
+        {
+          "name": "Valterra Platinum Ltd ADR",
+          "ratio": 0.57,
+          "code": "ANGPY"
+        },
+        {
+          "name": "HF Sinclair Corp",
+          "ratio": 0.52,
+          "code": "DINO"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 0.5,
+          "code": "GLEN"
+        },
+        {
+          "name": "PRAIRIE SKY ROYALT Y LTD",
+          "ratio": 0.49,
+          "code": "PSK"
+        },
+        {
+          "name": "WOODSIDE ENERGY GROUP LTD ORD NPV (DI)",
+          "ratio": 0.49,
+          "code": "WDS"
+        },
+        {
+          "name": "美国铝业",
+          "ratio": 0.37,
+          "code": "AA"
+        },
+        {
+          "name": "PILBARA MINERA LS LTD",
+          "ratio": 0.3,
+          "code": "PLS"
+        },
+        {
+          "name": "金德摩根",
+          "ratio": 0.3,
+          "code": "KMI"
+        },
+        {
+          "name": "勇士煤业",
+          "ratio": 0.25,
+          "code": "HCC"
+        },
+        {
+          "name": "IGO LTD",
+          "ratio": 0.23,
+          "code": "IGO"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "埃克森美孚",
+          "ratio": 8.8,
+          "code": "XOM"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 5.91,
+          "code": "SHEL"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 4.27,
+          "code": "BP."
+        },
+        {
+          "name": "淡水河谷",
+          "ratio": 4.14,
+          "code": "VALE"
+        },
+        {
+          "name": "自由港麦克莫兰",
+          "ratio": 4.11,
+          "code": "FCX"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.89,
+          "code": "TTE"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 3.43,
+          "code": "RIO"
+        },
+        {
+          "name": "EOG能源",
+          "ratio": 3.34,
+          "code": "EOG"
+        },
+        {
+          "name": "赫斯",
+          "ratio": 3.07,
+          "code": "HES"
+        },
+        {
+          "name": "必和必拓集团",
+          "ratio": 2.63,
+          "code": "BHP"
+        },
+        {
+          "name": "必和必拓",
+          "ratio": 2.34,
+          "code": "BHP"
+        }
+      ]
+    }
+  ]
+}

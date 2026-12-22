@@ -1,0 +1,762 @@
+{
+  "_v": 2,
+  "probed_min_year": 2022,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.38,
+          "code": "BRK_B"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 0.37,
+          "code": "MU"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.33,
+          "code": "INTC"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.28,
+          "code": "CAT"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 0.24,
+          "code": "SNDK"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.24,
+          "code": "NVDA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.23,
+          "code": "AAPL"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.21,
+          "code": "AMD"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.18,
+          "code": "MSFT"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.17,
+          "code": "AMZN"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美光科技",
+          "ratio": 2.37,
+          "code": "MU"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 2.33,
+          "code": "SNDK"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 1.24,
+          "code": "AMAT"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.95,
+          "code": "INTC"
+        },
+        {
+          "name": "康宁",
+          "ratio": 0.87,
+          "code": "GLW"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.79,
+          "code": "AMD"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.79,
+          "code": "WDC"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 0.74,
+          "code": "LRCX"
+        },
+        {
+          "name": "Arm Holdings plc ADR",
+          "ratio": 0.73,
+          "code": "ARM"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.68,
+          "code": "ASML"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.51,
+          "code": "MRVL"
+        },
+        {
+          "name": "泰瑞达",
+          "ratio": 0.5,
+          "code": "TER"
+        },
+        {
+          "name": "KIOXIA",
+          "ratio": 0.38,
+          "code": "285A"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.36,
+          "code": "CAT"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 0.34,
+          "code": "BRK_B"
+        },
+        {
+          "name": "村田制作所",
+          "ratio": 0.34,
+          "code": "6981"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.31,
+          "code": "KLAC"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.21,
+          "code": "NVDA"
+        },
+        {
+          "name": "诺基亚",
+          "ratio": 0.18,
+          "code": "NOK"
+        },
+        {
+          "name": "太阳诱电",
+          "ratio": 0.08,
+          "code": "6976"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.06,
+          "code": "TSLA"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.85,
+          "code": "BRK_B"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.74,
+          "code": "GOOGL"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.51,
+          "code": "COP"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.46,
+          "code": "CAT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 0.45,
+          "code": "NVDA"
+        },
+        {
+          "name": "埃克森美孚",
+          "ratio": 0.44,
+          "code": "XOM"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.34,
+          "code": "ASML"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 0.22,
+          "code": "AMAT"
+        },
+        {
+          "name": "康宁",
+          "ratio": 0.17,
+          "code": "GLW"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.17,
+          "code": "WDC"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "谷歌-A",
+          "ratio": 2.23,
+          "code": "GOOGL"
+        },
+        {
+          "name": "伯克希尔哈撒韦-B",
+          "ratio": 1.96,
+          "code": "BRK_B"
+        },
+        {
+          "name": "苹果",
+          "ratio": 1.23,
+          "code": "AAPL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.21,
+          "code": "NVDA"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.17,
+          "code": "TSLA"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 1.15,
+          "code": "PLTR"
+        },
+        {
+          "name": "博通",
+          "ratio": 1.12,
+          "code": "AVGO"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.0,
+          "code": "MSFT"
+        },
+        {
+          "name": "卡特彼勒",
+          "ratio": 0.89,
+          "code": "CAT"
+        },
+        {
+          "name": "南方铜业",
+          "ratio": 0.84,
+          "code": "SCCO"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.73,
+          "code": "META"
+        },
+        {
+          "name": "罕王黄金",
+          "ratio": 0.45,
+          "code": "03788"
+        },
+        {
+          "name": "潼关黄金",
+          "ratio": 0.42,
+          "code": "00340"
+        },
+        {
+          "name": "MongoDB Inc-A",
+          "ratio": 0.38,
+          "code": "MDB"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 0.34,
+          "code": "ANET"
+        },
+        {
+          "name": "佳鑫国际资源",
+          "ratio": 0.31,
+          "code": "03858"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.3,
+          "code": "NFLX"
+        },
+        {
+          "name": "康宁",
+          "ratio": 0.23,
+          "code": "GLW"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.18,
+          "code": "V"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.15,
+          "code": "AMZN"
+        },
+        {
+          "name": "赤子城科技",
+          "ratio": 0.08,
+          "code": "09911"
+        },
+        {
+          "name": "Applovin Corp-A",
+          "ratio": 0.04,
+          "code": "APP"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 2.77,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.31,
+          "code": "MSFT"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.85,
+          "code": "TSLA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.59,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.53,
+          "code": "META"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 1.08,
+          "code": "PLTR"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.76,
+          "code": "AAPL"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 0.74,
+          "code": "ANET"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.72,
+          "code": "AMZN"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.53,
+          "code": "NFLX"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "微软",
+          "ratio": 2.0,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.91,
+          "code": "NVDA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.37,
+          "code": "META"
+        },
+        {
+          "name": "布鲁可",
+          "ratio": 1.28,
+          "code": "00325"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.28,
+          "code": "TSLA"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 1.24,
+          "code": "NFLX"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.68,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.65,
+          "code": "GOOGL"
+        },
+        {
+          "name": "毛戈平",
+          "ratio": 0.62,
+          "code": "01318"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.55,
+          "code": "V"
+        },
+        {
+          "name": "Palantir Technologies Inc-A",
+          "ratio": 0.42,
+          "code": "PLTR"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 0.32,
+          "code": "ANET"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.19,
+          "code": "AAPL"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 0.16,
+          "code": "NOW"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.92,
+          "code": "META"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 1.39,
+          "code": "NVDA"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.0,
+          "code": "TSLA"
+        },
+        {
+          "name": "布鲁可",
+          "ratio": 0.99,
+          "code": "00325"
+        },
+        {
+          "name": "微软",
+          "ratio": 0.96,
+          "code": "MSFT"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.49,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.48,
+          "code": "GOOGL"
+        },
+        {
+          "name": "毛戈平",
+          "ratio": 0.47,
+          "code": "01318"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.47,
+          "code": "INTC"
+        },
+        {
+          "name": "维萨",
+          "ratio": 0.45,
+          "code": "V"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 2.82,
+          "code": "NVDA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.84,
+          "code": "META"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.77,
+          "code": "MSFT"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 1.19,
+          "code": "TSLA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.92,
+          "code": "AMZN"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.79,
+          "code": "GOOGL"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.63,
+          "code": "AAPL"
+        },
+        {
+          "name": "博通",
+          "ratio": 0.49,
+          "code": "AVGO"
+        },
+        {
+          "name": "奈飞",
+          "ratio": 0.19,
+          "code": "NFLX"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.18,
+          "code": "BABA"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.08,
+          "code": "COP"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 3.2,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.08,
+          "code": "MSFT"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.63,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.73,
+          "code": "GOOGL"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 0.7,
+          "code": "BABA"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.69,
+          "code": "TSLA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.65,
+          "code": "AMZN"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.51,
+          "code": "AAPL"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.29,
+          "code": "AMD"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.15,
+          "code": "QCOM"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 3.71,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.23,
+          "code": "MSFT"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.64,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.91,
+          "code": "GOOGL"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.77,
+          "code": "AMZN"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.57,
+          "code": "AMD"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.53,
+          "code": "AAPL"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.49,
+          "code": "TSLA"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.33,
+          "code": "PDD"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.2,
+          "code": "QCOM"
+        },
+        {
+          "name": "康菲石油",
+          "ratio": 0.11,
+          "code": "COP"
+        },
+        {
+          "name": "网易",
+          "ratio": 0.03,
+          "code": "09999"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 3.7,
+          "code": "NVDA"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.44,
+          "code": "MSFT"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 1.99,
+          "code": "META"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 0.86,
+          "code": "AMD"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.79,
+          "code": "PDD"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 0.67,
+          "code": "GOOGL"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 0.48,
+          "code": "TSLA"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 0.37,
+          "code": "AMZN"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.23,
+          "code": "AAPL"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.23,
+          "code": "QCOM"
+        }
+      ]
+    }
+  ]
+}

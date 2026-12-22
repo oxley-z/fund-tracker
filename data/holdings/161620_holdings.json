@@ -1,0 +1,4362 @@
+{
+  "_v": 2,
+  "probed_min_year": 2011,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 8.01,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 5.89,
+          "code": "GOOGL"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.75,
+          "code": "MSFT"
+        },
+        {
+          "name": "苹果",
+          "ratio": 5.61,
+          "code": "AAPL"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 5.01,
+          "code": "MU"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 4.16,
+          "code": "AMD"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 4.07,
+          "code": "AMZN"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.26,
+          "code": "META"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 2.81,
+          "code": "TSLA"
+        },
+        {
+          "name": "SpaceX",
+          "ratio": 2.7,
+          "code": "SPCX"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿斯麦",
+          "ratio": 3.08,
+          "code": "ASML"
+        },
+        {
+          "name": "德州仪器",
+          "ratio": 3.07,
+          "code": "TXN"
+        },
+        {
+          "name": "微芯科技",
+          "ratio": 3.04,
+          "code": "MCHP"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 3.01,
+          "code": "ADI"
+        },
+        {
+          "name": "泰瑞达",
+          "ratio": 3.0,
+          "code": "TER"
+        },
+        {
+          "name": "恩智浦半导体",
+          "ratio": 2.99,
+          "code": "NXPI"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 2.98,
+          "code": "AMAT"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 2.9,
+          "code": "WDC"
+        },
+        {
+          "name": "希捷科技",
+          "ratio": 2.85,
+          "code": "STX"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.81,
+          "code": "GOOGL"
+        },
+        {
+          "name": "Monolithic Power Systems Inc",
+          "ratio": 2.76,
+          "code": "MPWR"
+        },
+        {
+          "name": "高通",
+          "ratio": 2.76,
+          "code": "QCOM"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 2.75,
+          "code": "NVDA"
+        },
+        {
+          "name": "博通",
+          "ratio": 2.69,
+          "code": "AVGO"
+        },
+        {
+          "name": "亚马逊",
+          "ratio": 2.69,
+          "code": "AMZN"
+        },
+        {
+          "name": "思科",
+          "ratio": 2.66,
+          "code": "CSCO"
+        },
+        {
+          "name": "Baker Hughes Co-A",
+          "ratio": 2.61,
+          "code": "BKR"
+        },
+        {
+          "name": "科磊",
+          "ratio": 2.54,
+          "code": "KLAC"
+        },
+        {
+          "name": "新思科技",
+          "ratio": 2.52,
+          "code": "SNPS"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 2.42,
+          "code": "INTC"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 2.39,
+          "code": "LRCX"
+        },
+        {
+          "name": "铿腾电子",
+          "ratio": 2.28,
+          "code": "CDNS"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 2.02,
+          "code": "AMD"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 1.68,
+          "code": "MU"
+        },
+        {
+          "name": "防特网",
+          "ratio": 1.38,
+          "code": "FTNT"
+        },
+        {
+          "name": "微软",
+          "ratio": 1.32,
+          "code": "MSFT"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 1.3,
+          "code": "SNDK"
+        },
+        {
+          "name": "CoreWeave Inc-A",
+          "ratio": 1.29,
+          "code": "CRWV"
+        },
+        {
+          "name": "快扣",
+          "ratio": 1.18,
+          "code": "FAST"
+        },
+        {
+          "name": "帕卡",
+          "ratio": 0.91,
+          "code": "PCAR"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.88,
+          "code": "META"
+        },
+        {
+          "name": "Linde plc",
+          "ratio": 0.87,
+          "code": "LIN"
+        },
+        {
+          "name": "安进",
+          "ratio": 0.84,
+          "code": "AMGN"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 0.82,
+          "code": "GILD"
+        },
+        {
+          "name": "Nebius Group NV-A",
+          "ratio": 0.79,
+          "code": "NBIS"
+        },
+        {
+          "name": "派拓网络",
+          "ratio": 0.63,
+          "code": "PANW"
+        },
+        {
+          "name": "Datadog Inc-A",
+          "ratio": 0.59,
+          "code": "DDOG"
+        },
+        {
+          "name": "CrowdStrike Holdings Inc-A",
+          "ratio": 0.55,
+          "code": "CRWD"
+        },
+        {
+          "name": "Astera Labs Inc",
+          "ratio": 0.54,
+          "code": "ALAB"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 0.51,
+          "code": "MRVL"
+        },
+        {
+          "name": "Lumentum Holdings Inc",
+          "ratio": 0.47,
+          "code": "LITE"
+        },
+        {
+          "name": "苹果",
+          "ratio": 0.45,
+          "code": "AAPL"
+        },
+        {
+          "name": "Arm Holdings plc ADR",
+          "ratio": 0.44,
+          "code": "ARM"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Summit Therapeutics Inc",
+          "ratio": 2.31,
+          "code": "SMMT"
+        },
+        {
+          "name": "赛晶科技",
+          "ratio": 2.28,
+          "code": "00580"
+        },
+        {
+          "name": "中国建材",
+          "ratio": 2.14,
+          "code": "03323"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 1.96,
+          "code": "02269"
+        },
+        {
+          "name": "ASMPT",
+          "ratio": 1.96,
+          "code": "00522"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 1.9,
+          "code": "01888"
+        },
+        {
+          "name": "上海电气",
+          "ratio": 1.86,
+          "code": "02727"
+        },
+        {
+          "name": "建滔集团",
+          "ratio": 1.82,
+          "code": "00148"
+        },
+        {
+          "name": "重庆机电",
+          "ratio": 1.78,
+          "code": "02722"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 1.76,
+          "code": "01316"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "上海电气",
+          "ratio": 2.57,
+          "code": "02727"
+        },
+        {
+          "name": "重庆机电",
+          "ratio": 2.54,
+          "code": "02722"
+        },
+        {
+          "name": "鹰普精密",
+          "ratio": 2.52,
+          "code": "01286"
+        },
+        {
+          "name": "浪潮数字企业",
+          "ratio": 2.49,
+          "code": "00596"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 2.29,
+          "code": "02269"
+        },
+        {
+          "name": "迈富时",
+          "ratio": 1.95,
+          "code": "02556"
+        },
+        {
+          "name": "亚信科技",
+          "ratio": 1.92,
+          "code": "01675"
+        },
+        {
+          "name": "ASMPT",
+          "ratio": 1.77,
+          "code": "00522"
+        },
+        {
+          "name": "FIT HON TENG",
+          "ratio": 1.76,
+          "code": "06088"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 1.68,
+          "code": "01316"
+        },
+        {
+          "name": "创新奇智",
+          "ratio": 1.68,
+          "code": "02121"
+        },
+        {
+          "name": "多点数智",
+          "ratio": 1.6,
+          "code": "02586"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 1.54,
+          "code": "01024"
+        },
+        {
+          "name": "阿特斯太阳能",
+          "ratio": 1.44,
+          "code": "CSIQ"
+        },
+        {
+          "name": "中电华大科技",
+          "ratio": 1.44,
+          "code": "00085"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 1.43,
+          "code": "02268"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 1.37,
+          "code": "01888"
+        },
+        {
+          "name": "世纪互联",
+          "ratio": 1.34,
+          "code": "VNET"
+        },
+        {
+          "name": "康方生物",
+          "ratio": 1.33,
+          "code": "09926"
+        },
+        {
+          "name": "汇聚科技",
+          "ratio": 1.3,
+          "code": "01729"
+        },
+        {
+          "name": "荣昌生物",
+          "ratio": 1.27,
+          "code": "09995"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 1.27,
+          "code": "00763"
+        },
+        {
+          "name": "满帮",
+          "ratio": 1.27,
+          "code": "YMM"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 1.25,
+          "code": "SNDK"
+        },
+        {
+          "name": "ACM Research Inc-A",
+          "ratio": 1.22,
+          "code": "ACMR"
+        },
+        {
+          "name": "Coherent Corp",
+          "ratio": 1.14,
+          "code": "COHR"
+        },
+        {
+          "name": "启明医疗-B",
+          "ratio": 1.13,
+          "code": "02500"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 1.09,
+          "code": "09888"
+        },
+        {
+          "name": "剑桥科技",
+          "ratio": 1.08,
+          "code": "06166"
+        },
+        {
+          "name": "广和通",
+          "ratio": 1.06,
+          "code": "00638"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.06,
+          "code": "00700"
+        },
+        {
+          "name": "贝克微",
+          "ratio": 1.05,
+          "code": "02149"
+        },
+        {
+          "name": "德昌电机控股",
+          "ratio": 0.98,
+          "code": "00179"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 0.97,
+          "code": "02155"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 0.97,
+          "code": "01093"
+        },
+        {
+          "name": "长飞光纤光缆",
+          "ratio": 0.95,
+          "code": "06869"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 0.92,
+          "code": "06821"
+        },
+        {
+          "name": "康龙化成",
+          "ratio": 0.92,
+          "code": "03759"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 0.91,
+          "code": "META"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 0.89,
+          "code": "01530"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 0.84,
+          "code": "01548"
+        },
+        {
+          "name": "台积电",
+          "ratio": 0.81,
+          "code": "TSM"
+        },
+        {
+          "name": "百奥赛图-B",
+          "ratio": 0.8,
+          "code": "02315"
+        },
+        {
+          "name": "联华电子",
+          "ratio": 0.8,
+          "code": "UMC"
+        },
+        {
+          "name": "慧荣科技",
+          "ratio": 0.79,
+          "code": "SIMO"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.79,
+          "code": "PDD"
+        },
+        {
+          "name": "赛晶科技",
+          "ratio": 0.78,
+          "code": "00580"
+        },
+        {
+          "name": "诺诚健华",
+          "ratio": 0.78,
+          "code": "09969"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 0.78,
+          "code": "09988"
+        },
+        {
+          "name": "玉柴国际",
+          "ratio": 0.76,
+          "code": "CYD"
+        },
+        {
+          "name": "东岳集团",
+          "ratio": 0.75,
+          "code": "00189"
+        },
+        {
+          "name": "复宏汉霖",
+          "ratio": 0.74,
+          "code": "02696"
+        },
+        {
+          "name": "维亚生物",
+          "ratio": 0.68,
+          "code": "01873"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 0.67,
+          "code": "VIPS"
+        },
+        {
+          "name": "慧与",
+          "ratio": 0.65,
+          "code": "HPE"
+        },
+        {
+          "name": "亚盛医药-B",
+          "ratio": 0.64,
+          "code": "06855"
+        },
+        {
+          "name": "阿卡迈",
+          "ratio": 0.64,
+          "code": "AKAM"
+        },
+        {
+          "name": "Elastic NV",
+          "ratio": 0.62,
+          "code": "ESTC"
+        },
+        {
+          "name": "爱奇艺",
+          "ratio": 0.59,
+          "code": "IQ"
+        },
+        {
+          "name": "珩湾科技",
+          "ratio": 0.59,
+          "code": "01523"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 0.56,
+          "code": "INTC"
+        },
+        {
+          "name": "君实生物",
+          "ratio": 0.54,
+          "code": "01877"
+        },
+        {
+          "name": "路坦力",
+          "ratio": 0.53,
+          "code": "NTNX"
+        },
+        {
+          "name": "双登股份",
+          "ratio": 0.52,
+          "code": "06960"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.52,
+          "code": "JOYY"
+        },
+        {
+          "name": "维立志博-B",
+          "ratio": 0.51,
+          "code": "09887"
+        },
+        {
+          "name": "北森控股",
+          "ratio": 0.5,
+          "code": "09669"
+        },
+        {
+          "name": "日月光半导体",
+          "ratio": 0.5,
+          "code": "ASX"
+        },
+        {
+          "name": "和铂医药-B",
+          "ratio": 0.5,
+          "code": "02142"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 0.5,
+          "code": "01177"
+        },
+        {
+          "name": "汇通达网络",
+          "ratio": 0.47,
+          "code": "09878"
+        },
+        {
+          "name": "上海复旦",
+          "ratio": 0.47,
+          "code": "01385"
+        },
+        {
+          "name": "赤子城科技",
+          "ratio": 0.46,
+          "code": "09911"
+        },
+        {
+          "name": "歌礼制药-B",
+          "ratio": 0.45,
+          "code": "01672"
+        },
+        {
+          "name": "范式智能",
+          "ratio": 0.45,
+          "code": "06682"
+        },
+        {
+          "name": "中集安瑞科",
+          "ratio": 0.44,
+          "code": "03899"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "建滔积层板",
+          "ratio": 2.44,
+          "code": "01888"
+        },
+        {
+          "name": "比亚迪电子",
+          "ratio": 2.34,
+          "code": "00285"
+        },
+        {
+          "name": "华虹半导体",
+          "ratio": 2.3,
+          "code": "01347"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 2.22,
+          "code": "09988"
+        },
+        {
+          "name": "亚信科技",
+          "ratio": 2.09,
+          "code": "01675"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 2.04,
+          "code": "00981"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.0,
+          "code": "00700"
+        },
+        {
+          "name": "中电华大科技",
+          "ratio": 1.91,
+          "code": "00085"
+        },
+        {
+          "name": "优然牧业",
+          "ratio": 1.84,
+          "code": "09858"
+        },
+        {
+          "name": "瑞声科技",
+          "ratio": 1.62,
+          "code": "02018"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 2.78,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 2.66,
+          "code": "09988"
+        },
+        {
+          "name": "重庆机电",
+          "ratio": 2.63,
+          "code": "02722"
+        },
+        {
+          "name": "中国软件国际",
+          "ratio": 2.53,
+          "code": "00354"
+        },
+        {
+          "name": "耐世特",
+          "ratio": 2.48,
+          "code": "01316"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.39,
+          "code": "03690"
+        },
+        {
+          "name": "FIT HON TENG",
+          "ratio": 2.31,
+          "code": "06088"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 2.24,
+          "code": "01888"
+        },
+        {
+          "name": "华虹半导体",
+          "ratio": 1.98,
+          "code": "01347"
+        },
+        {
+          "name": "亚信科技",
+          "ratio": 1.96,
+          "code": "01675"
+        },
+        {
+          "name": "多点数智",
+          "ratio": 1.94,
+          "code": "02586"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 1.88,
+          "code": "00268"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 1.83,
+          "code": "00981"
+        },
+        {
+          "name": "威胜控股",
+          "ratio": 1.81,
+          "code": "03393"
+        },
+        {
+          "name": "浪潮数字企业",
+          "ratio": 1.81,
+          "code": "00596"
+        },
+        {
+          "name": "昊海生物科技",
+          "ratio": 1.75,
+          "code": "06826"
+        },
+        {
+          "name": "微创医疗",
+          "ratio": 1.73,
+          "code": "00853"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 1.66,
+          "code": "00941"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 1.55,
+          "code": "00728"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 1.53,
+          "code": "01093"
+        },
+        {
+          "name": "珩湾科技",
+          "ratio": 1.5,
+          "code": "01523"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 1.5,
+          "code": "03888"
+        },
+        {
+          "name": "上海复旦",
+          "ratio": 1.37,
+          "code": "01385"
+        },
+        {
+          "name": "中电华大科技",
+          "ratio": 1.37,
+          "code": "00085"
+        },
+        {
+          "name": "联想集团",
+          "ratio": 1.33,
+          "code": "00992"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 1.29,
+          "code": "02155"
+        },
+        {
+          "name": "德昌电机控股",
+          "ratio": 1.26,
+          "code": "00179"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 1.23,
+          "code": "01177"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 1.23,
+          "code": "02367"
+        },
+        {
+          "name": "康方生物",
+          "ratio": 1.23,
+          "code": "09926"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 1.17,
+          "code": "00763"
+        },
+        {
+          "name": "赛晶科技",
+          "ratio": 1.16,
+          "code": "00580"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 1.16,
+          "code": "00175"
+        },
+        {
+          "name": "中集安瑞科",
+          "ratio": 1.15,
+          "code": "03899"
+        },
+        {
+          "name": "百融云-W",
+          "ratio": 1.08,
+          "code": "06608"
+        },
+        {
+          "name": "同程旅行",
+          "ratio": 1.07,
+          "code": "00780"
+        },
+        {
+          "name": "百济神州",
+          "ratio": 1.07,
+          "code": "06160"
+        },
+        {
+          "name": "再鼎医药",
+          "ratio": 1.06,
+          "code": "09688"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 1.05,
+          "code": "00013"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 1.03,
+          "code": "03933"
+        },
+        {
+          "name": "贝克微",
+          "ratio": 1.02,
+          "code": "02149"
+        },
+        {
+          "name": "远大医药",
+          "ratio": 1.02,
+          "code": "00512"
+        },
+        {
+          "name": "天能动力",
+          "ratio": 1.01,
+          "code": "00819"
+        },
+        {
+          "name": "洛阳钼业",
+          "ratio": 1.0,
+          "code": "03993"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.99,
+          "code": "02382"
+        },
+        {
+          "name": "金斯瑞生物科技",
+          "ratio": 0.96,
+          "code": "01548"
+        },
+        {
+          "name": "贝壳-W",
+          "ratio": 0.95,
+          "code": "02423"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 0.95,
+          "code": "01530"
+        },
+        {
+          "name": "复星医药",
+          "ratio": 0.9,
+          "code": "02196"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 0.9,
+          "code": "01801"
+        },
+        {
+          "name": "鹰普精密",
+          "ratio": 0.88,
+          "code": "01286"
+        },
+        {
+          "name": "西锐",
+          "ratio": 0.84,
+          "code": "02507"
+        },
+        {
+          "name": "哈尔滨电气",
+          "ratio": 0.82,
+          "code": "01133"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.78,
+          "code": "09961"
+        },
+        {
+          "name": "映恩生物-B",
+          "ratio": 0.72,
+          "code": "09606"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "昊海生物科技",
+          "ratio": 2.44,
+          "code": "06826"
+        },
+        {
+          "name": "重庆机电",
+          "ratio": 2.25,
+          "code": "02722"
+        },
+        {
+          "name": "中国软件国际",
+          "ratio": 2.2,
+          "code": "00354"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 2.05,
+          "code": "02155"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 2.01,
+          "code": "01093"
+        },
+        {
+          "name": "亚信科技",
+          "ratio": 1.93,
+          "code": "01675"
+        },
+        {
+          "name": "华虹宏力",
+          "ratio": 1.92,
+          "code": "01347"
+        },
+        {
+          "name": "凯莱英",
+          "ratio": 1.91,
+          "code": "06821"
+        },
+        {
+          "name": "中国通信服务",
+          "ratio": 1.85,
+          "code": "00552"
+        },
+        {
+          "name": "微创医疗",
+          "ratio": 1.85,
+          "code": "00853"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 9.24,
+          "code": "NVDA"
+        },
+        {
+          "name": "台积电",
+          "ratio": 4.32,
+          "code": "TSM"
+        },
+        {
+          "name": "博通",
+          "ratio": 4.24,
+          "code": "AVGO"
+        },
+        {
+          "name": "苹果",
+          "ratio": 4.11,
+          "code": "AAPL"
+        },
+        {
+          "name": "小米集团-W",
+          "ratio": 3.85,
+          "code": "01810"
+        },
+        {
+          "name": "Arista Networks Inc",
+          "ratio": 3.67,
+          "code": "ANET"
+        },
+        {
+          "name": "多邻国",
+          "ratio": 3.45,
+          "code": "DUOL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.34,
+          "code": "00700"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 3.08,
+          "code": "XPEV"
+        },
+        {
+          "name": "携程",
+          "ratio": 3.08,
+          "code": "TCOM"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 3.06,
+          "code": "00175"
+        },
+        {
+          "name": "Snowflake Inc",
+          "ratio": 2.73,
+          "code": "SNOW"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.7,
+          "code": "META"
+        },
+        {
+          "name": "康方生物",
+          "ratio": 2.65,
+          "code": "09926"
+        },
+        {
+          "name": "现在服务公司",
+          "ratio": 2.4,
+          "code": "NOW"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 2.23,
+          "code": "00941"
+        },
+        {
+          "name": "龙源电力",
+          "ratio": 2.17,
+          "code": "00916"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 2.01,
+          "code": "MRVL"
+        },
+        {
+          "name": "西部水泥",
+          "ratio": 1.96,
+          "code": "02233"
+        },
+        {
+          "name": "赛富时",
+          "ratio": 1.91,
+          "code": "CRM"
+        },
+        {
+          "name": "Vistra Corp",
+          "ratio": 1.76,
+          "code": "VST"
+        },
+        {
+          "name": "Datadog Inc-A",
+          "ratio": 1.33,
+          "code": "DDOG"
+        },
+        {
+          "name": "Atlassian Corp-A",
+          "ratio": 1.3,
+          "code": "TEAM"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 1.22,
+          "code": "03690"
+        },
+        {
+          "name": "MongoDB Inc-A",
+          "ratio": 1.05,
+          "code": "MDB"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 8.75,
+          "code": "NVDA"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 5.3,
+          "code": "09988"
+        },
+        {
+          "name": "安能物流",
+          "ratio": 3.86,
+          "code": "09956"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 3.81,
+          "code": "01769"
+        },
+        {
+          "name": "中国宏桥",
+          "ratio": 3.56,
+          "code": "01378"
+        },
+        {
+          "name": "新东方",
+          "ratio": 3.44,
+          "code": "EDU"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.38,
+          "code": "PDD"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.35,
+          "code": "META"
+        },
+        {
+          "name": "苹果",
+          "ratio": 3.34,
+          "code": "AAPL"
+        },
+        {
+          "name": "台积电",
+          "ratio": 3.33,
+          "code": "TSM"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 9.58,
+          "code": "NVDA"
+        },
+        {
+          "name": "中远海控",
+          "ratio": 4.73,
+          "code": "01919"
+        },
+        {
+          "name": "中国宏桥",
+          "ratio": 3.46,
+          "code": "01378"
+        },
+        {
+          "name": "龙源电力",
+          "ratio": 3.44,
+          "code": "00916"
+        },
+        {
+          "name": "新东方",
+          "ratio": 3.42,
+          "code": "EDU"
+        },
+        {
+          "name": "台积电",
+          "ratio": 3.23,
+          "code": "TSM"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.13,
+          "code": "MSFT"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 3.04,
+          "code": "MU"
+        },
+        {
+          "name": "安能物流",
+          "ratio": 3.03,
+          "code": "09956"
+        },
+        {
+          "name": "光大环境",
+          "ratio": 2.97,
+          "code": "00257"
+        },
+        {
+          "name": "苹果",
+          "ratio": 2.93,
+          "code": "AAPL"
+        },
+        {
+          "name": "安费诺",
+          "ratio": 2.89,
+          "code": "APH"
+        },
+        {
+          "name": "高通",
+          "ratio": 2.88,
+          "code": "QCOM"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.87,
+          "code": "META"
+        },
+        {
+          "name": "博通",
+          "ratio": 2.49,
+          "code": "AVGO"
+        },
+        {
+          "name": "思考乐教育",
+          "ratio": 2.4,
+          "code": "01769"
+        },
+        {
+          "name": "Coinbase Global Inc-A",
+          "ratio": 2.21,
+          "code": "COIN"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.98,
+          "code": "00700"
+        },
+        {
+          "name": "多邻国",
+          "ratio": 1.88,
+          "code": "DUOL"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 1.73,
+          "code": "VRT"
+        },
+        {
+          "name": "比亚迪电子",
+          "ratio": 1.6,
+          "code": "00285"
+        },
+        {
+          "name": "ZIM Integrated Shipping Services Ltd",
+          "ratio": 1.59,
+          "code": "ZIM"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 1.26,
+          "code": "02367"
+        },
+        {
+          "name": "康特科技",
+          "ratio": 1.17,
+          "code": "CAMT"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 1.15,
+          "code": "00883"
+        },
+        {
+          "name": "海螺创业",
+          "ratio": 1.01,
+          "code": "00586"
+        },
+        {
+          "name": "Onto Innovation Inc",
+          "ratio": 0.93,
+          "code": "ONTO"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "英伟达",
+          "ratio": 9.09,
+          "code": "NVDA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 5.04,
+          "code": "00700"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.0,
+          "code": "MSFT"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 4.97,
+          "code": "00883"
+        },
+        {
+          "name": "博通",
+          "ratio": 4.89,
+          "code": "AVGO"
+        },
+        {
+          "name": "新东方",
+          "ratio": 3.97,
+          "code": "EDU"
+        },
+        {
+          "name": "Vertiv Holdings Co-A",
+          "ratio": 3.4,
+          "code": "VRT"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.27,
+          "code": "PDD"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 3.16,
+          "code": "09901"
+        },
+        {
+          "name": "华能国际电力股份",
+          "ratio": 2.92,
+          "code": "00902"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.87,
+          "code": "META"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.03,
+          "code": "TSLA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.45,
+          "code": "00700"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 6.33,
+          "code": "PDD"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.82,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 5.79,
+          "code": "NVDA"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 4.22,
+          "code": "00941"
+        },
+        {
+          "name": "博通",
+          "ratio": 4.13,
+          "code": "AVGO"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 4.05,
+          "code": "00883"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.42,
+          "code": "01801"
+        },
+        {
+          "name": "美图公司",
+          "ratio": 3.34,
+          "code": "01357"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 3.17,
+          "code": "GOOGL"
+        },
+        {
+          "name": "零跑汽车",
+          "ratio": 3.1,
+          "code": "09863"
+        },
+        {
+          "name": "新东方",
+          "ratio": 3.0,
+          "code": "EDU"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 2.57,
+          "code": "09901"
+        },
+        {
+          "name": "比亚迪电子",
+          "ratio": 2.54,
+          "code": "00285"
+        },
+        {
+          "name": "小鹏集团",
+          "ratio": 2.43,
+          "code": "XPEV"
+        },
+        {
+          "name": "和黄医药",
+          "ratio": 2.21,
+          "code": "00013"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.99,
+          "code": "TSLA"
+        },
+        {
+          "name": "微软",
+          "ratio": 7.79,
+          "code": "MSFT"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 7.04,
+          "code": "NVDA"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 6.7,
+          "code": "00941"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 5.87,
+          "code": "00883"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 2.92,
+          "code": "09992"
+        },
+        {
+          "name": "博通",
+          "ratio": 2.92,
+          "code": "AVGO"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.9,
+          "code": "01801"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 2.88,
+          "code": "NVO"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.81,
+          "code": "GOOGL"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 8.32,
+          "code": "TSLA"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 7.66,
+          "code": "NVDA"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 6.23,
+          "code": "00763"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.87,
+          "code": "MSFT"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 5.47,
+          "code": "03888"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 4.56,
+          "code": "00941"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 2.98,
+          "code": "AMD"
+        },
+        {
+          "name": "博通",
+          "ratio": 2.92,
+          "code": "AVGO"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 2.72,
+          "code": "GOOGL"
+        },
+        {
+          "name": "迈威尔科技",
+          "ratio": 2.69,
+          "code": "MRVL"
+        },
+        {
+          "name": "Snowflake Inc",
+          "ratio": 2.55,
+          "code": "SNOW"
+        },
+        {
+          "name": "金山云",
+          "ratio": 2.53,
+          "code": "03896"
+        },
+        {
+          "name": "Datadog Inc-A",
+          "ratio": 2.51,
+          "code": "DDOG"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.47,
+          "code": "TSM"
+        },
+        {
+          "name": "苹果",
+          "ratio": 2.45,
+          "code": "AAPL"
+        },
+        {
+          "name": "TCL电子",
+          "ratio": 2.45,
+          "code": "01070"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.39,
+          "code": "00700"
+        },
+        {
+          "name": "阅文集团",
+          "ratio": 2.35,
+          "code": "00772"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 2.31,
+          "code": "01211"
+        },
+        {
+          "name": "小鹏集团-W",
+          "ratio": 1.97,
+          "code": "09868"
+        },
+        {
+          "name": "美图公司",
+          "ratio": 1.95,
+          "code": "01357"
+        },
+        {
+          "name": "叮当健康",
+          "ratio": 1.39,
+          "code": "09886"
+        },
+        {
+          "name": "网易有道",
+          "ratio": 1.28,
+          "code": "DAO"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 7.03,
+          "code": "09988"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 6.08,
+          "code": "TSLA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 4.73,
+          "code": "00700"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.88,
+          "code": "00883"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 3.41,
+          "code": "00941"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 3.34,
+          "code": "00857"
+        },
+        {
+          "name": "金山云",
+          "ratio": 3.21,
+          "code": "03896"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 2.93,
+          "code": "09961"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 2.89,
+          "code": "03888"
+        },
+        {
+          "name": "微软",
+          "ratio": 2.85,
+          "code": "MSFT"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 5.04,
+          "code": "09988"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 4.07,
+          "code": "01928"
+        },
+        {
+          "name": "医思健康",
+          "ratio": 3.17,
+          "code": "02138"
+        },
+        {
+          "name": "港铁公司",
+          "ratio": 3.09,
+          "code": "00066"
+        },
+        {
+          "name": "九龙仓置业",
+          "ratio": 2.94,
+          "code": "01997"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 2.92,
+          "code": "01299"
+        },
+        {
+          "name": "国泰航空",
+          "ratio": 2.9,
+          "code": "00293"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.87,
+          "code": "09987"
+        },
+        {
+          "name": "京东",
+          "ratio": 2.86,
+          "code": "JD"
+        },
+        {
+          "name": "先声药业",
+          "ratio": 2.84,
+          "code": "02096"
+        },
+        {
+          "name": "美兰空港",
+          "ratio": 2.83,
+          "code": "00357"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 2.81,
+          "code": "06098"
+        },
+        {
+          "name": "华润置地",
+          "ratio": 2.79,
+          "code": "01109"
+        },
+        {
+          "name": "莎莎国际",
+          "ratio": 2.78,
+          "code": "00178"
+        },
+        {
+          "name": "新濠国际发展",
+          "ratio": 2.75,
+          "code": "00200"
+        },
+        {
+          "name": "中国海外发展",
+          "ratio": 2.7,
+          "code": "00688"
+        },
+        {
+          "name": "中国南方航空股份",
+          "ratio": 2.42,
+          "code": "01055"
+        },
+        {
+          "name": "华润医药",
+          "ratio": 2.39,
+          "code": "03320"
+        },
+        {
+          "name": "绿城管理控股",
+          "ratio": 2.2,
+          "code": "09979"
+        },
+        {
+          "name": "新城发展",
+          "ratio": 2.13,
+          "code": "01030"
+        },
+        {
+          "name": "华能国际电力股份",
+          "ratio": 2.04,
+          "code": "00902"
+        },
+        {
+          "name": "新世界发展",
+          "ratio": 1.94,
+          "code": "00017"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 1.83,
+          "code": "FUTU"
+        },
+        {
+          "name": "IMAX CHINA",
+          "ratio": 1.06,
+          "code": "01970"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.53,
+          "code": "TSLA"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 5.55,
+          "code": "00883"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.59,
+          "code": "EDU"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 4.09,
+          "code": "09988"
+        },
+        {
+          "name": "小鹏汽车-W",
+          "ratio": 3.23,
+          "code": "09868"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 2.83,
+          "code": "09888"
+        },
+        {
+          "name": "Scorpio Tankers Inc",
+          "ratio": 2.81,
+          "code": "STNG"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 2.8,
+          "code": "09999"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 2.73,
+          "code": "00857"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 2.73,
+          "code": "09961"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.86,
+          "code": "TSLA"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 5.08,
+          "code": "09988"
+        },
+        {
+          "name": "小鹏汽车-W",
+          "ratio": 5.03,
+          "code": "09868"
+        },
+        {
+          "name": "新东方",
+          "ratio": 4.09,
+          "code": "EDU"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 3.98,
+          "code": "09618"
+        },
+        {
+          "name": "理想汽车-W",
+          "ratio": 3.0,
+          "code": "02015"
+        },
+        {
+          "name": "蔚来-SW",
+          "ratio": 2.93,
+          "code": "09866"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 2.93,
+          "code": "09961"
+        },
+        {
+          "name": "哔哩哔哩-SW",
+          "ratio": 2.9,
+          "code": "09626"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 2.89,
+          "code": "09999"
+        },
+        {
+          "name": "百度集团-SW",
+          "ratio": 2.87,
+          "code": "09888"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.84,
+          "code": "03690"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 2.78,
+          "code": "00883"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 2.75,
+          "code": "00857"
+        },
+        {
+          "name": "兖矿能源",
+          "ratio": 2.67,
+          "code": "01171"
+        },
+        {
+          "name": "中国东方航空股份",
+          "ratio": 2.48,
+          "code": "00670"
+        },
+        {
+          "name": "中国海外宏洋集团",
+          "ratio": 2.47,
+          "code": "00081"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.47,
+          "code": "00388"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 2.44,
+          "code": "00291"
+        },
+        {
+          "name": "中国金茂",
+          "ratio": 2.32,
+          "code": "00817"
+        },
+        {
+          "name": "斯伦贝谢",
+          "ratio": 2.32,
+          "code": "SLB"
+        },
+        {
+          "name": "阿彻丹尼尔斯米德兰",
+          "ratio": 2.08,
+          "code": "ADM"
+        },
+        {
+          "name": "邦吉",
+          "ratio": 2.0,
+          "code": "BG"
+        },
+        {
+          "name": "美兰空港",
+          "ratio": 1.96,
+          "code": "00357"
+        },
+        {
+          "name": "国泰航空",
+          "ratio": 1.96,
+          "code": "00293"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国海洋石油",
+          "ratio": 7.72,
+          "code": "00883"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 7.59,
+          "code": "00857"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 7.46,
+          "code": "02388"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 7.39,
+          "code": "00005"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 7.35,
+          "code": "TSLA"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 6.97,
+          "code": "00941"
+        },
+        {
+          "name": "太平洋航运",
+          "ratio": 4.61,
+          "code": "02343"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 3.27,
+          "code": "01610"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 3.21,
+          "code": "01088"
+        },
+        {
+          "name": "中远海控",
+          "ratio": 2.38,
+          "code": "01919"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "小鹏汽车",
+          "ratio": 8.72,
+          "code": "XPEV"
+        },
+        {
+          "name": "苹果",
+          "ratio": 8.04,
+          "code": "AAPL"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 7.93,
+          "code": "NVDA"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 7.83,
+          "code": "01211"
+        },
+        {
+          "name": "力劲科技",
+          "ratio": 7.32,
+          "code": "00558"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 7.23,
+          "code": "TSLA"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 3.0,
+          "code": "META"
+        },
+        {
+          "name": "Roblox Corp-A",
+          "ratio": 2.99,
+          "code": "RBLX"
+        },
+        {
+          "name": "Unity Software Inc",
+          "ratio": 2.93,
+          "code": "U"
+        },
+        {
+          "name": "Luminar Technologies Inc-A",
+          "ratio": 2.84,
+          "code": "LAZR"
+        },
+        {
+          "name": "华润电力",
+          "ratio": 2.72,
+          "code": "00836"
+        },
+        {
+          "name": "上海复旦",
+          "ratio": 2.65,
+          "code": "01385"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.34,
+          "code": "00700"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 1.57,
+          "code": "02238"
+        },
+        {
+          "name": "中集安瑞科",
+          "ratio": 0.45,
+          "code": "03899"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.79,
+          "code": "TSLA"
+        },
+        {
+          "name": "美国雅保",
+          "ratio": 6.45,
+          "code": "ALB"
+        },
+        {
+          "name": "中远海控",
+          "ratio": 4.97,
+          "code": "01919"
+        },
+        {
+          "name": "东方海外国际",
+          "ratio": 4.89,
+          "code": "00316"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 4.74,
+          "code": "01888"
+        },
+        {
+          "name": "太平洋航运",
+          "ratio": 4.18,
+          "code": "02343"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 4.0,
+          "code": "06098"
+        },
+        {
+          "name": "赣锋锂业",
+          "ratio": 3.73,
+          "code": "01772"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 3.2,
+          "code": "00857"
+        },
+        {
+          "name": "lululemon athletica inc",
+          "ratio": 2.76,
+          "code": "LULU"
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 9.04,
+          "code": "TSLA"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 7.62,
+          "code": "01888"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 6.14,
+          "code": "01209"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 5.79,
+          "code": "09992"
+        },
+        {
+          "name": "东方海外国际",
+          "ratio": 5.17,
+          "code": "00316"
+        },
+        {
+          "name": "融创服务",
+          "ratio": 4.21,
+          "code": "01516"
+        },
+        {
+          "name": "中远海控",
+          "ratio": 4.15,
+          "code": "01919"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 3.89,
+          "code": "00291"
+        },
+        {
+          "name": "哔哩哔哩-SW",
+          "ratio": 2.97,
+          "code": "09626"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.89,
+          "code": "03690"
+        },
+        {
+          "name": "太平洋航运",
+          "ratio": 2.82,
+          "code": "02343"
+        },
+        {
+          "name": "建滔集团",
+          "ratio": 2.8,
+          "code": "00148"
+        },
+        {
+          "name": "赣锋锂业",
+          "ratio": 2.77,
+          "code": "01772"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.68,
+          "code": "00388"
+        },
+        {
+          "name": "希望教育",
+          "ratio": 2.63,
+          "code": "01765"
+        },
+        {
+          "name": "中汇集团",
+          "ratio": 2.59,
+          "code": "00382"
+        },
+        {
+          "name": "四环医药",
+          "ratio": 2.48,
+          "code": "00460"
+        },
+        {
+          "name": "合景悠活",
+          "ratio": 2.19,
+          "code": "03913"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.85,
+          "code": "TSLA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 7.18,
+          "code": "AAPL"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 6.47,
+          "code": "01209"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 4.61,
+          "code": "BILI"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 4.54,
+          "code": "00291"
+        },
+        {
+          "name": "比亚迪电子",
+          "ratio": 4.53,
+          "code": "00285"
+        },
+        {
+          "name": "阿里健康",
+          "ratio": 4.45,
+          "code": "00241"
+        },
+        {
+          "name": "名创优品",
+          "ratio": 4.16,
+          "code": "MNSO"
+        },
+        {
+          "name": "君实生物",
+          "ratio": 4.0,
+          "code": "01877"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.74,
+          "code": "01801"
+        }
+      ]
+    },
+    {
+      "date": "2020年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "特斯拉",
+          "ratio": 7.89,
+          "code": "TSLA"
+        },
+        {
+          "name": "苹果",
+          "ratio": 7.7,
+          "code": "AAPL"
+        },
+        {
+          "name": "比亚迪电子",
+          "ratio": 6.45,
+          "code": "00285"
+        },
+        {
+          "name": "思摩尔国际",
+          "ratio": 5.69,
+          "code": "06969"
+        },
+        {
+          "name": "蔚来",
+          "ratio": 4.89,
+          "code": "NIO"
+        },
+        {
+          "name": "达达",
+          "ratio": 4.71,
+          "code": "DADA"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 4.61,
+          "code": "01211"
+        },
+        {
+          "name": "名创优品",
+          "ratio": 4.06,
+          "code": "MNSO"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 3.7,
+          "code": "BILI"
+        },
+        {
+          "name": "阿里健康",
+          "ratio": 3.37,
+          "code": "00241"
+        },
+        {
+          "name": "协鑫科技",
+          "ratio": 3.32,
+          "code": "03800"
+        },
+        {
+          "name": "华润万象生活",
+          "ratio": 3.17,
+          "code": "01209"
+        },
+        {
+          "name": "昆仑能源",
+          "ratio": 2.81,
+          "code": "00135"
+        },
+        {
+          "name": "JS环球生活",
+          "ratio": 2.65,
+          "code": "01691"
+        },
+        {
+          "name": "微盟集团",
+          "ratio": 2.53,
+          "code": "02013"
+        },
+        {
+          "name": "美国雅保",
+          "ratio": 2.26,
+          "code": "ALB"
+        },
+        {
+          "name": "福耀玻璃",
+          "ratio": 1.88,
+          "code": "03606"
+        }
+      ]
+    },
+    {
+      "date": "2020年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "苹果",
+          "ratio": 6.08,
+          "code": "AAPL"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 6.07,
+          "code": "09988"
+        },
+        {
+          "name": "大全新能源",
+          "ratio": 6.07,
+          "code": "DQ"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 5.27,
+          "code": "09618"
+        },
+        {
+          "name": "Teladoc Health Inc",
+          "ratio": 4.17,
+          "code": "TDOC"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.97,
+          "code": "01801"
+        },
+        {
+          "name": "中国重汽",
+          "ratio": 3.83,
+          "code": "03808"
+        },
+        {
+          "name": "阿里健康",
+          "ratio": 3.81,
+          "code": "00241"
+        },
+        {
+          "name": "哔哩哔哩",
+          "ratio": 3.56,
+          "code": "BILI"
+        },
+        {
+          "name": "Zoom Video通讯",
+          "ratio": 3.49,
+          "code": "ZM"
+        }
+      ]
+    },
+    {
+      "date": "2020年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里健康",
+          "ratio": 8.65,
+          "code": "00241"
+        },
+        {
+          "name": "君实生物",
+          "ratio": 8.59,
+          "code": "01877"
+        },
+        {
+          "name": "Zoom Video通讯",
+          "ratio": 8.4,
+          "code": "ZM"
+        },
+        {
+          "name": "康希诺生物",
+          "ratio": 6.68,
+          "code": "06185"
+        },
+        {
+          "name": "九毛九",
+          "ratio": 4.44,
+          "code": "09922"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 4.3,
+          "code": "01610"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 3.92,
+          "code": "TSLA"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 3.36,
+          "code": "09988"
+        },
+        {
+          "name": "保利物业",
+          "ratio": 3.29,
+          "code": "06049"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.92,
+          "code": "01801"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 2.69,
+          "code": "00168"
+        },
+        {
+          "name": "中国飞鹤",
+          "ratio": 2.67,
+          "code": "06186"
+        },
+        {
+          "name": "威高股份",
+          "ratio": 2.15,
+          "code": "01066"
+        }
+      ]
+    },
+    {
+      "date": "2020年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里健康",
+          "ratio": 7.53,
+          "code": "00241"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 7.52,
+          "code": "00763"
+        },
+        {
+          "name": "保利物业",
+          "ratio": 7.49,
+          "code": "06049"
+        },
+        {
+          "name": "河北建设",
+          "ratio": 7.33,
+          "code": "01727"
+        },
+        {
+          "name": "雅生活服务",
+          "ratio": 4.69,
+          "code": "03319"
+        },
+        {
+          "name": "特斯拉",
+          "ratio": 4.47,
+          "code": "TSLA"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 4.4,
+          "code": "09988"
+        },
+        {
+          "name": "康希诺生物",
+          "ratio": 3.95,
+          "code": "06185"
+        },
+        {
+          "name": "中远海能",
+          "ratio": 3.2,
+          "code": "01138"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 2.94,
+          "code": "03888"
+        }
+      ]
+    },
+    {
+      "date": "2019年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 7.87,
+          "code": "09988"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 7.78,
+          "code": "02338"
+        },
+        {
+          "name": "河北建设",
+          "ratio": 7.35,
+          "code": "01727"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 4.91,
+          "code": "02382"
+        },
+        {
+          "name": "雅生活服务",
+          "ratio": 3.24,
+          "code": "03319"
+        },
+        {
+          "name": "融创中国",
+          "ratio": 3.11,
+          "code": "01918"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 3.05,
+          "code": "06098"
+        },
+        {
+          "name": "富力地产",
+          "ratio": 2.88,
+          "code": "02777"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 2.86,
+          "code": "02269"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 2.68,
+          "code": "01093"
+        }
+      ]
+    },
+    {
+      "date": "2019年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "河北建设",
+          "ratio": 8.5,
+          "code": "01727"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 3.44,
+          "code": "01800"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 3.4,
+          "code": "02318"
+        },
+        {
+          "name": "阿里健康",
+          "ratio": 3.01,
+          "code": "00241"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 2.93,
+          "code": "01211"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 2.85,
+          "code": "00883"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.55,
+          "code": "00700"
+        },
+        {
+          "name": "碧桂园服务",
+          "ratio": 2.5,
+          "code": "06098"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 2.49,
+          "code": "00763"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 2.47,
+          "code": "01801"
+        }
+      ]
+    },
+    {
+      "date": "2019年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "彩客新能源",
+          "ratio": 5.29,
+          "code": "01986"
+        },
+        {
+          "name": "比亚迪股份",
+          "ratio": 3.2,
+          "code": "01211"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 2.83,
+          "code": "02338"
+        },
+        {
+          "name": "TCL电子",
+          "ratio": 2.83,
+          "code": "01070"
+        },
+        {
+          "name": "山东黄金",
+          "ratio": 2.56,
+          "code": "01787"
+        },
+        {
+          "name": "中国通信服务",
+          "ratio": 2.53,
+          "code": "00552"
+        },
+        {
+          "name": "河北建设",
+          "ratio": 2.52,
+          "code": "01727"
+        },
+        {
+          "name": "安东油田服务",
+          "ratio": 2.48,
+          "code": "03337"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 2.44,
+          "code": "01610"
+        },
+        {
+          "name": "高通",
+          "ratio": 1.91,
+          "code": "QCOM"
+        },
+        {
+          "name": "海信家电",
+          "ratio": 1.82,
+          "code": "00921"
+        },
+        {
+          "name": "特步国际",
+          "ratio": 1.8,
+          "code": "01368"
+        },
+        {
+          "name": "紫金矿业",
+          "ratio": 1.72,
+          "code": "02899"
+        },
+        {
+          "name": "协鑫科技",
+          "ratio": 1.49,
+          "code": "03800"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 1.36,
+          "code": "00883"
+        }
+      ]
+    },
+    {
+      "date": "2019年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "彩客新能源",
+          "ratio": 5.06,
+          "code": "01986"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 5.0,
+          "code": "02338"
+        },
+        {
+          "name": "中国重汽",
+          "ratio": 4.73,
+          "code": "03808"
+        },
+        {
+          "name": "中国恒大",
+          "ratio": 4.23,
+          "code": "03333"
+        },
+        {
+          "name": "中国金茂",
+          "ratio": 3.14,
+          "code": "00817"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 2.92,
+          "code": "00763"
+        },
+        {
+          "name": "中国通号",
+          "ratio": 2.8,
+          "code": "03969"
+        },
+        {
+          "name": "万洲国际",
+          "ratio": 2.77,
+          "code": "00288"
+        },
+        {
+          "name": "中信建投证券",
+          "ratio": 2.74,
+          "code": "06066"
+        },
+        {
+          "name": "中粮家佳康",
+          "ratio": 2.7,
+          "code": "01610"
+        }
+      ]
+    },
+    {
+      "date": "2018年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 8.66,
+          "code": "00700"
+        },
+        {
+          "name": "恒生银行",
+          "ratio": 5.93,
+          "code": "00011"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 4.87,
+          "code": "01299"
+        }
+      ]
+    },
+    {
+      "date": "2018年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.89,
+          "code": "00700"
+        },
+        {
+          "name": "恒生银行",
+          "ratio": 4.04,
+          "code": "00011"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 2.41,
+          "code": "BABA"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 2.41,
+          "code": "01299"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 1.73,
+          "code": "00168"
+        }
+      ]
+    },
+    {
+      "date": "2018年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.57,
+          "code": "00700"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 4.66,
+          "code": "03968"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 3.73,
+          "code": "02318"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 3.16,
+          "code": "00939"
+        },
+        {
+          "name": "碧桂园",
+          "ratio": 2.87,
+          "code": "02007"
+        }
+      ]
+    },
+    {
+      "date": "2017年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 8.2,
+          "code": "00700"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 4.16,
+          "code": "02388"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 3.28,
+          "code": "02318"
+        },
+        {
+          "name": "中国人寿",
+          "ratio": 2.48,
+          "code": "02628"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 2.13,
+          "code": "00763"
+        },
+        {
+          "name": "海螺水泥",
+          "ratio": 1.48,
+          "code": "00914"
+        }
+      ]
+    },
+    {
+      "date": "2017年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 6.98,
+          "code": "00700"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 4.1,
+          "code": "02388"
+        },
+        {
+          "name": "中国人寿",
+          "ratio": 2.41,
+          "code": "02628"
+        },
+        {
+          "name": "中国铝业",
+          "ratio": 2.33,
+          "code": "02600"
+        },
+        {
+          "name": "理文造纸",
+          "ratio": 1.66,
+          "code": "02314"
+        },
+        {
+          "name": "海螺水泥",
+          "ratio": 0.65,
+          "code": "00914"
+        },
+        {
+          "name": "江西铜业股份",
+          "ratio": 0.51,
+          "code": "00358"
+        }
+      ]
+    },
+    {
+      "date": "2017年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 5.49,
+          "code": "00700"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 3.82,
+          "code": "02388"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 3.2,
+          "code": "03888"
+        },
+        {
+          "name": "永利澳门",
+          "ratio": 3.1,
+          "code": "01128"
+        },
+        {
+          "name": "中国人寿",
+          "ratio": 2.34,
+          "code": "02628"
+        }
+      ]
+    },
+    {
+      "date": "2017年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 4.16,
+          "code": "00700"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 3.2,
+          "code": "03888"
+        },
+        {
+          "name": "永利澳门",
+          "ratio": 2.55,
+          "code": "01128"
+        }
+      ]
+    },
+    {
+      "date": "2015年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "百度",
+          "ratio": 3.0,
+          "code": "BIDU"
+        }
+      ]
+    },
+    {
+      "date": "2015年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东方海外国际",
+          "ratio": 2.62,
+          "code": "00316"
+        }
+      ]
+    },
+    {
+      "date": "2015年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国人寿",
+          "ratio": 2.68,
+          "code": "02628"
+        },
+        {
+          "name": "新华保险",
+          "ratio": 2.0,
+          "code": "01336"
+        },
+        {
+          "name": "联想控股",
+          "ratio": 1.27,
+          "code": "03396"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 1.23,
+          "code": "01288"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 1.15,
+          "code": "03988"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 1.08,
+          "code": "03968"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.98,
+          "code": "00998"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.97,
+          "code": "00939"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 0.95,
+          "code": "00665"
+        }
+      ]
+    },
+    {
+      "date": "2015年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 2.51,
+          "code": "00700"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 1.54,
+          "code": "01800"
+        },
+        {
+          "name": "iFAST Corp Ltd",
+          "ratio": 1.4,
+          "code": "IFASTSP"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 1.19,
+          "code": "03968"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 1.1,
+          "code": "02388"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 1.05,
+          "code": "03988"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 1.0,
+          "code": "00939"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 0.99,
+          "code": "01288"
+        },
+        {
+          "name": "西田集团",
+          "ratio": 0.66,
+          "code": "WFDAT"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.6,
+          "code": "GMGAT"
+        }
+      ]
+    },
+    {
+      "date": "2014年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中银香港",
+          "ratio": 1.33,
+          "code": "02388"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 1.24,
+          "code": "01288"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 1.21,
+          "code": "00939"
+        },
+        {
+          "name": "iFAST公司",
+          "ratio": 0.81,
+          "code": "IFASTSP"
+        },
+        {
+          "name": "西田集团",
+          "ratio": 0.72,
+          "code": "WFDAT"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.68,
+          "code": "GMGAT"
+        },
+        {
+          "name": "ACTIVIA不动产投资公司",
+          "ratio": 0.6,
+          "code": "3279JT"
+        },
+        {
+          "name": "NIPPON ACCOMMODATIONS FUND",
+          "ratio": 0.58,
+          "code": "3226JT"
+        },
+        {
+          "name": "野村不动产办公楼基金股份公司",
+          "ratio": 0.56,
+          "code": "8959JT"
+        },
+        {
+          "name": "SCENTRE GROUP",
+          "ratio": 0.56,
+          "code": "SCGAT"
+        },
+        {
+          "name": "联合城市投资公司",
+          "ratio": 0.54,
+          "code": "8960JT"
+        },
+        {
+          "name": "Kenedix办公楼投资公司",
+          "ratio": 0.53,
+          "code": "8972JT"
+        },
+        {
+          "name": "日本Excellent股份有限公司",
+          "ratio": 0.53,
+          "code": "8987JT"
+        },
+        {
+          "name": "Advance Residence投资公司",
+          "ratio": 0.53,
+          "code": "3269JT"
+        },
+        {
+          "name": "大和证券Office投资公司",
+          "ratio": 0.53,
+          "code": "8976JT"
+        },
+        {
+          "name": "日本Prime地产投资法人公司",
+          "ratio": 0.52,
+          "code": "8955JT"
+        },
+        {
+          "name": "联邦中心有限公司",
+          "ratio": 0.46,
+          "code": "FDCAT"
+        },
+        {
+          "name": "日本房地产投资公司",
+          "ratio": 0.45,
+          "code": "8952JT"
+        },
+        {
+          "name": "森章房地产投资信托基金公司",
+          "ratio": 0.45,
+          "code": "8961JT"
+        },
+        {
+          "name": "Investa写字楼基金",
+          "ratio": 0.44,
+          "code": "IOFAT"
+        },
+        {
+          "name": "中国信达",
+          "ratio": 0.43,
+          "code": "01359"
+        },
+        {
+          "name": "日本建筑基金股份有限公司",
+          "ratio": 0.42,
+          "code": "8951JT"
+        },
+        {
+          "name": "日本物流基金股份有限公司",
+          "ratio": 0.42,
+          "code": "8967JT"
+        },
+        {
+          "name": "日本零售基金投资公司",
+          "ratio": 0.42,
+          "code": "8953JT"
+        },
+        {
+          "name": "Mirvac 集团",
+          "ratio": 0.36,
+          "code": "MGRAT"
+        },
+        {
+          "name": "GPT 集团",
+          "ratio": 0.35,
+          "code": "GPTAT"
+        },
+        {
+          "name": "Novion地产集团",
+          "ratio": 0.34,
+          "code": "NVNAT"
+        },
+        {
+          "name": "Stockland 公司",
+          "ratio": 0.33,
+          "code": "SGPAT"
+        },
+        {
+          "name": "Dexus 地产集团",
+          "ratio": 0.23,
+          "code": "DXSAT"
+        }
+      ]
+    },
+    {
+      "date": "2014年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "置富产业信托",
+          "ratio": 1.02,
+          "code": "00778"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 0.98,
+          "code": "02388"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.85,
+          "code": "03988"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 0.84,
+          "code": "01288"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.8,
+          "code": "00939"
+        },
+        {
+          "name": "领展房产基金",
+          "ratio": 0.66,
+          "code": "00823"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.65,
+          "code": "03968"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.52,
+          "code": "GMGAT"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.51,
+          "code": "01800"
+        },
+        {
+          "name": "西田集团",
+          "ratio": 0.5,
+          "code": "WFDAT"
+        }
+      ]
+    },
+    {
+      "date": "2014年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国信达",
+          "ratio": 4.38,
+          "code": "01359"
+        },
+        {
+          "name": "置富产业信托",
+          "ratio": 2.06,
+          "code": "00778"
+        },
+        {
+          "name": "领展房产基金",
+          "ratio": 1.85,
+          "code": "00823"
+        },
+        {
+          "name": "嘉茂信托",
+          "ratio": 1.28,
+          "code": "CTSP"
+        },
+        {
+          "name": "腾飞房地产投资信托",
+          "ratio": 1.28,
+          "code": "AREITSP"
+        },
+        {
+          "name": "新达房地产投资信托公司",
+          "ratio": 1.26,
+          "code": "SUNSP"
+        },
+        {
+          "name": "SCENTRE GROUP",
+          "ratio": 1.02,
+          "code": "SCGAT"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.87,
+          "code": "00939"
+        },
+        {
+          "name": "INVESTA写字楼基金",
+          "ratio": 0.84,
+          "code": "IOFAT"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.82,
+          "code": "03968"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.77,
+          "code": "03988"
+        },
+        {
+          "name": "福寿园",
+          "ratio": 0.69,
+          "code": "01448"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.69,
+          "code": "GMGAT"
+        },
+        {
+          "name": "联邦中心有限公司",
+          "ratio": 0.68,
+          "code": "FDCAT"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 0.68,
+          "code": "02388"
+        },
+        {
+          "name": "联合城市投资公司",
+          "ratio": 0.65,
+          "code": "8960JT"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 0.64,
+          "code": "01288"
+        },
+        {
+          "name": "Dexus 房产集团",
+          "ratio": 0.63,
+          "code": "DXSAT"
+        },
+        {
+          "name": "JAPAN REAL ESTATE INVESTMENT",
+          "ratio": 0.59,
+          "code": "8952JT"
+        },
+        {
+          "name": "NIPPON BUILDING FUND INC",
+          "ratio": 0.56,
+          "code": "8951JT"
+        },
+        {
+          "name": "CFS 零售地产信托",
+          "ratio": 0.55,
+          "code": "CFXAT"
+        },
+        {
+          "name": "Stockland 公司",
+          "ratio": 0.53,
+          "code": "SGPAT"
+        },
+        {
+          "name": "JAPAN RETAIL FUND INVESTMENT",
+          "ratio": 0.52,
+          "code": "8953JT"
+        },
+        {
+          "name": "KENEDIX REALTY INVESTMENT CO",
+          "ratio": 0.46,
+          "code": "8972JT"
+        },
+        {
+          "name": "NOMURA REAL ESTATE OFFICE FU",
+          "ratio": 0.45,
+          "code": "8959JT"
+        },
+        {
+          "name": "NIPPON ACCOMMODATIONS FUND",
+          "ratio": 0.44,
+          "code": "3226JT"
+        },
+        {
+          "name": "ADVANCE RESIDENCE INVESTMENT",
+          "ratio": 0.44,
+          "code": "3269JT"
+        },
+        {
+          "name": "GPT 集团",
+          "ratio": 0.42,
+          "code": "GPTAT"
+        },
+        {
+          "name": "JAPAN PRIME REALTY INVESTMEN",
+          "ratio": 0.41,
+          "code": "8955JT"
+        },
+        {
+          "name": "西田集团",
+          "ratio": 0.39,
+          "code": "WFDAT"
+        },
+        {
+          "name": "JAPAN EXCELLENT INC",
+          "ratio": 0.38,
+          "code": "8987JT"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.36,
+          "code": "01800"
+        },
+        {
+          "name": "ACTIVIA PROPERTIES INC",
+          "ratio": 0.36,
+          "code": "3279JT"
+        },
+        {
+          "name": "JAPAN LOGISTICS FUND INC",
+          "ratio": 0.34,
+          "code": "8967JT"
+        },
+        {
+          "name": "MORI TRUST SOGO REIT INC",
+          "ratio": 0.29,
+          "code": "8961JT"
+        },
+        {
+          "name": "DAIWA OFFICE INVESTMENT CORP",
+          "ratio": 0.26,
+          "code": "8976JT"
+        },
+        {
+          "name": "Mirvac 集团",
+          "ratio": 0.24,
+          "code": "MGRAT"
+        }
+      ]
+    },
+    {
+      "date": "2014年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国信达",
+          "ratio": 3.85,
+          "code": "01359"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.62,
+          "code": "00939"
+        },
+        {
+          "name": "西田零售信托公司",
+          "ratio": 0.61,
+          "code": "WRTAT"
+        },
+        {
+          "name": "写字楼基金",
+          "ratio": 0.6,
+          "code": "IOFAT"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.59,
+          "code": "03988"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.58,
+          "code": "03968"
+        },
+        {
+          "name": "福寿园",
+          "ratio": 0.54,
+          "code": "01448"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 0.51,
+          "code": "02388"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.49,
+          "code": "GMGAT"
+        },
+        {
+          "name": "联邦中心有限公司",
+          "ratio": 0.48,
+          "code": "FDCAT"
+        }
+      ]
+    },
+    {
+      "date": "2013年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国信达",
+          "ratio": 1.25,
+          "code": "01359"
+        },
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 1.1,
+          "code": "2330"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.43,
+          "code": "03968"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.42,
+          "code": "00939"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.39,
+          "code": "03988"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 0.36,
+          "code": "02388"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 0.34,
+          "code": "01288"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 0.34,
+          "code": "00386"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.31,
+          "code": "00857"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.3,
+          "code": "GMGAT"
+        },
+        {
+          "name": "联邦中心有限公司",
+          "ratio": 0.29,
+          "code": "FDCAT"
+        },
+        {
+          "name": "联合城市投资公司",
+          "ratio": 0.28,
+          "code": "8960JT"
+        },
+        {
+          "name": "NIPPON BUILDING FUND INC",
+          "ratio": 0.27,
+          "code": "8951JT"
+        },
+        {
+          "name": "富邦金融控股",
+          "ratio": 0.27,
+          "code": "2881"
+        },
+        {
+          "name": "Dexus房产集团",
+          "ratio": 0.26,
+          "code": "DXSAT"
+        },
+        {
+          "name": "JAPAN REAL ESTATE INVESTMENT",
+          "ratio": 0.26,
+          "code": "8952JT"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.25,
+          "code": "WDC"
+        },
+        {
+          "name": "CFS零售地产信托",
+          "ratio": 0.24,
+          "code": "CFXAT"
+        },
+        {
+          "name": "JAPAN RETAIL FUND INVESTMENT",
+          "ratio": 0.23,
+          "code": "8953JT"
+        },
+        {
+          "name": "Stockland 公司",
+          "ratio": 0.23,
+          "code": "SGPAT"
+        },
+        {
+          "name": "NOMURA REAL ESTATE OFFICE FU",
+          "ratio": 0.21,
+          "code": "8959JT"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.21,
+          "code": "01800"
+        },
+        {
+          "name": "KENEDIX REALTY INVESTMENT CO",
+          "ratio": 0.19,
+          "code": "8972JT"
+        },
+        {
+          "name": "NIPPON ACCOMMODATIONS FUND",
+          "ratio": 0.19,
+          "code": "3226JT"
+        },
+        {
+          "name": "ADVANCE RESIDENCE INVESTMENT",
+          "ratio": 0.18,
+          "code": "3269JT"
+        },
+        {
+          "name": "JAPAN PRIME REALTY INVESTMEN",
+          "ratio": 0.18,
+          "code": "8955JT"
+        },
+        {
+          "name": "GPT 集团",
+          "ratio": 0.17,
+          "code": "GPTAT"
+        },
+        {
+          "name": "JAPAN EXCELLENT INC",
+          "ratio": 0.16,
+          "code": "8987JT"
+        },
+        {
+          "name": "ACTIVIA PROPERTIES INC",
+          "ratio": 0.15,
+          "code": "3279JT"
+        },
+        {
+          "name": "JAPAN LOGISTICS FUND INC",
+          "ratio": 0.15,
+          "code": "8967JT"
+        },
+        {
+          "name": "MORI TRUST SOGO REIT INC",
+          "ratio": 0.13,
+          "code": "8961JT"
+        },
+        {
+          "name": "DAIWA OFFICE INVESTMENT CORP",
+          "ratio": 0.12,
+          "code": "8976JT"
+        },
+        {
+          "name": "Mirvac 集团",
+          "ratio": 0.1,
+          "code": "MGRAT"
+        }
+      ]
+    },
+    {
+      "date": "2013年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "领展房产基金",
+          "ratio": 2.2,
+          "code": "00823"
+        },
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 1.3,
+          "code": "2330"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.71,
+          "code": "00939"
+        },
+        {
+          "name": "新加坡电信有限公司",
+          "ratio": 0.69,
+          "code": "STSP"
+        },
+        {
+          "name": "JAPAN REAL ESTATE INVESTMENT",
+          "ratio": 0.6,
+          "code": "8952JT"
+        },
+        {
+          "name": "西田零售信托公司",
+          "ratio": 0.59,
+          "code": "WRTAT"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.55,
+          "code": "WDC"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.52,
+          "code": "00857"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 0.5,
+          "code": "00386"
+        },
+        {
+          "name": "联邦中心有限公司",
+          "ratio": 0.44,
+          "code": "FDCAT"
+        }
+      ]
+    },
+    {
+      "date": "2013年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 1.86,
+          "code": "2330"
+        },
+        {
+          "name": "领展房产基金",
+          "ratio": 1.69,
+          "code": "00823"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 1.28,
+          "code": "00941"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.8,
+          "code": "00939"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 0.76,
+          "code": "00883"
+        },
+        {
+          "name": "马来西亚银行有限公司",
+          "ratio": 0.67,
+          "code": "MAYMK"
+        },
+        {
+          "name": "嘉茂信托",
+          "ratio": 0.64,
+          "code": "CTSP"
+        },
+        {
+          "name": "腾飞房地产投资信托",
+          "ratio": 0.61,
+          "code": "AREITSP"
+        },
+        {
+          "name": "新加坡电信有限公司",
+          "ratio": 0.6,
+          "code": "STSP"
+        },
+        {
+          "name": "西田零售信托公司",
+          "ratio": 0.53,
+          "code": "WRTAT"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.52,
+          "code": "00857"
+        },
+        {
+          "name": "新达房地产投资信托公司",
+          "ratio": 0.51,
+          "code": "SUNSP"
+        },
+        {
+          "name": "JAPAN REAL ESTATE INVESTMENT",
+          "ratio": 0.5,
+          "code": "8952JT"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 0.49,
+          "code": "WDC"
+        },
+        {
+          "name": "印尼电信股份有限公司",
+          "ratio": 0.49,
+          "code": "TLKMIJ"
+        },
+        {
+          "name": "Stockland 公司",
+          "ratio": 0.49,
+          "code": "SGPAT"
+        },
+        {
+          "name": "嘉康信托",
+          "ratio": 0.48,
+          "code": "CCTSP"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.47,
+          "code": "03988"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 0.47,
+          "code": "00386"
+        },
+        {
+          "name": "亚通集团有限公司",
+          "ratio": 0.46,
+          "code": "AXIATAMK"
+        },
+        {
+          "name": "富邦金融控股",
+          "ratio": 0.4,
+          "code": "2881"
+        },
+        {
+          "name": "联邦中心有限公司",
+          "ratio": 0.39,
+          "code": "FDCAT"
+        },
+        {
+          "name": "中国信托金融控股",
+          "ratio": 0.37,
+          "code": "2891"
+        },
+        {
+          "name": "PTT股份有限公司",
+          "ratio": 0.36,
+          "code": "PTTTB"
+        },
+        {
+          "name": "CFS零售地产信托",
+          "ratio": 0.36,
+          "code": "CFXAT"
+        },
+        {
+          "name": "嘉民集团",
+          "ratio": 0.36,
+          "code": "GMGAT"
+        },
+        {
+          "name": "恒生银行",
+          "ratio": 0.33,
+          "code": "00011"
+        },
+        {
+          "name": "JAPAN RETAIL FUND INVESTMENT",
+          "ratio": 0.33,
+          "code": "8953JT"
+        },
+        {
+          "name": "农业银行",
+          "ratio": 0.33,
+          "code": "01288"
+        },
+        {
+          "name": "Dexus房产集团",
+          "ratio": 0.31,
+          "code": "DXSAT"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.31,
+          "code": "01088"
+        },
+        {
+          "name": "PTT勘探与生产股份有限公司",
+          "ratio": 0.31,
+          "code": "PTTEPTB"
+        },
+        {
+          "name": "联发科技",
+          "ratio": 0.3,
+          "code": "2454"
+        },
+        {
+          "name": "枫树物流信托",
+          "ratio": 0.3,
+          "code": "MLTSP"
+        },
+        {
+          "name": "枫树工业信托",
+          "ratio": 0.3,
+          "code": "MINTSP"
+        },
+        {
+          "name": "华硕计算机",
+          "ratio": 0.29,
+          "code": "2357"
+        },
+        {
+          "name": "JAPAN PRIME REALTY INVESTMEN",
+          "ratio": 0.28,
+          "code": "8955JT"
+        },
+        {
+          "name": "枫树商业信托",
+          "ratio": 0.28,
+          "code": "MCTSP"
+        },
+        {
+          "name": "升禧环球房地产投资信托",
+          "ratio": 0.27,
+          "code": "SGREITSP"
+        },
+        {
+          "name": "ADVANCE RESIDENCE INVESTMENT",
+          "ratio": 0.27,
+          "code": "3269JT"
+        },
+        {
+          "name": "NIPPON BUILDING FUND INC",
+          "ratio": 0.27,
+          "code": "8951JT"
+        },
+        {
+          "name": "联合拖拉机股份有限公司",
+          "ratio": 0.26,
+          "code": "UNTRIJ"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 0.26,
+          "code": "02388"
+        },
+        {
+          "name": "FRONTIER REAL ESTATE INVEST",
+          "ratio": 0.26,
+          "code": "8964JT"
+        },
+        {
+          "name": "盘谷银行（大众有限公司）",
+          "ratio": 0.26,
+          "code": "BBL/FTB"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 0.25,
+          "code": "03968"
+        },
+        {
+          "name": "Investa 写字楼基金",
+          "ratio": 0.25,
+          "code": "IOFAT"
+        },
+        {
+          "name": "台湾水泥",
+          "ratio": 0.24,
+          "code": "1101"
+        },
+        {
+          "name": "Mirvac 集团",
+          "ratio": 0.24,
+          "code": "MGRAT"
+        },
+        {
+          "name": "MORI TRUST SOGO REIT INC",
+          "ratio": 0.22,
+          "code": "8961JT"
+        },
+        {
+          "name": "澳大利亚电信股份有限公司",
+          "ratio": 0.22,
+          "code": "TLSAT"
+        },
+        {
+          "name": "GPT 集团",
+          "ratio": 0.22,
+          "code": "GPTAT"
+        },
+        {
+          "name": "冠君产业信托",
+          "ratio": 0.21,
+          "code": "02778"
+        },
+        {
+          "name": "联合城市投资公司",
+          "ratio": 0.2,
+          "code": "8960JT"
+        },
+        {
+          "name": "DAIWAHOUSE RESIDENTIAL INV",
+          "ratio": 0.2,
+          "code": "8984JT"
+        },
+        {
+          "name": "台达电子工业",
+          "ratio": 0.19,
+          "code": "2308"
+        },
+        {
+          "name": "JAPAN LOGISTICS FUND INC",
+          "ratio": 0.19,
+          "code": "8967JT"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 0.19,
+          "code": "01988"
+        },
+        {
+          "name": "TPKHoldingCo.,Ltd.",
+          "ratio": 0.18,
+          "code": "3673"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.18,
+          "code": "00998"
+        },
+        {
+          "name": "SUNWAY REAL ESTATE INVESTMEN",
+          "ratio": 0.16,
+          "code": "SREITMK"
+        },
+        {
+          "name": "越秀房产信托基金",
+          "ratio": 0.16,
+          "code": "00405"
+        },
+        {
+          "name": "ORIX JREIT INC",
+          "ratio": 0.16,
+          "code": "8954JT"
+        },
+        {
+          "name": "中国交通建设",
+          "ratio": 0.15,
+          "code": "01800"
+        },
+        {
+          "name": "NOMURA REAL ESTATE OFFICE FU",
+          "ratio": 0.15,
+          "code": "8959JT"
+        },
+        {
+          "name": "DAIWA OFFICE INVESTMENT CORP",
+          "ratio": 0.15,
+          "code": "8976JT"
+        },
+        {
+          "name": "NIPPON ACCOMMODATIONS FUND",
+          "ratio": 0.14,
+          "code": "3226JT"
+        },
+        {
+          "name": "宏达电",
+          "ratio": 0.12,
+          "code": "2498TT"
+        },
+        {
+          "name": "KENEDIX REALTY INVESTMENT CO",
+          "ratio": 0.12,
+          "code": "8972JT"
+        },
+        {
+          "name": "JAPAN EXCELLENT INC",
+          "ratio": 0.12,
+          "code": "8987JT"
+        },
+        {
+          "name": "ACTIVIA PROPERTIES INC",
+          "ratio": 0.12,
+          "code": "3279JT"
+        },
+        {
+          "name": "中煤能源",
+          "ratio": 0.09,
+          "code": "01898"
+        },
+        {
+          "name": "兖矿能源",
+          "ratio": 0.08,
+          "code": "01171"
+        },
+        {
+          "name": "江西铜业股份",
+          "ratio": 0.04,
+          "code": "00358"
+        }
+      ]
+    }
+  ]
+}

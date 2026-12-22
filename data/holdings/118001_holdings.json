@@ -1,0 +1,6837 @@
+{
+  "_v": 2,
+  "probed_min_year": 2008,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SK海力士",
+          "ratio": 9.89,
+          "code": "000660"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 9.77,
+          "code": "005930"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 9.59,
+          "code": "00883"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 7.46,
+          "code": "FUTU"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 7.05,
+          "code": "01179"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.52,
+          "code": "00700"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.95,
+          "code": "ASML"
+        },
+        {
+          "name": "台积电",
+          "ratio": 5.66,
+          "code": "TSM"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 5.4,
+          "code": "GOOGL"
+        },
+        {
+          "name": "科磊",
+          "ratio": 5.34,
+          "code": "KLAC"
+        },
+        {
+          "name": "台积电",
+          "ratio": 4.27,
+          "code": "2330"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三星电子",
+          "ratio": 9.5,
+          "code": "005930"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 9.32,
+          "code": "000660"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 8.92,
+          "code": "00883"
+        },
+        {
+          "name": "科磊",
+          "ratio": 8.56,
+          "code": "KLAC"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 7.24,
+          "code": "01179"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 6.77,
+          "code": "ASML"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 6.74,
+          "code": "00700"
+        },
+        {
+          "name": "台积电",
+          "ratio": 6.14,
+          "code": "TSM"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 4.81,
+          "code": "09988"
+        },
+        {
+          "name": "台积电",
+          "ratio": 3.93,
+          "code": "2330"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 3.37,
+          "code": "FUTU"
+        },
+        {
+          "name": "亚朵",
+          "ratio": 2.59,
+          "code": "ATAT"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 2.25,
+          "code": "00857"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 1.69,
+          "code": "GOOGL"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 1.06,
+          "code": "09987"
+        },
+        {
+          "name": "鸣鸣很忙",
+          "ratio": 0.23,
+          "code": "01768"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "华住集团-S",
+          "ratio": 9.81,
+          "code": "01179"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 9.48,
+          "code": "00883"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 9.18,
+          "code": "005930"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.77,
+          "code": "00700"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 8.41,
+          "code": "GOOGL"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 7.65,
+          "code": "FUTU"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 7.59,
+          "code": "000660"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 7.13,
+          "code": "09988"
+        },
+        {
+          "name": "台积电",
+          "ratio": 6.79,
+          "code": "TSM"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.19,
+          "code": "ASML"
+        },
+        {
+          "name": "台积电",
+          "ratio": 3.31,
+          "code": "2330"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SamsungElectronics",
+          "ratio": 9.88,
+          "code": "005930"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.66,
+          "code": "GOOGL"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.54,
+          "code": "00700"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 9.53,
+          "code": "00883"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 9.2,
+          "code": "01179"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 8.17,
+          "code": "09988"
+        },
+        {
+          "name": "台积电",
+          "ratio": 7.27,
+          "code": "TSM"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 6.64,
+          "code": "09961"
+        },
+        {
+          "name": "微软",
+          "ratio": 6.01,
+          "code": "MSFT"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 4.7,
+          "code": "FUTU"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 4.43,
+          "code": "01913"
+        },
+        {
+          "name": "SK hynix",
+          "ratio": 3.37,
+          "code": "000660"
+        },
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 2.66,
+          "code": "2330"
+        },
+        {
+          "name": "盈透证券",
+          "ratio": 2.4,
+          "code": "IBKR"
+        },
+        {
+          "name": "亚朵",
+          "ratio": 0.57,
+          "code": "ATAT"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.24,
+          "code": "ASML"
+        },
+        {
+          "name": "科磊",
+          "ratio": 0.23,
+          "code": "KLAC"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.92,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.92,
+          "code": "09988"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 8.4,
+          "code": "00883"
+        },
+        {
+          "name": "SamsungElectronics",
+          "ratio": 8.06,
+          "code": "005930"
+        },
+        {
+          "name": "台积电",
+          "ratio": 7.7,
+          "code": "TSM"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 7.61,
+          "code": "01179"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 7.6,
+          "code": "GOOGL"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 7.04,
+          "code": "09961"
+        },
+        {
+          "name": "微软",
+          "ratio": 6.35,
+          "code": "MSFT"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 5.65,
+          "code": "01913"
+        },
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 2.13,
+          "code": "2330"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SK hynix",
+          "ratio": 9.91,
+          "code": "000660"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.38,
+          "code": "09988"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.38,
+          "code": "00700"
+        },
+        {
+          "name": "台积电",
+          "ratio": 7.96,
+          "code": "TSM"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 7.93,
+          "code": "00883"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 6.87,
+          "code": "ASML"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 6.81,
+          "code": "09961"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 6.62,
+          "code": "01179"
+        },
+        {
+          "name": "微软",
+          "ratio": 6.24,
+          "code": "MSFT"
+        },
+        {
+          "name": "SamsungElectronics",
+          "ratio": 6.12,
+          "code": "005930"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 6.1,
+          "code": "01913"
+        },
+        {
+          "name": "科磊",
+          "ratio": 5.06,
+          "code": "KLAC"
+        },
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 1.84,
+          "code": "2330"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 1.81,
+          "code": "FUTU"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.83,
+          "code": "03690"
+        },
+        {
+          "name": "顺丰控股",
+          "ratio": 0.51,
+          "code": "06936"
+        },
+        {
+          "name": "盈透证券",
+          "ratio": 0.23,
+          "code": "IBKR"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.84,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.69,
+          "code": "09988"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 8.5,
+          "code": "00883"
+        },
+        {
+          "name": "台积电",
+          "ratio": 8.22,
+          "code": "TSM"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 8.05,
+          "code": "FUTU"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 6.95,
+          "code": "01913"
+        },
+        {
+          "name": "SK hynix",
+          "ratio": 6.88,
+          "code": "000660"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 6.4,
+          "code": "01179"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 6.05,
+          "code": "ASML"
+        },
+        {
+          "name": "SamsungElectronics",
+          "ratio": 5.55,
+          "code": "005930"
+        },
+        {
+          "name": "台湾集成电路制造",
+          "ratio": 1.42,
+          "code": "2330"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.8,
+          "code": "00700"
+        },
+        {
+          "name": "台积电",
+          "ratio": 9.74,
+          "code": "TSM"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.36,
+          "code": "09988"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 8.88,
+          "code": "00883"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 8.05,
+          "code": "000660"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 7.3,
+          "code": "01913"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 6.52,
+          "code": "005930"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.97,
+          "code": "ASML"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.57,
+          "code": "01179"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 5.29,
+          "code": "FUTU"
+        },
+        {
+          "name": "微软",
+          "ratio": 5.07,
+          "code": "MSFT"
+        },
+        {
+          "name": "科磊",
+          "ratio": 4.42,
+          "code": "KLAC"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 4.04,
+          "code": "09961"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 2.12,
+          "code": "AMAT"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 1.25,
+          "code": "02367"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.97,
+          "code": "03690"
+        },
+        {
+          "name": "新秀丽",
+          "ratio": 0.23,
+          "code": "01910"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.86,
+          "code": "09988"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.82,
+          "code": "00700"
+        },
+        {
+          "name": "台积电",
+          "ratio": 8.93,
+          "code": "TSM"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 8.4,
+          "code": "00883"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 7.42,
+          "code": "FUTU"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 7.03,
+          "code": "000660"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 6.55,
+          "code": "005930"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 5.62,
+          "code": "01913"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.04,
+          "code": "01179"
+        },
+        {
+          "name": "新秀丽",
+          "ratio": 4.63,
+          "code": "01910"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.98,
+          "code": "TSM"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 9.89,
+          "code": "00883"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.75,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.44,
+          "code": "09988"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.59,
+          "code": "ASML"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 5.29,
+          "code": "01913"
+        },
+        {
+          "name": "新秀丽",
+          "ratio": 5.06,
+          "code": "01910"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.04,
+          "code": "01179"
+        },
+        {
+          "name": "富途控股",
+          "ratio": 4.91,
+          "code": "FUTU"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 4.81,
+          "code": "005930"
+        },
+        {
+          "name": "科磊",
+          "ratio": 4.5,
+          "code": "KLAC"
+        },
+        {
+          "name": "应用材料",
+          "ratio": 4.42,
+          "code": "AMAT"
+        },
+        {
+          "name": "微软",
+          "ratio": 4.19,
+          "code": "MSFT"
+        },
+        {
+          "name": "巨子生物",
+          "ratio": 3.21,
+          "code": "02367"
+        },
+        {
+          "name": "日月光半导体",
+          "ratio": 2.85,
+          "code": "ASX"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 2.12,
+          "code": "000660"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 1.76,
+          "code": "SE"
+        },
+        {
+          "name": "携程集团-S",
+          "ratio": 0.97,
+          "code": "09961"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 0.55,
+          "code": "03690"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国海洋石油",
+          "ratio": 9.88,
+          "code": "00883"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.79,
+          "code": "00700"
+        },
+        {
+          "name": "台积电",
+          "ratio": 9.71,
+          "code": "TSM"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.71,
+          "code": "09988"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.96,
+          "code": "01179"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 5.39,
+          "code": "ASML"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 5.31,
+          "code": "01913"
+        },
+        {
+          "name": "新秀丽",
+          "ratio": 5.2,
+          "code": "01910"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 4.95,
+          "code": "AMD"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 4.15,
+          "code": "00388"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.87,
+          "code": "09988"
+        },
+        {
+          "name": "台积电",
+          "ratio": 9.65,
+          "code": "TSM"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.0,
+          "code": "00700"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 7.86,
+          "code": "00883"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 6.8,
+          "code": "09618"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 6.72,
+          "code": "AMD"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 5.5,
+          "code": "00388"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.44,
+          "code": "01179"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 4.98,
+          "code": "02269"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 4.51,
+          "code": "SE"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 4.47,
+          "code": "ASML"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 4.11,
+          "code": "03968"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.81,
+          "code": "MSFT"
+        },
+        {
+          "name": "科磊",
+          "ratio": 3.43,
+          "code": "KLAC"
+        },
+        {
+          "name": "普拉达",
+          "ratio": 3.08,
+          "code": "01913"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.22,
+          "code": "09987"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 2.12,
+          "code": "03690"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 0.93,
+          "code": "YUMC"
+        },
+        {
+          "name": "药明合联",
+          "ratio": 0.01,
+          "code": "02268"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 9.62,
+          "code": "09988"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.5,
+          "code": "00700"
+        },
+        {
+          "name": "台积电",
+          "ratio": 9.14,
+          "code": "TSM"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 7.98,
+          "code": "00883"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 7.37,
+          "code": "02269"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 6.67,
+          "code": "09618"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 5.75,
+          "code": "00388"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.43,
+          "code": "01179"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 4.74,
+          "code": "03968"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 4.7,
+          "code": "SE"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.66,
+          "code": "TSM"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.66,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 7.89,
+          "code": "09988"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 6.53,
+          "code": "00883"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 6.3,
+          "code": "SE"
+        },
+        {
+          "name": "Grab Holdings Ltd-A",
+          "ratio": 6.03,
+          "code": "GRAB"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 5.96,
+          "code": "STAA"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 5.72,
+          "code": "09618"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.12,
+          "code": "01179"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.78,
+          "code": "03690"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 4.7,
+          "code": "AMD"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 4.68,
+          "code": "03968"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 4.27,
+          "code": "ASML"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 3.82,
+          "code": "02269"
+        },
+        {
+          "name": "微软",
+          "ratio": 3.01,
+          "code": "MSFT"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 2.77,
+          "code": "00388"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.32,
+          "code": "09987"
+        },
+        {
+          "name": "科磊",
+          "ratio": 1.0,
+          "code": "KLAC"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 0.44,
+          "code": "005930"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.83,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 8.54,
+          "code": "09988"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 8.23,
+          "code": "SE"
+        },
+        {
+          "name": "台积电",
+          "ratio": 6.54,
+          "code": "TSM"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 6.51,
+          "code": "09618"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 6.36,
+          "code": "STAA"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 6.17,
+          "code": "00883"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 6.02,
+          "code": "01179"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 4.91,
+          "code": "03690"
+        },
+        {
+          "name": "Grab Holdings Ltd-A",
+          "ratio": 4.64,
+          "code": "GRAB"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.87,
+          "code": "00700"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 8.21,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 7.13,
+          "code": "09988"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 6.91,
+          "code": "03968"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.3,
+          "code": "03690"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 6.21,
+          "code": "01179"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 5.93,
+          "code": "00388"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 5.65,
+          "code": "00883"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 5.26,
+          "code": "SE"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 5.12,
+          "code": "STAA"
+        },
+        {
+          "name": "Grab Holdings Ltd-A",
+          "ratio": 4.57,
+          "code": "GRAB"
+        },
+        {
+          "name": "台积电",
+          "ratio": 4.42,
+          "code": "TSM"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 3.94,
+          "code": "02269"
+        },
+        {
+          "name": "高通",
+          "ratio": 3.47,
+          "code": "QCOM"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 3.01,
+          "code": "09987"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 3.0,
+          "code": "ASML"
+        },
+        {
+          "name": "李宁",
+          "ratio": 2.5,
+          "code": "02331"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 2.49,
+          "code": "AMD"
+        },
+        {
+          "name": "OXFORD NANOPORE TECHNOLOGIES PLC ORD GBP0.0001",
+          "ratio": 0.41,
+          "code": "ONT"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 0.36,
+          "code": "GOOG"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "京东集团-SW",
+          "ratio": 8.25,
+          "code": "09618"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.09,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 7.18,
+          "code": "09988"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 6.51,
+          "code": "STAA"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 6.43,
+          "code": "03968"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.0,
+          "code": "03690"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 5.94,
+          "code": "00883"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 5.83,
+          "code": "01179"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 5.28,
+          "code": "00388"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 5.17,
+          "code": "SE"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "京东集团-SW",
+          "ratio": 8.9,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 8.48,
+          "code": "09988"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 7.7,
+          "code": "03968"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 7.68,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 7.43,
+          "code": "00388"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 6.89,
+          "code": "02319"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.49,
+          "code": "03690"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 5.45,
+          "code": "STAA"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.72,
+          "code": "00883"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 3.71,
+          "code": "09992"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 3.51,
+          "code": "02269"
+        },
+        {
+          "name": "Sea Ltd ADR",
+          "ratio": 2.93,
+          "code": "SE"
+        },
+        {
+          "name": "李宁",
+          "ratio": 2.73,
+          "code": "02331"
+        },
+        {
+          "name": "MercadoLibre Inc",
+          "ratio": 2.53,
+          "code": "MELI"
+        },
+        {
+          "name": "百胜中国-S",
+          "ratio": 2.5,
+          "code": "09987"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 2.06,
+          "code": "03613"
+        },
+        {
+          "name": "Meta Platforms Inc-A",
+          "ratio": 2.06,
+          "code": "META"
+        },
+        {
+          "name": "谷歌-C",
+          "ratio": 2.04,
+          "code": "GOOG"
+        },
+        {
+          "name": "华住集团-S",
+          "ratio": 1.39,
+          "code": "01179"
+        },
+        {
+          "name": "OXFORD NANOPORE TECHNOLOGIES PLC ORD GBP0.0001",
+          "ratio": 1.16,
+          "code": "ONT"
+        },
+        {
+          "name": "海吉亚医疗",
+          "ratio": 1.02,
+          "code": "06078"
+        },
+        {
+          "name": "雍禾医疗",
+          "ratio": 0.94,
+          "code": "02279"
+        },
+        {
+          "name": "周黑鸭",
+          "ratio": 0.79,
+          "code": "01458"
+        },
+        {
+          "name": "高通",
+          "ratio": 0.57,
+          "code": "QCOM"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 0.47,
+          "code": "PDD"
+        },
+        {
+          "name": "固生堂",
+          "ratio": 0.42,
+          "code": "02273"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 0.35,
+          "code": "09999"
+        },
+        {
+          "name": "申洲国际",
+          "ratio": 0.31,
+          "code": "02313"
+        },
+        {
+          "name": "Grab Holdings Ltd-A",
+          "ratio": 0.26,
+          "code": "GRAB"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.01,
+          "code": "00967"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 9.7,
+          "code": "09988"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.52,
+          "code": "00700"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 9.5,
+          "code": "03968"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 9.32,
+          "code": "09618"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.19,
+          "code": "00388"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 8.04,
+          "code": "02319"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 7.7,
+          "code": "01658"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 7.54,
+          "code": "03690"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 3.57,
+          "code": "09992"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.44,
+          "code": "00883"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "香港交易所",
+          "ratio": 9.79,
+          "code": "00388"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 9.44,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 9.32,
+          "code": "09988"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 9.31,
+          "code": "03968"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 8.68,
+          "code": "02319"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 8.11,
+          "code": "01658"
+        },
+        {
+          "name": "中国海外发展",
+          "ratio": 3.45,
+          "code": "00688"
+        },
+        {
+          "name": "康师傅控股",
+          "ratio": 3.41,
+          "code": "00322"
+        },
+        {
+          "name": "网易-S",
+          "ratio": 3.06,
+          "code": "09999"
+        },
+        {
+          "name": "泡泡玛特",
+          "ratio": 2.65,
+          "code": "09992"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 2.46,
+          "code": "00883"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 2.36,
+          "code": "02328"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.36,
+          "code": "PDD"
+        },
+        {
+          "name": "百胜中国-S",
+          "ratio": 1.28,
+          "code": "09987"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 0.51,
+          "code": "01088"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 0.48,
+          "code": "01951"
+        },
+        {
+          "name": "雍禾医疗",
+          "ratio": 0.3,
+          "code": "02279"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.02,
+          "code": "00967"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "招商银行",
+          "ratio": 9.94,
+          "code": "03968"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.91,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.63,
+          "code": "00388"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 9.63,
+          "code": "01658"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 9.57,
+          "code": "09618"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 8.04,
+          "code": "02319"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 6.05,
+          "code": "03690"
+        },
+        {
+          "name": "中国海外发展",
+          "ratio": 5.82,
+          "code": "00688"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 3.29,
+          "code": "02328"
+        },
+        {
+          "name": "万科企业",
+          "ratio": 3.29,
+          "code": "02202"
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "美团-W",
+          "ratio": 9.54,
+          "code": "03690"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.48,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.09,
+          "code": "00388"
+        },
+        {
+          "name": "邮储银行",
+          "ratio": 8.62,
+          "code": "01658"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 6.55,
+          "code": "09988"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 6.49,
+          "code": "09618"
+        },
+        {
+          "name": "中国海外发展",
+          "ratio": 4.9,
+          "code": "00688"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 4.02,
+          "code": "VIPS"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 3.11,
+          "code": "01951"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 3.06,
+          "code": "STAA"
+        },
+        {
+          "name": "康师傅控股",
+          "ratio": 3.02,
+          "code": "00322"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 2.98,
+          "code": "00883"
+        },
+        {
+          "name": "贝壳",
+          "ratio": 1.1,
+          "code": "BEKE"
+        },
+        {
+          "name": "华住",
+          "ratio": 1.06,
+          "code": "HTHT"
+        },
+        {
+          "name": "百胜中国-S",
+          "ratio": 0.5,
+          "code": "09987"
+        },
+        {
+          "name": "统一企业中国",
+          "ratio": 0.48,
+          "code": "00220"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 0.38,
+          "code": "01299"
+        },
+        {
+          "name": "先声药业",
+          "ratio": 0.14,
+          "code": "02096"
+        },
+        {
+          "name": "万洲国际",
+          "ratio": 0.11,
+          "code": "00288"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 0.09,
+          "code": "02319"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 0.08,
+          "code": "00291"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.02,
+          "code": "00967"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.38,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 10.23,
+          "code": "00388"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 10.15,
+          "code": "03690"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 10.02,
+          "code": "03968"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.69,
+          "code": "TAL"
+        },
+        {
+          "name": "京东集团-SW",
+          "ratio": 6.06,
+          "code": "09618"
+        },
+        {
+          "name": "阿里巴巴-SW",
+          "ratio": 5.66,
+          "code": "09988"
+        },
+        {
+          "name": "新东方-S",
+          "ratio": 4.85,
+          "code": "09901"
+        },
+        {
+          "name": "京东",
+          "ratio": 4.57,
+          "code": "JD"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 4.44,
+          "code": "BABA"
+        },
+        {
+          "name": "新东方",
+          "ratio": 3.92,
+          "code": "EDU"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 3.7,
+          "code": "01951"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 2.95,
+          "code": "STAA"
+        }
+      ]
+    },
+    {
+      "date": "2020年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "新东方",
+          "ratio": 10.73,
+          "code": "EDU"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 10.2,
+          "code": "00388"
+        },
+        {
+          "name": "京东",
+          "ratio": 10.05,
+          "code": "JD"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 10.03,
+          "code": "03690"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.87,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.28,
+          "code": "BABA"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.67,
+          "code": "TAL"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 5.89,
+          "code": "01951"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 5.49,
+          "code": "STAA"
+        },
+        {
+          "name": "华住",
+          "ratio": 4.16,
+          "code": "HTHT"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 4.1,
+          "code": "PDD"
+        },
+        {
+          "name": "颐海国际",
+          "ratio": 3.51,
+          "code": "01579"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 2.12,
+          "code": "00168"
+        },
+        {
+          "name": "唯品会",
+          "ratio": 0.49,
+          "code": "VIPS"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.07,
+          "code": "00967"
+        }
+      ]
+    },
+    {
+      "date": "2020年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴",
+          "ratio": 10.74,
+          "code": "BABA"
+        },
+        {
+          "name": "京东",
+          "ratio": 10.27,
+          "code": "JD"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.9,
+          "code": "00388"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.84,
+          "code": "00700"
+        },
+        {
+          "name": "新东方",
+          "ratio": 9.73,
+          "code": "EDU"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 9.25,
+          "code": "01177"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 8.35,
+          "code": "03690"
+        },
+        {
+          "name": "锦欣生殖",
+          "ratio": 6.61,
+          "code": "01951"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 6.53,
+          "code": "STAA"
+        },
+        {
+          "name": "华住",
+          "ratio": 5.45,
+          "code": "HTHT"
+        }
+      ]
+    },
+    {
+      "date": "2020年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "香港交易所",
+          "ratio": 10.59,
+          "code": "00388"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 10.4,
+          "code": "00700"
+        },
+        {
+          "name": "京东",
+          "ratio": 9.58,
+          "code": "JD"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.56,
+          "code": "BABA"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 9.43,
+          "code": "03690"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 9.38,
+          "code": "01177"
+        },
+        {
+          "name": "新东方",
+          "ratio": 9.36,
+          "code": "EDU"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 8.76,
+          "code": "02269"
+        },
+        {
+          "name": "信达生物",
+          "ratio": 3.67,
+          "code": "01801"
+        },
+        {
+          "name": "华住",
+          "ratio": 3.19,
+          "code": "HTHT"
+        },
+        {
+          "name": "STAAR Surgical Co",
+          "ratio": 2.95,
+          "code": "STAA"
+        },
+        {
+          "name": "海尔电器",
+          "ratio": 2.9,
+          "code": "01169"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 2.57,
+          "code": "PDD"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.14,
+          "code": "00967"
+        }
+      ]
+    },
+    {
+      "date": "2020年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.21,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 10.12,
+          "code": "BABA"
+        },
+        {
+          "name": "京东",
+          "ratio": 9.8,
+          "code": "JD"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.67,
+          "code": "00388"
+        },
+        {
+          "name": "携程",
+          "ratio": 9.65,
+          "code": "TCOM"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 9.4,
+          "code": "01177"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 9.4,
+          "code": "01093"
+        },
+        {
+          "name": "好未来",
+          "ratio": 8.97,
+          "code": "TAL"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 8.25,
+          "code": "02269"
+        },
+        {
+          "name": "新东方",
+          "ratio": 7.94,
+          "code": "EDU"
+        }
+      ]
+    },
+    {
+      "date": "2019年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴",
+          "ratio": 10.11,
+          "code": "BABA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.96,
+          "code": "00700"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 9.9,
+          "code": "01177"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.85,
+          "code": "00388"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 9.82,
+          "code": "01093"
+        },
+        {
+          "name": "好未来",
+          "ratio": 9.82,
+          "code": "TAL"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 9.79,
+          "code": "02269"
+        },
+        {
+          "name": "携程",
+          "ratio": 9.69,
+          "code": "TCOM"
+        },
+        {
+          "name": "新东方",
+          "ratio": 9.63,
+          "code": "EDU"
+        },
+        {
+          "name": "海尔电器",
+          "ratio": 3.61,
+          "code": "01169"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.17,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.08,
+          "code": "00940"
+        }
+      ]
+    },
+    {
+      "date": "2019年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.16,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.86,
+          "code": "BABA"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.67,
+          "code": "00388"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 9.37,
+          "code": "01177"
+        },
+        {
+          "name": "携程",
+          "ratio": 9.31,
+          "code": "TCOM"
+        },
+        {
+          "name": "新东方",
+          "ratio": 9.06,
+          "code": "EDU"
+        },
+        {
+          "name": "药明生物",
+          "ratio": 8.34,
+          "code": "02269"
+        },
+        {
+          "name": "好未来",
+          "ratio": 7.8,
+          "code": "TAL"
+        },
+        {
+          "name": "海尔电器",
+          "ratio": 7.69,
+          "code": "01169"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 6.06,
+          "code": "03613"
+        }
+      ]
+    },
+    {
+      "date": "2019年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国生物制药",
+          "ratio": 10.62,
+          "code": "01177"
+        },
+        {
+          "name": "携程",
+          "ratio": 10.35,
+          "code": "TCOM"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 10.22,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.75,
+          "code": "BABA"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.72,
+          "code": "00388"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 8.5,
+          "code": "03613"
+        },
+        {
+          "name": "新东方",
+          "ratio": 8.46,
+          "code": "EDU"
+        },
+        {
+          "name": "百度",
+          "ratio": 7.05,
+          "code": "BIDU"
+        },
+        {
+          "name": "58同城",
+          "ratio": 7.0,
+          "code": "WUBA"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 6.41,
+          "code": "01666"
+        },
+        {
+          "name": "海尔电器",
+          "ratio": 4.5,
+          "code": "01169"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.14,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.07,
+          "code": "00940"
+        }
+      ]
+    },
+    {
+      "date": "2019年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "携程",
+          "ratio": 10.24,
+          "code": "TCOM"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.95,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.88,
+          "code": "00388"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.65,
+          "code": "BABA"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 8.33,
+          "code": "03613"
+        },
+        {
+          "name": "百度",
+          "ratio": 8.32,
+          "code": "BIDU"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 8.07,
+          "code": "01666"
+        },
+        {
+          "name": "新东方",
+          "ratio": 7.58,
+          "code": "EDU"
+        },
+        {
+          "name": "58同城",
+          "ratio": 7.1,
+          "code": "WUBA"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 5.25,
+          "code": "01177"
+        }
+      ]
+    },
+    {
+      "date": "2018年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.22,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 10.03,
+          "code": "BABA"
+        },
+        {
+          "name": "携程",
+          "ratio": 9.24,
+          "code": "TCOM"
+        },
+        {
+          "name": "百度",
+          "ratio": 9.03,
+          "code": "BIDU"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 8.88,
+          "code": "01666"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 8.07,
+          "code": "03613"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 7.91,
+          "code": "00694"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 7.06,
+          "code": "00388"
+        },
+        {
+          "name": "58同城",
+          "ratio": 6.61,
+          "code": "WUBA"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 6.25,
+          "code": "01530"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 5.39,
+          "code": "03399"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.2,
+          "code": "EDU"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.15,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.08,
+          "code": "00940"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 0.04,
+          "code": "01177"
+        }
+      ]
+    },
+    {
+      "date": "2018年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.84,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.8,
+          "code": "BABA"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 9.79,
+          "code": "01666"
+        },
+        {
+          "name": "百度",
+          "ratio": 9.55,
+          "code": "BIDU"
+        },
+        {
+          "name": "携程",
+          "ratio": 8.92,
+          "code": "TCOM"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 8.43,
+          "code": "03613"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 7.63,
+          "code": "00388"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 6.98,
+          "code": "00694"
+        },
+        {
+          "name": "58同城",
+          "ratio": 6.92,
+          "code": "WUBA"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 6.33,
+          "code": "01530"
+        }
+      ]
+    },
+    {
+      "date": "2018年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "同仁堂科技",
+          "ratio": 10.02,
+          "code": "01666"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.89,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.75,
+          "code": "00388"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.59,
+          "code": "BABA"
+        },
+        {
+          "name": "百度",
+          "ratio": 9.58,
+          "code": "BIDU"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 7.27,
+          "code": "03613"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.81,
+          "code": "EDU"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 5.5,
+          "code": "03399"
+        },
+        {
+          "name": "58同城",
+          "ratio": 5.47,
+          "code": "WUBA"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 5.08,
+          "code": "00694"
+        },
+        {
+          "name": "三生制药",
+          "ratio": 4.97,
+          "code": "01530"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 1.64,
+          "code": "01177"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.1,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.05,
+          "code": "00940"
+        }
+      ]
+    },
+    {
+      "date": "2018年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "同仁堂科技",
+          "ratio": 10.36,
+          "code": "01666"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.91,
+          "code": "BABA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.55,
+          "code": "00700"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 9.48,
+          "code": "00388"
+        },
+        {
+          "name": "携程",
+          "ratio": 8.58,
+          "code": "TCOM"
+        },
+        {
+          "name": "百度",
+          "ratio": 7.85,
+          "code": "BIDU"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 6.3,
+          "code": "08138"
+        },
+        {
+          "name": "58同城",
+          "ratio": 5.88,
+          "code": "WUBA"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 5.49,
+          "code": "00694"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 5.19,
+          "code": "03399"
+        }
+      ]
+    },
+    {
+      "date": "2017年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 9.93,
+          "code": "00700"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 9.32,
+          "code": "01177"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 8.93,
+          "code": "BABA"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 8.06,
+          "code": "00388"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 7.56,
+          "code": "01093"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 7.46,
+          "code": "02318"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 7.2,
+          "code": "00694"
+        },
+        {
+          "name": "携程",
+          "ratio": 6.5,
+          "code": "TCOM"
+        },
+        {
+          "name": "百度",
+          "ratio": 6.15,
+          "code": "BIDU"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 5.35,
+          "code": "03399"
+        },
+        {
+          "name": "新东方",
+          "ratio": 5.24,
+          "code": "EDU"
+        },
+        {
+          "name": "58同城",
+          "ratio": 5.13,
+          "code": "WUBA"
+        },
+        {
+          "name": "百胜中国",
+          "ratio": 2.87,
+          "code": "YUMC"
+        },
+        {
+          "name": "ASMPT",
+          "ratio": 2.22,
+          "code": "00522"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 1.84,
+          "code": "08138"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.09,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.05,
+          "code": "00940"
+        }
+      ]
+    },
+    {
+      "date": "2017年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "腾讯控股",
+          "ratio": 10.23,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 9.88,
+          "code": "BABA"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 8.52,
+          "code": "00694"
+        },
+        {
+          "name": "百度",
+          "ratio": 8.28,
+          "code": "BIDU"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 7.96,
+          "code": "01093"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 7.72,
+          "code": "01177"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 5.49,
+          "code": "03399"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 5.22,
+          "code": "01928"
+        },
+        {
+          "name": "58同城",
+          "ratio": 5.11,
+          "code": "WUBA"
+        },
+        {
+          "name": "携程",
+          "ratio": 5.06,
+          "code": "TCOM"
+        }
+      ]
+    },
+    {
+      "date": "2017年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿里巴巴",
+          "ratio": 10.01,
+          "code": "BABA"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 9.81,
+          "code": "00700"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 9.73,
+          "code": "00694"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 7.63,
+          "code": "01177"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 6.97,
+          "code": "03399"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 6.67,
+          "code": "01093"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 5.3,
+          "code": "01928"
+        },
+        {
+          "name": "58同城",
+          "ratio": 4.48,
+          "code": "WUBA"
+        },
+        {
+          "name": "携程",
+          "ratio": 3.88,
+          "code": "TCOM"
+        },
+        {
+          "name": "百度",
+          "ratio": 3.27,
+          "code": "BIDU"
+        },
+        {
+          "name": "京东",
+          "ratio": 2.87,
+          "code": "JD"
+        },
+        {
+          "name": "新东方",
+          "ratio": 2.72,
+          "code": "EDU"
+        },
+        {
+          "name": "东阳光药",
+          "ratio": 2.59,
+          "code": "01558"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 2.53,
+          "code": "08138"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 2.3,
+          "code": "01099"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 2.01,
+          "code": "03933"
+        },
+        {
+          "name": "BRILLIANCE CHI",
+          "ratio": 1.48,
+          "code": "01114"
+        },
+        {
+          "name": "泰邦生物",
+          "ratio": 0.92,
+          "code": "CBPO"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.12,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.06,
+          "code": "00940"
+        }
+      ]
+    },
+    {
+      "date": "2017年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "ASMPT",
+          "ratio": 10.21,
+          "code": "00522"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 8.68,
+          "code": "02238"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 7.88,
+          "code": "03399"
+        },
+        {
+          "name": "北京首都机场股份",
+          "ratio": 7.86,
+          "code": "00694"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 6.01,
+          "code": "01177"
+        },
+        {
+          "name": "石药集团",
+          "ratio": 6.01,
+          "code": "01093"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 5.84,
+          "code": "BABA"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 5.17,
+          "code": "01928"
+        },
+        {
+          "name": "东阳光药",
+          "ratio": 3.35,
+          "code": "01558"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 3.24,
+          "code": "01788"
+        }
+      ]
+    },
+    {
+      "date": "2016年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东江环保",
+          "ratio": 9.02,
+          "code": "00895"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 8.88,
+          "code": "02238"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 7.32,
+          "code": "00665"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 6.4,
+          "code": "03399"
+        },
+        {
+          "name": "ASMPT",
+          "ratio": 5.79,
+          "code": "00522"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 5.36,
+          "code": "00268"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 5.28,
+          "code": "03636"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 5.26,
+          "code": "01788"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 5.2,
+          "code": "BABA"
+        },
+        {
+          "name": "诺亚财富",
+          "ratio": 4.94,
+          "code": "NOAH"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 4.94,
+          "code": "00963"
+        },
+        {
+          "name": "同方泰德",
+          "ratio": 3.69,
+          "code": "01206"
+        },
+        {
+          "name": "东阳光药",
+          "ratio": 3.41,
+          "code": "01558"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 3.38,
+          "code": "08138"
+        },
+        {
+          "name": "丽珠医药",
+          "ratio": 2.85,
+          "code": "01513"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 2.15,
+          "code": "00696"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 1.77,
+          "code": "02345"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 1.71,
+          "code": "03933"
+        },
+        {
+          "name": "远大医药",
+          "ratio": 1.55,
+          "code": "00512"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 1.11,
+          "code": "00950"
+        },
+        {
+          "name": "亿胜生物科技",
+          "ratio": 0.98,
+          "code": "01061"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.65,
+          "code": "00940"
+        },
+        {
+          "name": "BRILLIANCE CHI",
+          "ratio": 0.55,
+          "code": "01114"
+        },
+        {
+          "name": "海昌海洋公园",
+          "ratio": 0.46,
+          "code": "02255"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.28,
+          "code": "00700"
+        },
+        {
+          "name": "广深铁路股份",
+          "ratio": 0.23,
+          "code": "00525"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.13,
+          "code": "00967"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.1,
+          "code": "02382"
+        }
+      ]
+    },
+    {
+      "date": "2016年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "广汽集团",
+          "ratio": 8.6,
+          "code": "02238"
+        },
+        {
+          "name": "东江环保",
+          "ratio": 8.32,
+          "code": "00895"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 7.66,
+          "code": "00665"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 7.06,
+          "code": "03888"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 6.58,
+          "code": "03399"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 5.85,
+          "code": "01788"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 5.84,
+          "code": "03636"
+        },
+        {
+          "name": "诺亚财富",
+          "ratio": 5.32,
+          "code": "NOAH"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 5.08,
+          "code": "00268"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 5.03,
+          "code": "00963"
+        }
+      ]
+    },
+    {
+      "date": "2016年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东江环保",
+          "ratio": 9.18,
+          "code": "00895"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 8.31,
+          "code": "02238"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 7.2,
+          "code": "00665"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 6.22,
+          "code": "03399"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 5.95,
+          "code": "03636"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 5.45,
+          "code": "01788"
+        },
+        {
+          "name": "诺亚财富",
+          "ratio": 5.12,
+          "code": "NOAH"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 4.98,
+          "code": "00400"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 4.81,
+          "code": "00963"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 4.13,
+          "code": "03888"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 3.0,
+          "code": "00587"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 2.91,
+          "code": "00268"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 2.79,
+          "code": "08138"
+        },
+        {
+          "name": "同方泰德",
+          "ratio": 2.78,
+          "code": "01206"
+        },
+        {
+          "name": "中国擎天软件",
+          "ratio": 2.72,
+          "code": "01297"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 2.42,
+          "code": "02345"
+        },
+        {
+          "name": "东阳光药",
+          "ratio": 2.41,
+          "code": "01558"
+        },
+        {
+          "name": "远大医药",
+          "ratio": 1.33,
+          "code": "00512"
+        },
+        {
+          "name": "奇虎360",
+          "ratio": 1.17,
+          "code": "QIHU"
+        },
+        {
+          "name": "亿胜生物科技",
+          "ratio": 1.12,
+          "code": "01061"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 0.98,
+          "code": "00950"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 0.97,
+          "code": "03933"
+        },
+        {
+          "name": "朗生医药",
+          "ratio": 0.92,
+          "code": "00503"
+        },
+        {
+          "name": "神州控股",
+          "ratio": 0.81,
+          "code": "00861"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.73,
+          "code": "YY"
+        },
+        {
+          "name": "世纪互联",
+          "ratio": 0.66,
+          "code": "VNET"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.61,
+          "code": "00940"
+        },
+        {
+          "name": "创达科技控股",
+          "ratio": 0.57,
+          "code": "01322"
+        },
+        {
+          "name": "海昌海洋公园",
+          "ratio": 0.34,
+          "code": "02255"
+        },
+        {
+          "name": "中国南方航空股份",
+          "ratio": 0.3,
+          "code": "01055"
+        },
+        {
+          "name": "吉林长龙药业",
+          "ratio": 0.21,
+          "code": "08049"
+        },
+        {
+          "name": "亿都(国际控股)",
+          "ratio": 0.16,
+          "code": "00259"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.12,
+          "code": "00967"
+        }
+      ]
+    },
+    {
+      "date": "2016年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东江环保",
+          "ratio": 7.73,
+          "code": "00895"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 7.16,
+          "code": "03888"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 6.89,
+          "code": "02238"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 6.63,
+          "code": "03636"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 6.62,
+          "code": "00963"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 6.59,
+          "code": "00665"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 6.43,
+          "code": "03399"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 5.36,
+          "code": "01788"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 5.28,
+          "code": "00400"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 4.41,
+          "code": "00587"
+        }
+      ]
+    },
+    {
+      "date": "2015年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东江环保",
+          "ratio": 9.08,
+          "code": "00895"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 8.35,
+          "code": "03636"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 7.48,
+          "code": "03399"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 7.08,
+          "code": "00963"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 6.21,
+          "code": "00665"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 5.69,
+          "code": "03888"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 5.18,
+          "code": "02238"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 4.98,
+          "code": "00587"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 4.54,
+          "code": "01788"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 4.43,
+          "code": "00268"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 4.42,
+          "code": "00400"
+        },
+        {
+          "name": "同方泰德",
+          "ratio": 3.55,
+          "code": "01206"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 3.45,
+          "code": "02345"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 2.85,
+          "code": "08138"
+        },
+        {
+          "name": "中国擎天软件",
+          "ratio": 2.23,
+          "code": "01297"
+        },
+        {
+          "name": "诺亚财富",
+          "ratio": 1.75,
+          "code": "NOAH"
+        },
+        {
+          "name": "绿色动力环保",
+          "ratio": 1.52,
+          "code": "01330"
+        },
+        {
+          "name": "远大医药",
+          "ratio": 1.51,
+          "code": "00512"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 1.34,
+          "code": "00950"
+        },
+        {
+          "name": "亿胜生物科技",
+          "ratio": 1.29,
+          "code": "01061"
+        },
+        {
+          "name": "中国信达",
+          "ratio": 0.99,
+          "code": "01359"
+        },
+        {
+          "name": "朗生医药",
+          "ratio": 0.96,
+          "code": "00503"
+        },
+        {
+          "name": "猎豹移动",
+          "ratio": 0.86,
+          "code": "CMCM"
+        },
+        {
+          "name": "创达科技控股",
+          "ratio": 0.79,
+          "code": "01322"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 0.59,
+          "code": "03933"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.56,
+          "code": "00967"
+        },
+        {
+          "name": "神州控股",
+          "ratio": 0.51,
+          "code": "00861"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.51,
+          "code": "00940"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 0.41,
+          "code": "00857"
+        },
+        {
+          "name": "中国南方航空股份",
+          "ratio": 0.34,
+          "code": "01055"
+        },
+        {
+          "name": "吉林长龙药业",
+          "ratio": 0.34,
+          "code": "08049"
+        }
+      ]
+    },
+    {
+      "date": "2015年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东江环保",
+          "ratio": 10.08,
+          "code": "00895"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 7.46,
+          "code": "03636"
+        },
+        {
+          "name": "绿色动力环保",
+          "ratio": 6.63,
+          "code": "01330"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 6.15,
+          "code": "03399"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 5.95,
+          "code": "00587"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 5.88,
+          "code": "00665"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 5.54,
+          "code": "00963"
+        },
+        {
+          "name": "广汽集团",
+          "ratio": 5.22,
+          "code": "02238"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 4.54,
+          "code": "02345"
+        },
+        {
+          "name": "同方泰德",
+          "ratio": 4.38,
+          "code": "01206"
+        }
+      ]
+    },
+    {
+      "date": "2015年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "东江环保",
+          "ratio": 8.11,
+          "code": "00895"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 7.48,
+          "code": "00665"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 6.7,
+          "code": "03636"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 6.13,
+          "code": "01788"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 5.64,
+          "code": "00587"
+        },
+        {
+          "name": "绿色动力环保",
+          "ratio": 5.17,
+          "code": "01330"
+        },
+        {
+          "name": "金山软件",
+          "ratio": 4.57,
+          "code": "03888"
+        },
+        {
+          "name": "金蝶国际",
+          "ratio": 3.82,
+          "code": "00268"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 3.63,
+          "code": "02345"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 3.57,
+          "code": "03399"
+        },
+        {
+          "name": "酷派集团",
+          "ratio": 3.53,
+          "code": "02369"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 3.13,
+          "code": "08138"
+        },
+        {
+          "name": "硬蛋创新",
+          "ratio": 3.11,
+          "code": "00400"
+        },
+        {
+          "name": "同方泰德",
+          "ratio": 3.04,
+          "code": "01206"
+        },
+        {
+          "name": "华熙生物科技",
+          "ratio": 2.92,
+          "code": "00963"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 2.0,
+          "code": "00950"
+        },
+        {
+          "name": "联邦制药",
+          "ratio": 1.91,
+          "code": "03933"
+        },
+        {
+          "name": "阳光100中国",
+          "ratio": 1.89,
+          "code": "02608"
+        },
+        {
+          "name": "奇虎360",
+          "ratio": 1.4,
+          "code": "QIHU"
+        },
+        {
+          "name": "康达环保",
+          "ratio": 1.37,
+          "code": "06136"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 1.18,
+          "code": "YY"
+        },
+        {
+          "name": "结好控股",
+          "ratio": 1.14,
+          "code": "00064"
+        },
+        {
+          "name": "天能动力",
+          "ratio": 1.11,
+          "code": "00819"
+        },
+        {
+          "name": "中国擎天软件",
+          "ratio": 1.1,
+          "code": "01297"
+        },
+        {
+          "name": "远大医药",
+          "ratio": 1.05,
+          "code": "00512"
+        },
+        {
+          "name": "中国民航信息网络",
+          "ratio": 1.0,
+          "code": "00696"
+        },
+        {
+          "name": "朗生医药",
+          "ratio": 0.91,
+          "code": "00503"
+        },
+        {
+          "name": "海王星辰",
+          "ratio": 0.87,
+          "code": "NPD"
+        },
+        {
+          "name": "东瑞制药",
+          "ratio": 0.81,
+          "code": "02348"
+        },
+        {
+          "name": "超威动力",
+          "ratio": 0.81,
+          "code": "00951"
+        },
+        {
+          "name": "亿胜生物科技",
+          "ratio": 0.78,
+          "code": "01061"
+        },
+        {
+          "name": "易居中国",
+          "ratio": 0.76,
+          "code": "EJ"
+        },
+        {
+          "name": "途牛",
+          "ratio": 0.75,
+          "code": "TOUR"
+        },
+        {
+          "name": "达内教育",
+          "ratio": 0.72,
+          "code": "TEDU"
+        },
+        {
+          "name": "创达科技控股",
+          "ratio": 0.65,
+          "code": "01322"
+        },
+        {
+          "name": "猎豹移动",
+          "ratio": 0.65,
+          "code": "CMCM"
+        },
+        {
+          "name": "天鸽互动",
+          "ratio": 0.57,
+          "code": "01980"
+        },
+        {
+          "name": "当当网",
+          "ratio": 0.47,
+          "code": "DANG"
+        },
+        {
+          "name": "吉林长龙药业",
+          "ratio": 0.46,
+          "code": "08049"
+        },
+        {
+          "name": "泰邦生物",
+          "ratio": 0.43,
+          "code": "CBPO"
+        },
+        {
+          "name": "凤凰新媒体",
+          "ratio": 0.39,
+          "code": "FENG"
+        },
+        {
+          "name": "汽车之家",
+          "ratio": 0.38,
+          "code": "ATHM"
+        },
+        {
+          "name": "兰亭集势",
+          "ratio": 0.35,
+          "code": "LITB"
+        },
+        {
+          "name": "诺亚财富",
+          "ratio": 0.34,
+          "code": "NOAH"
+        },
+        {
+          "name": "呷哺呷哺",
+          "ratio": 0.3,
+          "code": "00520"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.24,
+          "code": "00967"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 0.21,
+          "code": "00940"
+        }
+      ]
+    },
+    {
+      "date": "2015年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "华瀚健康",
+          "ratio": 7.24,
+          "code": "00587"
+        },
+        {
+          "name": "中国先锋医药",
+          "ratio": 6.86,
+          "code": "01345"
+        },
+        {
+          "name": "东江环保",
+          "ratio": 6.55,
+          "code": "00895"
+        },
+        {
+          "name": "天下图控股",
+          "ratio": 5.06,
+          "code": "00402"
+        },
+        {
+          "name": "绿色动力环保",
+          "ratio": 4.85,
+          "code": "01330"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 4.75,
+          "code": "02345"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 4.71,
+          "code": "03399"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 4.04,
+          "code": "00665"
+        },
+        {
+          "name": "融创中国",
+          "ratio": 3.44,
+          "code": "01918"
+        },
+        {
+          "name": "保利文化",
+          "ratio": 2.56,
+          "code": "03636"
+        }
+      ]
+    },
+    {
+      "date": "2014年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "天下图控股",
+          "ratio": 6.3,
+          "code": "00402"
+        },
+        {
+          "name": "融创中国",
+          "ratio": 5.98,
+          "code": "01918"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 5.72,
+          "code": "00587"
+        },
+        {
+          "name": "中国先锋医药",
+          "ratio": 4.74,
+          "code": "01345"
+        },
+        {
+          "name": "海通证券",
+          "ratio": 4.01,
+          "code": "06837"
+        },
+        {
+          "name": "绿城中国",
+          "ratio": 3.89,
+          "code": "03900"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 3.75,
+          "code": "02318"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 3.4,
+          "code": "00570"
+        },
+        {
+          "name": "绿色动力环保",
+          "ratio": 3.21,
+          "code": "01330"
+        },
+        {
+          "name": "粤运交通",
+          "ratio": 2.9,
+          "code": "03399"
+        },
+        {
+          "name": "东江环保",
+          "ratio": 2.66,
+          "code": "00895"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 2.61,
+          "code": "00950"
+        },
+        {
+          "name": "上海集优",
+          "ratio": 2.56,
+          "code": "02345"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 2.38,
+          "code": "08138"
+        },
+        {
+          "name": "中国中车",
+          "ratio": 2.31,
+          "code": "01766"
+        },
+        {
+          "name": "中国忠旺",
+          "ratio": 1.96,
+          "code": "01333"
+        },
+        {
+          "name": "百度",
+          "ratio": 1.95,
+          "code": "BIDU"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 1.84,
+          "code": "03968"
+        },
+        {
+          "name": "东瑞制药",
+          "ratio": 1.72,
+          "code": "02348"
+        },
+        {
+          "name": "朗生医药",
+          "ratio": 1.65,
+          "code": "00503"
+        },
+        {
+          "name": "新华保险",
+          "ratio": 1.61,
+          "code": "01336"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 1.6,
+          "code": "03328"
+        },
+        {
+          "name": "诺亚财富",
+          "ratio": 1.43,
+          "code": "NOAH"
+        },
+        {
+          "name": "泰邦生物",
+          "ratio": 1.32,
+          "code": "CBPO"
+        },
+        {
+          "name": "中国软件国际",
+          "ratio": 1.31,
+          "code": "00354"
+        },
+        {
+          "name": "亿胜生物科技",
+          "ratio": 1.26,
+          "code": "01061"
+        },
+        {
+          "name": "南京熊猫电子股份",
+          "ratio": 1.25,
+          "code": "00553"
+        },
+        {
+          "name": "正保远程教育",
+          "ratio": 1.2,
+          "code": "DL"
+        },
+        {
+          "name": "康达环保",
+          "ratio": 1.19,
+          "code": "06136"
+        },
+        {
+          "name": "远大医药",
+          "ratio": 1.12,
+          "code": "00512"
+        },
+        {
+          "name": "新濠博亚娱乐",
+          "ratio": 1.0,
+          "code": "MLCO"
+        },
+        {
+          "name": "桑德国际",
+          "ratio": 0.99,
+          "code": "00967"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 0.98,
+          "code": "00998"
+        },
+        {
+          "name": "泰和诚医疗",
+          "ratio": 0.94,
+          "code": "CCM"
+        },
+        {
+          "name": "悦航阳光",
+          "ratio": 0.94,
+          "code": "ANTE"
+        },
+        {
+          "name": "好未来",
+          "ratio": 0.89,
+          "code": "TAL"
+        },
+        {
+          "name": "学大教育",
+          "ratio": 0.88,
+          "code": "XUE"
+        },
+        {
+          "name": "华电福新",
+          "ratio": 0.81,
+          "code": "00816"
+        },
+        {
+          "name": "阜丰集团",
+          "ratio": 0.79,
+          "code": "00546"
+        },
+        {
+          "name": "海通国际",
+          "ratio": 0.78,
+          "code": "00665"
+        },
+        {
+          "name": "国泰君安国际",
+          "ratio": 0.75,
+          "code": "01788"
+        },
+        {
+          "name": "汇源果汁",
+          "ratio": 0.64,
+          "code": "01886"
+        },
+        {
+          "name": "中国三江化工",
+          "ratio": 0.63,
+          "code": "02198"
+        },
+        {
+          "name": "吉林长龙药业",
+          "ratio": 0.61,
+          "code": "08049"
+        },
+        {
+          "name": "中电华大科技",
+          "ratio": 0.53,
+          "code": "00085"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 0.4,
+          "code": "00939"
+        },
+        {
+          "name": "中生北控生物科技",
+          "ratio": 0.29,
+          "code": "08247"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 0.28,
+          "code": "03988"
+        }
+      ]
+    },
+    {
+      "date": "2014年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "中国先锋医药",
+          "ratio": 7.09,
+          "code": "01345"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 5.89,
+          "code": "00587"
+        },
+        {
+          "name": "融创中国",
+          "ratio": 5.72,
+          "code": "01918"
+        },
+        {
+          "name": "好未来",
+          "ratio": 5.63,
+          "code": "TAL"
+        },
+        {
+          "name": "万洲国际",
+          "ratio": 5.54,
+          "code": "00288"
+        },
+        {
+          "name": "绿城中国",
+          "ratio": 4.62,
+          "code": "03900"
+        },
+        {
+          "name": "百度",
+          "ratio": 4.39,
+          "code": "BIDU"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 3.95,
+          "code": "00950"
+        },
+        {
+          "name": "天下图控股",
+          "ratio": 3.71,
+          "code": "00402"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 3.54,
+          "code": "00570"
+        }
+      ]
+    },
+    {
+      "date": "2014年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "好未来",
+          "ratio": 4.15,
+          "code": "TAL"
+        },
+        {
+          "name": "融创中国",
+          "ratio": 4.01,
+          "code": "01918"
+        },
+        {
+          "name": "中国先锋医药",
+          "ratio": 3.77,
+          "code": "01345"
+        },
+        {
+          "name": "绿城中国",
+          "ratio": 3.77,
+          "code": "03900"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 3.7,
+          "code": "01928"
+        },
+        {
+          "name": "李氏大药厂",
+          "ratio": 3.65,
+          "code": "00950"
+        },
+        {
+          "name": "百度",
+          "ratio": 3.52,
+          "code": "BIDU"
+        },
+        {
+          "name": "汇源果汁",
+          "ratio": 3.2,
+          "code": "01886"
+        },
+        {
+          "name": "银河娱乐",
+          "ratio": 3.02,
+          "code": "00027"
+        },
+        {
+          "name": "中国中药",
+          "ratio": 2.74,
+          "code": "00570"
+        },
+        {
+          "name": "新濠博亚娱乐",
+          "ratio": 2.69,
+          "code": "MLCO"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 2.58,
+          "code": "00013"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 2.36,
+          "code": "01988"
+        },
+        {
+          "name": "四环医药",
+          "ratio": 2.31,
+          "code": "00460"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 2.23,
+          "code": "03968"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.02,
+          "code": "TSM"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 1.98,
+          "code": "00386"
+        },
+        {
+          "name": "中国动物保健品",
+          "ratio": 1.97,
+          "code": "00940"
+        },
+        {
+          "name": "华瀚健康",
+          "ratio": 1.91,
+          "code": "00587"
+        },
+        {
+          "name": "莎莎国际",
+          "ratio": 1.82,
+          "code": "00178"
+        },
+        {
+          "name": "康师傅控股",
+          "ratio": 1.48,
+          "code": "00322"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 1.46,
+          "code": "02318"
+        },
+        {
+          "name": "同仁堂国药",
+          "ratio": 1.46,
+          "code": "08138"
+        },
+        {
+          "name": "东瑞制药",
+          "ratio": 1.38,
+          "code": "02348"
+        },
+        {
+          "name": "中国燃气",
+          "ratio": 1.37,
+          "code": "00384"
+        },
+        {
+          "name": "中国食品",
+          "ratio": 1.34,
+          "code": "00506"
+        },
+        {
+          "name": "美高梅中国",
+          "ratio": 1.31,
+          "code": "02282"
+        },
+        {
+          "name": "康哲药业",
+          "ratio": 1.04,
+          "code": "00867"
+        },
+        {
+          "name": "新东方",
+          "ratio": 1.0,
+          "code": "EDU"
+        },
+        {
+          "name": "同仁堂科技",
+          "ratio": 0.99,
+          "code": "01666"
+        },
+        {
+          "name": "保利置业集团",
+          "ratio": 0.98,
+          "code": "00119"
+        },
+        {
+          "name": "中国生物制药",
+          "ratio": 0.92,
+          "code": "01177"
+        },
+        {
+          "name": "香港交易所",
+          "ratio": 0.88,
+          "code": "00388"
+        },
+        {
+          "name": "神威药业",
+          "ratio": 0.83,
+          "code": "02877"
+        },
+        {
+          "name": "58同城",
+          "ratio": 0.82,
+          "code": "WUBA"
+        },
+        {
+          "name": "恒安国际",
+          "ratio": 0.79,
+          "code": "01044"
+        },
+        {
+          "name": "正保远程教育",
+          "ratio": 0.79,
+          "code": "DL"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 0.79,
+          "code": "02319"
+        },
+        {
+          "name": "碧桂园",
+          "ratio": 0.75,
+          "code": "02007"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 0.74,
+          "code": "00168"
+        },
+        {
+          "name": "中国恒大",
+          "ratio": 0.73,
+          "code": "03333"
+        },
+        {
+          "name": "欢聚",
+          "ratio": 0.71,
+          "code": "YY"
+        },
+        {
+          "name": "雅居乐集团",
+          "ratio": 0.66,
+          "code": "03383"
+        },
+        {
+          "name": "中国擎天软件",
+          "ratio": 0.49,
+          "code": "01297"
+        },
+        {
+          "name": "汇彩控股",
+          "ratio": 0.37,
+          "code": "01180"
+        },
+        {
+          "name": "永利澳门",
+          "ratio": 0.37,
+          "code": "01128"
+        }
+      ]
+    },
+    {
+      "date": "2014年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Samsung Electronics Co Ltd",
+          "ratio": 7.92,
+          "code": "005930KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 5.39,
+          "code": "01988"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 4.58,
+          "code": "00939"
+        },
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "ratio": 4.13,
+          "code": "TSM"
+        },
+        {
+          "name": "Baidu Inc",
+          "ratio": 4.1,
+          "code": "BIDU"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 3.58,
+          "code": "03988"
+        },
+        {
+          "name": "YY Inc",
+          "ratio": 3.42,
+          "code": "YY"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 3.32,
+          "code": "00013"
+        },
+        {
+          "name": "Hyundai Motor Co",
+          "ratio": 3.17,
+          "code": "005380KS"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 3.14,
+          "code": "03618"
+        }
+      ]
+    },
+    {
+      "date": "2013年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Samsung Electronics Co Ltd",
+          "ratio": 7.47,
+          "code": "005930KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 5.47,
+          "code": "01988"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 4.52,
+          "code": "00939"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 3.4,
+          "code": "03988"
+        },
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "ratio": 3.29,
+          "code": "TSM"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 3.23,
+          "code": "00941"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 3.18,
+          "code": "03618"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 3.12,
+          "code": "00013"
+        },
+        {
+          "name": "Tata Motors Ltd",
+          "ratio": 2.78,
+          "code": "TTM"
+        },
+        {
+          "name": "Hyundai Motor Co",
+          "ratio": 2.76,
+          "code": "005380KS"
+        },
+        {
+          "name": "DBS Group Holdings Ltd",
+          "ratio": 2.56,
+          "code": "DBSSP"
+        },
+        {
+          "name": "Baidu Inc",
+          "ratio": 2.34,
+          "code": "BIDU"
+        },
+        {
+          "name": "AU Optronics Corp",
+          "ratio": 2.31,
+          "code": "AUO"
+        },
+        {
+          "name": "Krung Thai Bank PCL",
+          "ratio": 1.9,
+          "code": "KTBTB"
+        },
+        {
+          "name": "ICICI Bank Ltd",
+          "ratio": 1.83,
+          "code": "IBN"
+        },
+        {
+          "name": "Thanachart Capital PCL",
+          "ratio": 1.76,
+          "code": "TCAPTB"
+        },
+        {
+          "name": "Tenaga Nasional Bhd",
+          "ratio": 1.71,
+          "code": "TNBMK"
+        },
+        {
+          "name": "合和实业",
+          "ratio": 1.67,
+          "code": "00054"
+        },
+        {
+          "name": "Changyou.com Ltd",
+          "ratio": 1.58,
+          "code": "CYOU"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 1.58,
+          "code": "02388"
+        },
+        {
+          "name": "LG Display Co Ltd",
+          "ratio": 1.58,
+          "code": "034220KS"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 1.54,
+          "code": "00386"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 1.53,
+          "code": "00883"
+        },
+        {
+          "name": "KT Corp",
+          "ratio": 1.47,
+          "code": "030200KS"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 1.44,
+          "code": "03328"
+        },
+        {
+          "name": "Hong Leong Financial Group Bhd",
+          "ratio": 1.42,
+          "code": "HLFGMK"
+        },
+        {
+          "name": "Bangchak Petroleum PCL",
+          "ratio": 1.26,
+          "code": "BCPTB"
+        },
+        {
+          "name": "Cahya Mata Sarawak Bhd",
+          "ratio": 1.21,
+          "code": "CMSMK"
+        },
+        {
+          "name": "Oversea-Chinese Banking Corp Ltd",
+          "ratio": 1.19,
+          "code": "OCBCSP"
+        },
+        {
+          "name": "PTT Global Chemical PCL",
+          "ratio": 1.18,
+          "code": "PTTGCTB"
+        },
+        {
+          "name": "Bank Mandiri Persero Tbk PT",
+          "ratio": 1.16,
+          "code": "BMRIIJ"
+        },
+        {
+          "name": "绿城中国",
+          "ratio": 1.13,
+          "code": "03900"
+        },
+        {
+          "name": "SK Holdings Co Ltd",
+          "ratio": 1.04,
+          "code": "003600KS"
+        },
+        {
+          "name": "United Tractors Tbk PT",
+          "ratio": 1.03,
+          "code": "UNTRIJ"
+        },
+        {
+          "name": "Indofood Sukses Makmur Tbk PT",
+          "ratio": 1.02,
+          "code": "INDFIJ"
+        },
+        {
+          "name": "Bank Rakyat Indonesia Persero Tbk PT",
+          "ratio": 0.98,
+          "code": "BBRIIJ"
+        },
+        {
+          "name": "Wilmar International Ltd",
+          "ratio": 0.96,
+          "code": "WILSP"
+        },
+        {
+          "name": "Jardine Cycle & Carriage Ltd",
+          "ratio": 0.93,
+          "code": "JCNCSP"
+        },
+        {
+          "name": "Hanwha Corp",
+          "ratio": 0.91,
+          "code": "000880KS"
+        },
+        {
+          "name": "中国人民保险集团",
+          "ratio": 0.91,
+          "code": "01339"
+        },
+        {
+          "name": "粤海投资",
+          "ratio": 0.9,
+          "code": "00270"
+        },
+        {
+          "name": "华润水泥控股",
+          "ratio": 0.88,
+          "code": "01313"
+        },
+        {
+          "name": "LIG Insurance Co Ltd",
+          "ratio": 0.85,
+          "code": "002550KS"
+        },
+        {
+          "name": "Flextronics International Ltd",
+          "ratio": 0.83,
+          "code": "FLEX"
+        },
+        {
+          "name": "Dongkuk Steel Mill Co Ltd",
+          "ratio": 0.82,
+          "code": "001230KS"
+        },
+        {
+          "name": "吉利汽车",
+          "ratio": 0.79,
+          "code": "00175"
+        },
+        {
+          "name": "Thai Airways International PCL",
+          "ratio": 0.79,
+          "code": "THAITB"
+        },
+        {
+          "name": "Yangzijiang Shipbuilding Holdings Ltd",
+          "ratio": 0.77,
+          "code": "YZJSGDSP"
+        },
+        {
+          "name": "Genting Malaysia Bhd",
+          "ratio": 0.77,
+          "code": "GENMMK"
+        },
+        {
+          "name": "南太地产",
+          "ratio": 0.7,
+          "code": "NTP"
+        },
+        {
+          "name": "国美零售",
+          "ratio": 0.61,
+          "code": "00493"
+        },
+        {
+          "name": "Dukang Distillers Holdings Ltd",
+          "ratio": 0.6,
+          "code": "DKNGSP"
+        },
+        {
+          "name": "Sungwoo Hitech Co Ltd",
+          "ratio": 0.6,
+          "code": "015750KS"
+        },
+        {
+          "name": "保利置业集团",
+          "ratio": 0.57,
+          "code": "00119"
+        },
+        {
+          "name": "Sinarmas Land Ltd",
+          "ratio": 0.56,
+          "code": "AFPSP"
+        },
+        {
+          "name": "TCL电子",
+          "ratio": 0.5,
+          "code": "01070"
+        },
+        {
+          "name": "KC Green Holdings Co Ltd",
+          "ratio": 0.48,
+          "code": "009440KS"
+        },
+        {
+          "name": "大新金融",
+          "ratio": 0.47,
+          "code": "00440"
+        },
+        {
+          "name": "United Microelectronics Corp",
+          "ratio": 0.33,
+          "code": "UMC"
+        },
+        {
+          "name": "Panin Financial Tbk PT",
+          "ratio": 0.09,
+          "code": "PNLFIJ"
+        },
+        {
+          "name": "东亚银行",
+          "ratio": 0.03,
+          "code": "00023"
+        }
+      ]
+    },
+    {
+      "date": "2013年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Samsung Electronics Co Ltd",
+          "ratio": 6.75,
+          "code": "005930KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 5.44,
+          "code": "01988"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 4.26,
+          "code": "00939"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 4.24,
+          "code": "00941"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 3.12,
+          "code": "03988"
+        },
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "ratio": 2.96,
+          "code": "TSM"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 2.93,
+          "code": "00386"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 2.93,
+          "code": "03618"
+        },
+        {
+          "name": "Hyundai Motor Co",
+          "ratio": 2.66,
+          "code": "005380KS"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 2.54,
+          "code": "00013"
+        }
+      ]
+    },
+    {
+      "date": "2013年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Samsung Electronics Co Ltd",
+          "ratio": 6.18,
+          "code": "005930KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 4.41,
+          "code": "01988"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 4.16,
+          "code": "00941"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 3.88,
+          "code": "00939"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.31,
+          "code": "00883"
+        },
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+          "ratio": 3.16,
+          "code": "TSM"
+        },
+        {
+          "name": "中国银行",
+          "ratio": 2.78,
+          "code": "03988"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 2.61,
+          "code": "00386"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 2.6,
+          "code": "00013"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 2.55,
+          "code": "03618"
+        },
+        {
+          "name": "Indofood Sukses Makmur Tbk PT",
+          "ratio": 2.39,
+          "code": "INDFIJ"
+        },
+        {
+          "name": "Tenaga Nasional Bhd",
+          "ratio": 2.36,
+          "code": "TNBMK"
+        },
+        {
+          "name": "AU Optronics Corp",
+          "ratio": 2.34,
+          "code": "AUO"
+        },
+        {
+          "name": "Krung Thai Bank PCL",
+          "ratio": 2.26,
+          "code": "KTBTB"
+        },
+        {
+          "name": "Hyundai Motor Co",
+          "ratio": 2.22,
+          "code": "005380KS"
+        },
+        {
+          "name": "DBS Group Holdings Ltd",
+          "ratio": 2.11,
+          "code": "DBSSP"
+        },
+        {
+          "name": "Thanachart Capital PCL",
+          "ratio": 2.03,
+          "code": "TCAPTB"
+        },
+        {
+          "name": "Tata Motors Ltd",
+          "ratio": 1.94,
+          "code": "TTM"
+        },
+        {
+          "name": "TelekomunikasiIndonesia Persero Tbk PT",
+          "ratio": 1.87,
+          "code": "TLKMIJ"
+        },
+        {
+          "name": "Jardine Matheson Holdings Ltd",
+          "ratio": 1.84,
+          "code": "JMSP"
+        },
+        {
+          "name": "Dongyang E&P Inc",
+          "ratio": 1.83,
+          "code": "079960KS"
+        },
+        {
+          "name": "Woori Finance Holdings Co Ltd",
+          "ratio": 1.8,
+          "code": "053000KS"
+        },
+        {
+          "name": "SK Telecom CoLtd",
+          "ratio": 1.79,
+          "code": "017670KS"
+        },
+        {
+          "name": "东亚银行",
+          "ratio": 1.79,
+          "code": "00023"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 1.72,
+          "code": "00728"
+        },
+        {
+          "name": "Wilmar International Ltd",
+          "ratio": 1.64,
+          "code": "WILSP"
+        },
+        {
+          "name": "Bangchak Petroleum PCL",
+          "ratio": 1.5,
+          "code": "BCPTB"
+        },
+        {
+          "name": "合和实业",
+          "ratio": 1.5,
+          "code": "00054"
+        },
+        {
+          "name": "Bank Mandiri Persero Tbk PT",
+          "ratio": 1.5,
+          "code": "BMRIIJ"
+        },
+        {
+          "name": "合景泰富集团",
+          "ratio": 1.49,
+          "code": "01813"
+        },
+        {
+          "name": "LG Display Co Ltd",
+          "ratio": 1.44,
+          "code": "034220KS"
+        },
+        {
+          "name": "KT Corp",
+          "ratio": 1.41,
+          "code": "030200KS"
+        },
+        {
+          "name": "中银香港",
+          "ratio": 1.39,
+          "code": "02388"
+        },
+        {
+          "name": "粤海投资",
+          "ratio": 1.38,
+          "code": "00270"
+        },
+        {
+          "name": "Thai Airways International PCL",
+          "ratio": 1.38,
+          "code": "THAITB"
+        },
+        {
+          "name": "STERLITE INDUSTRIES INDI-ADR",
+          "ratio": 1.32,
+          "code": "SLT"
+        },
+        {
+          "name": "Hong Leong Financial Group Bhd",
+          "ratio": 1.26,
+          "code": "HLFGMK"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 1.2,
+          "code": "03328"
+        },
+        {
+          "name": "Bank Rakyat Indonesia Persero Tbk PT",
+          "ratio": 1.17,
+          "code": "BBRIIJ"
+        },
+        {
+          "name": "绿城中国",
+          "ratio": 1.1,
+          "code": "03900"
+        },
+        {
+          "name": "永亨银行",
+          "ratio": 1.09,
+          "code": "00302"
+        },
+        {
+          "name": "佳兆业集团",
+          "ratio": 1.02,
+          "code": "01638"
+        },
+        {
+          "name": "TPI Polene PCL",
+          "ratio": 0.89,
+          "code": "TPIPLTB"
+        },
+        {
+          "name": "南太地产",
+          "ratio": 0.5,
+          "code": "NTP"
+        },
+        {
+          "name": "丽新发展",
+          "ratio": 0.13,
+          "code": "00488"
+        }
+      ]
+    },
+    {
+      "date": "2013年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SAMSUNG ELECTRONICS CO LTD",
+          "ratio": 6.18,
+          "code": "005930KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 4.91,
+          "code": "01988"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 3.83,
+          "code": "00939"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 3.61,
+          "code": "00941"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.21,
+          "code": "00883"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 2.88,
+          "code": "00386"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 2.75,
+          "code": "03618"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.54,
+          "code": "TSM"
+        },
+        {
+          "name": "KRUNG THAI BANK PUBLIC COMPANY LIMITED",
+          "ratio": 2.52,
+          "code": "KTBTB"
+        },
+        {
+          "name": "友达光电",
+          "ratio": 2.49,
+          "code": "AUO"
+        }
+      ]
+    },
+    {
+      "date": "2012年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SAMSUNG ELECTRONICS CO LTD",
+          "ratio": 6.12,
+          "code": "005930KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 4.27,
+          "code": "01988"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 3.8,
+          "code": "00941"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 3.6,
+          "code": "00939"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.46,
+          "code": "00883"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 2.69,
+          "code": "03618"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 2.65,
+          "code": "00386"
+        },
+        {
+          "name": "友达光电",
+          "ratio": 2.49,
+          "code": "AUO"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.43,
+          "code": "TSM"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 2.12,
+          "code": "00013"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 1.94,
+          "code": "TTM"
+        },
+        {
+          "name": "HYUNDAI MOTOR COMPANY",
+          "ratio": 1.88,
+          "code": "005380KS"
+        },
+        {
+          "name": "KRUNG THAI BANK PUBLIC COMPANY LIMITED",
+          "ratio": 1.81,
+          "code": "KTBTB"
+        },
+        {
+          "name": "国泰航空",
+          "ratio": 1.81,
+          "code": "00293"
+        },
+        {
+          "name": "中国太平",
+          "ratio": 1.78,
+          "code": "00966"
+        },
+        {
+          "name": "WOORI FINANCE HOLDINGS CO LTD",
+          "ratio": 1.76,
+          "code": "053000KS"
+        },
+        {
+          "name": "鑫苑置业",
+          "ratio": 1.76,
+          "code": "XIN"
+        },
+        {
+          "name": "合景泰富集团",
+          "ratio": 1.76,
+          "code": "01813"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 1.71,
+          "code": "00728"
+        },
+        {
+          "name": "TENAGA NASIONAL BERHAD",
+          "ratio": 1.68,
+          "code": "TNBMK"
+        },
+        {
+          "name": "会德丰",
+          "ratio": 1.67,
+          "code": "00020"
+        },
+        {
+          "name": "THANACHART CAPITAL PUBLIC COMPANY LIMITED",
+          "ratio": 1.66,
+          "code": "TCAPTB"
+        },
+        {
+          "name": "SAMSUNG LIFE INSURANCE CO LTD",
+          "ratio": 1.63,
+          "code": "032830KS"
+        },
+        {
+          "name": "PT INDOFOOD SUKSES MAKMUR TBK",
+          "ratio": 1.61,
+          "code": "INDFIJ"
+        },
+        {
+          "name": "日月光半导体",
+          "ratio": 1.6,
+          "code": "ASX"
+        },
+        {
+          "name": "STERLITE INDUSTRIES INDI-ADR",
+          "ratio": 1.59,
+          "code": "SLT"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 1.58,
+          "code": "IBN"
+        },
+        {
+          "name": "HYUNDAI MARINE & FIRE INSURANCE CO LTD",
+          "ratio": 1.53,
+          "code": "001450KS"
+        },
+        {
+          "name": "瑞年国际",
+          "ratio": 1.52,
+          "code": "02010"
+        },
+        {
+          "name": "LIG INSURANCE CO LTD",
+          "ratio": 1.49,
+          "code": "002550KS"
+        },
+        {
+          "name": "NOBLE GROUP LIMITED",
+          "ratio": 1.48,
+          "code": "NOBLSP"
+        },
+        {
+          "name": "LG DISPLAY CO LTD",
+          "ratio": 1.43,
+          "code": "034220KS"
+        },
+        {
+          "name": "中国铁建",
+          "ratio": 1.4,
+          "code": "01186"
+        },
+        {
+          "name": "HUVIS CORPORATION",
+          "ratio": 1.37,
+          "code": "079980KS"
+        },
+        {
+          "name": "KCC CORP",
+          "ratio": 1.37,
+          "code": "002380KS"
+        },
+        {
+          "name": "PT TELEKOMUNIKASI INDONESIA PERSERO TBK",
+          "ratio": 1.27,
+          "code": "TLKMIJ"
+        },
+        {
+          "name": "TELEKOM MALAYSIA BERHAD",
+          "ratio": 1.24,
+          "code": "TMK"
+        },
+        {
+          "name": "SK HOLDINGS CO LTD",
+          "ratio": 1.23,
+          "code": "003600KS"
+        },
+        {
+          "name": "ELECTRICITY GENERATING PUBLIC COMPANY LIMITED",
+          "ratio": 1.22,
+          "code": "EGCOTB"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 1.19,
+          "code": "02318"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 1.15,
+          "code": "03328"
+        },
+        {
+          "name": "BANGCHAK PETROLEUM PUBLIC COMPANY LIMITED",
+          "ratio": 1.15,
+          "code": "BCPTB"
+        },
+        {
+          "name": "SK TELECOM CO LTD",
+          "ratio": 1.14,
+          "code": "017670KS"
+        },
+        {
+          "name": "PT BANK MANDIRI (PERSERO) TBK",
+          "ratio": 1.14,
+          "code": "BMRIIJ"
+        },
+        {
+          "name": "信和置业",
+          "ratio": 1.11,
+          "code": "00083"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 1.1,
+          "code": "00998"
+        },
+        {
+          "name": "粤海投资",
+          "ratio": 1.06,
+          "code": "00270"
+        },
+        {
+          "name": "永亨银行",
+          "ratio": 1.03,
+          "code": "00302"
+        },
+        {
+          "name": "绿城中国",
+          "ratio": 1.01,
+          "code": "03900"
+        },
+        {
+          "name": "TPI POLENE PUBLIC COMPANY LIMITED",
+          "ratio": 0.94,
+          "code": "TPIPLTB"
+        },
+        {
+          "name": "FIRST RESOURCES LIMITED",
+          "ratio": 0.84,
+          "code": "FRSP"
+        },
+        {
+          "name": "中信股份",
+          "ratio": 0.84,
+          "code": "00267"
+        },
+        {
+          "name": "WILMAR INTERNATIONAL LTD",
+          "ratio": 0.67,
+          "code": "WILSP"
+        },
+        {
+          "name": "AIRASIA BERHAD",
+          "ratio": 0.61,
+          "code": "AIRAMK"
+        }
+      ]
+    },
+    {
+      "date": "2012年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SAMSUNG ELECTRONICS CO LTD",
+          "ratio": 5.44,
+          "code": "005930KS"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 3.77,
+          "code": "00941"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 3.42,
+          "code": "00883"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 3.04,
+          "code": "01988"
+        },
+        {
+          "name": "HYUNDAI MOBIS",
+          "ratio": 2.69,
+          "code": "012330KS"
+        },
+        {
+          "name": "台积电",
+          "ratio": 2.33,
+          "code": "TSM"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 2.28,
+          "code": "00386"
+        },
+        {
+          "name": "HYUNDAI MOTOR COMPANY",
+          "ratio": 2.18,
+          "code": "005380KS"
+        },
+        {
+          "name": "长江实业",
+          "ratio": 2.16,
+          "code": "00001"
+        },
+        {
+          "name": "和记黄埔",
+          "ratio": 2.05,
+          "code": "00013"
+        }
+      ]
+    },
+    {
+      "date": "2012年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三星电子",
+          "ratio": 4.93,
+          "code": "005930KS"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 3.76,
+          "code": "03968"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 3.57,
+          "code": "01988"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 2.8,
+          "code": "000660KS"
+        },
+        {
+          "name": "KOREAN AIR LINES CO LTD",
+          "ratio": 2.65,
+          "code": "003490KS"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 2.64,
+          "code": "00941"
+        },
+        {
+          "name": "联想集团",
+          "ratio": 2.6,
+          "code": "00992"
+        },
+        {
+          "name": "LG UPLUS CORP",
+          "ratio": 2.6,
+          "code": "032640KS"
+        },
+        {
+          "name": "中国人寿",
+          "ratio": 2.59,
+          "code": "02628"
+        },
+        {
+          "name": "中国太保",
+          "ratio": 2.59,
+          "code": "02601"
+        },
+        {
+          "name": "现代精工",
+          "ratio": 2.41,
+          "code": "012330KS"
+        },
+        {
+          "name": "中国海洋石油",
+          "ratio": 2.4,
+          "code": "00883"
+        },
+        {
+          "name": "中国石油化工股份",
+          "ratio": 2.26,
+          "code": "00386"
+        },
+        {
+          "name": "重庆农村商业银行",
+          "ratio": 2.15,
+          "code": "03618"
+        },
+        {
+          "name": "DAELIM INDUSTRIAL CO LTD",
+          "ratio": 2.12,
+          "code": "000210KS"
+        },
+        {
+          "name": "新世界发展",
+          "ratio": 2.05,
+          "code": "00017"
+        },
+        {
+          "name": "中国忠旺",
+          "ratio": 2.05,
+          "code": "01333"
+        },
+        {
+          "name": "HYUNDAI MOTOR COMPANY",
+          "ratio": 2.05,
+          "code": "005380KS"
+        },
+        {
+          "name": "中国石油股份",
+          "ratio": 1.98,
+          "code": "00857"
+        },
+        {
+          "name": "粤海投资",
+          "ratio": 1.93,
+          "code": "00270"
+        },
+        {
+          "name": "长江实业",
+          "ratio": 1.88,
+          "code": "00001"
+        },
+        {
+          "name": "新鸿基地产",
+          "ratio": 1.81,
+          "code": "00016"
+        },
+        {
+          "name": "STERLITE INDUSTRIES INDI-ADR",
+          "ratio": 1.53,
+          "code": "SLT"
+        },
+        {
+          "name": "KOREA ELECTRIC POWER CORPORATION (KEPCO)",
+          "ratio": 1.5,
+          "code": "015760KS"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 1.5,
+          "code": "02328"
+        },
+        {
+          "name": "中国电信",
+          "ratio": 1.46,
+          "code": "00728"
+        },
+        {
+          "name": "太古股份公司A",
+          "ratio": 1.4,
+          "code": "00019"
+        },
+        {
+          "name": "会德丰",
+          "ratio": 1.36,
+          "code": "00020"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 1.28,
+          "code": "IBN"
+        },
+        {
+          "name": "华润电力",
+          "ratio": 1.21,
+          "code": "00836"
+        },
+        {
+          "name": "WOORI FINANCE HOLDINGS CO LTD",
+          "ratio": 1.17,
+          "code": "053000KS"
+        },
+        {
+          "name": "药明康德",
+          "ratio": 1.14,
+          "code": "WX"
+        },
+        {
+          "name": "交通银行",
+          "ratio": 1.11,
+          "code": "03328"
+        },
+        {
+          "name": "中国铁建",
+          "ratio": 1.11,
+          "code": "01186"
+        },
+        {
+          "name": "恒生银行",
+          "ratio": 1.1,
+          "code": "00011"
+        },
+        {
+          "name": "大唐发电",
+          "ratio": 1.05,
+          "code": "00991"
+        },
+        {
+          "name": "SK INNOVATION CO LTD",
+          "ratio": 1.05,
+          "code": "096770KS"
+        },
+        {
+          "name": "KOREA EXCHANGE BANK",
+          "ratio": 1.05,
+          "code": "004940KS"
+        },
+        {
+          "name": "东风集团股份",
+          "ratio": 1.03,
+          "code": "00489"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 1.03,
+          "code": "00998"
+        },
+        {
+          "name": "LG DISPLAY CO LTD",
+          "ratio": 1.0,
+          "code": "034220KS"
+        },
+        {
+          "name": "DGB FINANCIAL GROUP INC",
+          "ratio": 0.97,
+          "code": "139130KS"
+        },
+        {
+          "name": "SK TELECOM CO LTD",
+          "ratio": 0.95,
+          "code": "017670KS"
+        },
+        {
+          "name": "中国建材",
+          "ratio": 0.93,
+          "code": "03323"
+        },
+        {
+          "name": "SK HOLDINGS CO LTD",
+          "ratio": 0.93,
+          "code": "003600KS"
+        },
+        {
+          "name": "HANA FINANCIAL GROUP INC",
+          "ratio": 0.89,
+          "code": "086790KS"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 0.88,
+          "code": "TTM"
+        },
+        {
+          "name": "国泰航空",
+          "ratio": 0.86,
+          "code": "00293"
+        },
+        {
+          "name": "HANWHA CORPORATION",
+          "ratio": 0.83,
+          "code": "000880KS"
+        },
+        {
+          "name": "WILMAR INTERNATIONAL LTD",
+          "ratio": 0.77,
+          "code": "WILSP"
+        },
+        {
+          "name": "东方海外国际",
+          "ratio": 0.75,
+          "code": "00316"
+        },
+        {
+          "name": "协鑫科技",
+          "ratio": 0.33,
+          "code": "03800"
+        }
+      ]
+    },
+    {
+      "date": "2012年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三星电子",
+          "ratio": 4.76,
+          "code": "005930KS"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 3.71,
+          "code": "03968"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 3.28,
+          "code": "01988"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 3.12,
+          "code": "000660KS"
+        },
+        {
+          "name": "SAMSUNG SDI CO LTD",
+          "ratio": 2.92,
+          "code": "006400KS"
+        },
+        {
+          "name": "LG UPLUS CORP",
+          "ratio": 2.9,
+          "code": "032640KS"
+        },
+        {
+          "name": "DAELIM INDUSTRIAL CO LTD",
+          "ratio": 2.61,
+          "code": "000210KS"
+        },
+        {
+          "name": "联想集团",
+          "ratio": 2.5,
+          "code": "00992"
+        },
+        {
+          "name": "KOREAN AIR LINES CO LTD",
+          "ratio": 2.4,
+          "code": "003490KS"
+        },
+        {
+          "name": "中国移动",
+          "ratio": 2.39,
+          "code": "00941"
+        }
+      ]
+    },
+    {
+      "date": "2011年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三星电子",
+          "ratio": 4.09,
+          "code": "005930KS"
+        },
+        {
+          "name": "招商银行",
+          "ratio": 3.86,
+          "code": "03968"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 3.58,
+          "code": "01299"
+        },
+        {
+          "name": "百丽国际",
+          "ratio": 3.33,
+          "code": "01880"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 3.31,
+          "code": "01988"
+        },
+        {
+          "name": "东风集团股份",
+          "ratio": 3.27,
+          "code": "00489"
+        },
+        {
+          "name": "LG UPLUS CORP",
+          "ratio": 3.27,
+          "code": "032640KS"
+        },
+        {
+          "name": "青岛啤酒股份",
+          "ratio": 2.96,
+          "code": "00168"
+        },
+        {
+          "name": "SAMSUNG SDI CO LTD",
+          "ratio": 2.95,
+          "code": "006400KS"
+        },
+        {
+          "name": "三一国际",
+          "ratio": 2.59,
+          "code": "00631"
+        },
+        {
+          "name": "NCSOFT CORPORATION",
+          "ratio": 2.55,
+          "code": "036570KS"
+        },
+        {
+          "name": "韩泰轮胎有限公司",
+          "ratio": 2.5,
+          "code": "000240KS"
+        },
+        {
+          "name": "DOOSAN INFRACORE CO LTD",
+          "ratio": 2.47,
+          "code": "042670KS"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 2.43,
+          "code": "000660KS"
+        },
+        {
+          "name": "现代精工",
+          "ratio": 2.42,
+          "code": "012330KS"
+        },
+        {
+          "name": "中国人寿",
+          "ratio": 2.36,
+          "code": "02628"
+        },
+        {
+          "name": "CHEIL INDUSTRIES INC",
+          "ratio": 2.23,
+          "code": "001300KS"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 2.21,
+          "code": "01088"
+        },
+        {
+          "name": "华润啤酒",
+          "ratio": 2.18,
+          "code": "00291"
+        },
+        {
+          "name": "中国太保",
+          "ratio": 2.17,
+          "code": "02601"
+        },
+        {
+          "name": "KOREAN AIR LINES CO LTD",
+          "ratio": 2.16,
+          "code": "003490KS"
+        },
+        {
+          "name": "中国平安",
+          "ratio": 2.1,
+          "code": "02318"
+        },
+        {
+          "name": "新奥能源",
+          "ratio": 2.04,
+          "code": "02688"
+        },
+        {
+          "name": "DAELIM INDUSTRIAL CO LTD",
+          "ratio": 1.99,
+          "code": "000210KS"
+        },
+        {
+          "name": "HYUNDAI MOTOR COMPANY",
+          "ratio": 1.77,
+          "code": "005380KS"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 1.73,
+          "code": "01928"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 1.72,
+          "code": "02328"
+        },
+        {
+          "name": "LS INDUSTRIAL SYSTEMS CO LTD",
+          "ratio": 1.65,
+          "code": "010120KS"
+        },
+        {
+          "name": "LG CHEM LTD",
+          "ratio": 1.58,
+          "code": "051910KS"
+        },
+        {
+          "name": "KOREA ELECTRIC POWER CORPORATION",
+          "ratio": 1.41,
+          "code": "015760KS"
+        },
+        {
+          "name": "S-OIL CORPORATION",
+          "ratio": 1.33,
+          "code": "010950KS"
+        },
+        {
+          "name": "SAMSUNG C&T CORPORATION",
+          "ratio": 1.13,
+          "code": "000830KS"
+        },
+        {
+          "name": "HYUNDAI DEPARTMENT STORE CO LTD",
+          "ratio": 1.08,
+          "code": "069960KS"
+        },
+        {
+          "name": "SK INNOVATION CO LTD",
+          "ratio": 1.02,
+          "code": "096770KS"
+        },
+        {
+          "name": "HANWHA CHEMICAL CORPORATION",
+          "ratio": 0.95,
+          "code": "009830KS"
+        },
+        {
+          "name": "永利澳门",
+          "ratio": 0.8,
+          "code": "01128"
+        }
+      ]
+    },
+    {
+      "date": "2011年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "利福国际",
+          "ratio": 3.49,
+          "code": "01212"
+        },
+        {
+          "name": "百度",
+          "ratio": 3.32,
+          "code": "BIDU"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 3.2,
+          "code": "01299"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 2.97,
+          "code": "01088"
+        },
+        {
+          "name": "昆仑能源",
+          "ratio": 2.86,
+          "code": "00135"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 2.7,
+          "code": "02328"
+        },
+        {
+          "name": "现代精工",
+          "ratio": 2.7,
+          "code": "012330KS"
+        },
+        {
+          "name": "新浪",
+          "ratio": 2.67,
+          "code": "SINA"
+        },
+        {
+          "name": "HYUNDAI DEPARTMENT STORE CO LTD",
+          "ratio": 2.66,
+          "code": "069960KS"
+        },
+        {
+          "name": "KIA MOTORS CORPORATION",
+          "ratio": 2.65,
+          "code": "000270KS"
+        }
+      ]
+    },
+    {
+      "date": "2011年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "澳博控股",
+          "ratio": 2.98,
+          "code": "00880"
+        },
+        {
+          "name": "百度",
+          "ratio": 2.94,
+          "code": "BIDU"
+        },
+        {
+          "name": "SAMSUNG SECURITIES CO LTD",
+          "ratio": 2.8,
+          "code": "016360KS"
+        },
+        {
+          "name": "新浪",
+          "ratio": 2.62,
+          "code": "SINA"
+        },
+        {
+          "name": "DONGBU INSURANCE CO LTD",
+          "ratio": 2.62,
+          "code": "005830KS"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 2.4,
+          "code": "01088"
+        },
+        {
+          "name": "昆仑能源",
+          "ratio": 2.38,
+          "code": "00135"
+        },
+        {
+          "name": "东风集团股份",
+          "ratio": 2.38,
+          "code": "00489"
+        },
+        {
+          "name": "中国联通",
+          "ratio": 2.37,
+          "code": "00762"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 2.36,
+          "code": "TTM"
+        },
+        {
+          "name": "SAMSUNG CARD CO LTD",
+          "ratio": 2.27,
+          "code": "029780KS"
+        },
+        {
+          "name": "金沙中国有限公司",
+          "ratio": 2.27,
+          "code": "01928"
+        },
+        {
+          "name": "DONGKUK STEEL MILL CO LTD",
+          "ratio": 2.1,
+          "code": "001230KS"
+        },
+        {
+          "name": "HYUNDAI DEPARTMENT STORE CO LTD",
+          "ratio": 2.05,
+          "code": "069960KS"
+        },
+        {
+          "name": "DAELIM INDUSTRIAL CO LTD",
+          "ratio": 2.02,
+          "code": "000210KS"
+        },
+        {
+          "name": "CHEIL INDUSTRIES INC",
+          "ratio": 2.01,
+          "code": "001300KS"
+        },
+        {
+          "name": "SAMSUNG SDI CO LTD",
+          "ratio": 1.93,
+          "code": "006400KS"
+        },
+        {
+          "name": "兖矿能源",
+          "ratio": 1.92,
+          "code": "01171"
+        },
+        {
+          "name": "OCI CO LTD",
+          "ratio": 1.9,
+          "code": "010060KS"
+        },
+        {
+          "name": "恒安国际",
+          "ratio": 1.88,
+          "code": "01044"
+        },
+        {
+          "name": "现代汽车",
+          "ratio": 1.86,
+          "code": "005380KS"
+        },
+        {
+          "name": "中国财险",
+          "ratio": 1.86,
+          "code": "02328"
+        },
+        {
+          "name": "雨润食品",
+          "ratio": 1.78,
+          "code": "01068"
+        },
+        {
+          "name": "银泰商业",
+          "ratio": 1.78,
+          "code": "01833"
+        },
+        {
+          "name": "中远海运港口",
+          "ratio": 1.77,
+          "code": "01199"
+        },
+        {
+          "name": "友邦保险",
+          "ratio": 1.74,
+          "code": "01299"
+        },
+        {
+          "name": "HYUNDAI HEAVY INDUSTRIES CO LTD",
+          "ratio": 1.74,
+          "code": "009540KS"
+        },
+        {
+          "name": "LG CHEM LTD",
+          "ratio": 1.73,
+          "code": "051910KS"
+        },
+        {
+          "name": "利福国际",
+          "ratio": 1.71,
+          "code": "01212"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 1.71,
+          "code": "00700"
+        },
+        {
+          "name": "金鹰商贸集团",
+          "ratio": 1.7,
+          "code": "03308"
+        },
+        {
+          "name": "KANGWON LAND INC",
+          "ratio": 1.69,
+          "code": "035250KS"
+        },
+        {
+          "name": "物美商业",
+          "ratio": 1.67,
+          "code": "01025"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 1.66,
+          "code": "IBN"
+        },
+        {
+          "name": "永利澳门",
+          "ratio": 1.64,
+          "code": "01128"
+        },
+        {
+          "name": "KOREA ZINC CO LTD",
+          "ratio": 1.61,
+          "code": "010130KS"
+        },
+        {
+          "name": "中信股份",
+          "ratio": 1.57,
+          "code": "00267"
+        },
+        {
+          "name": "GS HOLDINGS",
+          "ratio": 1.54,
+          "code": "078930KS"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 1.48,
+          "code": "000660KS"
+        },
+        {
+          "name": "潍柴动力",
+          "ratio": 1.47,
+          "code": "02338"
+        },
+        {
+          "name": "DAEWOO SHIPBUILDING & MARINE ENGINEERING CO LTD",
+          "ratio": 1.42,
+          "code": "042660KS"
+        },
+        {
+          "name": "HANJIN HEAVY INDUSTRIES & CONSTRUCTION CO LTD",
+          "ratio": 1.41,
+          "code": "097230KS"
+        },
+        {
+          "name": "AMOREPACIFIC CORP",
+          "ratio": 1.4,
+          "code": "090430KS"
+        },
+        {
+          "name": "携程",
+          "ratio": 1.36,
+          "code": "TCOM"
+        },
+        {
+          "name": "东方海外国际",
+          "ratio": 1.35,
+          "code": "00316"
+        },
+        {
+          "name": "S-OIL CORP",
+          "ratio": 1.3,
+          "code": "010950KS"
+        },
+        {
+          "name": "KIA MOTORS CORP",
+          "ratio": 1.14,
+          "code": "000270KS"
+        },
+        {
+          "name": "SK HOLDINGS CO LTD",
+          "ratio": 1.09,
+          "code": "003600KS"
+        },
+        {
+          "name": "希慎兴业",
+          "ratio": 1.04,
+          "code": "00014"
+        },
+        {
+          "name": "韩泰轮胎有限公司",
+          "ratio": 0.9,
+          "code": "000240KS"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 0.49,
+          "code": "00763"
+        },
+        {
+          "name": "SK INNOVATION CO LTD",
+          "ratio": 0.39,
+          "code": "096770KS"
+        }
+      ]
+    },
+    {
+      "date": "2011年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "百度",
+          "ratio": 3.36,
+          "code": "BIDU"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 3.24,
+          "code": "IBN"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 3.02,
+          "code": "00763"
+        },
+        {
+          "name": "HYUNDAI HEAVY INDUSTRIES CO LTD",
+          "ratio": 2.88,
+          "code": "009540KS"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 2.82,
+          "code": "TTM"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 2.78,
+          "code": "000660KS"
+        },
+        {
+          "name": "HDFC银行",
+          "ratio": 2.76,
+          "code": "HDB"
+        },
+        {
+          "name": "中海油田服务",
+          "ratio": 2.76,
+          "code": "02883"
+        },
+        {
+          "name": "LARSEN & TOUBRO LTD",
+          "ratio": 2.72,
+          "code": "LTODLI"
+        },
+        {
+          "name": "SAMSUNG SECURITIES CO LTD",
+          "ratio": 2.69,
+          "code": "016360KS"
+        }
+      ]
+    },
+    {
+      "date": "2010年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "建设银行",
+          "ratio": 4.46,
+          "code": "00939"
+        },
+        {
+          "name": "谭木匠",
+          "ratio": 4.05,
+          "code": "00837"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 3.23,
+          "code": "000660KS"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 3.21,
+          "code": "02319"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 3.16,
+          "code": "00700"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 2.88,
+          "code": "IBN"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 2.87,
+          "code": "01688"
+        },
+        {
+          "name": "LARSEN & TOUBRO LTD",
+          "ratio": 2.84,
+          "code": "LTODLI"
+        },
+        {
+          "name": "KOREAN AIR LINES CO LTD",
+          "ratio": 2.83,
+          "code": "003490KS"
+        },
+        {
+          "name": "HYUNDAI HEAVY INDUSTRIES CO LTD",
+          "ratio": 2.78,
+          "code": "009540KS"
+        },
+        {
+          "name": "STERLITE INDUSTRIES INDI-ADR",
+          "ratio": 2.65,
+          "code": "SLT"
+        },
+        {
+          "name": "SAMSUNG SDI CO LTD",
+          "ratio": 2.63,
+          "code": "006400KS"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 2.63,
+          "code": "01099"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 2.61,
+          "code": "TTM"
+        },
+        {
+          "name": "OCI CO LTD",
+          "ratio": 2.58,
+          "code": "010060KS"
+        },
+        {
+          "name": "SAMSUNG ELECTRO-MECHANICS CO LTD",
+          "ratio": 2.53,
+          "code": "009150KS"
+        },
+        {
+          "name": "民生银行",
+          "ratio": 2.52,
+          "code": "01988"
+        },
+        {
+          "name": "HDFC银行",
+          "ratio": 2.38,
+          "code": "HDB"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 2.23,
+          "code": "01088"
+        },
+        {
+          "name": "HYUNDAI DEVELOPMENT CO",
+          "ratio": 2.13,
+          "code": "012630KS"
+        },
+        {
+          "name": "KIA MOTORS CORP",
+          "ratio": 2.06,
+          "code": "000270KS"
+        },
+        {
+          "name": "LS CORP",
+          "ratio": 2.0,
+          "code": "006260KS"
+        },
+        {
+          "name": "好孩子国际",
+          "ratio": 1.92,
+          "code": "01086"
+        },
+        {
+          "name": "长江实业",
+          "ratio": 1.92,
+          "code": "00001"
+        },
+        {
+          "name": "中国粮油控股",
+          "ratio": 1.89,
+          "code": "00606"
+        },
+        {
+          "name": "现代精工",
+          "ratio": 1.87,
+          "code": "012330KS"
+        },
+        {
+          "name": "百丽国际",
+          "ratio": 1.8,
+          "code": "01880"
+        },
+        {
+          "name": "BUSAN BANK",
+          "ratio": 1.8,
+          "code": "005280KS"
+        },
+        {
+          "name": "HANWHA CHEMICAL CORP",
+          "ratio": 1.75,
+          "code": "009830KS"
+        },
+        {
+          "name": "RELIANCE INDUSTRIES LTD",
+          "ratio": 1.69,
+          "code": "RIGDLI"
+        },
+        {
+          "name": "中国旺旺",
+          "ratio": 1.62,
+          "code": "00151"
+        },
+        {
+          "name": "中兴通讯",
+          "ratio": 1.41,
+          "code": "00763"
+        },
+        {
+          "name": "KANGWON LAND INC",
+          "ratio": 1.4,
+          "code": "035250KS"
+        },
+        {
+          "name": "华地国际控股",
+          "ratio": 1.31,
+          "code": "01700"
+        },
+        {
+          "name": "SAMSUNG TECHWIN CO LTD",
+          "ratio": 1.3,
+          "code": "012450KS"
+        },
+        {
+          "name": "李宁",
+          "ratio": 1.29,
+          "code": "02331"
+        },
+        {
+          "name": "东方电气",
+          "ratio": 1.28,
+          "code": "01072"
+        },
+        {
+          "name": "KCC CORP",
+          "ratio": 1.24,
+          "code": "002380KS"
+        },
+        {
+          "name": "上海电气",
+          "ratio": 0.92,
+          "code": "02727"
+        },
+        {
+          "name": "世茂集团",
+          "ratio": 0.8,
+          "code": "00813"
+        },
+        {
+          "name": "NCSOFT CORP",
+          "ratio": 0.78,
+          "code": "036570KS"
+        },
+        {
+          "name": "四环医药",
+          "ratio": 0.57,
+          "code": "00460"
+        },
+        {
+          "name": "太平洋网络",
+          "ratio": 0.42,
+          "code": "00543"
+        },
+        {
+          "name": "宝国国际",
+          "ratio": 0.39,
+          "code": "00589"
+        }
+      ]
+    },
+    {
+      "date": "2010年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "RELIANCE INDUSTRIES LTD",
+          "ratio": 4.15,
+          "code": "RIGDLI"
+        },
+        {
+          "name": "中国神华",
+          "ratio": 3.85,
+          "code": "01088"
+        },
+        {
+          "name": "谭木匠",
+          "ratio": 3.09,
+          "code": "00837"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 2.62,
+          "code": "02319"
+        },
+        {
+          "name": "李宁",
+          "ratio": 2.62,
+          "code": "02331"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 2.55,
+          "code": "IBN"
+        },
+        {
+          "name": "DOOSAN INFRACORE CO LTD",
+          "ratio": 2.44,
+          "code": "42670KS"
+        },
+        {
+          "name": "中国粮油控股",
+          "ratio": 2.22,
+          "code": "00606"
+        },
+        {
+          "name": "阿里巴巴",
+          "ratio": 2.18,
+          "code": "01688"
+        },
+        {
+          "name": "电能实业",
+          "ratio": 2.12,
+          "code": "00006"
+        }
+      ]
+    },
+    {
+      "date": "2010年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "RELIANCE INDUSTRIES LTD",
+          "ratio": 5.12,
+          "code": "RIGDLI"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 4.76,
+          "code": "005930KS"
+        },
+        {
+          "name": "印孚瑟斯技术公司",
+          "ratio": 3.73,
+          "code": "INFY"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 3.26,
+          "code": "IBN"
+        },
+        {
+          "name": "KB FINANCIAL GROUP INC",
+          "ratio": 3.01,
+          "code": "105560KS"
+        },
+        {
+          "name": "SAMSUNG SDI CO LTD",
+          "ratio": 2.43,
+          "code": "006400KS"
+        },
+        {
+          "name": "如瑞迪博士",
+          "ratio": 2.39,
+          "code": "RDY"
+        },
+        {
+          "name": "LG CHEM LTD",
+          "ratio": 2.18,
+          "code": "051910KS"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 2.03,
+          "code": "TTM"
+        },
+        {
+          "name": "SAMSUNG TECHWIN CO LTD",
+          "ratio": 1.86,
+          "code": "012450KS"
+        },
+        {
+          "name": "LG电子",
+          "ratio": 1.82,
+          "code": "066570KS"
+        },
+        {
+          "name": "BUSAN BANK",
+          "ratio": 1.76,
+          "code": "005280KS"
+        },
+        {
+          "name": "STERLITE INDUSTRIES INDI-ADR",
+          "ratio": 1.68,
+          "code": "SLT"
+        },
+        {
+          "name": "现代汽车",
+          "ratio": 1.65,
+          "code": "005380KS"
+        },
+        {
+          "name": "AMOREPACIFIC CORP",
+          "ratio": 1.65,
+          "code": "090430KS"
+        },
+        {
+          "name": "SK ENERGY CO LTD",
+          "ratio": 1.55,
+          "code": "096770KS"
+        },
+        {
+          "name": "LARSEN & TOUBRO LTD",
+          "ratio": 1.42,
+          "code": "LTODLI"
+        },
+        {
+          "name": "中信银行",
+          "ratio": 1.38,
+          "code": "00998"
+        },
+        {
+          "name": "SAMSUNG HEAVY IND CO LTD",
+          "ratio": 1.36,
+          "code": "010140KS"
+        },
+        {
+          "name": "KT CORP",
+          "ratio": 1.31,
+          "code": "030200KS"
+        },
+        {
+          "name": "DOOSAN INFRACORE CO LTD",
+          "ratio": 1.25,
+          "code": "042670KS"
+        },
+        {
+          "name": "中国粮油控股",
+          "ratio": 1.15,
+          "code": "00606"
+        },
+        {
+          "name": "NHN CORP",
+          "ratio": 1.13,
+          "code": "035420KS"
+        },
+        {
+          "name": "现代精工",
+          "ratio": 1.09,
+          "code": "012330KS"
+        },
+        {
+          "name": "GLOVIS CO LTD",
+          "ratio": 0.95,
+          "code": "086280KS"
+        },
+        {
+          "name": "CHEIL INDUSTRIES INC",
+          "ratio": 0.91,
+          "code": "001300KS"
+        },
+        {
+          "name": "KOREAN AIR LINES CO LTD",
+          "ratio": 0.87,
+          "code": "003490KS"
+        },
+        {
+          "name": "SAMSUNG ELECTRO-MECHANICS CO LTD",
+          "ratio": 0.82,
+          "code": "009150KS"
+        },
+        {
+          "name": "HYNIX SEMICONDUCTOR INC",
+          "ratio": 0.81,
+          "code": "000660KS"
+        },
+        {
+          "name": "中国南方航空股份",
+          "ratio": 0.71,
+          "code": "01055"
+        },
+        {
+          "name": "神冠控股",
+          "ratio": 0.64,
+          "code": "00829"
+        },
+        {
+          "name": "国药控股",
+          "ratio": 0.63,
+          "code": "01099"
+        },
+        {
+          "name": "中化化肥",
+          "ratio": 0.6,
+          "code": "00297"
+        },
+        {
+          "name": "KOREA ZINC CO LTD",
+          "ratio": 0.58,
+          "code": "010130KS"
+        },
+        {
+          "name": "谭木匠",
+          "ratio": 0.57,
+          "code": "00837"
+        },
+        {
+          "name": "蒙牛乳业",
+          "ratio": 0.33,
+          "code": "02319"
+        },
+        {
+          "name": "中国重汽",
+          "ratio": 0.32,
+          "code": "03808"
+        },
+        {
+          "name": "中煤能源",
+          "ratio": 0.29,
+          "code": "01898"
+        },
+        {
+          "name": "昆明机床",
+          "ratio": 0.07,
+          "code": "00300"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 0.04,
+          "code": "00700"
+        },
+        {
+          "name": "宝国国际",
+          "ratio": 0.03,
+          "code": "00589"
+        }
+      ]
+    },
+    {
+      "date": "2010年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "三星电子",
+          "ratio": 2.9,
+          "code": "005930KS"
+        },
+        {
+          "name": "RELIANCE INDUSTRIES LTD",
+          "ratio": 2.43,
+          "code": "RIGDLI"
+        },
+        {
+          "name": "KB FINANCIAL GROUP INC",
+          "ratio": 1.99,
+          "code": "105560KS"
+        },
+        {
+          "name": "建设银行",
+          "ratio": 1.88,
+          "code": "00939"
+        },
+        {
+          "name": "印度工业信贷投资银行",
+          "ratio": 1.47,
+          "code": "IBN"
+        },
+        {
+          "name": "SAMSUNG HEAVY IND CO LTD",
+          "ratio": 1.47,
+          "code": "010140KS"
+        },
+        {
+          "name": "GS ENGINEERING & CONSTRUCTION CORP",
+          "ratio": 1.38,
+          "code": "006360KS"
+        },
+        {
+          "name": "印孚瑟斯技术公司",
+          "ratio": 1.35,
+          "code": "INFY"
+        },
+        {
+          "name": "首钢资源",
+          "ratio": 1.31,
+          "code": "00639"
+        },
+        {
+          "name": "骏威汽车",
+          "ratio": 1.22,
+          "code": "00203"
+        }
+      ]
+    }
+  ]
+}

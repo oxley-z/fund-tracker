@@ -1,0 +1,457 @@
+{
+  "_v": 2,
+  "probed_min_year": 2023,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "ASMPT",
+          "ratio": 9.31,
+          "code": "00522"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 8.4,
+          "code": "005930"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 7.69,
+          "code": "000660"
+        },
+        {
+          "name": "台积电",
+          "ratio": 7.14,
+          "code": "TSM"
+        },
+        {
+          "name": "长鑫科技",
+          "ratio": 6.85,
+          "code": "688825"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 5.96,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 5.47,
+          "code": "GOOGL"
+        },
+        {
+          "name": "希捷科技",
+          "ratio": 5.23,
+          "code": "STX"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 5.1,
+          "code": "WDC"
+        },
+        {
+          "name": "Coherent Corp",
+          "ratio": 5.05,
+          "code": "COHR"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "ASMPT",
+          "ratio": 5.62,
+          "code": "00522"
+        },
+        {
+          "name": "兆易创新",
+          "ratio": 5.51,
+          "code": "603986"
+        },
+        {
+          "name": "闪迪",
+          "ratio": 5.04,
+          "code": "SNDK"
+        },
+        {
+          "name": "生益科技",
+          "ratio": 4.7,
+          "code": "600183"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 4.62,
+          "code": "000660"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 4.58,
+          "code": "005930"
+        },
+        {
+          "name": "KIOXIA",
+          "ratio": 4.58,
+          "code": "285A"
+        },
+        {
+          "name": "美光科技",
+          "ratio": 4.31,
+          "code": "MU"
+        },
+        {
+          "name": "希捷科技",
+          "ratio": 4.28,
+          "code": "STX"
+        },
+        {
+          "name": "西部数据",
+          "ratio": 4.22,
+          "code": "WDC"
+        },
+        {
+          "name": "联想集团",
+          "ratio": 3.8,
+          "code": "00992"
+        },
+        {
+          "name": "中芯国际",
+          "ratio": 3.79,
+          "code": "00981"
+        },
+        {
+          "name": "建滔积层板",
+          "ratio": 3.74,
+          "code": "01888"
+        },
+        {
+          "name": "美团-W",
+          "ratio": 3.55,
+          "code": "03690"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 3.5,
+          "code": "09988"
+        },
+        {
+          "name": "建滔集团",
+          "ratio": 3.33,
+          "code": "00148"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 3.33,
+          "code": "01024"
+        },
+        {
+          "name": "东岳集团",
+          "ratio": 3.24,
+          "code": "00189"
+        },
+        {
+          "name": "网易云音乐",
+          "ratio": 3.15,
+          "code": "09899"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 2.69,
+          "code": "00700"
+        },
+        {
+          "name": "长飞光纤光缆",
+          "ratio": 2.41,
+          "code": "06869"
+        },
+        {
+          "name": "剑桥科技",
+          "ratio": 1.71,
+          "code": "06166"
+        },
+        {
+          "name": "汇聚科技",
+          "ratio": 1.2,
+          "code": "01729"
+        },
+        {
+          "name": "森松国际",
+          "ratio": 1.19,
+          "code": "02155"
+        },
+        {
+          "name": "中国建材",
+          "ratio": 1.01,
+          "code": "03323"
+        },
+        {
+          "name": "金界控股",
+          "ratio": 0.85,
+          "code": "03918"
+        },
+        {
+          "name": "网易",
+          "ratio": 0.76,
+          "code": "09999"
+        },
+        {
+          "name": "华虹宏力",
+          "ratio": 0.51,
+          "code": "01347"
+        },
+        {
+          "name": "大族数控",
+          "ratio": 0.2,
+          "code": "03200"
+        },
+        {
+          "name": "长光辰芯",
+          "ratio": 0.19,
+          "code": "03277"
+        },
+        {
+          "name": "舜宇光学科技",
+          "ratio": 0.15,
+          "code": "02382"
+        },
+        {
+          "name": "星源材质",
+          "ratio": 0.13,
+          "code": "06067"
+        },
+        {
+          "name": "壁仞科技",
+          "ratio": 0.1,
+          "code": "06082"
+        },
+        {
+          "name": "传音控股",
+          "ratio": 0.09,
+          "code": "688036"
+        },
+        {
+          "name": "思格新能",
+          "ratio": 0.06,
+          "code": "06656"
+        },
+        {
+          "name": "天辰生物-B",
+          "ratio": 0.04,
+          "code": "01779"
+        },
+        {
+          "name": "芯碁微装",
+          "ratio": 0.04,
+          "code": "09630"
+        },
+        {
+          "name": "剂泰科技-P",
+          "ratio": 0.03,
+          "code": "07666"
+        },
+        {
+          "name": "拓璞数控",
+          "ratio": 0.02,
+          "code": "07688"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 10.06,
+          "code": "TSM"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.8,
+          "code": "NVDA"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 8.56,
+          "code": "GOOGL"
+        },
+        {
+          "name": "网易云音乐",
+          "ratio": 8.17,
+          "code": "09899"
+        },
+        {
+          "name": "超威半导体",
+          "ratio": 7.4,
+          "code": "AMD"
+        },
+        {
+          "name": "ASMPT",
+          "ratio": 6.29,
+          "code": "00522"
+        },
+        {
+          "name": "SK海力士",
+          "ratio": 4.11,
+          "code": "000660"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 3.66,
+          "code": "INTC"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 3.58,
+          "code": "ASML"
+        },
+        {
+          "name": "三星电子",
+          "ratio": 3.33,
+          "code": "005930"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "台积电",
+          "ratio": 9.34,
+          "code": "TSM"
+        },
+        {
+          "name": "谷歌-A",
+          "ratio": 9.18,
+          "code": "GOOGL"
+        },
+        {
+          "name": "博通",
+          "ratio": 9.17,
+          "code": "AVGO"
+        },
+        {
+          "name": "英伟达",
+          "ratio": 9.16,
+          "code": "NVDA"
+        },
+        {
+          "name": "网易云音乐",
+          "ratio": 8.87,
+          "code": "09899"
+        },
+        {
+          "name": "腾讯控股",
+          "ratio": 8.43,
+          "code": "00700"
+        },
+        {
+          "name": "阿里巴巴-W",
+          "ratio": 7.78,
+          "code": "09988"
+        },
+        {
+          "name": "中际旭创",
+          "ratio": 5.52,
+          "code": "300308"
+        },
+        {
+          "name": "亚翔集成",
+          "ratio": 5.14,
+          "code": "603929"
+        },
+        {
+          "name": "快手-W",
+          "ratio": 4.94,
+          "code": "01024"
+        },
+        {
+          "name": "拼多多",
+          "ratio": 3.61,
+          "code": "PDD"
+        },
+        {
+          "name": "玉柴国际",
+          "ratio": 1.76,
+          "code": "CYD"
+        },
+        {
+          "name": "Bloom Energy Corp-A",
+          "ratio": 1.23,
+          "code": "BE"
+        },
+        {
+          "name": "拉姆研究",
+          "ratio": 1.21,
+          "code": "LRCX"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 1.13,
+          "code": "ASML"
+        },
+        {
+          "name": "Onto Innovation Inc",
+          "ratio": 1.12,
+          "code": "ONTO"
+        },
+        {
+          "name": "英特尔",
+          "ratio": 1.04,
+          "code": "INTC"
+        },
+        {
+          "name": "金界控股",
+          "ratio": 0.63,
+          "code": "03918"
+        },
+        {
+          "name": "创新实业",
+          "ratio": 0.58,
+          "code": "02788"
+        },
+        {
+          "name": "紫金黄金国际",
+          "ratio": 0.57,
+          "code": "02259"
+        },
+        {
+          "name": "顺丰同城",
+          "ratio": 0.5,
+          "code": "09699"
+        },
+        {
+          "name": "亚德诺",
+          "ratio": 0.38,
+          "code": "ADI"
+        },
+        {
+          "name": "壁仞科技",
+          "ratio": 0.32,
+          "code": "06082"
+        },
+        {
+          "name": "英矽智能",
+          "ratio": 0.19,
+          "code": "03696"
+        },
+        {
+          "name": "劲方医药-B",
+          "ratio": 0.11,
+          "code": "02595"
+        },
+        {
+          "name": "乐舒适",
+          "ratio": 0.09,
+          "code": "02698"
+        },
+        {
+          "name": "林清轩",
+          "ratio": 0.01,
+          "code": "02657"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8602 @@
+{
+  "_v": 2,
+  "probed_min_year": 2016,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "ASML HOLDING NV",
+          "ratio": 5.18,
+          "code": "ASML"
+        },
+        {
+          "name": "BANCO SANTANDER SA",
+          "ratio": 2.98,
+          "code": "SAN"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.9,
+          "code": "SHEL"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 2.83,
+          "code": "NESN"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.73,
+          "code": "ALV"
+        },
+        {
+          "name": "ROCHE HOLDING AG",
+          "ratio": 2.66,
+          "code": "ROP"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 2.22,
+          "code": "SAF"
+        },
+        {
+          "name": "ING GROEP NV",
+          "ratio": 2.06,
+          "code": "INGA"
+        },
+        {
+          "name": "UNICREDIT SPA",
+          "ratio": 1.97,
+          "code": "UCG"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 1.88,
+          "code": "ENGI"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "ASML HOLDING NV",
+          "ratio": 6.26,
+          "code": "ASML"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 3.18,
+          "code": "NESN"
+        },
+        {
+          "name": "BANCO SANTANDER SA",
+          "ratio": 2.9,
+          "code": "SAN"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.63,
+          "code": "ALV"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 2.43,
+          "code": "SAF"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.26,
+          "code": "SHEL"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 2.08,
+          "code": "CCH"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.84,
+          "code": "RIO"
+        },
+        {
+          "name": "UNICREDIT SPA",
+          "ratio": 1.82,
+          "code": "UCG"
+        },
+        {
+          "name": "ING GROEP NV",
+          "ratio": 1.79,
+          "code": "INGA"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 1.76,
+          "code": "SAN"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.73,
+          "code": "AI"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 1.72,
+          "code": "RR."
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 1.68,
+          "code": "ENGI"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.64,
+          "code": "GSK"
+        },
+        {
+          "name": "Siemens Energy AG",
+          "ratio": 1.63,
+          "code": "ENR"
+        },
+        {
+          "name": "苏格兰和南方能源公司",
+          "ratio": 1.51,
+          "code": "SSE"
+        },
+        {
+          "name": "NATWEST GROUP PLC ORD 107.69P",
+          "ratio": 1.51,
+          "code": "NWG"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 1.47,
+          "code": "CFR"
+        },
+        {
+          "name": "法国兴业银行",
+          "ratio": 1.46,
+          "code": "GLE"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 1.4,
+          "code": "BARC"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 1.31,
+          "code": "NXT"
+        },
+        {
+          "name": "德意志交易所",
+          "ratio": 1.22,
+          "code": "DB1"
+        },
+        {
+          "name": "GALDERMA GROUP AG",
+          "ratio": 1.21,
+          "code": "GALD"
+        },
+        {
+          "name": "BAWAG GROUP AG",
+          "ratio": 1.2,
+          "code": "BG"
+        },
+        {
+          "name": "Nordex SE",
+          "ratio": 1.2,
+          "code": "NDX1"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 1.2,
+          "code": "SPIE"
+        },
+        {
+          "name": "莱茵集团",
+          "ratio": 1.2,
+          "code": "RWE"
+        },
+        {
+          "name": "BALFOUR BEATTY PLC ORD 50P",
+          "ratio": 1.08,
+          "code": "BBY"
+        },
+        {
+          "name": "KONINKLIJ KE AHOLD DELHAIZE N",
+          "ratio": 1.08,
+          "code": "AD"
+        },
+        {
+          "name": "ASR NEDERLAND NV",
+          "ratio": 1.08,
+          "code": "ASRNL"
+        },
+        {
+          "name": "Euronext",
+          "ratio": 1.07,
+          "code": "ENX"
+        },
+        {
+          "name": "STMICROEL ECTRONICS NV",
+          "ratio": 1.05,
+          "code": "STMPA"
+        },
+        {
+          "name": "UNIPOL ASSICURAZ IONI SPA",
+          "ratio": 1.05,
+          "code": "UNI"
+        },
+        {
+          "name": "德国大陆集团",
+          "ratio": 1.05,
+          "code": "CON"
+        },
+        {
+          "name": "ASM INTERNATI ONAL NV",
+          "ratio": 0.99,
+          "code": "ASM"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 0.98,
+          "code": "MUV2"
+        },
+        {
+          "name": "诺华",
+          "ratio": 0.98,
+          "code": "NOVN"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 0.96,
+          "code": "NVO"
+        },
+        {
+          "name": "ROCHE HOLDING AG",
+          "ratio": 0.94,
+          "code": "ROP"
+        },
+        {
+          "name": "ABN AMRO GROUP NV-CVA",
+          "ratio": 0.89,
+          "code": "ABN"
+        },
+        {
+          "name": "UCB SA",
+          "ratio": 0.89,
+          "code": "UCB"
+        },
+        {
+          "name": "DIPLOMA PLC",
+          "ratio": 0.89,
+          "code": "DPLM"
+        },
+        {
+          "name": "KELLER GROUP PLC",
+          "ratio": 0.88,
+          "code": "KLR"
+        },
+        {
+          "name": "KITRON ASA",
+          "ratio": 0.87,
+          "code": "KIT"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.85,
+          "code": "EBS"
+        },
+        {
+          "name": "INTERCONT INENTAL HOTELS GROU",
+          "ratio": 0.81,
+          "code": "IHG"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.77,
+          "code": "GAW"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.75,
+          "code": "GTT"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.74,
+          "code": "HO"
+        },
+        {
+          "name": "TELIA CO AB",
+          "ratio": 0.74,
+          "code": "TELIA"
+        },
+        {
+          "name": "拜耳公司",
+          "ratio": 0.74,
+          "code": "BAYN"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.73,
+          "code": "MGNS"
+        },
+        {
+          "name": "赛捷集团",
+          "ratio": 0.73,
+          "code": "SGE"
+        },
+        {
+          "name": "CRANSWICK PLC ORD 10P",
+          "ratio": 0.72,
+          "code": "CWK"
+        },
+        {
+          "name": "HALMA PLC",
+          "ratio": 0.7,
+          "code": "HLMA"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.68,
+          "code": "MC"
+        },
+        {
+          "name": "TEMENOS AG-REG",
+          "ratio": 0.66,
+          "code": "TEMN"
+        },
+        {
+          "name": "PLUS500LTD",
+          "ratio": 0.64,
+          "code": "PLUS"
+        },
+        {
+          "name": "CAIRN HOMES PLC",
+          "ratio": 0.62,
+          "code": "C5H"
+        },
+        {
+          "name": "THE GYM GROUP PLC ORD 0.01P",
+          "ratio": 0.59,
+          "code": "GYM"
+        },
+        {
+          "name": "凯捷",
+          "ratio": 0.57,
+          "code": "CAP"
+        },
+        {
+          "name": "SMA Solar Technology AG",
+          "ratio": 0.57,
+          "code": "S92"
+        },
+        {
+          "name": "AlzChem Group AG",
+          "ratio": 0.56,
+          "code": "ACT0"
+        },
+        {
+          "name": "DANIELI&CO-RSP",
+          "ratio": 0.54,
+          "code": "DANR"
+        },
+        {
+          "name": "阿科玛",
+          "ratio": 0.53,
+          "code": "AKE"
+        },
+        {
+          "name": "APPLIED NUTRITION PLC",
+          "ratio": 0.51,
+          "code": "APN"
+        },
+        {
+          "name": "INDRA SISTEMAS SA",
+          "ratio": 0.51,
+          "code": "IDR"
+        },
+        {
+          "name": "Bilfinger SE",
+          "ratio": 0.5,
+          "code": "GBF"
+        },
+        {
+          "name": "MAIRE SPA",
+          "ratio": 0.5,
+          "code": "MAIRE"
+        },
+        {
+          "name": "Koninklijke Heijmans N.V",
+          "ratio": 0.49,
+          "code": "HEIJM"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 0.48,
+          "code": "DTE"
+        },
+        {
+          "name": "MITIE GROUP PLC ORD 2.5P",
+          "ratio": 0.47,
+          "code": "MTO"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 0.46,
+          "code": "SAP"
+        },
+        {
+          "name": "ASMODEE GROUP AB-B",
+          "ratio": 0.45,
+          "code": "ASMDEE"
+        },
+        {
+          "name": "ATTENDO AB",
+          "ratio": 0.45,
+          "code": "ATT"
+        },
+        {
+          "name": "UMICORE",
+          "ratio": 0.41,
+          "code": "UMI"
+        },
+        {
+          "name": "保乐力加",
+          "ratio": 0.41,
+          "code": "RI"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.4,
+          "code": "SRP"
+        },
+        {
+          "name": "ACCELLERO N INDUSTRIE S AG",
+          "ratio": 0.39,
+          "code": "ACLN"
+        },
+        {
+          "name": "TRUSTPILOT GROUP PLC ORD GBP0.01",
+          "ratio": 0.39,
+          "code": "TRST"
+        },
+        {
+          "name": "SBM OFFSHORE NV",
+          "ratio": 0.35,
+          "code": "SBMO"
+        },
+        {
+          "name": "EVONIK INDUSTRIE S AG",
+          "ratio": 0.32,
+          "code": "EVK"
+        },
+        {
+          "name": "innoscripta SE",
+          "ratio": 0.31,
+          "code": "1INN"
+        },
+        {
+          "name": "Gl Events",
+          "ratio": 0.3,
+          "code": "GLO"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 0.29,
+          "code": "BP."
+        },
+        {
+          "name": "SALZGITTE R AG",
+          "ratio": 0.28,
+          "code": "SZG"
+        },
+        {
+          "name": "ALFA FINANCIAL SOFTWARE HOLDINGS PLC ORD 0.1P",
+          "ratio": 0.28,
+          "code": "ALFA"
+        },
+        {
+          "name": "法雷奥集团",
+          "ratio": 0.27,
+          "code": "FR"
+        },
+        {
+          "name": "TRAINLINE PLC",
+          "ratio": 0.23,
+          "code": "TRN"
+        },
+        {
+          "name": "BOKU, INC. ORD USD0.0001 (DI) REG S",
+          "ratio": 0.2,
+          "code": "BOKU"
+        },
+        {
+          "name": "Nebius Group NV-A",
+          "ratio": 0.18,
+          "code": "NBIS"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿斯麦控股公司",
+          "ratio": 4.27,
+          "code": "ASML"
+        },
+        {
+          "name": "诺华",
+          "ratio": 3.09,
+          "code": "NOVN"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 2.9,
+          "code": "CCH"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.9,
+          "code": "SHEL"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 2.58,
+          "code": "SAF"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 2.54,
+          "code": "SAN"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 2.23,
+          "code": "ENGI"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.15,
+          "code": "ALV"
+        },
+        {
+          "name": "皇家阿霍德德尔海兹集团",
+          "ratio": 2.04,
+          "code": "AD"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.89,
+          "code": "RIO"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "BANCO SANTANDER SA",
+          "ratio": 3.17,
+          "code": "SAN"
+        },
+        {
+          "name": "ASML HOLDING NV",
+          "ratio": 2.98,
+          "code": "ASML"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 2.91,
+          "code": "ROP"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.9,
+          "code": "SHEL"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.88,
+          "code": "NOVN"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 2.77,
+          "code": "CCH"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 2.43,
+          "code": "BARC"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.3,
+          "code": "ALV"
+        },
+        {
+          "name": "NATWEST GROUP PLC ORD 107.69P",
+          "ratio": 2.18,
+          "code": "NWG"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 2.11,
+          "code": "SAF"
+        },
+        {
+          "name": "法国兴业银行",
+          "ratio": 2.03,
+          "code": "GLE"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 1.98,
+          "code": "ENGI"
+        },
+        {
+          "name": "UNICREDIT SPA",
+          "ratio": 1.97,
+          "code": "UCG"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.72,
+          "code": "GSK"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.51,
+          "code": "DTE"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.51,
+          "code": "RIO"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 1.48,
+          "code": "RR."
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.39,
+          "code": "AI"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 1.38,
+          "code": "MUV2"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 1.32,
+          "code": "NXT"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 1.29,
+          "code": "PRU"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 1.28,
+          "code": "NESN"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 1.27,
+          "code": "CFR"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 1.25,
+          "code": "SAP"
+        },
+        {
+          "name": "KONINKLIJ KE AHOLD DELHAIZE N",
+          "ratio": 1.23,
+          "code": "AD"
+        },
+        {
+          "name": "Siemens Energy AG",
+          "ratio": 1.22,
+          "code": "ENR"
+        },
+        {
+          "name": "苏格兰和南方能源公司",
+          "ratio": 1.2,
+          "code": "SSE"
+        },
+        {
+          "name": "PROSUS NV",
+          "ratio": 1.18,
+          "code": "PRX"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 1.14,
+          "code": "NVO"
+        },
+        {
+          "name": "ASR NEDERLAND NV",
+          "ratio": 1.07,
+          "code": "ASRNL"
+        },
+        {
+          "name": "GALDERMA GROUP AG",
+          "ratio": 1.05,
+          "code": "GALD"
+        },
+        {
+          "name": "E.ON SE",
+          "ratio": 1.04,
+          "code": "EOAN"
+        },
+        {
+          "name": "argenx SE ADR",
+          "ratio": 1.03,
+          "code": "ARGX"
+        },
+        {
+          "name": "SBM OFFSHORE NV",
+          "ratio": 1.03,
+          "code": "SBMO"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 1.03,
+          "code": "MC"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 1.02,
+          "code": "RKT"
+        },
+        {
+          "name": "凯捷",
+          "ratio": 0.99,
+          "code": "CAP"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 0.98,
+          "code": "SPIE"
+        },
+        {
+          "name": "UNIPOL ASSICURAZ IONI SPA",
+          "ratio": 0.96,
+          "code": "UNI"
+        },
+        {
+          "name": "MTU Aero Engines NA O.N.",
+          "ratio": 0.89,
+          "code": "MTX"
+        },
+        {
+          "name": "BALFOUR BEATTY PLC ORD 50P",
+          "ratio": 0.88,
+          "code": "BBY"
+        },
+        {
+          "name": "INDRA SISTEMAS SA",
+          "ratio": 0.85,
+          "code": "IDR"
+        },
+        {
+          "name": "罗技",
+          "ratio": 0.82,
+          "code": "LOGN"
+        },
+        {
+          "name": "阳狮集团",
+          "ratio": 0.81,
+          "code": "PUB"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.81,
+          "code": "EBS"
+        },
+        {
+          "name": "圣詹姆斯广场",
+          "ratio": 0.8,
+          "code": "STJ"
+        },
+        {
+          "name": "BANCA MONTE DEI PASCHI SIENA",
+          "ratio": 0.77,
+          "code": "BMPS"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 0.76,
+          "code": "DG"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.76,
+          "code": "HO"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.74,
+          "code": "GTT"
+        },
+        {
+          "name": "赛捷集团",
+          "ratio": 0.73,
+          "code": "SGE"
+        },
+        {
+          "name": "Bilfinger SE",
+          "ratio": 0.73,
+          "code": "GBF"
+        },
+        {
+          "name": "UCB SA",
+          "ratio": 0.72,
+          "code": "UCB"
+        },
+        {
+          "name": "Nordex SE",
+          "ratio": 0.69,
+          "code": "NDX1"
+        },
+        {
+          "name": "Euronext",
+          "ratio": 0.67,
+          "code": "ENX"
+        },
+        {
+          "name": "拜耳公司",
+          "ratio": 0.66,
+          "code": "BAYN"
+        },
+        {
+          "name": "德国大陆集团",
+          "ratio": 0.63,
+          "code": "CON"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.62,
+          "code": "MGNS"
+        },
+        {
+          "name": "TEMENOS AG-REG",
+          "ratio": 0.62,
+          "code": "TEMN"
+        },
+        {
+          "name": "Pernod Ricard SA",
+          "ratio": 0.62,
+          "code": "RI"
+        },
+        {
+          "name": "Vusiongroup SA",
+          "ratio": 0.6,
+          "code": "VU"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.57,
+          "code": "GAW"
+        },
+        {
+          "name": "MITIE GROUP PLC ORD 2.5P",
+          "ratio": 0.57,
+          "code": "MTO"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.55,
+          "code": "SRP"
+        },
+        {
+          "name": "CRANSWICK PLC ORD 10P",
+          "ratio": 0.55,
+          "code": "CWK"
+        },
+        {
+          "name": "CAIRN HOMES PLC",
+          "ratio": 0.54,
+          "code": "C5H"
+        },
+        {
+          "name": "AlzChem Group AG",
+          "ratio": 0.54,
+          "code": "ACT0"
+        },
+        {
+          "name": "UMICORE",
+          "ratio": 0.53,
+          "code": "UMI"
+        },
+        {
+          "name": "PLUS500 LTD ORD ILS0.01 (DI)",
+          "ratio": 0.51,
+          "code": "PLUS"
+        },
+        {
+          "name": "Friedrich Vorwerk Group SE",
+          "ratio": 0.5,
+          "code": "VH2"
+        },
+        {
+          "name": "阿科玛",
+          "ratio": 0.49,
+          "code": "AKE"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.45,
+          "code": "CNA"
+        },
+        {
+          "name": "ALFA FINANCIAL SOFTWARE HOLDINGS PLC ORD 0.1P",
+          "ratio": 0.43,
+          "code": "ALFA"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 0.41,
+          "code": "BP."
+        },
+        {
+          "name": "ASMODEE GROUP AB-B",
+          "ratio": 0.4,
+          "code": "ASMDEE"
+        },
+        {
+          "name": "DANIELI&CO-RSP",
+          "ratio": 0.39,
+          "code": "DANR"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 0.36,
+          "code": "ZURN"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 0.35,
+          "code": "TTE"
+        },
+        {
+          "name": "ATTENDO AB",
+          "ratio": 0.33,
+          "code": "ATT"
+        },
+        {
+          "name": "Kion Group AG",
+          "ratio": 0.32,
+          "code": "KGX"
+        },
+        {
+          "name": "BOKU, INC. ORD USD0.0001 (DI) REG S",
+          "ratio": 0.3,
+          "code": "BOKU"
+        },
+        {
+          "name": "西门子公司",
+          "ratio": 0.3,
+          "code": "SIE"
+        },
+        {
+          "name": "MAIRE SPA",
+          "ratio": 0.3,
+          "code": "MAIRE"
+        },
+        {
+          "name": "MYCRONIC AB",
+          "ratio": 0.28,
+          "code": "MYCR"
+        },
+        {
+          "name": "TRAINLINE PLC",
+          "ratio": 0.28,
+          "code": "TRN"
+        },
+        {
+          "name": "Gl Events",
+          "ratio": 0.28,
+          "code": "GLO"
+        },
+        {
+          "name": "THE GYM GROUP PLC ORD 0.01P",
+          "ratio": 0.26,
+          "code": "GYM"
+        },
+        {
+          "name": "innoscripta SE",
+          "ratio": 0.22,
+          "code": "1INN"
+        },
+        {
+          "name": "TRUSTPILOT GROUP PLC ORD GBP0.01",
+          "ratio": 0.15,
+          "code": "TRST"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "诺华",
+          "ratio": 3.3,
+          "code": "NOVN"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 3.01,
+          "code": "SAN"
+        },
+        {
+          "name": "阿斯麦控股公司",
+          "ratio": 2.94,
+          "code": "ASML"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.82,
+          "code": "SHEL"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 2.65,
+          "code": "BARC"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 2.65,
+          "code": "CCH"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 2.21,
+          "code": "ROP"
+        },
+        {
+          "name": "西门子公司",
+          "ratio": 2.16,
+          "code": "SIE"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 2.13,
+          "code": "SAF"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.11,
+          "code": "ALV"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SAP公司",
+          "ratio": 3.43,
+          "code": "SAP"
+        },
+        {
+          "name": "荷兰喜力公司",
+          "ratio": 3.12,
+          "code": "HEIA"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.09,
+          "code": "SHEL"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.76,
+          "code": "NOVN"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 2.49,
+          "code": "BARC"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 2.3,
+          "code": "ENGI"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 2.25,
+          "code": "SAN"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.17,
+          "code": "ALV"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 2.09,
+          "code": "CCH"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 2.05,
+          "code": "ROP"
+        },
+        {
+          "name": "西门子公司",
+          "ratio": 2.01,
+          "code": "SIE"
+        },
+        {
+          "name": "NATWEST GROUP PLC ORD 107.69P",
+          "ratio": 1.83,
+          "code": "NWG"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.77,
+          "code": "AI"
+        },
+        {
+          "name": "UNICREDIT SPA",
+          "ratio": 1.74,
+          "code": "UCG"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.7,
+          "code": "DTE"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 1.6,
+          "code": "SAF"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 1.53,
+          "code": "CFR"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.48,
+          "code": "GSK"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 1.47,
+          "code": "NVO"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 1.45,
+          "code": "NXT"
+        },
+        {
+          "name": "法国兴业银行",
+          "ratio": 1.42,
+          "code": "GLE"
+        },
+        {
+          "name": "PROSUS NV",
+          "ratio": 1.41,
+          "code": "PRX"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 1.33,
+          "code": "SPIE"
+        },
+        {
+          "name": "Euronext",
+          "ratio": 1.32,
+          "code": "ENX"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.31,
+          "code": "DG"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 1.25,
+          "code": "PRU"
+        },
+        {
+          "name": "Siemens Energy AG",
+          "ratio": 1.21,
+          "code": "ENR"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.19,
+          "code": "ZURN"
+        },
+        {
+          "name": "英飞凌",
+          "ratio": 1.18,
+          "code": "IFX"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.17,
+          "code": "RIO"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 1.13,
+          "code": "III"
+        },
+        {
+          "name": "SBM OFFSHORE NV",
+          "ratio": 1.09,
+          "code": "SBMO"
+        },
+        {
+          "name": "E.ON SE",
+          "ratio": 1.08,
+          "code": "EOAN"
+        },
+        {
+          "name": "ASR NEDERLAND NV",
+          "ratio": 1.07,
+          "code": "ASRNL"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 1.01,
+          "code": "NESN"
+        },
+        {
+          "name": "BARRATT REDROW PLC ORD 10P",
+          "ratio": 1.01,
+          "code": "BTRW"
+        },
+        {
+          "name": "米其林公司",
+          "ratio": 0.89,
+          "code": "ML"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.86,
+          "code": "HO"
+        },
+        {
+          "name": "DWS Group GmbH & Co KgaA",
+          "ratio": 0.86,
+          "code": "DWS"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.85,
+          "code": "GTT"
+        },
+        {
+          "name": "Vusiongroup SA",
+          "ratio": 0.84,
+          "code": "VU"
+        },
+        {
+          "name": "UNIPOL ASSICURAZ IONI SPA",
+          "ratio": 0.84,
+          "code": "UNI"
+        },
+        {
+          "name": "MTU Aero Engines NA O.N.",
+          "ratio": 0.79,
+          "code": "MTX"
+        },
+        {
+          "name": "INDRA SISTEMAS SA",
+          "ratio": 0.79,
+          "code": "IDR"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.75,
+          "code": "MGNS"
+        },
+        {
+          "name": "AlzChem Group AG",
+          "ratio": 0.72,
+          "code": "ACT0"
+        },
+        {
+          "name": "LOTTOMATI CA GROUP SPA",
+          "ratio": 0.72,
+          "code": "LTMC"
+        },
+        {
+          "name": "Zalando SE",
+          "ratio": 0.7,
+          "code": "ZAL"
+        },
+        {
+          "name": "GEA集团",
+          "ratio": 0.69,
+          "code": "G1A"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.68,
+          "code": "GAW"
+        },
+        {
+          "name": "CRANSWICK PLC ORD 10P",
+          "ratio": 0.66,
+          "code": "CWK"
+        },
+        {
+          "name": "CTS Eventim AG",
+          "ratio": 0.65,
+          "code": "EVD"
+        },
+        {
+          "name": "Friedrich Vorwerk Group SE",
+          "ratio": 0.63,
+          "code": "VH2"
+        },
+        {
+          "name": "RAYSEARCH LABORATOR IES AB",
+          "ratio": 0.62,
+          "code": "RAYB"
+        },
+        {
+          "name": "CAIRN HOMES PLC",
+          "ratio": 0.62,
+          "code": "CRN"
+        },
+        {
+          "name": "博柏利",
+          "ratio": 0.6,
+          "code": "BRBY"
+        },
+        {
+          "name": "ASML HOLDING NV",
+          "ratio": 0.6,
+          "code": "ASML"
+        },
+        {
+          "name": "Bilfinger SE",
+          "ratio": 0.59,
+          "code": "GBF"
+        },
+        {
+          "name": "R&S Group Holding AG",
+          "ratio": 0.58,
+          "code": "RSGN"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 0.58,
+          "code": "RMS"
+        },
+        {
+          "name": "Eckert & Ziegler SE",
+          "ratio": 0.56,
+          "code": "EUZ"
+        },
+        {
+          "name": "PLUS500 LTD ORD ILS0.01 (DI)",
+          "ratio": 0.53,
+          "code": "PLUS"
+        },
+        {
+          "name": "MITIE GROUP PLC ORD 2.5P",
+          "ratio": 0.52,
+          "code": "MTO"
+        },
+        {
+          "name": "马莎百货",
+          "ratio": 0.52,
+          "code": "MKS"
+        },
+        {
+          "name": "FLUIDRA SA",
+          "ratio": 0.52,
+          "code": "FDR"
+        },
+        {
+          "name": "AKER SOLUTIONS ASA",
+          "ratio": 0.5,
+          "code": "AKSO"
+        },
+        {
+          "name": "ALFA FINANCIAL SOFTWARE HOLDINGS PLC ORD 0.1P",
+          "ratio": 0.49,
+          "code": "ALFA"
+        },
+        {
+          "name": "ASMODEE GROUP AB-B",
+          "ratio": 0.48,
+          "code": "ASMDEE"
+        },
+        {
+          "name": "拜耳公司",
+          "ratio": 0.48,
+          "code": "BAYN"
+        },
+        {
+          "name": "Spotify Technology SA",
+          "ratio": 0.47,
+          "code": "SPOT"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.46,
+          "code": "CNA"
+        },
+        {
+          "name": "BANCA MONTE DEI PASCHI SIENA",
+          "ratio": 0.46,
+          "code": "BMPS"
+        },
+        {
+          "name": "TRUECALLE R AB-B",
+          "ratio": 0.44,
+          "code": "TRUEB"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.43,
+          "code": "SRP"
+        },
+        {
+          "name": "TRAINLINE PLC",
+          "ratio": 0.38,
+          "code": "TRN"
+        },
+        {
+          "name": "SATS ASA",
+          "ratio": 0.35,
+          "code": "SATS"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 0.34,
+          "code": "TTE"
+        },
+        {
+          "name": "BOKU, INC. ORD USD0.0001 (DI) REG S",
+          "ratio": 0.34,
+          "code": "BOKU"
+        },
+        {
+          "name": "PEXIP HOLDING ASA",
+          "ratio": 0.32,
+          "code": "PEXIP"
+        },
+        {
+          "name": "NORBIT ASA",
+          "ratio": 0.31,
+          "code": "NORBT"
+        },
+        {
+          "name": "THE GYM GROUP PLC ORD 0.01P",
+          "ratio": 0.29,
+          "code": "GYM"
+        },
+        {
+          "name": "MEDICOVER AB-B SHARE",
+          "ratio": 0.28,
+          "code": "MCOVB"
+        },
+        {
+          "name": "Gl Events",
+          "ratio": 0.28,
+          "code": "GLO"
+        },
+        {
+          "name": "K+S AG",
+          "ratio": 0.28,
+          "code": "SDF"
+        },
+        {
+          "name": "MYCRONIC AB",
+          "ratio": 0.27,
+          "code": "MYCR"
+        },
+        {
+          "name": "ATTENDO AB",
+          "ratio": 0.27,
+          "code": "ATT"
+        },
+        {
+          "name": "COHORT PLC ORD 10P",
+          "ratio": 0.27,
+          "code": "CHRT"
+        },
+        {
+          "name": "Planisware SAS",
+          "ratio": 0.26,
+          "code": "PLNW"
+        },
+        {
+          "name": "TRUSTPILOT GROUP PLC ORD GBP0.01",
+          "ratio": 0.25,
+          "code": "TRST"
+        },
+        {
+          "name": "innoscripta SE",
+          "ratio": 0.25,
+          "code": "1INN"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SAP公司",
+          "ratio": 3.16,
+          "code": "SAP"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.01,
+          "code": "SHEL"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.87,
+          "code": "NOVN"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 2.35,
+          "code": "ROP"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 2.13,
+          "code": "UCG"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.12,
+          "code": "ALV"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 2.06,
+          "code": "DTE"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 1.98,
+          "code": "SAN"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 1.93,
+          "code": "MUV2"
+        },
+        {
+          "name": "西门子公司",
+          "ratio": 1.92,
+          "code": "SIE"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SAP公司",
+          "ratio": 3.22,
+          "code": "SAP"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.82,
+          "code": "SHEL"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 2.32,
+          "code": "AZN"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 2.31,
+          "code": "ROP"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 2.3,
+          "code": "NVO"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 2.01,
+          "code": "DTE"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.99,
+          "code": "ALV"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 1.99,
+          "code": "MUV2"
+        },
+        {
+          "name": "UNICREDIT SPA",
+          "ratio": 1.93,
+          "code": "UCG"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 1.93,
+          "code": "BARC"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 1.84,
+          "code": "ENGI"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.8,
+          "code": "AI"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.8,
+          "code": "ZURN"
+        },
+        {
+          "name": "诺华",
+          "ratio": 1.8,
+          "code": "NOVN"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.79,
+          "code": "SU"
+        },
+        {
+          "name": "HEINEKEN NV",
+          "ratio": 1.73,
+          "code": "HEIA"
+        },
+        {
+          "name": "BANCO SANTANDER SA",
+          "ratio": 1.63,
+          "code": "SAN"
+        },
+        {
+          "name": "PROSUS NV",
+          "ratio": 1.62,
+          "code": "PRX"
+        },
+        {
+          "name": "AIB GROUP PLC ID",
+          "ratio": 1.59,
+          "code": "AIBG"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 1.55,
+          "code": "REL"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.47,
+          "code": "RIO"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 1.41,
+          "code": "CCH"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.38,
+          "code": "DG"
+        },
+        {
+          "name": "PRYSMIAN SPA",
+          "ratio": 1.23,
+          "code": "PRY"
+        },
+        {
+          "name": "NATWEST GROUP PLC ORD 107.69P",
+          "ratio": 1.22,
+          "code": "NWG"
+        },
+        {
+          "name": "ACCELLERON INDUSTRIES AG",
+          "ratio": 1.15,
+          "code": "ACLN"
+        },
+        {
+          "name": "阳狮集团",
+          "ratio": 1.15,
+          "code": "PUB"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 1.14,
+          "code": "III"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 1.09,
+          "code": "NESN"
+        },
+        {
+          "name": "Spotify Technology SA",
+          "ratio": 1.06,
+          "code": "SPOT"
+        },
+        {
+          "name": "ADYEN NV",
+          "ratio": 1.02,
+          "code": "ADYEN"
+        },
+        {
+          "name": "马莎百货",
+          "ratio": 1.02,
+          "code": "MKS"
+        },
+        {
+          "name": "乐购",
+          "ratio": 1.02,
+          "code": "TSCO"
+        },
+        {
+          "name": "MTU Aero Engines NA O.N.",
+          "ratio": 1.01,
+          "code": "MTX"
+        },
+        {
+          "name": "SAIPEM SPA",
+          "ratio": 1.0,
+          "code": "SPM"
+        },
+        {
+          "name": "索迪斯",
+          "ratio": 0.97,
+          "code": "SW"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 0.95,
+          "code": "SPIE"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.94,
+          "code": "EBS"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 0.93,
+          "code": "NXT"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 0.92,
+          "code": "PRU"
+        },
+        {
+          "name": "米其林公司",
+          "ratio": 0.92,
+          "code": "ML"
+        },
+        {
+          "name": "英国土地公司",
+          "ratio": 0.89,
+          "code": "BLND"
+        },
+        {
+          "name": "Euronext",
+          "ratio": 0.87,
+          "code": "ENX"
+        },
+        {
+          "name": "Vonovia SE",
+          "ratio": 0.87,
+          "code": "VNA"
+        },
+        {
+          "name": "瑞银集团",
+          "ratio": 0.86,
+          "code": "UBSG"
+        },
+        {
+          "name": "益博睿(益百利)",
+          "ratio": 0.85,
+          "code": "EXPN"
+        },
+        {
+          "name": "E.ON SE",
+          "ratio": 0.82,
+          "code": "EOAN"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.74,
+          "code": "GTT"
+        },
+        {
+          "name": "BARRATT REDROW PLC ORD 10P",
+          "ratio": 0.74,
+          "code": "BTRW"
+        },
+        {
+          "name": "BEAZLEY PLC ORD 5P",
+          "ratio": 0.73,
+          "code": "BEZ"
+        },
+        {
+          "name": "BUZZI SPA",
+          "ratio": 0.71,
+          "code": "BZU"
+        },
+        {
+          "name": "BANCA MONTE DEI PASCHI SIENA",
+          "ratio": 0.7,
+          "code": "BMPS"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.69,
+          "code": "TW."
+        },
+        {
+          "name": "ASML HOLDING NV",
+          "ratio": 0.66,
+          "code": "ASML"
+        },
+        {
+          "name": "FLUIDRA SA",
+          "ratio": 0.65,
+          "code": "FDR"
+        },
+        {
+          "name": "CAIRN HOMES PLC",
+          "ratio": 0.64,
+          "code": "CRN"
+        },
+        {
+          "name": "AAK AB",
+          "ratio": 0.63,
+          "code": "AAK"
+        },
+        {
+          "name": "CRANSWICK PLC ORD 10P",
+          "ratio": 0.63,
+          "code": "CWK"
+        },
+        {
+          "name": "DWS Group GmbH & Co KgaA",
+          "ratio": 0.62,
+          "code": "DWS"
+        },
+        {
+          "name": "ASR NEDERLAND NV",
+          "ratio": 0.61,
+          "code": "ASRNL"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.6,
+          "code": "HO"
+        },
+        {
+          "name": "WOLTERS KLUWER",
+          "ratio": 0.6,
+          "code": "WKL"
+        },
+        {
+          "name": "PLUS500 LTD ORD ILS0.01 (DI)",
+          "ratio": 0.56,
+          "code": "PLUS"
+        },
+        {
+          "name": "BELLWAY PLC ORD 12.5P",
+          "ratio": 0.55,
+          "code": "BWY"
+        },
+        {
+          "name": "KONINKLIJKE KPN NV",
+          "ratio": 0.54,
+          "code": "KPN"
+        },
+        {
+          "name": "AlzChem Group AG",
+          "ratio": 0.52,
+          "code": "ACT0"
+        },
+        {
+          "name": "AKER SOLUTIONS ASA",
+          "ratio": 0.51,
+          "code": "AKSO"
+        },
+        {
+          "name": "Eckert & Ziegler SE",
+          "ratio": 0.49,
+          "code": "EUZ"
+        },
+        {
+          "name": "TRAINLINE PLC",
+          "ratio": 0.48,
+          "code": "TRN"
+        },
+        {
+          "name": "Freenet AG",
+          "ratio": 0.48,
+          "code": "FNTN"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.48,
+          "code": "MGNS"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.46,
+          "code": "GAW"
+        },
+        {
+          "name": "Bilfinger SE",
+          "ratio": 0.46,
+          "code": "GBF"
+        },
+        {
+          "name": "ICG PLC ORD 26 1/4P",
+          "ratio": 0.46,
+          "code": "ICG"
+        },
+        {
+          "name": "HOIST FINANCE AB",
+          "ratio": 0.45,
+          "code": "HOFI"
+        },
+        {
+          "name": "INTL CONSOLIDATED AIRLINES GRP",
+          "ratio": 0.44,
+          "code": "IAG"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 0.39,
+          "code": "TTE"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.39,
+          "code": "CNA"
+        },
+        {
+          "name": "TRUSTPILOT GROUP PLC ORD GBP0.01",
+          "ratio": 0.37,
+          "code": "TRST"
+        },
+        {
+          "name": "THE GYM GROUP PLC ORD 0.01P",
+          "ratio": 0.33,
+          "code": "GYM"
+        },
+        {
+          "name": "R&S Group Holding AG",
+          "ratio": 0.32,
+          "code": "RSGN"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.3,
+          "code": "SRP"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 0.29,
+          "code": "SAF"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.28,
+          "code": "MC"
+        },
+        {
+          "name": "INDRA SISTEMAS SA",
+          "ratio": 0.27,
+          "code": "IDR"
+        },
+        {
+          "name": "HEMNET GROUP AB",
+          "ratio": 0.27,
+          "code": "HEM"
+        },
+        {
+          "name": "嘉年华邮轮(UK)",
+          "ratio": 0.25,
+          "code": "CCL"
+        },
+        {
+          "name": "INDUSTRIA DE DISENO TEXTIL",
+          "ratio": 0.25,
+          "code": "ITX"
+        },
+        {
+          "name": "SUSS MicroTec SE",
+          "ratio": 0.23,
+          "code": "SMHN"
+        },
+        {
+          "name": "Hellofresh SE",
+          "ratio": 0.22,
+          "code": "HFG"
+        },
+        {
+          "name": "阿西布朗勃法瑞",
+          "ratio": 0.14,
+          "code": "ABBN"
+        },
+        {
+          "name": "SCHINDLER HOLDING-PART CERT",
+          "ratio": 0.13,
+          "code": "SCHP"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "诺和诺德",
+          "ratio": 3.83,
+          "code": "NVO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.47,
+          "code": "SHEL"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 2.73,
+          "code": "SAP"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.46,
+          "code": "NOVN"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.96,
+          "code": "AI"
+        },
+        {
+          "name": "爱特思集团",
+          "ratio": 1.96,
+          "code": "ITX"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.95,
+          "code": "ALV"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 1.94,
+          "code": "UCG"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.87,
+          "code": "DTE"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.81,
+          "code": "GSK"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "诺和诺德",
+          "ratio": 5.03,
+          "code": "NVO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 4.26,
+          "code": "SHEL"
+        },
+        {
+          "name": "SAP公司",
+          "ratio": 2.76,
+          "code": "SAP"
+        },
+        {
+          "name": "ASML HOLDIN G NV",
+          "ratio": 2.59,
+          "code": "ASML"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.16,
+          "code": "TTE"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.09,
+          "code": "NOVN"
+        },
+        {
+          "name": "UNICRE DIT SPA",
+          "ratio": 1.86,
+          "code": "UCG"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.83,
+          "code": "AI"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.8,
+          "code": "GSK"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 1.73,
+          "code": "NESN"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.72,
+          "code": "ALV"
+        },
+        {
+          "name": "INDUST RIA DE DISENO TEXTIL",
+          "ratio": 1.71,
+          "code": "ITX"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.64,
+          "code": "SU"
+        },
+        {
+          "name": "BANCO SANTAN DER SA",
+          "ratio": 1.56,
+          "code": "SAN"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.54,
+          "code": "ZURN"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 1.42,
+          "code": "MUV2"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 1.41,
+          "code": "CCH"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.38,
+          "code": "RIO"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 1.37,
+          "code": "SAF"
+        },
+        {
+          "name": "瑞银集团",
+          "ratio": 1.32,
+          "code": "UBSG"
+        },
+        {
+          "name": "索迪斯",
+          "ratio": 1.29,
+          "code": "SW"
+        },
+        {
+          "name": "PRYSMI AN SPA",
+          "ratio": 1.29,
+          "code": "PRY"
+        },
+        {
+          "name": "米其林公司",
+          "ratio": 1.25,
+          "code": "ML"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.21,
+          "code": "DG"
+        },
+        {
+          "name": "VOLVO AB-B SHS",
+          "ratio": 1.21,
+          "code": "VOLVB"
+        },
+        {
+          "name": "BANCO BILBAO VIZCAYA ARGENT A",
+          "ratio": 1.18,
+          "code": "BBVA"
+        },
+        {
+          "name": "阳狮集团",
+          "ratio": 1.13,
+          "code": "PUB"
+        },
+        {
+          "name": "HEINEK EN NV",
+          "ratio": 1.12,
+          "code": "HEIA"
+        },
+        {
+          "name": "AAK AB",
+          "ratio": 1.1,
+          "code": "AAK"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 1.09,
+          "code": "III"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 1.06,
+          "code": "SPIE"
+        },
+        {
+          "name": "马莎百货",
+          "ratio": 1.04,
+          "code": "MKS"
+        },
+        {
+          "name": "Heidelberg Materials AG",
+          "ratio": 1.02,
+          "code": "HEI"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.01,
+          "code": "DTE"
+        },
+        {
+          "name": "BARRATT REDROW PLC ORD 10P",
+          "ratio": 0.96,
+          "code": "BTRW"
+        },
+        {
+          "name": "AIB GROUP PLC ID",
+          "ratio": 0.95,
+          "code": "AIBG"
+        },
+        {
+          "name": "CTS Eventim AG",
+          "ratio": 0.95,
+          "code": "EVD"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.94,
+          "code": "TW."
+        },
+        {
+          "name": "E.ON SE",
+          "ratio": 0.92,
+          "code": "EOAN"
+        },
+        {
+          "name": "ATLAS COPCO AB-A SHS",
+          "ratio": 0.88,
+          "code": "ATCOA"
+        },
+        {
+          "name": "BANK OF IRELAN D GROUP PLC",
+          "ratio": 0.87,
+          "code": "BIRG"
+        },
+        {
+          "name": "PROSUS NV",
+          "ratio": 0.87,
+          "code": "PRX"
+        },
+        {
+          "name": "劳斯莱斯",
+          "ratio": 0.83,
+          "code": "RR."
+        },
+        {
+          "name": "BUZZI SPA",
+          "ratio": 0.78,
+          "code": "BZU"
+        },
+        {
+          "name": "SCHIND LER HOLDIN G-PART CERT",
+          "ratio": 0.77,
+          "code": "SCHP"
+        },
+        {
+          "name": "ICG PLC ORD 26 1/4P",
+          "ratio": 0.74,
+          "code": "ICG"
+        },
+        {
+          "name": "ADYEN NV",
+          "ratio": 0.73,
+          "code": "ADYEN"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.73,
+          "code": "GTT"
+        },
+        {
+          "name": "AUTOTRADER GROUP PLC ORD 1P",
+          "ratio": 0.73,
+          "code": "AUTO"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 0.71,
+          "code": "ENGI"
+        },
+        {
+          "name": "乐购",
+          "ratio": 0.7,
+          "code": "TSCO"
+        },
+        {
+          "name": "ACCELL ERON INDUST RIES AG",
+          "ratio": 0.69,
+          "code": "ACLN"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.69,
+          "code": "HO"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.68,
+          "code": "EBS"
+        },
+        {
+          "name": "AKER SOLUTI ONS ASA",
+          "ratio": 0.67,
+          "code": "AKSO"
+        },
+        {
+          "name": "英国土地公司",
+          "ratio": 0.66,
+          "code": "BLND"
+        },
+        {
+          "name": "IVECO GROUP NV",
+          "ratio": 0.66,
+          "code": "IVG"
+        },
+        {
+          "name": "INDRA SISTEM AS SA",
+          "ratio": 0.65,
+          "code": "IDR"
+        },
+        {
+          "name": "UNICAJA BANCO SA",
+          "ratio": 0.65,
+          "code": "UNI"
+        },
+        {
+          "name": "GLANBI A PLC ID",
+          "ratio": 0.64,
+          "code": "GLB"
+        },
+        {
+          "name": "ASR NEDERL",
+          "ratio": 0.63,
+          "code": "ASRNL"
+        },
+        {
+          "name": "WOLTER S KLUWE R",
+          "ratio": 0.61,
+          "code": "WKL"
+        },
+        {
+          "name": "KONINK LIJKE KPN NV",
+          "ratio": 0.58,
+          "code": "KPN"
+        },
+        {
+          "name": "SAIPEM SPA",
+          "ratio": 0.57,
+          "code": "SPM"
+        },
+        {
+          "name": "BRITVIC PLC ORD 20P",
+          "ratio": 0.56,
+          "code": "BVIC"
+        },
+        {
+          "name": "CRANSWICK PLC ORD 10P",
+          "ratio": 0.52,
+          "code": "CWK"
+        },
+        {
+          "name": "DANIELI & CO- RSP",
+          "ratio": 0.51,
+          "code": "DANR"
+        },
+        {
+          "name": "Bilfinger SE",
+          "ratio": 0.51,
+          "code": "GBF"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.5,
+          "code": "SRP"
+        },
+        {
+          "name": "MELIA HOTELS INTERN ATIONA L",
+          "ratio": 0.5,
+          "code": "MEL"
+        },
+        {
+          "name": "DWS Group GmbH & Co KgaA",
+          "ratio": 0.5,
+          "code": "DWS"
+        },
+        {
+          "name": "Euronext",
+          "ratio": 0.47,
+          "code": "ENX"
+        },
+        {
+          "name": "Kontron AG",
+          "ratio": 0.46,
+          "code": "KTN"
+        },
+        {
+          "name": "MODER N TIMES GROUP- B SHS",
+          "ratio": 0.44,
+          "code": "MTGB"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.42,
+          "code": "MGNS"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.42,
+          "code": "CNA"
+        },
+        {
+          "name": "AlzChem Group AG",
+          "ratio": 0.42,
+          "code": "ACT"
+        },
+        {
+          "name": "CAIRN HOMES PLC",
+          "ratio": 0.42,
+          "code": "CRN"
+        },
+        {
+          "name": "Delivery Hero AG",
+          "ratio": 0.4,
+          "code": "DHER"
+        },
+        {
+          "name": "Pluxee NV",
+          "ratio": 0.4,
+          "code": "PLX"
+        },
+        {
+          "name": "Eramet SA",
+          "ratio": 0.37,
+          "code": "ERA"
+        },
+        {
+          "name": "Freenet AG",
+          "ratio": 0.37,
+          "code": "FNTN"
+        },
+        {
+          "name": "YU GROUP PLC ORD GBP0.005",
+          "ratio": 0.35,
+          "code": "YU."
+        },
+        {
+          "name": "SWECO AB-B SHS",
+          "ratio": 0.33,
+          "code": "SWECB"
+        },
+        {
+          "name": "D'AMICO INTERN ATIONA L SHIPPI",
+          "ratio": 0.32,
+          "code": "DIS"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.32,
+          "code": "MC"
+        },
+        {
+          "name": "INFICON HOLDIN G AG- REG",
+          "ratio": 0.31,
+          "code": "IFCN"
+        },
+        {
+          "name": "SUSS MicroTec SE",
+          "ratio": 0.3,
+          "code": "SMHN"
+        },
+        {
+          "name": "Planisware SAS",
+          "ratio": 0.3,
+          "code": "PLNW"
+        },
+        {
+          "name": "LANDIS + GYR GROUP AG",
+          "ratio": 0.29,
+          "code": "LAND"
+        },
+        {
+          "name": "HOIST FINANC E AB",
+          "ratio": 0.29,
+          "code": "HOFI"
+        },
+        {
+          "name": "麦德龙集团",
+          "ratio": 0.28,
+          "code": "CEC"
+        },
+        {
+          "name": "Hypoport AG",
+          "ratio": 0.27,
+          "code": "HYQ"
+        },
+        {
+          "name": "Trigano SA",
+          "ratio": 0.26,
+          "code": "TRI"
+        },
+        {
+          "name": "第一集团",
+          "ratio": 0.24,
+          "code": "FGP"
+        },
+        {
+          "name": "HVIVO PLC ORD 0.1P",
+          "ratio": 0.23,
+          "code": "HVO"
+        },
+        {
+          "name": "SFC Energy AG",
+          "ratio": 0.17,
+          "code": "F3C"
+        },
+        {
+          "name": "Exosens SAS",
+          "ratio": 0.13,
+          "code": "EXENS"
+        },
+        {
+          "name": "阿西布朗勃法瑞",
+          "ratio": 0.1,
+          "code": "ABBN"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "诺和诺德",
+          "ratio": 4.78,
+          "code": "NVO"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.99,
+          "code": "SHEL"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 2.49,
+          "code": "UCG"
+        },
+        {
+          "name": "阿斯麦控股公司",
+          "ratio": 2.2,
+          "code": "ASML"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.12,
+          "code": "TTE"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.92,
+          "code": "GSK"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.91,
+          "code": "AI"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.77,
+          "code": "ALV"
+        },
+        {
+          "name": "爱特思集团",
+          "ratio": 1.75,
+          "code": "ITX"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.52,
+          "code": "SU"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "壳牌",
+          "ratio": 3.36,
+          "code": "SHEL"
+        },
+        {
+          "name": "诺和诺德公司",
+          "ratio": 2.98,
+          "code": "NOVOB"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.74,
+          "code": "NOVN"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.54,
+          "code": "TTE"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 2.23,
+          "code": "AI"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 2.04,
+          "code": "UCG"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 1.94,
+          "code": "ENGI"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.76,
+          "code": "ALV"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.73,
+          "code": "RIO"
+        },
+        {
+          "name": "莱茵集团",
+          "ratio": 1.68,
+          "code": "RWE"
+        },
+        {
+          "name": "INDUST RIA DE DISENO TEXTIL",
+          "ratio": 1.64,
+          "code": "ITX"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.64,
+          "code": "DG"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 1.63,
+          "code": "III"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.6,
+          "code": "SU"
+        },
+        {
+          "name": "惠特贝瑞",
+          "ratio": 1.49,
+          "code": "WTB"
+        },
+        {
+          "name": "VOLVO AB-B SHS",
+          "ratio": 1.44,
+          "code": "VOLVB"
+        },
+        {
+          "name": "ATLAS COPCO AB-A SHS",
+          "ratio": 1.41,
+          "code": "ATCOA"
+        },
+        {
+          "name": "Stellantis NV",
+          "ratio": 1.39,
+          "code": "STLAP"
+        },
+        {
+          "name": "瑞银集团",
+          "ratio": 1.3,
+          "code": "UBSG"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.27,
+          "code": "ZURN"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.26,
+          "code": "GSK"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 1.26,
+          "code": "MUV2"
+        },
+        {
+          "name": "BARRATT REDROW PLC ORD 10P",
+          "ratio": 1.22,
+          "code": "BTRW"
+        },
+        {
+          "name": "苏格兰和南方能源公司",
+          "ratio": 1.21,
+          "code": "SSE"
+        },
+        {
+          "name": "NORDEA BANK ABP SEK",
+          "ratio": 1.2,
+          "code": "NDA"
+        },
+        {
+          "name": "赛峰",
+          "ratio": 1.17,
+          "code": "SAF"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 1.15,
+          "code": "NESN"
+        },
+        {
+          "name": "PROSUS NV",
+          "ratio": 1.15,
+          "code": "PRX"
+        },
+        {
+          "name": "阳狮集团",
+          "ratio": 1.14,
+          "code": "PUB"
+        },
+        {
+          "name": "法国巴黎银行",
+          "ratio": 1.11,
+          "code": "BNP"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 1.1,
+          "code": "TW."
+        },
+        {
+          "name": "罗格朗公司",
+          "ratio": 1.08,
+          "code": "LR"
+        },
+        {
+          "name": "BANCO BILBAO VIZCAYA ARGENT A",
+          "ratio": 1.04,
+          "code": "BBVA"
+        },
+        {
+          "name": "瑞安航空(ADR)",
+          "ratio": 1.04,
+          "code": "RYAAY"
+        },
+        {
+          "name": "PRYSMI AN SPA",
+          "ratio": 1.04,
+          "code": "PRY"
+        },
+        {
+          "name": "马莎百货",
+          "ratio": 1.03,
+          "code": "MKS"
+        },
+        {
+          "name": "达索系统",
+          "ratio": 1.0,
+          "code": "DSY"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 1.0,
+          "code": "CCH"
+        },
+        {
+          "name": "ACCELL ERON INDUST RIES AG",
+          "ratio": 1.0,
+          "code": "ACLN"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 0.98,
+          "code": "SPIE"
+        },
+        {
+          "name": "ADYEN NV",
+          "ratio": 0.96,
+          "code": "ADYEN"
+        },
+        {
+          "name": "BANK OF IRELAN D GROUP PLC",
+          "ratio": 0.91,
+          "code": "BIRG"
+        },
+        {
+          "name": "Heidelberg Materials AG",
+          "ratio": 0.91,
+          "code": "HEI"
+        },
+        {
+          "name": "KONINK LIJKE KPN NV",
+          "ratio": 0.85,
+          "code": "KPN"
+        },
+        {
+          "name": "Kion Group AG",
+          "ratio": 0.84,
+          "code": "KGX"
+        },
+        {
+          "name": "AIB GROUP PLC ID",
+          "ratio": 0.84,
+          "code": "AIBG"
+        },
+        {
+          "name": "索迪斯",
+          "ratio": 0.8,
+          "code": "SW"
+        },
+        {
+          "name": "CTS Eventim AG",
+          "ratio": 0.8,
+          "code": "EVD"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 0.8,
+          "code": "MC"
+        },
+        {
+          "name": "ASR NEDERL AND NV",
+          "ratio": 0.78,
+          "code": "ASRNL"
+        },
+        {
+          "name": "BUZZI SPA",
+          "ratio": 0.73,
+          "code": "BZU"
+        },
+        {
+          "name": "AUTOTRADER GROUP PLC ORD 1P",
+          "ratio": 0.73,
+          "code": "AUTO"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.71,
+          "code": "JD."
+        },
+        {
+          "name": "Freenet AG",
+          "ratio": 0.71,
+          "code": "FNTN"
+        },
+        {
+          "name": "罗技",
+          "ratio": 0.68,
+          "code": "LOGN"
+        },
+        {
+          "name": "ASML HOLDIN G NV",
+          "ratio": 0.65,
+          "code": "ASML"
+        },
+        {
+          "name": "DWS Group GmbH & Co KgaA",
+          "ratio": 0.65,
+          "code": "DWS"
+        },
+        {
+          "name": "瓦卢雷克",
+          "ratio": 0.65,
+          "code": "VK"
+        },
+        {
+          "name": "AAK AB",
+          "ratio": 0.64,
+          "code": "AAK"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.63,
+          "code": "EBS"
+        },
+        {
+          "name": "ROTORK PLC ORD 0.5P",
+          "ratio": 0.6,
+          "code": "ROR"
+        },
+        {
+          "name": "赛捷集团",
+          "ratio": 0.6,
+          "code": "SGE"
+        },
+        {
+          "name": "HIKMA PHARMACEUTICALS PLC ORD SHS 10P",
+          "ratio": 0.55,
+          "code": "HIK"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.55,
+          "code": "CNA"
+        },
+        {
+          "name": "WOLTER S KLUWE R",
+          "ratio": 0.53,
+          "code": "WKL"
+        },
+        {
+          "name": "Euronext",
+          "ratio": 0.52,
+          "code": "ENX"
+        },
+        {
+          "name": "Delivery Hero AG",
+          "ratio": 0.51,
+          "code": "DHER"
+        },
+        {
+          "name": "CLAS OHLSON AB-B SHS",
+          "ratio": 0.51,
+          "code": "CLASB"
+        },
+        {
+          "name": "CARD FACTORY PLC ORD 1P",
+          "ratio": 0.47,
+          "code": "CARD"
+        },
+        {
+          "name": "LANDIS + GYR GROUPAG",
+          "ratio": 0.47,
+          "code": "LAND"
+        },
+        {
+          "name": "乐购",
+          "ratio": 0.47,
+          "code": "TSCO"
+        },
+        {
+          "name": "DALATA HOTEL GROUP PLC",
+          "ratio": 0.46,
+          "code": "DHG"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.46,
+          "code": "SRP"
+        },
+        {
+          "name": "Gaztransport et Technigaz SA",
+          "ratio": 0.46,
+          "code": "GTT"
+        },
+        {
+          "name": "CRANSWICK PLC ORD 10P",
+          "ratio": 0.44,
+          "code": "CWK"
+        },
+        {
+          "name": "Scout24 AG",
+          "ratio": 0.43,
+          "code": "G24"
+        },
+        {
+          "name": "爱马仕国际集团",
+          "ratio": 0.41,
+          "code": "RMS"
+        },
+        {
+          "name": "MONY GROUP PLC ORD 0.02P",
+          "ratio": 0.41,
+          "code": "MONY"
+        },
+        {
+          "name": "BONESU PPORT HOLDIN G AB",
+          "ratio": 0.4,
+          "code": "BONEX"
+        },
+        {
+          "name": "AKER SOLUTI ONS ASA",
+          "ratio": 0.39,
+          "code": "AKSO"
+        },
+        {
+          "name": "安赛乐米塔尔",
+          "ratio": 0.37,
+          "code": "MT"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.35,
+          "code": "MGNS"
+        },
+        {
+          "name": "APPLUS SERVICE S SA",
+          "ratio": 0.34,
+          "code": "APPS"
+        },
+        {
+          "name": "SECTRA AB-B SHS",
+          "ratio": 0.33,
+          "code": "SECTB"
+        },
+        {
+          "name": "ALLEIM A AB",
+          "ratio": 0.33,
+          "code": "ALLEI"
+        },
+        {
+          "name": "PEXIP HOLDIN G ASA",
+          "ratio": 0.29,
+          "code": "PEXIP"
+        },
+        {
+          "name": "LION FINANCE GROUP PLC ORD 1P",
+          "ratio": 0.28,
+          "code": "BGEO"
+        },
+        {
+          "name": "Trigano SA",
+          "ratio": 0.27,
+          "code": "TRI"
+        },
+        {
+          "name": "第一集团",
+          "ratio": 0.26,
+          "code": "FGP"
+        },
+        {
+          "name": "DANIELI & CO-RSP",
+          "ratio": 0.26,
+          "code": "DANR"
+        },
+        {
+          "name": "MODER N TIMES GROUP- B SHS",
+          "ratio": 0.24,
+          "code": "MTGB"
+        },
+        {
+          "name": "YU GROUP PLC ORD GBP0.005",
+          "ratio": 0.23,
+          "code": "YU."
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.2,
+          "code": "HSBA"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "诺华",
+          "ratio": 4.74,
+          "code": "NOVN"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 3.65,
+          "code": "SHEL"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.07,
+          "code": "TTE"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 2.34,
+          "code": "UCG"
+        },
+        {
+          "name": "诺和诺德公司",
+          "ratio": 2.28,
+          "code": "NOVOB"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.23,
+          "code": "ALV"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 2.2,
+          "code": "ENGI"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 2.08,
+          "code": "MC"
+        },
+        {
+          "name": "皇家阿霍德德尔海兹集团",
+          "ratio": 1.99,
+          "code": "AD"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.88,
+          "code": "DG"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "路易威登集团",
+          "ratio": 4.03,
+          "code": "MC"
+        },
+        {
+          "name": "诺华",
+          "ratio": 3.58,
+          "code": "NOVN"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 2.97,
+          "code": "NESN"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 2.94,
+          "code": "SHEL"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.37,
+          "code": "TTE"
+        },
+        {
+          "name": "历峰集团",
+          "ratio": 2.24,
+          "code": "CFR"
+        },
+        {
+          "name": "西门子公司",
+          "ratio": 2.12,
+          "code": "SIE"
+        },
+        {
+          "name": "裕信银行公共有限公司",
+          "ratio": 1.95,
+          "code": "UCG"
+        },
+        {
+          "name": "皇家阿霍德德尔海兹集团",
+          "ratio": 1.94,
+          "code": "AD"
+        },
+        {
+          "name": "诺和诺德公司",
+          "ratio": 1.9,
+          "code": "NOVOB"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.87,
+          "code": "ALV"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.69,
+          "code": "DG"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 1.68,
+          "code": "ENGI"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 1.6,
+          "code": "AI"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.59,
+          "code": "SU"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.57,
+          "code": "ZURN"
+        },
+        {
+          "name": "惠特贝瑞",
+          "ratio": 1.53,
+          "code": "WTB"
+        },
+        {
+          "name": "INDUST RIA DE DISENO TEXTIL",
+          "ratio": 1.52,
+          "code": "ITX"
+        },
+        {
+          "name": "慕尼黑再保险集团",
+          "ratio": 1.38,
+          "code": "MUV2"
+        },
+        {
+          "name": "德国汉莎航空公司",
+          "ratio": 1.37,
+          "code": "LHA"
+        },
+        {
+          "name": "莱茵集团",
+          "ratio": 1.35,
+          "code": "RWE"
+        },
+        {
+          "name": "苏格兰和南方能源公司",
+          "ratio": 1.32,
+          "code": "SSE"
+        },
+        {
+          "name": "ASML HOLDIN G NV",
+          "ratio": 1.31,
+          "code": "ASML"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 1.3,
+          "code": "III"
+        },
+        {
+          "name": "Mercedes Benz Group AG",
+          "ratio": 1.3,
+          "code": "MBG"
+        },
+        {
+          "name": "英飞凌",
+          "ratio": 1.26,
+          "code": "IFX"
+        },
+        {
+          "name": "NORDEA BANK ABP SEK",
+          "ratio": 1.15,
+          "code": "NDA"
+        },
+        {
+          "name": "法国巴黎银行",
+          "ratio": 1.11,
+          "code": "BNP"
+        },
+        {
+          "name": "阿什福德信托",
+          "ratio": 1.11,
+          "code": "AHT"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.11,
+          "code": "GSK"
+        },
+        {
+          "name": "瑞安航空(ADR)",
+          "ratio": 1.09,
+          "code": "RYAAY"
+        },
+        {
+          "name": "BANK OF IRELAN D GROUP PLC",
+          "ratio": 1.06,
+          "code": "BIRG"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.98,
+          "code": "HSBA"
+        },
+        {
+          "name": "PROSUS NV",
+          "ratio": 0.96,
+          "code": "PRX"
+        },
+        {
+          "name": "ESSITY AKTIEB OLAG-B",
+          "ratio": 0.95,
+          "code": "ESSITYB"
+        },
+        {
+          "name": "MTU Aero Engines NA O.N.",
+          "ratio": 0.95,
+          "code": "MTX"
+        },
+        {
+          "name": "Stellantis NV",
+          "ratio": 0.93,
+          "code": "STLAP"
+        },
+        {
+          "name": "KONINK LIJKE KPN NV",
+          "ratio": 0.92,
+          "code": "KPN"
+        },
+        {
+          "name": "Dr Ing hc F Porsche AG Preferred",
+          "ratio": 0.91,
+          "code": "P911"
+        },
+        {
+          "name": "Heidelberg Materials AG",
+          "ratio": 0.87,
+          "code": "HEI"
+        },
+        {
+          "name": "AIB GROUP PLC ID",
+          "ratio": 0.85,
+          "code": "AIBG"
+        },
+        {
+          "name": "索迪斯",
+          "ratio": 0.83,
+          "code": "SW"
+        },
+        {
+          "name": "Spie SA",
+          "ratio": 0.8,
+          "code": "SPIE"
+        },
+        {
+          "name": "WOLTERS KLUWER",
+          "ratio": 0.78,
+          "code": "WKL"
+        },
+        {
+          "name": "VOLVO AB-B SHS",
+          "ratio": 0.77,
+          "code": "VOLVB"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.74,
+          "code": "HO"
+        },
+        {
+          "name": "德意志交易所",
+          "ratio": 0.72,
+          "code": "DB1"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.69,
+          "code": "GAW"
+        },
+        {
+          "name": "Amundi SA",
+          "ratio": 0.69,
+          "code": "AMUN"
+        },
+        {
+          "name": "Elis Services SA",
+          "ratio": 0.68,
+          "code": "ELIS"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 0.67,
+          "code": "SAN"
+        },
+        {
+          "name": "Freenet AG",
+          "ratio": 0.66,
+          "code": "FNTN"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 0.65,
+          "code": "RIO"
+        },
+        {
+          "name": "CARLSB ERG AS-B",
+          "ratio": 0.64,
+          "code": "CARLB"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.63,
+          "code": "JD."
+        },
+        {
+          "name": "DALATA HOTEL GROUP PLC",
+          "ratio": 0.63,
+          "code": "DHG"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.62,
+          "code": "CNA"
+        },
+        {
+          "name": "BANCO DE SABADE LL SA",
+          "ratio": 0.6,
+          "code": "SAB"
+        },
+        {
+          "name": "ROTORK PLC ORD 0.5P",
+          "ratio": 0.58,
+          "code": "ROR"
+        },
+        {
+          "name": "CTS Eventim AG",
+          "ratio": 0.58,
+          "code": "EVD"
+        },
+        {
+          "name": "Hugo Boss AG",
+          "ratio": 0.57,
+          "code": "BOSS"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.56,
+          "code": "EBS"
+        },
+        {
+          "name": "ADDTECH AB-B SHARES",
+          "ratio": 0.52,
+          "code": "ADDTB"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.48,
+          "code": "AZN"
+        },
+        {
+          "name": "SOCIETE POUR L'INFOR MATIQUE",
+          "ratio": 0.47,
+          "code": "SII"
+        },
+        {
+          "name": "MONY GROUP PLC ORD 0.02P",
+          "ratio": 0.46,
+          "code": "MONY"
+        },
+        {
+          "name": "CARD FACTORY PLC ORD 1P",
+          "ratio": 0.46,
+          "code": "CARD"
+        },
+        {
+          "name": "PIAGGIO & C. S.P.A.",
+          "ratio": 0.46,
+          "code": "PIA"
+        },
+        {
+          "name": "Alten SA",
+          "ratio": 0.46,
+          "code": "ATE"
+        },
+        {
+          "name": "KONECRANES OYJ",
+          "ratio": 0.43,
+          "code": "KCR"
+        },
+        {
+          "name": "伟尔",
+          "ratio": 0.41,
+          "code": "WEIR"
+        },
+        {
+          "name": "DUNELM GROUP PLC ORD 1P",
+          "ratio": 0.4,
+          "code": "DNLM"
+        },
+        {
+          "name": "APPLUS SERVICES SA",
+          "ratio": 0.39,
+          "code": "APPS"
+        },
+        {
+          "name": "英之杰集团",
+          "ratio": 0.38,
+          "code": "INCH"
+        },
+        {
+          "name": "BFF Bank SpA",
+          "ratio": 0.37,
+          "code": "BFF"
+        },
+        {
+          "name": "MEIER TOBLER GROUP AG",
+          "ratio": 0.37,
+          "code": "MTG"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.36,
+          "code": "MGNS"
+        },
+        {
+          "name": "DRAX GROUP PLC ORD 11 16/29P",
+          "ratio": 0.36,
+          "code": "DRX"
+        },
+        {
+          "name": "NKT HOLDING A/S",
+          "ratio": 0.35,
+          "code": "NKT"
+        },
+        {
+          "name": "SMA Solar Technology AG",
+          "ratio": 0.35,
+          "code": "S92"
+        },
+        {
+          "name": "可口可乐HBC",
+          "ratio": 0.34,
+          "code": "CCH"
+        },
+        {
+          "name": "ASR NEDERL AND NV",
+          "ratio": 0.32,
+          "code": "ASRNL"
+        },
+        {
+          "name": "PETS AT HOME GROUP PLC ORD 1P",
+          "ratio": 0.32,
+          "code": "PETS"
+        },
+        {
+          "name": "HIKMA PHARMACEUTICALS PLC ORD SHS 10P",
+          "ratio": 0.31,
+          "code": "HIK"
+        },
+        {
+          "name": "OSB GROUP PLC ORD 1P",
+          "ratio": 0.29,
+          "code": "OSB"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.28,
+          "code": "SRP"
+        },
+        {
+          "name": "BONESU PPORT HOLDING AB",
+          "ratio": 0.28,
+          "code": "BONEX"
+        },
+        {
+          "name": "ATEA ASA",
+          "ratio": 0.26,
+          "code": "ATEA"
+        },
+        {
+          "name": "鲍迪克",
+          "ratio": 0.26,
+          "code": "BOY"
+        },
+        {
+          "name": "BETSSON AB-B",
+          "ratio": 0.25,
+          "code": "BETSB"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 0.23,
+          "code": "DTE"
+        },
+        {
+          "name": "VIDRALA SA",
+          "ratio": 0.23,
+          "code": "VID"
+        },
+        {
+          "name": "KEMPOWER OYJ",
+          "ratio": 0.23,
+          "code": "KEMPOWR"
+        },
+        {
+          "name": "ALLEIMA AB",
+          "ratio": 0.22,
+          "code": "ALLEI"
+        },
+        {
+          "name": "BASILEA PHARM ACEUTI CA-REG",
+          "ratio": 0.22,
+          "code": "BSLN"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 0.21,
+          "code": "GLEN"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 0.18,
+          "code": "ROP"
+        },
+        {
+          "name": "安盛",
+          "ratio": 0.18,
+          "code": "CS"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 0.12,
+          "code": "BATS"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "路易威登集团",
+          "ratio": 3.99,
+          "code": "MC"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 3.87,
+          "code": "NESN"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 2.84,
+          "code": "BP."
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.65,
+          "code": "NOVN"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 2.61,
+          "code": "TTE"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 2.14,
+          "code": "NOVOBDC"
+        },
+        {
+          "name": "KONINKLIJKE AHOLD DELHAIZE N",
+          "ratio": 2.02,
+          "code": "ADNA"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.99,
+          "code": "SIEGY"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.92,
+          "code": "ALV"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 1.74,
+          "code": "ASMLNA"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.27,
+          "code": "NESN"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.64,
+          "code": "TTE"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 3.18,
+          "code": "MC"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 3.09,
+          "code": "BP."
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.89,
+          "code": "NOVN"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 2.67,
+          "code": "ROP"
+        },
+        {
+          "name": "KONINK LIJKE AHOLD DELHAI ZE N",
+          "ratio": 2.08,
+          "code": "ADNA"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.95,
+          "code": "ALV"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 1.94,
+          "code": "NOVOBDC"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 1.81,
+          "code": "GLEN"
+        },
+        {
+          "name": "ZURICH INSURA NCE GROUP AG",
+          "ratio": 1.8,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "LINDE PLC",
+          "ratio": 1.78,
+          "code": "LINGY"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 1.78,
+          "code": "SAN"
+        },
+        {
+          "name": "RWEAG",
+          "ratio": 1.77,
+          "code": "RWEGY"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.45,
+          "code": "DG"
+        },
+        {
+          "name": "UNICRE DIT SPA",
+          "ratio": 1.37,
+          "code": "UCGIM"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.37,
+          "code": "SU"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 1.35,
+          "code": "BATS"
+        },
+        {
+          "name": "MUENC HENER RUECKV ER AG-REG",
+          "ratio": 1.34,
+          "code": "MUV2GY"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.25,
+          "code": "GSK"
+        },
+        {
+          "name": "BANK OF IRELAN D GROUP PLC",
+          "ratio": 1.23,
+          "code": "BIRGID"
+        },
+        {
+          "name": "MERCED ES-BENZ GROUP AG",
+          "ratio": 1.19,
+          "code": "MBGGY"
+        },
+        {
+          "name": "DEUTSC HE BOERSE AG",
+          "ratio": 1.18,
+          "code": "DB1GY"
+        },
+        {
+          "name": "法国巴黎银行",
+          "ratio": 1.18,
+          "code": "BNP"
+        },
+        {
+          "name": "保乐力加",
+          "ratio": 1.16,
+          "code": "RI"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 1.16,
+          "code": "BARC"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 1.12,
+          "code": "PRU"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 1.11,
+          "code": "SHEL"
+        },
+        {
+          "name": "凯捷",
+          "ratio": 1.09,
+          "code": "CAP"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 1.07,
+          "code": "LLOY"
+        },
+        {
+          "name": "Ashtead集团",
+          "ratio": 1.07,
+          "code": "AHT"
+        },
+        {
+          "name": "NORDEA BANK ABP SEK",
+          "ratio": 1.03,
+          "code": "NDASS"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 0.99,
+          "code": "ENGI"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.98,
+          "code": "III"
+        },
+        {
+          "name": "INFINEO N TECHNO LOGIES AG",
+          "ratio": 0.98,
+          "code": "IFXGY"
+        },
+        {
+          "name": "NN GROUP NV",
+          "ratio": 0.97,
+          "code": "NNNA"
+        },
+        {
+          "name": "AIB GROUP PLC ID",
+          "ratio": 0.97,
+          "code": "AIBGID"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 0.95,
+          "code": "RKT"
+        },
+        {
+          "name": "SMURFI T KAPPA GRP (DUBLIN TRADE)",
+          "ratio": 0.95,
+          "code": "SKGID"
+        },
+        {
+          "name": "NEW WAVE GROUP AB -B SHS",
+          "ratio": 0.93,
+          "code": "NEWABSS"
+        },
+        {
+          "name": "HEXATR ONIC GROUP AB",
+          "ratio": 0.93,
+          "code": "HTROSS"
+        },
+        {
+          "name": "INDUST RIADE DISENO TEXTIL",
+          "ratio": 0.92,
+          "code": "ITXSM"
+        },
+        {
+          "name": "DEUTSC HE LUFTHA NSA-RE G",
+          "ratio": 0.86,
+          "code": "LHAGY"
+        },
+        {
+          "name": "HUGO BOSSAG -ORD",
+          "ratio": 0.85,
+          "code": "BOSSGY"
+        },
+        {
+          "name": "阿科玛",
+          "ratio": 0.84,
+          "code": "AKE"
+        },
+        {
+          "name": "BRENNT AG SE",
+          "ratio": 0.81,
+          "code": "BNRGY"
+        },
+        {
+          "name": "CTS EVENTI MAG & CO KGAA",
+          "ratio": 0.8,
+          "code": "EVDGY"
+        },
+        {
+          "name": "Verallia",
+          "ratio": 0.8,
+          "code": "VRLA"
+        },
+        {
+          "name": "NOKIA OYJ",
+          "ratio": 0.77,
+          "code": "NOKIAFH"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.75,
+          "code": "HO"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 0.75,
+          "code": "DGE"
+        },
+        {
+          "name": "STELLA NTIS NV",
+          "ratio": 0.75,
+          "code": "STLAFP"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.74,
+          "code": "HSBA"
+        },
+        {
+          "name": "GENMA BA/S",
+          "ratio": 0.73,
+          "code": "GMABDC"
+        },
+        {
+          "name": "FERGUSON ENTERPRISES INC. COM STK USD0.0001 (DI)",
+          "ratio": 0.72,
+          "code": "FERG"
+        },
+        {
+          "name": "Ipsos",
+          "ratio": 0.66,
+          "code": "IPS"
+        },
+        {
+          "name": "ANDRIT ZAG",
+          "ratio": 0.66,
+          "code": "ANDRAV"
+        },
+        {
+          "name": "NESTE OYJ",
+          "ratio": 0.64,
+          "code": "NESTEFH"
+        },
+        {
+          "name": "AIXTRO N SE",
+          "ratio": 0.6,
+          "code": "AIXAGY"
+        },
+        {
+          "name": "DR ING HC F PORSCH EAG",
+          "ratio": 0.6,
+          "code": "P911GY"
+        },
+        {
+          "name": "BILLERU DAB",
+          "ratio": 0.57,
+          "code": "BILLSS"
+        },
+        {
+          "name": "FREENE TAG",
+          "ratio": 0.57,
+          "code": "FNTNGY"
+        },
+        {
+          "name": "Alten SA",
+          "ratio": 0.57,
+          "code": "ATE"
+        },
+        {
+          "name": "WOLTER S KLUWE R",
+          "ratio": 0.57,
+          "code": "WKLNA"
+        },
+        {
+          "name": "ALFEN N.V.",
+          "ratio": 0.56,
+          "code": "ALFENNA"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.56,
+          "code": "AZN"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 0.55,
+          "code": "RIO"
+        },
+        {
+          "name": "DUERR AG",
+          "ratio": 0.53,
+          "code": "DUEGY"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.53,
+          "code": "EBSAV"
+        },
+        {
+          "name": "DRAX GROUP PLC ORD 11 16/29P",
+          "ratio": 0.5,
+          "code": "DRX"
+        },
+        {
+          "name": "BAWAG GROUP AG",
+          "ratio": 0.49,
+          "code": "BGAV"
+        },
+        {
+          "name": "液化空气",
+          "ratio": 0.49,
+          "code": "AI"
+        },
+        {
+          "name": "VERBIO VEREINI GTE BIOENE RGI",
+          "ratio": 0.48,
+          "code": "VBKGY"
+        },
+        {
+          "name": "思博伦通信",
+          "ratio": 0.48,
+          "code": "SPT"
+        },
+        {
+          "name": "SOCIETE POUR L'INFOR MATIQU E",
+          "ratio": 0.47,
+          "code": "SIIFP"
+        },
+        {
+          "name": "英之杰集团",
+          "ratio": 0.47,
+          "code": "INCH"
+        },
+        {
+          "name": "AKER SOLUTI ONSASA",
+          "ratio": 0.46,
+          "code": "AKSONO"
+        },
+        {
+          "name": "TELECOM PLUS PLC ORD 5P",
+          "ratio": 0.45,
+          "code": "TEP"
+        },
+        {
+          "name": "ASR NEDERL AND NV",
+          "ratio": 0.42,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC",
+          "ratio": 0.41,
+          "code": "JDLN"
+        },
+        {
+          "name": "SES IMAGOT AG",
+          "ratio": 0.35,
+          "code": "SESLFP"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.35,
+          "code": "MGNS"
+        },
+        {
+          "name": "OSB GROUP PLC ORD 1P",
+          "ratio": 0.33,
+          "code": "OSB"
+        },
+        {
+          "name": "POSTE ITALIAN E SPA",
+          "ratio": 0.33,
+          "code": "PSTIM"
+        },
+        {
+          "name": "4IMPRINT GROUP PLC ORD 38 6/13P",
+          "ratio": 0.33,
+          "code": "FOUR"
+        },
+        {
+          "name": "BREMBO SPA",
+          "ratio": 0.32,
+          "code": "BREIM"
+        },
+        {
+          "name": "STHREE PLC ORD 1P",
+          "ratio": 0.31,
+          "code": "STEM"
+        },
+        {
+          "name": "CARLSB ERG AS-B",
+          "ratio": 0.3,
+          "code": "CARLBDC"
+        },
+        {
+          "name": "NEXT FIFTEEN COMMU NICATIO NS",
+          "ratio": 0.26,
+          "code": "NFCLN"
+        },
+        {
+          "name": "SERCO GROUP PLC ORD 2P",
+          "ratio": 0.25,
+          "code": "SRP"
+        },
+        {
+          "name": "安盛",
+          "ratio": 0.22,
+          "code": "CS"
+        },
+        {
+          "name": "INTESA SANPAO LO",
+          "ratio": 0.13,
+          "code": "ISPIM"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.66,
+          "code": "NESN"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 3.98,
+          "code": "ROP"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.26,
+          "code": "TTE"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 3.13,
+          "code": "BP."
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.79,
+          "code": "NOVN"
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 2.65,
+          "code": "MC"
+        },
+        {
+          "name": "KONINKLIJKE AHOLD DELHAIZE N",
+          "ratio": 2.2,
+          "code": "ADNA"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 1.97,
+          "code": "DGE"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.84,
+          "code": "DTEGY"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.82,
+          "code": "ZURNSW"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 5.13,
+          "code": "NESN"
+        },
+        {
+          "name": "罗氏制药",
+          "ratio": 3.62,
+          "code": "ROP"
+        },
+        {
+          "name": "TotalEnergies SE",
+          "ratio": 3.4,
+          "code": "TTE"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.76,
+          "code": "NOVN"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 2.76,
+          "code": "BP."
+        },
+        {
+          "name": "路易威登集团",
+          "ratio": 2.62,
+          "code": "MC"
+        },
+        {
+          "name": "KONINKLIJKE AHOLD DELHAIZE N",
+          "ratio": 2.27,
+          "code": "ADNA"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.92,
+          "code": "DTEGY"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 1.91,
+          "code": "SAN"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.88,
+          "code": "ALV"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 1.8,
+          "code": "DGE"
+        },
+        {
+          "name": "Zurich Insurance Group AG (Registered)",
+          "ratio": 1.77,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "Linde plc (DE Listing)",
+          "ratio": 1.7,
+          "code": "LINGY"
+        },
+        {
+          "name": "Novo Nordisk A/S 'B'",
+          "ratio": 1.66,
+          "code": "NOVOBDC"
+        },
+        {
+          "name": "嘉能可",
+          "ratio": 1.59,
+          "code": "GLEN"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.53,
+          "code": "GSK"
+        },
+        {
+          "name": "RWE AG",
+          "ratio": 1.49,
+          "code": "RWEGY"
+        },
+        {
+          "name": "Siemens AG (Registered)",
+          "ratio": 1.4,
+          "code": "SIEGY"
+        },
+        {
+          "name": "Equinor ASA",
+          "ratio": 1.38,
+          "code": "EQNRNO"
+        },
+        {
+          "name": "保乐力加",
+          "ratio": 1.37,
+          "code": "RI"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 1.35,
+          "code": "REL"
+        },
+        {
+          "name": "空中客车集团",
+          "ratio": 1.32,
+          "code": "AIR"
+        },
+        {
+          "name": "Bayer AG",
+          "ratio": 1.29,
+          "code": "BAYNGY"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.27,
+          "code": "SU"
+        },
+        {
+          "name": "Deutsche Boerse AG",
+          "ratio": 1.25,
+          "code": "DB1GY"
+        },
+        {
+          "name": "凯捷",
+          "ratio": 1.22,
+          "code": "CAP"
+        },
+        {
+          "name": "ASML Holding NV",
+          "ratio": 1.2,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "Daimler AG (Registered)",
+          "ratio": 1.14,
+          "code": "MBGGY"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 1.09,
+          "code": "BARC"
+        },
+        {
+          "name": "Nokia Oyj",
+          "ratio": 1.09,
+          "code": "NOKIAFH"
+        },
+        {
+          "name": "Muenchener Rueckversicherung (Registered)",
+          "ratio": 1.06,
+          "code": "MUV2GY"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 1.04,
+          "code": "DG"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 1.02,
+          "code": "LLOY"
+        },
+        {
+          "name": "法国巴黎银行",
+          "ratio": 1.0,
+          "code": "BNP"
+        },
+        {
+          "name": "NN Group NV",
+          "ratio": 0.99,
+          "code": "NNNA"
+        },
+        {
+          "name": "Brenntag SE",
+          "ratio": 0.9,
+          "code": "BNRGY"
+        },
+        {
+          "name": "Unicredit SpA",
+          "ratio": 0.89,
+          "code": "UCGIM"
+        },
+        {
+          "name": "Nordea Bank Abp",
+          "ratio": 0.87,
+          "code": "NDASS"
+        },
+        {
+          "name": "壳牌",
+          "ratio": 0.87,
+          "code": "SHEL"
+        },
+        {
+          "name": "Engie集团",
+          "ratio": 0.87,
+          "code": "ENGI"
+        },
+        {
+          "name": "泰雷兹",
+          "ratio": 0.83,
+          "code": "HO"
+        },
+        {
+          "name": "Bank of Ireland Group PLC",
+          "ratio": 0.83,
+          "code": "BIRGID"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.8,
+          "code": "OR"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.73,
+          "code": "CNA"
+        },
+        {
+          "name": "Sika Finanz AG (Bearer)",
+          "ratio": 0.72,
+          "code": "SIKASW"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 0.67,
+          "code": "AAL"
+        },
+        {
+          "name": "法国威立雅环境集团",
+          "ratio": 0.67,
+          "code": "VIE"
+        },
+        {
+          "name": "Adyen BV",
+          "ratio": 0.66,
+          "code": "ADYENNA"
+        },
+        {
+          "name": "FERGUSON ENTERPRISES INC. COM STK USD0.0001 (DI)",
+          "ratio": 0.65,
+          "code": "FERG"
+        },
+        {
+          "name": "Corp ACCIONA Energias Renovables SA",
+          "ratio": 0.65,
+          "code": "ANESM"
+        },
+        {
+          "name": "ArcelorMittal NV (NL Listing)",
+          "ratio": 0.65,
+          "code": "MTNA"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.64,
+          "code": "III"
+        },
+        {
+          "name": "Teleperformance SE",
+          "ratio": 0.64,
+          "code": "TEP"
+        },
+        {
+          "name": "Neste Oyj",
+          "ratio": 0.63,
+          "code": "NESTEFH"
+        },
+        {
+          "name": "ASM Intl NV",
+          "ratio": 0.63,
+          "code": "ASMNA"
+        },
+        {
+          "name": "阿科玛",
+          "ratio": 0.62,
+          "code": "AKE"
+        },
+        {
+          "name": "Volkswagen AG Preference",
+          "ratio": 0.59,
+          "code": "VOW3GY"
+        },
+        {
+          "name": "AIB Group PLC Awaiting Cert",
+          "ratio": 0.58,
+          "code": "AIBGID"
+        },
+        {
+          "name": "Ashtead集团",
+          "ratio": 0.58,
+          "code": "AHT"
+        },
+        {
+          "name": "Stellantis NV",
+          "ratio": 0.57,
+          "code": "STLAFP"
+        },
+        {
+          "name": "Freenet AG",
+          "ratio": 0.52,
+          "code": "FNTNGY"
+        },
+        {
+          "name": "Ipsos",
+          "ratio": 0.51,
+          "code": "IPS"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 0.51,
+          "code": "RIO"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.48,
+          "code": "LGEN"
+        },
+        {
+          "name": "DRAX GROUP PLC ORD 11 16/29P",
+          "ratio": 0.44,
+          "code": "DRX"
+        },
+        {
+          "name": "Erste Group Bank AG",
+          "ratio": 0.43,
+          "code": "EBSAV"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.43,
+          "code": "MGNS"
+        },
+        {
+          "name": "Taylor Wimpey plc",
+          "ratio": 0.43,
+          "code": "TW/LN"
+        },
+        {
+          "name": "Intermediate Capital Group plc",
+          "ratio": 0.42,
+          "code": "ICPLN"
+        },
+        {
+          "name": "BAWAG Group AG",
+          "ratio": 0.41,
+          "code": "BGAV"
+        },
+        {
+          "name": "CNH Industrial NV",
+          "ratio": 0.4,
+          "code": "CNHIIM"
+        },
+        {
+          "name": "JD Sports Fashion plc",
+          "ratio": 0.39,
+          "code": "JD/LN"
+        },
+        {
+          "name": "Genmab A/S",
+          "ratio": 0.38,
+          "code": "GMABDC"
+        },
+        {
+          "name": "ASR Nederland NV",
+          "ratio": 0.38,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "Wienerberger AG",
+          "ratio": 0.36,
+          "code": "WIEAV"
+        },
+        {
+          "name": "OSB GROUP PLC ORD 1P",
+          "ratio": 0.35,
+          "code": "OSB"
+        },
+        {
+          "name": "Jyske Bank A/S",
+          "ratio": 0.34,
+          "code": "JYSKDC"
+        },
+        {
+          "name": "思博伦通信",
+          "ratio": 0.34,
+          "code": "SPT"
+        },
+        {
+          "name": "Also Holding AG",
+          "ratio": 0.33,
+          "code": "ALSNSW"
+        },
+        {
+          "name": "Poste Italiane SpA",
+          "ratio": 0.33,
+          "code": "PSTIM"
+        },
+        {
+          "name": "Alten SA",
+          "ratio": 0.33,
+          "code": "ATE"
+        },
+        {
+          "name": "Carlsberg A/S 'B'",
+          "ratio": 0.27,
+          "code": "CARLBDC"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.27,
+          "code": "AZN"
+        },
+        {
+          "name": "Hexatronic Group AB",
+          "ratio": 0.27,
+          "code": "HTROSS"
+        },
+        {
+          "name": "Next Fifteen Communications Group PLC",
+          "ratio": 0.24,
+          "code": "NFCLN"
+        },
+        {
+          "name": "Fluidra SA",
+          "ratio": 0.23,
+          "code": "FDRSM"
+        },
+        {
+          "name": "New Wave Group AB 'B'",
+          "ratio": 0.22,
+          "code": "NEWABSS"
+        },
+        {
+          "name": "Royal Unibrew A/S",
+          "ratio": 0.21,
+          "code": "RBREWDC"
+        },
+        {
+          "name": "Pandora A/S",
+          "ratio": 0.2,
+          "code": "PNDORADC"
+        },
+        {
+          "name": "安盛",
+          "ratio": 0.18,
+          "code": "CS"
+        },
+        {
+          "name": "Schindler Holding AG (Registered)",
+          "ratio": 0.15,
+          "code": "SCHNSW"
+        },
+        {
+          "name": "Intesa Sanpaolo SpA",
+          "ratio": 0.11,
+          "code": "ISPIM"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.59,
+          "code": "NESNSW"
+        },
+        {
+          "name": "罗氏",
+          "ratio": 3.87,
+          "code": "ROGSW"
+        },
+        {
+          "name": "道达尔",
+          "ratio": 2.9,
+          "code": "TTEFP"
+        },
+        {
+          "name": "轩尼诗-路易·威登集团",
+          "ratio": 2.63,
+          "code": "MCFP"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 2.42,
+          "code": "BP."
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.41,
+          "code": "NOVNSW"
+        },
+        {
+          "name": "Ahold (Koninklijke) NV",
+          "ratio": 2.38,
+          "code": "ADNA"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.01,
+          "code": "ALVGY"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.95,
+          "code": "SIEGY"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 1.87,
+          "code": "NOVOBDC"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "轩尼诗-路易·威登集团",
+          "ratio": 2.46,
+          "code": "MCFP"
+        },
+        {
+          "name": "Ahold (Koninklij ke) NV",
+          "ratio": 2.28,
+          "code": "ADNA"
+        },
+        {
+          "name": "道达尔",
+          "ratio": 1.87,
+          "code": "TTEFP"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 1.83,
+          "code": "BP."
+        },
+        {
+          "name": "Schneider Electric SE",
+          "ratio": 1.63,
+          "code": "SUFP"
+        },
+        {
+          "name": "Siemens AG",
+          "ratio": 1.61,
+          "code": "SIEGY"
+        },
+        {
+          "name": "BNP Paribas",
+          "ratio": 1.47,
+          "code": "BNPFP"
+        },
+        {
+          "name": "Zurich Insurance GroupAG",
+          "ratio": 1.4,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "Airbus Group SE",
+          "ratio": 1.38,
+          "code": "AIRFP"
+        },
+        {
+          "name": "Cap Gemini SA",
+          "ratio": 1.35,
+          "code": "CAPFP"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 1.28,
+          "code": "LLOY"
+        },
+        {
+          "name": "Deutsche PostAG",
+          "ratio": 1.27,
+          "code": "DPWGY"
+        },
+        {
+          "name": "ASM Intl NV",
+          "ratio": 1.27,
+          "code": "ASMNA"
+        },
+        {
+          "name": "Compagni e",
+          "ratio": 1.26,
+          "code": "CFRSW"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.2,
+          "code": "GSK"
+        },
+        {
+          "name": "Nokia Oyj",
+          "ratio": 1.14,
+          "code": "NOKIAFH"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 1.14,
+          "code": "NXT"
+        },
+        {
+          "name": "Kering",
+          "ratio": 1.09,
+          "code": "KERFP"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 1.04,
+          "code": "REL"
+        },
+        {
+          "name": "Sika Finanz AG",
+          "ratio": 1.04,
+          "code": "SIKASW"
+        },
+        {
+          "name": "Erste Group BankAG",
+          "ratio": 1.03,
+          "code": "EBSAV"
+        },
+        {
+          "name": "Deutsche Telekom AG",
+          "ratio": 1.01,
+          "code": "DTEGY"
+        },
+        {
+          "name": "Muenchen er Rueckvers icherung",
+          "ratio": 1.0,
+          "code": "MUV2GY"
+        },
+        {
+          "name": "Daimler AG",
+          "ratio": 1.0,
+          "code": "MBGGY"
+        },
+        {
+          "name": "Nordea BankAbp",
+          "ratio": 0.96,
+          "code": "NDASS"
+        },
+        {
+          "name": "Stellantis NV",
+          "ratio": 0.96,
+          "code": "STLAFP"
+        },
+        {
+          "name": "Equinor ASA",
+          "ratio": 0.95,
+          "code": "EQNRNO"
+        },
+        {
+          "name": "NN Group NV",
+          "ratio": 0.94,
+          "code": "NNNA"
+        },
+        {
+          "name": "Linde plc (DE Listing)",
+          "ratio": 0.9,
+          "code": "LINGY"
+        },
+        {
+          "name": "Ashtead集团",
+          "ratio": 0.89,
+          "code": "AHT"
+        },
+        {
+          "name": "Veolia Environne ment",
+          "ratio": 0.89,
+          "code": "VIEFP"
+        },
+        {
+          "name": "L'oreal SA",
+          "ratio": 0.88,
+          "code": "ORFP"
+        },
+        {
+          "name": "Volkswag enAG Preferenc e",
+          "ratio": 0.86,
+          "code": "VOW3GY"
+        },
+        {
+          "name": "中间资本集团",
+          "ratio": 0.84,
+          "code": "ICP"
+        },
+        {
+          "name": "Adyen BV",
+          "ratio": 0.83,
+          "code": "ADYENNA"
+        },
+        {
+          "name": "D'Ieteren Group",
+          "ratio": 0.82,
+          "code": "DIEBB"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 0.82,
+          "code": "BARC"
+        },
+        {
+          "name": "VolvoAB 'B'",
+          "ratio": 0.8,
+          "code": "VOLVBSS"
+        },
+        {
+          "name": "CNH Industrial NV",
+          "ratio": 0.8,
+          "code": "CNHIIM"
+        },
+        {
+          "name": "弗格森",
+          "ratio": 0.8,
+          "code": "FERG"
+        },
+        {
+          "name": "思格卢公司",
+          "ratio": 0.78,
+          "code": "SGRO"
+        },
+        {
+          "name": "Credit Agricole SA",
+          "ratio": 0.76,
+          "code": "ACAFP"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.75,
+          "code": "TW."
+        },
+        {
+          "name": "Laboratori os Farmaceut icos Rovi SA",
+          "ratio": 0.72,
+          "code": "ROVISM"
+        },
+        {
+          "name": "Unicredit SpA",
+          "ratio": 0.72,
+          "code": "UCGIM"
+        },
+        {
+          "name": "Lindab IntlAB",
+          "ratio": 0.72,
+          "code": "LIABSS"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.71,
+          "code": "III"
+        },
+        {
+          "name": "Schindler Holding AG",
+          "ratio": 0.71,
+          "code": "SCHNSW"
+        },
+        {
+          "name": "ArcelorMi ttal NV",
+          "ratio": 0.71,
+          "code": "MTNA"
+        },
+        {
+          "name": "Teleperfor mance",
+          "ratio": 0.7,
+          "code": "TEPFP"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.68,
+          "code": "LGEN"
+        },
+        {
+          "name": "Deutsche Boerse AG",
+          "ratio": 0.68,
+          "code": "DB1GY"
+        },
+        {
+          "name": "马莎百货",
+          "ratio": 0.67,
+          "code": "MKS"
+        },
+        {
+          "name": "BAWAG GroupAG",
+          "ratio": 0.67,
+          "code": "BGAV"
+        },
+        {
+          "name": "Intesa Sanpaolo SpA",
+          "ratio": 0.64,
+          "code": "ISPIM"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.64,
+          "code": "JD."
+        },
+        {
+          "name": "AUTO TRADER GROUP PLC ORD 1P",
+          "ratio": 0.63,
+          "code": "AUTO"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.63,
+          "code": "CNA"
+        },
+        {
+          "name": "Wienerber gerAG",
+          "ratio": 0.61,
+          "code": "WIEAV"
+        },
+        {
+          "name": "Bank of Ireland Group PLC",
+          "ratio": 0.6,
+          "code": "BIRGID"
+        },
+        {
+          "name": "Jungheinri chAG Preferenc e",
+          "ratio": 0.59,
+          "code": "JUN3GY"
+        },
+        {
+          "name": "柿子公司",
+          "ratio": 0.58,
+          "code": "PSN"
+        },
+        {
+          "name": "Fluidra SA",
+          "ratio": 0.56,
+          "code": "FDRSM"
+        },
+        {
+          "name": "Eckert & Ziegler AG",
+          "ratio": 0.54,
+          "code": "EUZGY"
+        },
+        {
+          "name": "Carlsberg A/S",
+          "ratio": 0.51,
+          "code": "CARLBDC"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.5,
+          "code": "MGNS"
+        },
+        {
+          "name": "SAP SE",
+          "ratio": 0.5,
+          "code": "SAPGY"
+        },
+        {
+          "name": "Azelis",
+          "ratio": 0.5,
+          "code": "AZEBB"
+        },
+        {
+          "name": "Nordic Semicond uctorASA",
+          "ratio": 0.5,
+          "code": "NODNO"
+        },
+        {
+          "name": "Smurfit Kappa Group plc",
+          "ratio": 0.49,
+          "code": "SKGID"
+        },
+        {
+          "name": "Schaeffler Ag Shares",
+          "ratio": 0.49,
+          "code": "SHAGY"
+        },
+        {
+          "name": "Corp ACCION A Energias Renovabl es SA",
+          "ratio": 0.49,
+          "code": "ANESM"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.48,
+          "code": "AZN"
+        },
+        {
+          "name": "Interroll Holding AG",
+          "ratio": 0.48,
+          "code": "INRNSW"
+        },
+        {
+          "name": "AIB Group PLC Awaiting Cert",
+          "ratio": 0.47,
+          "code": "AIBGID"
+        },
+        {
+          "name": "FUTURE PLC ORD 15P",
+          "ratio": 0.46,
+          "code": "FUTR"
+        },
+        {
+          "name": "Also Holding AG",
+          "ratio": 0.46,
+          "code": "ALSNSW"
+        },
+        {
+          "name": "ASR Nederland NV",
+          "ratio": 0.46,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "Zehnder GroupAG (Registere d)",
+          "ratio": 0.44,
+          "code": "ZEHNSW"
+        },
+        {
+          "name": "VERBIO Vereinigte BioEnergi",
+          "ratio": 0.43,
+          "code": "VBKGY"
+        },
+        {
+          "name": "Royal Unibrew A/S",
+          "ratio": 0.43,
+          "code": "RBREWDC"
+        },
+        {
+          "name": "思博伦通信",
+          "ratio": 0.42,
+          "code": "SPT"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.42,
+          "code": "CCC"
+        },
+        {
+          "name": "PETERSHILL PARTNERS PLC ORD USD0.01",
+          "ratio": 0.41,
+          "code": "PHLL"
+        },
+        {
+          "name": "DWS Group GmbH & Co KGaA",
+          "ratio": 0.41,
+          "code": "DWSGY"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 0.41,
+          "code": "RIO"
+        },
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 0.4,
+          "code": "RDSA"
+        },
+        {
+          "name": "Glanbia plc",
+          "ratio": 0.39,
+          "code": "GLBID"
+        },
+        {
+          "name": "Poste Italiane SpA",
+          "ratio": 0.38,
+          "code": "PSTIM"
+        },
+        {
+          "name": "QT Group Oyj",
+          "ratio": 0.36,
+          "code": "QTCOMFH"
+        },
+        {
+          "name": "OSB GROUP PLC ORD 1P",
+          "ratio": 0.34,
+          "code": "OSB"
+        },
+        {
+          "name": "M&G PLC ORD ￡0.05",
+          "ratio": 0.33,
+          "code": "MNG"
+        },
+        {
+          "name": "Bpost SA",
+          "ratio": 0.31,
+          "code": "BPOSTBB"
+        },
+        {
+          "name": "Cint GroupAB",
+          "ratio": 0.3,
+          "code": "CINTSS"
+        },
+        {
+          "name": "Daimler Truck Holding AG",
+          "ratio": 0.24,
+          "code": "DTGGY"
+        },
+        {
+          "name": "Pandora A/S",
+          "ratio": 0.23,
+          "code": "PNDORADC"
+        },
+        {
+          "name": "DUNELM GROUP PLC ORD 1P",
+          "ratio": 0.16,
+          "code": "DNLM"
+        },
+        {
+          "name": "Amadeus IT Group SA",
+          "ratio": 0.12,
+          "code": "AMSSM"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 3.97,
+          "code": "NESNSW"
+        },
+        {
+          "name": "罗氏",
+          "ratio": 3.45,
+          "code": "ROGSW"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 3.02,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "KONINKLIJKE AHOLD DELHAIZE N",
+          "ratio": 2.36,
+          "code": "ADNA"
+        },
+        {
+          "name": "轩尼诗-路易·威登集团",
+          "ratio": 2.26,
+          "code": "MCFP"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.94,
+          "code": "SUFP"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 1.81,
+          "code": "ALVGY"
+        },
+        {
+          "name": "诺华",
+          "ratio": 1.76,
+          "code": "NOVNSW"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.61,
+          "code": "SIEGY"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 1.5,
+          "code": "BP."
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "阿斯麦",
+          "ratio": 2.41,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "轩尼诗-路易·威登集团",
+          "ratio": 2.32,
+          "code": "MCFP"
+        },
+        {
+          "name": "诺华",
+          "ratio": 1.84,
+          "code": "NOVNSW"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.6,
+          "code": "SIEGY"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 1.42,
+          "code": "LLOY"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.33,
+          "code": "RIO"
+        },
+        {
+          "name": "Schneider Electric SE",
+          "ratio": 1.27,
+          "code": "SUFP"
+        },
+        {
+          "name": "Zurich Insurance Group AG",
+          "ratio": 1.25,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "BHP GROUP LIMITED ORD NPV (DI)",
+          "ratio": 1.19,
+          "code": "BHP"
+        },
+        {
+          "name": "Deutsche Telekom AG",
+          "ratio": 1.18,
+          "code": "DTEGY"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 1.17,
+          "code": "BP."
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 1.15,
+          "code": "NXT"
+        },
+        {
+          "name": "Daimler AG",
+          "ratio": 1.15,
+          "code": "DAIGY"
+        },
+        {
+          "name": "Ahold (Koninklijke) NV",
+          "ratio": 1.14,
+          "code": "ADNA"
+        },
+        {
+          "name": "Intesa Sanpaolo SpA",
+          "ratio": 1.09,
+          "code": "ISPIM"
+        },
+        {
+          "name": "Volkswagen AG Preference",
+          "ratio": 1.07,
+          "code": "VOW3GY"
+        },
+        {
+          "name": "Enel SpA",
+          "ratio": 1.04,
+          "code": "ENELIM"
+        },
+        {
+          "name": "BNP Paribas",
+          "ratio": 1.03,
+          "code": "BNPFP"
+        },
+        {
+          "name": "Cap Gemini SA",
+          "ratio": 1.0,
+          "code": "CAPFP"
+        },
+        {
+          "name": "Lafargeholcim Ltd",
+          "ratio": 1.0,
+          "code": "LHNSW"
+        },
+        {
+          "name": "Safran SA",
+          "ratio": 0.98,
+          "code": "SAFFP"
+        },
+        {
+          "name": "Stellantis NV",
+          "ratio": 0.96,
+          "code": "STLAFP"
+        },
+        {
+          "name": "Airbus Group SE",
+          "ratio": 0.93,
+          "code": "AIRFP"
+        },
+        {
+          "name": "La Francaise Des Jeux Saem Shares",
+          "ratio": 0.92,
+          "code": "FDJFP"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 0.92,
+          "code": "AAL"
+        },
+        {
+          "name": "Kering",
+          "ratio": 0.91,
+          "code": "KERFP"
+        },
+        {
+          "name": "Ashtead集团",
+          "ratio": 0.89,
+          "code": "AHT"
+        },
+        {
+          "name": "ASM Intl NV",
+          "ratio": 0.87,
+          "code": "ASMNA"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.86,
+          "code": "TW."
+        },
+        {
+          "name": "Volvo AB 'B'",
+          "ratio": 0.84,
+          "code": "VOLVBSS"
+        },
+        {
+          "name": "Erste Group Bank AG",
+          "ratio": 0.81,
+          "code": "EBSAV"
+        },
+        {
+          "name": "CNH Industrial NV",
+          "ratio": 0.81,
+          "code": "CNHIIM"
+        },
+        {
+          "name": "Zalando SE",
+          "ratio": 0.77,
+          "code": "ZALGY"
+        },
+        {
+          "name": "Credit Agricole SA",
+          "ratio": 0.76,
+          "code": "ACAFP"
+        },
+        {
+          "name": "Bank of Ireland Group PLC",
+          "ratio": 0.76,
+          "code": "BIRGID"
+        },
+        {
+          "name": "Fluidra SA",
+          "ratio": 0.72,
+          "code": "FDRSM"
+        },
+        {
+          "name": "弗格森",
+          "ratio": 0.72,
+          "code": "FERG"
+        },
+        {
+          "name": "Deutsche Boerse AG",
+          "ratio": 0.71,
+          "code": "DB1GY"
+        },
+        {
+          "name": "中间资本集团",
+          "ratio": 0.7,
+          "code": "ICP"
+        },
+        {
+          "name": "AIB Group PLC Awaiting Cert",
+          "ratio": 0.7,
+          "code": "AIBGID"
+        },
+        {
+          "name": "Sonova Holding AG",
+          "ratio": 0.69,
+          "code": "SOONSW"
+        },
+        {
+          "name": "NN Group NV",
+          "ratio": 0.69,
+          "code": "NNNA"
+        },
+        {
+          "name": "Eiffage SA",
+          "ratio": 0.68,
+          "code": "FGRFP"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 0.68,
+          "code": "PRU"
+        },
+        {
+          "name": "CaixaBank SA",
+          "ratio": 0.68,
+          "code": "CABKSM"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.68,
+          "code": "AZN"
+        },
+        {
+          "name": "BAWAG Group AG",
+          "ratio": 0.67,
+          "code": "BGAV"
+        },
+        {
+          "name": "Evolution Gaming Group AB",
+          "ratio": 0.67,
+          "code": "EVOSS"
+        },
+        {
+          "name": "Bpost SA",
+          "ratio": 0.66,
+          "code": "BPOSTBB"
+        },
+        {
+          "name": "瑞安航空(US ADR)",
+          "ratio": 0.65,
+          "code": "RYAAY"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.64,
+          "code": "CCC"
+        },
+        {
+          "name": "Royal Unibrew A/S",
+          "ratio": 0.64,
+          "code": "RBREWDC"
+        },
+        {
+          "name": "NATIONAL EXPRESS GROUP PLC ORD 5P",
+          "ratio": 0.64,
+          "code": "NEX"
+        },
+        {
+          "name": "Wienerberger AG",
+          "ratio": 0.63,
+          "code": "WIEAV"
+        },
+        {
+          "name": "柿子公司",
+          "ratio": 0.62,
+          "code": "PSN"
+        },
+        {
+          "name": "DWS Group GmbH & Co KGaA",
+          "ratio": 0.62,
+          "code": "DWSGY"
+        },
+        {
+          "name": "Siegfried Holding Ltd",
+          "ratio": 0.6,
+          "code": "SFZNSW"
+        },
+        {
+          "name": "Swedish Match AB",
+          "ratio": 0.6,
+          "code": "SWMASS"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.58,
+          "code": "III"
+        },
+        {
+          "name": "Eckert & Ziegler AG",
+          "ratio": 0.58,
+          "code": "EUZGY"
+        },
+        {
+          "name": "Delivery Hero AG",
+          "ratio": 0.58,
+          "code": "DHERGY"
+        },
+        {
+          "name": "Lindab Intl AB",
+          "ratio": 0.58,
+          "code": "LIABSS"
+        },
+        {
+          "name": "Jungheinrich AG Preference",
+          "ratio": 0.58,
+          "code": "JUN3GY"
+        },
+        {
+          "name": "HelloFresh SE",
+          "ratio": 0.57,
+          "code": "HFGGY"
+        },
+        {
+          "name": "Schaeffler Ag Shares",
+          "ratio": 0.56,
+          "code": "SHAGY"
+        },
+        {
+          "name": "Swissquote Group Holding SA",
+          "ratio": 0.56,
+          "code": "SQNSW"
+        },
+        {
+          "name": "Neste Oyj",
+          "ratio": 0.56,
+          "code": "NESTEFH"
+        },
+        {
+          "name": "Schindler Holding AG (Registered)",
+          "ratio": 0.56,
+          "code": "SCHNSW"
+        },
+        {
+          "name": "Cargotec Oyj 'B'",
+          "ratio": 0.56,
+          "code": "CGCBVFH"
+        },
+        {
+          "name": "ArcelorMittal NV (NL Listing)",
+          "ratio": 0.55,
+          "code": "MTNA"
+        },
+        {
+          "name": "巴莱特开发公司",
+          "ratio": 0.54,
+          "code": "BDEV"
+        },
+        {
+          "name": "Publicis Groupe SA",
+          "ratio": 0.54,
+          "code": "PUBFP"
+        },
+        {
+          "name": "Logitech Intl SA",
+          "ratio": 0.52,
+          "code": "LOGNSW"
+        },
+        {
+          "name": "思格卢公司",
+          "ratio": 0.52,
+          "code": "SGRO"
+        },
+        {
+          "name": "DONG Energy A/S",
+          "ratio": 0.52,
+          "code": "ORSTEDDC"
+        },
+        {
+          "name": "QT Group Oyj",
+          "ratio": 0.51,
+          "code": "QTCOMFH"
+        },
+        {
+          "name": "Linde plc",
+          "ratio": 0.5,
+          "code": "LINGY"
+        },
+        {
+          "name": "Smurfit Kappa Group plc",
+          "ratio": 0.5,
+          "code": "SKGID"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.49,
+          "code": "JD."
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 0.49,
+          "code": "BARC"
+        },
+        {
+          "name": "DR. MARTENS PLC ORD GBP0.01",
+          "ratio": 0.47,
+          "code": "DOCS"
+        },
+        {
+          "name": "Vestas Wind Systems A/S",
+          "ratio": 0.47,
+          "code": "VWSDC"
+        },
+        {
+          "name": "Signify NV",
+          "ratio": 0.47,
+          "code": "LIGHTNA"
+        },
+        {
+          "name": "VERBIO Vereinigte BioEnergie AG",
+          "ratio": 0.44,
+          "code": "VBKGY"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.44,
+          "code": "GAW"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.44,
+          "code": "MGNS"
+        },
+        {
+          "name": "DUNELM GROUP PLC ORD 1P",
+          "ratio": 0.41,
+          "code": "DNLM"
+        },
+        {
+          "name": "Interroll Holding AG",
+          "ratio": 0.4,
+          "code": "INRNSW"
+        },
+        {
+          "name": "思博伦通信",
+          "ratio": 0.4,
+          "code": "SPT"
+        },
+        {
+          "name": "ASR Nederland NV",
+          "ratio": 0.39,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "Laboratorios Farmaceuticos Rovi SA",
+          "ratio": 0.39,
+          "code": "ROVISM"
+        },
+        {
+          "name": "Nordic Semiconductor ASA",
+          "ratio": 0.38,
+          "code": "NODNO"
+        },
+        {
+          "name": "JET2 PLC ORD 1.25P",
+          "ratio": 0.38,
+          "code": "JET2"
+        },
+        {
+          "name": "Pandora A/S",
+          "ratio": 0.38,
+          "code": "PNDORADC"
+        },
+        {
+          "name": "M&G PLC ORD ￡0.05",
+          "ratio": 0.37,
+          "code": "MNG"
+        },
+        {
+          "name": "Scandinavian Tobacco Group A/S",
+          "ratio": 0.37,
+          "code": "STGDC"
+        },
+        {
+          "name": "Also Holding AG",
+          "ratio": 0.36,
+          "code": "ALSNSW"
+        },
+        {
+          "name": "Carlsberg A/S 'B'",
+          "ratio": 0.36,
+          "code": "CARLBDC"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.36,
+          "code": "LGEN"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 0.35,
+          "code": "RKT"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 3.7,
+          "code": "NESNSW"
+        },
+        {
+          "name": "罗氏",
+          "ratio": 2.74,
+          "code": "ROGSW"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 2.31,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "轩尼诗-路易·威登集团",
+          "ratio": 2.06,
+          "code": "MCFP"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.0,
+          "code": "ALVGY"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 1.89,
+          "code": "GILD"
+        },
+        {
+          "name": "法国巴黎银行",
+          "ratio": 1.74,
+          "code": "BNPFP"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.7,
+          "code": "SIEGY"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.68,
+          "code": "DTEGY"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.46,
+          "code": "ZURNSW"
+        }
+      ]
+    },
+    {
+      "date": "2020年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 2.26,
+          "code": "RDSA"
+        },
+        {
+          "name": "ASM Intl NV",
+          "ratio": 1.95,
+          "code": "ASMNA"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.74,
+          "code": "SIEGR"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.68,
+          "code": "DTEGR"
+        },
+        {
+          "name": "法国巴黎银行",
+          "ratio": 1.66,
+          "code": "BNPFP"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.44,
+          "code": "RIO"
+        },
+        {
+          "name": "安联集团",
+          "ratio": 1.44,
+          "code": "ALVGR"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.41,
+          "code": "SUFP"
+        },
+        {
+          "name": "意大利联合圣保罗银行",
+          "ratio": 1.28,
+          "code": "ISPIM"
+        },
+        {
+          "name": "BHP GROUP LIMITED ORD NPV (DI)",
+          "ratio": 1.27,
+          "code": "BHP"
+        },
+        {
+          "name": "Neste Oyj",
+          "ratio": 1.26,
+          "code": "NESTE"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 1.22,
+          "code": "NXT"
+        },
+        {
+          "name": "赛峰集团",
+          "ratio": 1.19,
+          "code": "SAFFP"
+        },
+        {
+          "name": "凯捷管理顾问公司",
+          "ratio": 1.17,
+          "code": "CAPFP"
+        },
+        {
+          "name": "大众",
+          "ratio": 1.17,
+          "code": "VOW3"
+        },
+        {
+          "name": "英国石油",
+          "ratio": 1.11,
+          "code": "BP."
+        },
+        {
+          "name": "戴姆勒股份公司",
+          "ratio": 1.1,
+          "code": "DAIGR"
+        },
+        {
+          "name": "拉法基豪瑞公司",
+          "ratio": 1.09,
+          "code": "LHNSW"
+        },
+        {
+          "name": "苏黎世保险集团",
+          "ratio": 1.07,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "Credit Agricole SA",
+          "ratio": 1.06,
+          "code": "ACAFP"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 1.05,
+          "code": "TW."
+        },
+        {
+          "name": "德国邮政",
+          "ratio": 1.02,
+          "code": "DPWGR"
+        },
+        {
+          "name": "林德集团",
+          "ratio": 1.01,
+          "code": "LINGR"
+        },
+        {
+          "name": "VolvoAB 'B'",
+          "ratio": 1.0,
+          "code": "VOLVBSS"
+        },
+        {
+          "name": "Erste Group BankAG",
+          "ratio": 0.99,
+          "code": "EBSAV"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 0.99,
+          "code": "RKT"
+        },
+        {
+          "name": "Ahold (Koninklij ke) NV",
+          "ratio": 0.98,
+          "code": "ADNA"
+        },
+        {
+          "name": "Infineon Technolog iesAG",
+          "ratio": 0.98,
+          "code": "IFXGR"
+        },
+        {
+          "name": "SKFAB 'B'",
+          "ratio": 0.95,
+          "code": "SKFBSS"
+        },
+        {
+          "name": "空客",
+          "ratio": 0.95,
+          "code": "AIRFP"
+        },
+        {
+          "name": "Bank of Ireland Group PLC",
+          "ratio": 0.92,
+          "code": "BIRGID"
+        },
+        {
+          "name": "Peugeot SA",
+          "ratio": 0.92,
+          "code": "UGFP"
+        },
+        {
+          "name": "Endesa SA",
+          "ratio": 0.92,
+          "code": "ELESM"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 0.92,
+          "code": "AAL"
+        },
+        {
+          "name": "Evolution Gaming GroupAB",
+          "ratio": 0.89,
+          "code": "EVOSS"
+        },
+        {
+          "name": "DONG Energy A/S",
+          "ratio": 0.89,
+          "code": "ORSTEDDC"
+        },
+        {
+          "name": "Zalando SE",
+          "ratio": 0.86,
+          "code": "ZALGR"
+        },
+        {
+          "name": "La Francaise",
+          "ratio": 0.86,
+          "code": "FDJFP"
+        },
+        {
+          "name": "Dialog Semicond uctor plc",
+          "ratio": 0.83,
+          "code": "DLGGR"
+        },
+        {
+          "name": "瑞安航空(US ADR)",
+          "ratio": 0.79,
+          "code": "RYAAY"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 0.79,
+          "code": "PRU"
+        },
+        {
+          "name": "NATIONAL EXPRESS GROUP PLC ORD 5P",
+          "ratio": 0.79,
+          "code": "NEX"
+        },
+        {
+          "name": "Wienerber gerAG",
+          "ratio": 0.79,
+          "code": "WIEAV"
+        },
+        {
+          "name": "Eiffage SA",
+          "ratio": 0.77,
+          "code": "FGRFP"
+        },
+        {
+          "name": "弗格森",
+          "ratio": 0.76,
+          "code": "FERG"
+        },
+        {
+          "name": "思格卢公司",
+          "ratio": 0.74,
+          "code": "SGRO"
+        },
+        {
+          "name": "DWS Group GmbH & Co KGaA",
+          "ratio": 0.71,
+          "code": "DWSGR"
+        },
+        {
+          "name": "Logitech Intl SA (Registere d)",
+          "ratio": 0.71,
+          "code": "LOGNSW"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.7,
+          "code": "III"
+        },
+        {
+          "name": "BAWAG GroupAG",
+          "ratio": 0.7,
+          "code": "BGAV"
+        },
+        {
+          "name": "柿子公司",
+          "ratio": 0.7,
+          "code": "PSN"
+        },
+        {
+          "name": "GEA GroupAG",
+          "ratio": 0.69,
+          "code": "G1AGR"
+        },
+        {
+          "name": "Credit Suisse GroupAG (Registere d)",
+          "ratio": 0.68,
+          "code": "CSGNSW"
+        },
+        {
+          "name": "HIKMA PHARMACEUTICALS PLC ORD SHS 10P",
+          "ratio": 0.68,
+          "code": "HIK"
+        },
+        {
+          "name": "中间资本集团",
+          "ratio": 0.68,
+          "code": "ICP"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.67,
+          "code": "AZN"
+        },
+        {
+          "name": "AIB Group PLC Awaiting Cert",
+          "ratio": 0.66,
+          "code": "AIBGID"
+        },
+        {
+          "name": "SinchAB",
+          "ratio": 0.65,
+          "code": "SINCHSS"
+        },
+        {
+          "name": "Swedish MatchAB",
+          "ratio": 0.64,
+          "code": "SWMASS"
+        },
+        {
+          "name": "巴莱特开发公司",
+          "ratio": 0.64,
+          "code": "BDEV"
+        },
+        {
+          "name": "Lindab IntlAB",
+          "ratio": 0.62,
+          "code": "LIABSS"
+        },
+        {
+          "name": "Schindler Holding AG (Registere d)",
+          "ratio": 0.61,
+          "code": "SCHNSW"
+        },
+        {
+          "name": "Schaeffler Ag Shares",
+          "ratio": 0.61,
+          "code": "SHAGR"
+        },
+        {
+          "name": "阿什福德信托",
+          "ratio": 0.61,
+          "code": "AHT"
+        },
+        {
+          "name": "AXASA",
+          "ratio": 0.58,
+          "code": "CSFP"
+        },
+        {
+          "name": "BE Semicond uctor Industries NV",
+          "ratio": 0.57,
+          "code": "BESINA"
+        },
+        {
+          "name": "Sonova Holding AG (Registere d)",
+          "ratio": 0.57,
+          "code": "SOONSW"
+        },
+        {
+          "name": "Reciphar mAB 'B'",
+          "ratio": 0.57,
+          "code": "RECIBSS"
+        },
+        {
+          "name": "Also Holding AG",
+          "ratio": 0.55,
+          "code": "ALSNSW"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.54,
+          "code": "JD."
+        },
+        {
+          "name": "Delivery HeroAG",
+          "ratio": 0.54,
+          "code": "DHERGR"
+        },
+        {
+          "name": "Cargotec Oyj 'B'",
+          "ratio": 0.54,
+          "code": "CGCBVFH"
+        },
+        {
+          "name": "Falck Renewabl es SpA",
+          "ratio": 0.53,
+          "code": "FKRIM"
+        },
+        {
+          "name": "Softwareo ne Hldg AG",
+          "ratio": 0.53,
+          "code": "SWONSW"
+        },
+        {
+          "name": "JET2 PLC ORD 1.25P",
+          "ratio": 0.53,
+          "code": "JET2"
+        },
+        {
+          "name": "英富曼集团",
+          "ratio": 0.53,
+          "code": "INF"
+        },
+        {
+          "name": "Publicis Groupe SA",
+          "ratio": 0.51,
+          "code": "PUBFP"
+        },
+        {
+          "name": "Smurfit Kappa Group plc (Ireland Listing)",
+          "ratio": 0.51,
+          "code": "SKGID"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.5,
+          "code": "GAW"
+        },
+        {
+          "name": "BOOHOO GROUP PLC ORD 1P",
+          "ratio": 0.5,
+          "code": "BOO"
+        },
+        {
+          "name": "ArcelorMi ttal NV (NL Listing)",
+          "ratio": 0.49,
+          "code": "MTNA"
+        },
+        {
+          "name": "思博伦通信",
+          "ratio": 0.49,
+          "code": "SPT"
+        },
+        {
+          "name": "Signify NV",
+          "ratio": 0.49,
+          "code": "LIGHTNA"
+        },
+        {
+          "name": "Royal Unibrew A/S",
+          "ratio": 0.47,
+          "code": "RBREWDC"
+        },
+        {
+          "name": "Virbac SA",
+          "ratio": 0.47,
+          "code": "VIRPFP"
+        },
+        {
+          "name": "Swissquot e Group Holding SA (Registere d)",
+          "ratio": 0.46,
+          "code": "SQNSW"
+        },
+        {
+          "name": "GB GROUP PLC ORD 2.5P",
+          "ratio": 0.46,
+          "code": "GBG"
+        },
+        {
+          "name": "Plastic Omnium SA",
+          "ratio": 0.45,
+          "code": "POMFP"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.45,
+          "code": "LGEN"
+        },
+        {
+          "name": "A.P. Moeller-Maersk A/S 'B'",
+          "ratio": 0.44,
+          "code": "MAERSKBDC"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.44,
+          "code": "CCC"
+        },
+        {
+          "name": "Zur Rose GroupAG",
+          "ratio": 0.44,
+          "code": "ROSESW"
+        },
+        {
+          "name": "Vestas Wind Systems A/S",
+          "ratio": 0.43,
+          "code": "VWSDC"
+        },
+        {
+          "name": "ASR Nederland NV",
+          "ratio": 0.43,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "DUNELM GROUP PLC ORD 1P",
+          "ratio": 0.42,
+          "code": "DNLM"
+        },
+        {
+          "name": "VERBIO Vereinigte BioEnergi eAG",
+          "ratio": 0.4,
+          "code": "VBKGR"
+        },
+        {
+          "name": "M&G PLC ORD ￡0.05",
+          "ratio": 0.38,
+          "code": "MNG"
+        },
+        {
+          "name": "Jungheinri chAG Preferenc e (Non Voting)",
+          "ratio": 0.37,
+          "code": "JUN3"
+        },
+        {
+          "name": "Poste Italiane SpA",
+          "ratio": 0.34,
+          "code": "PSTIM"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.34,
+          "code": "CNA"
+        }
+      ]
+    },
+    {
+      "date": "2020年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.16,
+          "code": "NESNSW"
+        },
+        {
+          "name": "罗氏",
+          "ratio": 2.93,
+          "code": "ROGSW"
+        },
+        {
+          "name": "诺华",
+          "ratio": 2.9,
+          "code": "NOVNSW"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 2.04,
+          "code": "SANFP"
+        },
+        {
+          "name": "恩耐股份",
+          "ratio": 1.86,
+          "code": "ENELIM"
+        },
+        {
+          "name": "ASM INTERNATIONAL NV",
+          "ratio": 1.8,
+          "code": "ASMNA"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.75,
+          "code": "DTEGY"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.64,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "KONINKLIJKE AHOLD DELHAIZE N",
+          "ratio": 1.63,
+          "code": "ADNA"
+        },
+        {
+          "name": "西门子",
+          "ratio": 1.48,
+          "code": "SIEGR"
+        }
+      ]
+    },
+    {
+      "date": "2020年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "罗氏控股",
+          "ratio": 3.61,
+          "code": "ROGSW"
+        },
+        {
+          "name": "诺华公司",
+          "ratio": 3.06,
+          "code": "NOVNSW"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 2.64,
+          "code": "NESNSW"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 2.46,
+          "code": "SANFP"
+        },
+        {
+          "name": "ASM Intl NV",
+          "ratio": 1.94,
+          "code": "ASMNA"
+        },
+        {
+          "name": "苏黎世保险集团",
+          "ratio": 1.75,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "Ahold (Koninklij ke) NV",
+          "ratio": 1.75,
+          "code": "ADNA"
+        },
+        {
+          "name": "安联集团",
+          "ratio": 1.6,
+          "code": "ALVGY"
+        },
+        {
+          "name": "道达尔集团",
+          "ratio": 1.47,
+          "code": "FPFP"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.42,
+          "code": "DTEGY"
+        },
+        {
+          "name": "纳斯特",
+          "ratio": 1.32,
+          "code": "NESTEFH"
+        },
+        {
+          "name": "瑞士电信",
+          "ratio": 1.32,
+          "code": "SCMNSW"
+        },
+        {
+          "name": "Safran SA",
+          "ratio": 1.31,
+          "code": "SAFFP"
+        },
+        {
+          "name": "开云集团",
+          "ratio": 1.29,
+          "code": "KERFP"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 1.23,
+          "code": "RKT"
+        },
+        {
+          "name": "拜耳公司",
+          "ratio": 1.2,
+          "code": "BAYNGY"
+        },
+        {
+          "name": "SinchAB",
+          "ratio": 1.15,
+          "code": "SINCHSS"
+        },
+        {
+          "name": "HelloFres h SE",
+          "ratio": 1.13,
+          "code": "HFGGY"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.12,
+          "code": "RIO"
+        },
+        {
+          "name": "施耐德电气",
+          "ratio": 1.05,
+          "code": "SUFP"
+        },
+        {
+          "name": "Lafargeho lcim Ltd",
+          "ratio": 1.05,
+          "code": "LHNSW"
+        },
+        {
+          "name": "BNP Paribas",
+          "ratio": 0.99,
+          "code": "BNPFP"
+        },
+        {
+          "name": "OMVAG (Austria Listing)",
+          "ratio": 0.98,
+          "code": "OMVAV"
+        },
+        {
+          "name": "Endesa SA",
+          "ratio": 0.98,
+          "code": "ELESM"
+        },
+        {
+          "name": "Prosus NV",
+          "ratio": 0.96,
+          "code": "PRXNA"
+        },
+        {
+          "name": "Linde plc (DE Listing)",
+          "ratio": 0.94,
+          "code": "LINGY"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.94,
+          "code": "TW."
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 0.91,
+          "code": "NXT"
+        },
+        {
+          "name": "Erste Group BankAG",
+          "ratio": 0.91,
+          "code": "EBSAV"
+        },
+        {
+          "name": "BHP GROUP LIMITED ORD NPV (DI)",
+          "ratio": 0.91,
+          "code": "BHP"
+        },
+        {
+          "name": "思格卢公司",
+          "ratio": 0.9,
+          "code": "SGRO"
+        },
+        {
+          "name": "Muenchen er Rueckvers icherung (Registere d)",
+          "ratio": 0.9,
+          "code": "MUV2GY"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 0.88,
+          "code": "AAL"
+        },
+        {
+          "name": "阿斯利康(UK)",
+          "ratio": 0.86,
+          "code": "AZN"
+        },
+        {
+          "name": "Nexi SpA",
+          "ratio": 0.86,
+          "code": "NEXIIM"
+        },
+        {
+          "name": "Evolution Gaming GroupAB",
+          "ratio": 0.85,
+          "code": "EVOSS"
+        },
+        {
+          "name": "Dialog Semicond uctor plc",
+          "ratio": 0.85,
+          "code": "DLGGY"
+        },
+        {
+          "name": "Zur Rose GroupAG",
+          "ratio": 0.83,
+          "code": "ROSESW"
+        },
+        {
+          "name": "Schaeffler Ag Shares",
+          "ratio": 0.83,
+          "code": "SHAGY"
+        },
+        {
+          "name": "Adyen BV",
+          "ratio": 0.8,
+          "code": "ADYENNA"
+        },
+        {
+          "name": "Shop Apotheke Europe",
+          "ratio": 0.79,
+          "code": "SAEGY"
+        },
+        {
+          "name": "SKFAB 'B'",
+          "ratio": 0.79,
+          "code": "SKFBSS"
+        },
+        {
+          "name": "英美烟草",
+          "ratio": 0.77,
+          "code": "BATS"
+        },
+        {
+          "name": "BAWAG GroupAG",
+          "ratio": 0.76,
+          "code": "BGAV"
+        },
+        {
+          "name": "POLYMETAL INTERNATIONAL PLC ORD NPV",
+          "ratio": 0.76,
+          "code": "POLY"
+        },
+        {
+          "name": "Stillfront GroupAb",
+          "ratio": 0.75,
+          "code": "SFSS"
+        },
+        {
+          "name": "Deutsche PostAG",
+          "ratio": 0.75,
+          "code": "DPWGY"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.73,
+          "code": "CNA"
+        },
+        {
+          "name": "Volkswag enAG Preferenc e",
+          "ratio": 0.73,
+          "code": "VOW3GY"
+        },
+        {
+          "name": "Atos SE",
+          "ratio": 0.72,
+          "code": "ATOFP"
+        },
+        {
+          "name": "GEA GroupAG",
+          "ratio": 0.71,
+          "code": "G1AGY"
+        },
+        {
+          "name": "中间资本集团",
+          "ratio": 0.67,
+          "code": "ICP"
+        },
+        {
+          "name": "Euronext NV",
+          "ratio": 0.67,
+          "code": "ENXFP"
+        },
+        {
+          "name": "Swedish MatchAB",
+          "ratio": 0.67,
+          "code": "SWMASS"
+        },
+        {
+          "name": "NATIONAL EXPRESS GROUP PLC ORD 5P",
+          "ratio": 0.67,
+          "code": "NEX"
+        },
+        {
+          "name": "Eiffage SA",
+          "ratio": 0.65,
+          "code": "FGRFP"
+        },
+        {
+          "name": "Carlsberg A/S 'B'",
+          "ratio": 0.65,
+          "code": "CARLBDC"
+        },
+        {
+          "name": "Royal Unibrew A/S",
+          "ratio": 0.64,
+          "code": "RBREWDC"
+        },
+        {
+          "name": "巴莱特开发公司",
+          "ratio": 0.64,
+          "code": "BDEV"
+        },
+        {
+          "name": "Zalando SE",
+          "ratio": 0.63,
+          "code": "ZALGY"
+        },
+        {
+          "name": "DWS Group GmbH & Co KGaA",
+          "ratio": 0.62,
+          "code": "DWSGY"
+        },
+        {
+          "name": "Peugeot SA",
+          "ratio": 0.61,
+          "code": "UGFP"
+        },
+        {
+          "name": "Bank of Ireland Group PLC",
+          "ratio": 0.61,
+          "code": "BIRGID"
+        },
+        {
+          "name": "Wolters Kluwer NV",
+          "ratio": 0.59,
+          "code": "WKLNA"
+        },
+        {
+          "name": "瑞安航空(US ADR)",
+          "ratio": 0.58,
+          "code": "RYAAY"
+        },
+        {
+          "name": "DUNELM GROUP PLC ORD 1P",
+          "ratio": 0.58,
+          "code": "DNLM"
+        },
+        {
+          "name": "TeamVie werAG",
+          "ratio": 0.57,
+          "code": "TMVGY"
+        },
+        {
+          "name": "ASR Nederland NV",
+          "ratio": 0.56,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "UCB SA",
+          "ratio": 0.56,
+          "code": "UCBBB"
+        },
+        {
+          "name": "Also Holding AG",
+          "ratio": 0.56,
+          "code": "ALSNSW"
+        },
+        {
+          "name": "Credit Agricole SA",
+          "ratio": 0.55,
+          "code": "ACAFP"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.55,
+          "code": "CCC"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 0.55,
+          "code": "PRU"
+        },
+        {
+          "name": "Zignago Vetro SpA",
+          "ratio": 0.53,
+          "code": "ZVIM"
+        },
+        {
+          "name": "Lindab IntlAB",
+          "ratio": 0.53,
+          "code": "LIABSS"
+        },
+        {
+          "name": "Softwareo ne Hldg AG",
+          "ratio": 0.53,
+          "code": "SWONSW"
+        },
+        {
+          "name": "SIG Combiblo c Group AG",
+          "ratio": 0.52,
+          "code": "SIGNSW"
+        },
+        {
+          "name": "AIB Group PLC Awaiting Cert",
+          "ratio": 0.5,
+          "code": "AIBGID"
+        },
+        {
+          "name": "思博伦通信",
+          "ratio": 0.5,
+          "code": "SPT"
+        },
+        {
+          "name": "Ashtead集团",
+          "ratio": 0.5,
+          "code": "AHT"
+        },
+        {
+          "name": "Delivery HeroAG",
+          "ratio": 0.49,
+          "code": "DHERGY"
+        },
+        {
+          "name": "Poste Italiane SpA",
+          "ratio": 0.48,
+          "code": "PSTIM"
+        },
+        {
+          "name": "Wienerber gerAG",
+          "ratio": 0.47,
+          "code": "WIEAV"
+        },
+        {
+          "name": "Scatec Solar ASA",
+          "ratio": 0.46,
+          "code": "SSONO"
+        },
+        {
+          "name": "Falck Renewabl es SpA",
+          "ratio": 0.45,
+          "code": "FKRIM"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 0.44,
+          "code": "REL"
+        },
+        {
+          "name": "GVS SpA",
+          "ratio": 0.44,
+          "code": "GVSIM"
+        },
+        {
+          "name": "Hennes & Mauritz AB 'B'",
+          "ratio": 0.44,
+          "code": "HMBSS"
+        },
+        {
+          "name": "Swissquot e Group Holding SA (Registere d)",
+          "ratio": 0.43,
+          "code": "SQNSW"
+        },
+        {
+          "name": "伯克利集团",
+          "ratio": 0.42,
+          "code": "BKG"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.41,
+          "code": "JD."
+        },
+        {
+          "name": "LVMH Moet Hennessy Louis Vuitton SE",
+          "ratio": 0.41,
+          "code": "MCFP"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.4,
+          "code": "GAW"
+        },
+        {
+          "name": "Hannover Rueckvers icherung SE (Registere d)",
+          "ratio": 0.39,
+          "code": "HNR1GY"
+        },
+        {
+          "name": "Publicis Groupe SA",
+          "ratio": 0.39,
+          "code": "PUBFP"
+        },
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 0.39,
+          "code": "RDSA"
+        },
+        {
+          "name": "帝国烟草",
+          "ratio": 0.39,
+          "code": "IMB"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.38,
+          "code": "LGEN"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 0.36,
+          "code": "GSK"
+        },
+        {
+          "name": "Embracer GroupAB",
+          "ratio": 0.33,
+          "code": "EMBRACBSS"
+        }
+      ]
+    },
+    {
+      "date": "2020年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "罗氏",
+          "ratio": 4.59,
+          "code": "ROGSW"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 3.37,
+          "code": "GILD"
+        },
+        {
+          "name": "雀巢",
+          "ratio": 2.71,
+          "code": "NESNSW"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 2.53,
+          "code": "SANFP"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 1.67,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "道达尔",
+          "ratio": 1.57,
+          "code": "FPFP"
+        },
+        {
+          "name": "阿霍德德尔海兹",
+          "ratio": 1.52,
+          "code": "ADNA"
+        },
+        {
+          "name": "恩耐股份",
+          "ratio": 1.48,
+          "code": "ENELIM"
+        },
+        {
+          "name": "林德",
+          "ratio": 1.39,
+          "code": "LINGY"
+        },
+        {
+          "name": "瑞士电信",
+          "ratio": 1.35,
+          "code": "SCMNSW"
+        }
+      ]
+    },
+    {
+      "date": "2019年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "安联保险",
+          "ratio": 2.5,
+          "code": "ALVGR"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 2.39,
+          "code": "GSK"
+        },
+        {
+          "name": "SAP SE",
+          "ratio": 2.0,
+          "code": "SAPGR"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 1.52,
+          "code": "DGE"
+        },
+        {
+          "name": "LINDE AG",
+          "ratio": 1.51,
+          "code": "LINGR"
+        },
+        {
+          "name": "KERING",
+          "ratio": 1.44,
+          "code": "KERFP"
+        },
+        {
+          "name": "EIFFAGE",
+          "ratio": 1.43,
+          "code": "FGRFP"
+        },
+        {
+          "name": "OMV AG",
+          "ratio": 1.3,
+          "code": "OMVAV"
+        },
+        {
+          "name": "DEUTSCHE TELEKOM AG-REG",
+          "ratio": 1.24,
+          "code": "DTEGR"
+        },
+        {
+          "name": "SCHNEIDER ELECTRIC SE",
+          "ratio": 1.24,
+          "code": "SUFP"
+        },
+        {
+          "name": "PEUGEOT SA",
+          "ratio": 1.21,
+          "code": "UGFP"
+        },
+        {
+          "name": "VOLKSWAGEN AG-PREF",
+          "ratio": 1.16,
+          "code": "VOW3"
+        },
+        {
+          "name": "LAFARGEHOLCIM LTD-REG",
+          "ratio": 1.16,
+          "code": "LHNSW"
+        },
+        {
+          "name": "REPSOL SA",
+          "ratio": 1.14,
+          "code": "REPSM"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 1.13,
+          "code": "RIO"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 1.13,
+          "code": "PRU"
+        },
+        {
+          "name": "KBC GROUP NV",
+          "ratio": 1.12,
+          "code": "KBCBB"
+        },
+        {
+          "name": "ASML HOLDING NV",
+          "ratio": 1.1,
+          "code": "ASMLNA"
+        },
+        {
+          "name": "AVAST PLC ORD 10P",
+          "ratio": 1.08,
+          "code": "AVST"
+        },
+        {
+          "name": "SWISSCOM AG-REG",
+          "ratio": 1.06,
+          "code": "SCMNSW"
+        },
+        {
+          "name": "ASM INTERNATIONA LNV",
+          "ratio": 1.04,
+          "code": "ASMNA"
+        },
+        {
+          "name": "思格卢公司",
+          "ratio": 1.03,
+          "code": "SGRO"
+        },
+        {
+          "name": "ROYAL DUTCH SHELL PLC-A SHS",
+          "ratio": 1.03,
+          "code": "RDSANA"
+        },
+        {
+          "name": "FORTUM OYJ",
+          "ratio": 1.01,
+          "code": "FORTUMFH"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 1.01,
+          "code": "AAL"
+        },
+        {
+          "name": "WPP集团(UK)",
+          "ratio": 1.0,
+          "code": "WPP"
+        },
+        {
+          "name": "SAFRAN SA",
+          "ratio": 0.99,
+          "code": "SAFFP"
+        },
+        {
+          "name": "恩智浦半导体",
+          "ratio": 0.98,
+          "code": "NXPI"
+        },
+        {
+          "name": "必和必拓(US ADR)",
+          "ratio": 0.98,
+          "code": "BHP"
+        },
+        {
+          "name": "NN GROUP NV",
+          "ratio": 0.97,
+          "code": "NNNA"
+        },
+        {
+          "name": "TOTAL SA",
+          "ratio": 0.97,
+          "code": "FPFP"
+        },
+        {
+          "name": "DNB ASA",
+          "ratio": 0.95,
+          "code": "DNBNO"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.93,
+          "code": "TW."
+        },
+        {
+          "name": "中间资本集团",
+          "ratio": 0.92,
+          "code": "ICP"
+        },
+        {
+          "name": "STMICROELECTRONICS NV",
+          "ratio": 0.92,
+          "code": "STMFP"
+        },
+        {
+          "name": "ERICSSON LM-B SHS",
+          "ratio": 0.89,
+          "code": "ERICBSS"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 0.89,
+          "code": "REL"
+        },
+        {
+          "name": "POLYMETAL INTERNATIONAL PLC ORD NPV",
+          "ratio": 0.88,
+          "code": "POLY"
+        },
+        {
+          "name": "ERSTE GROUP BANK AG",
+          "ratio": 0.86,
+          "code": "EBSAV"
+        },
+        {
+          "name": "UPM-KYMMENE OYJ",
+          "ratio": 0.86,
+          "code": "UPMFH"
+        },
+        {
+          "name": "HENNES & MAURITZ AB-B SHS",
+          "ratio": 0.83,
+          "code": "HMBSS"
+        },
+        {
+          "name": "KONINKLIJKE AHOLD DELHAIZE N",
+          "ratio": 0.82,
+          "code": "ADNA"
+        },
+        {
+          "name": "SOFTWAREONE HOLDING AG",
+          "ratio": 0.78,
+          "code": "SWONSW"
+        },
+        {
+          "name": "ASR NEDERLAND NV",
+          "ratio": 0.78,
+          "code": "ASRNLNA"
+        },
+        {
+          "name": "EVOLUTION GAMING GROUP",
+          "ratio": 0.77,
+          "code": "EVOSS"
+        },
+        {
+          "name": "GECINA SA",
+          "ratio": 0.77,
+          "code": "GFCFP"
+        },
+        {
+          "name": "TEAMVIEWER AG",
+          "ratio": 0.76,
+          "code": "TMVGR"
+        },
+        {
+          "name": "BAWAG GROUP AG",
+          "ratio": 0.75,
+          "code": "BGAV"
+        },
+        {
+          "name": "INGENICO GROUP",
+          "ratio": 0.71,
+          "code": "INGFP"
+        },
+        {
+          "name": "JD SPORTS FASHION PLC ORD 0.05P",
+          "ratio": 0.7,
+          "code": "JD."
+        },
+        {
+          "name": "WOLTERS KLUWER",
+          "ratio": 0.68,
+          "code": "WKLNA"
+        },
+        {
+          "name": "CARLSBERG AS-B",
+          "ratio": 0.67,
+          "code": "CARLBDC"
+        },
+        {
+          "name": "POSTE ITALIANE SPA",
+          "ratio": 0.66,
+          "code": "PSTIM"
+        },
+        {
+          "name": "STROEER SE & CO KGAA",
+          "ratio": 0.66,
+          "code": "SAXGR"
+        },
+        {
+          "name": "VARTA AG",
+          "ratio": 0.66,
+          "code": "VAR1GR"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.64,
+          "code": "LGEN"
+        },
+        {
+          "name": "SANOFI",
+          "ratio": 0.63,
+          "code": "SANFP"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 0.62,
+          "code": "NXT"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.62,
+          "code": "GAW"
+        },
+        {
+          "name": "ENDESA SA",
+          "ratio": 0.61,
+          "code": "ELESM"
+        },
+        {
+          "name": "ECKERT & ZIEGLER STRAHLEN UN",
+          "ratio": 0.58,
+          "code": "EUZGR"
+        },
+        {
+          "name": "WIENERBERGER AG",
+          "ratio": 0.57,
+          "code": "WIEAV"
+        },
+        {
+          "name": "FAURECIA",
+          "ratio": 0.56,
+          "code": "EOFP"
+        },
+        {
+          "name": "ROYAL UNIBREW",
+          "ratio": 0.55,
+          "code": "RBREWDC"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.55,
+          "code": "CCC"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.55,
+          "code": "MGNS"
+        },
+        {
+          "name": "LINDAB INTERNATIONAL AB",
+          "ratio": 0.52,
+          "code": "LIABSS"
+        },
+        {
+          "name": "MASMOVIL IBERCOM SA",
+          "ratio": 0.52,
+          "code": "MASSM"
+        },
+        {
+          "name": "CREDIT AGRICOLE SA",
+          "ratio": 0.5,
+          "code": "ACAFP"
+        },
+        {
+          "name": "阿什福德信托",
+          "ratio": 0.49,
+          "code": "AHT"
+        },
+        {
+          "name": "SCHAEFFLER AG - PREF",
+          "ratio": 0.49,
+          "code": "SHAGR"
+        },
+        {
+          "name": "CAPGEMINI SE",
+          "ratio": 0.49,
+          "code": "CAPFP"
+        },
+        {
+          "name": "MITCHELLS & BUTLERS PLC ORD 8 13/24P",
+          "ratio": 0.47,
+          "code": "MAB"
+        },
+        {
+          "name": "ZIGNAGO VETRO SPA",
+          "ratio": 0.45,
+          "code": "ZVIM"
+        },
+        {
+          "name": "DIALOG SEMICONDUCTOR PLC",
+          "ratio": 0.44,
+          "code": "DLGGR"
+        },
+        {
+          "name": "OSB GROUP PLC ORD 1P",
+          "ratio": 0.42,
+          "code": "OSB"
+        },
+        {
+          "name": "HANNOVER RUECK SE",
+          "ratio": 0.42,
+          "code": "HNR1GR"
+        },
+        {
+          "name": "AENA SME SA",
+          "ratio": 0.4,
+          "code": "AENASM"
+        },
+        {
+          "name": "康帕斯集团",
+          "ratio": 0.4,
+          "code": "CPG"
+        },
+        {
+          "name": "INTERTRUST NV",
+          "ratio": 0.38,
+          "code": "INTERNA"
+        },
+        {
+          "name": "伯克利集团",
+          "ratio": 0.37,
+          "code": "BKG"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.37,
+          "code": "HSBA"
+        },
+        {
+          "name": "兰科集团",
+          "ratio": 0.3,
+          "code": "RNK"
+        },
+        {
+          "name": "MUENCHENER RUECKVER AG-REG",
+          "ratio": 0.29,
+          "code": "MUV2GR"
+        },
+        {
+          "name": "BW LPG LTD",
+          "ratio": 0.26,
+          "code": "BWLPGNO"
+        },
+        {
+          "name": "ADECCO GROUP AG-REG",
+          "ratio": 0.24,
+          "code": "ADENSW"
+        },
+        {
+          "name": "SINCH AB",
+          "ratio": 0.16,
+          "code": "SINCHSS"
+        },
+        {
+          "name": "BAYER AG-REG",
+          "ratio": 0.11,
+          "code": "BAYNGR"
+        },
+        {
+          "name": "DANONE",
+          "ratio": 0.1,
+          "code": "BNFP"
+        },
+        {
+          "name": "ARKEMA",
+          "ratio": 0.08,
+          "code": "AKEFP"
+        },
+        {
+          "name": "FIAT CHRYSLER AUTOMOBILES NV",
+          "ratio": 0.07,
+          "code": "FCAIM"
+        }
+      ]
+    },
+    {
+      "date": "2019年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.94,
+          "code": "NESNSW"
+        },
+        {
+          "name": "罗氏",
+          "ratio": 4.23,
+          "code": "ROGSW"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 3.52,
+          "code": "GILD"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.6,
+          "code": "ALVGY"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 2.33,
+          "code": "GSK"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 2.31,
+          "code": "ZURNSW"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 1.95,
+          "code": "DGE"
+        },
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 1.86,
+          "code": "RDSA"
+        },
+        {
+          "name": "LVMH MOET HENNESSY LOUIS VUI",
+          "ratio": 1.82,
+          "code": "MC"
+        },
+        {
+          "name": "恩耐股份",
+          "ratio": 1.67,
+          "code": "ENELIM"
+        }
+      ]
+    },
+    {
+      "date": "2019年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.65,
+          "code": "NESN"
+        },
+        {
+          "name": "罗杰斯",
+          "ratio": 3.98,
+          "code": "ROG"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.44,
+          "code": "ALV"
+        },
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 2.09,
+          "code": "RDSA"
+        },
+        {
+          "name": "恩耐股份",
+          "ratio": 2.06,
+          "code": "ENEL"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 2.01,
+          "code": "RIO"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 1.99,
+          "code": "GSK"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 1.92,
+          "code": "DGE"
+        },
+        {
+          "name": "苏黎世保险集团",
+          "ratio": 1.86,
+          "code": "ZURN"
+        },
+        {
+          "name": "LVMH集团公司",
+          "ratio": 1.65,
+          "code": "MC"
+        },
+        {
+          "name": "Airbus公司",
+          "ratio": 1.58,
+          "code": "AIR"
+        },
+        {
+          "name": "道达尔",
+          "ratio": 1.45,
+          "code": "FP"
+        },
+        {
+          "name": "BHP GROUP LIMITED ORD NPV (DI)",
+          "ratio": 1.36,
+          "code": "BHP"
+        },
+        {
+          "name": "德国电信",
+          "ratio": 1.35,
+          "code": "DTE"
+        },
+        {
+          "name": "雷普索尔股份公司",
+          "ratio": 1.33,
+          "code": "REP"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 1.31,
+          "code": "AAL"
+        },
+        {
+          "name": "埃尼集团",
+          "ratio": 1.26,
+          "code": "ENI"
+        },
+        {
+          "name": "阿迪达斯公司",
+          "ratio": 1.24,
+          "code": "ADS"
+        },
+        {
+          "name": "赛峰公司",
+          "ratio": 1.2,
+          "code": "SAF"
+        },
+        {
+          "name": "爱立信",
+          "ratio": 1.15,
+          "code": "ERICB"
+        },
+        {
+          "name": "森科能源",
+          "ratio": 1.12,
+          "code": "SU"
+        },
+        {
+          "name": "LindePLC",
+          "ratio": 1.12,
+          "code": "LIN"
+        },
+        {
+          "name": "西班牙ACS建筑公司",
+          "ratio": 1.11,
+          "code": "ACS"
+        },
+        {
+          "name": "西班牙电信",
+          "ratio": 1.07,
+          "code": "TEF"
+        },
+        {
+          "name": "MTUAero发动机股份有限公司",
+          "ratio": 1.05,
+          "code": "MTX"
+        },
+        {
+          "name": "瑞士电信股份公司",
+          "ratio": 1.04,
+          "code": "SCMN"
+        },
+        {
+          "name": "Neste公共有限公司",
+          "ratio": 1.02,
+          "code": "NESTE"
+        },
+        {
+          "name": "KBC集团有限公司",
+          "ratio": 1.01,
+          "code": "KBC"
+        },
+        {
+          "name": "ASRNederland公众有限公司",
+          "ratio": 0.99,
+          "code": "ASRNL"
+        },
+        {
+          "name": "万喜集团",
+          "ratio": 0.98,
+          "code": "DG"
+        },
+        {
+          "name": "罗技国际股份有限公司",
+          "ratio": 0.97,
+          "code": "LOGN"
+        },
+        {
+          "name": "埃法日集团",
+          "ratio": 0.97,
+          "code": "FGR"
+        },
+        {
+          "name": "挪威银行公共有限公司",
+          "ratio": 0.92,
+          "code": "DNB"
+        },
+        {
+          "name": "米其林集团",
+          "ratio": 0.92,
+          "code": "ML"
+        },
+        {
+          "name": "标致股份有限公司",
+          "ratio": 0.91,
+          "code": "UG"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.9,
+          "code": "ASML"
+        },
+        {
+          "name": "大众汽车股份公司",
+          "ratio": 0.89,
+          "code": "VOW3"
+        },
+        {
+          "name": "沃尔沃集团",
+          "ratio": 0.88,
+          "code": "VOLVB"
+        },
+        {
+          "name": "荷兰国际集团",
+          "ratio": 0.81,
+          "code": "INGA"
+        },
+        {
+          "name": "凯捷咨询公司",
+          "ratio": 0.8,
+          "code": "CAP"
+        },
+        {
+          "name": "荷兰银行股份有限公司",
+          "ratio": 0.79,
+          "code": "ABN"
+        },
+        {
+          "name": "阿什福德信托",
+          "ratio": 0.78,
+          "code": "AHT"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 0.75,
+          "code": "REL"
+        },
+        {
+          "name": "皇家阿霍德德尔海兹集团",
+          "ratio": 0.75,
+          "code": "AD"
+        },
+        {
+          "name": "RoyalUNIBREW",
+          "ratio": 0.74,
+          "code": "RBREW"
+        },
+        {
+          "name": "AdyenNV",
+          "ratio": 0.73,
+          "code": "ADYEN"
+        },
+        {
+          "name": "桑坦德",
+          "ratio": 0.7,
+          "code": "BSBRUN"
+        },
+        {
+          "name": "意大利邮政集团",
+          "ratio": 0.67,
+          "code": "PST"
+        },
+        {
+          "name": "NN集团公众有限公司",
+          "ratio": 0.6,
+          "code": "NN"
+        },
+        {
+          "name": "汉诺威再保险有限公司",
+          "ratio": 0.57,
+          "code": "HNR1"
+        },
+        {
+          "name": "邦吉",
+          "ratio": 0.55,
+          "code": "BG"
+        },
+        {
+          "name": "大北公司",
+          "ratio": 0.55,
+          "code": "GN"
+        },
+        {
+          "name": "挪威电信公司",
+          "ratio": 0.53,
+          "code": "TEL"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 0.51,
+          "code": "NXT"
+        },
+        {
+          "name": "佛吉亚公司",
+          "ratio": 0.5,
+          "code": "EO"
+        },
+        {
+          "name": "京东",
+          "ratio": 0.49,
+          "code": "JD"
+        },
+        {
+          "name": "中间资本集团",
+          "ratio": 0.45,
+          "code": "ICP"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.45,
+          "code": "LGEN"
+        },
+        {
+          "name": "伯福德资本",
+          "ratio": 0.44,
+          "code": "BUR"
+        },
+        {
+          "name": "3I集团",
+          "ratio": 0.44,
+          "code": "III"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.44,
+          "code": "CCC"
+        },
+        {
+          "name": "芬欧汇川集团",
+          "ratio": 0.43,
+          "code": "UPM"
+        },
+        {
+          "name": "奥地利第一储蓄银行股份公司",
+          "ratio": 0.41,
+          "code": "EBS"
+        },
+        {
+          "name": "嘉士伯公司",
+          "ratio": 0.4,
+          "code": "CARLB"
+        },
+        {
+          "name": "AenaSME股份公司",
+          "ratio": 0.39,
+          "code": "AENA"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.39,
+          "code": "MGNS"
+        },
+        {
+          "name": "恩智浦半导体",
+          "ratio": 0.38,
+          "code": "NXPI"
+        },
+        {
+          "name": "帝国烟草",
+          "ratio": 0.38,
+          "code": "IMB"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.37,
+          "code": "HSBA"
+        },
+        {
+          "name": "DeutscheWohnen有限公司",
+          "ratio": 0.36,
+          "code": "DWNI"
+        },
+        {
+          "name": "康帕斯集团",
+          "ratio": 0.36,
+          "code": "CPG"
+        },
+        {
+          "name": "柿子公司",
+          "ratio": 0.35,
+          "code": "PSN"
+        },
+        {
+          "name": "EvolutionGaming集团公司",
+          "ratio": 0.35,
+          "code": "EVO"
+        },
+        {
+          "name": "OSB GROUP PLC ORD 1P",
+          "ratio": 0.34,
+          "code": "OSB"
+        },
+        {
+          "name": "AVEVA GROUP PLC ORD 3 5/9P",
+          "ratio": 0.33,
+          "code": "AVV"
+        },
+        {
+          "name": "赛诺菲",
+          "ratio": 0.33,
+          "code": "SAN"
+        },
+        {
+          "name": "OMV股份有限公司",
+          "ratio": 0.32,
+          "code": "OMV"
+        },
+        {
+          "name": "微焦点国际集团",
+          "ratio": 0.32,
+          "code": "MCRO"
+        },
+        {
+          "name": "Trinity Industries Inc",
+          "ratio": 0.32,
+          "code": "TRN"
+        },
+        {
+          "name": "AUTO TRADER GROUP PLC ORD 1P",
+          "ratio": 0.3,
+          "code": "AUTO"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.3,
+          "code": "TW."
+        },
+        {
+          "name": "蓝桉树饮料",
+          "ratio": 0.28,
+          "code": "FEVR"
+        },
+        {
+          "name": "英国石油(US)",
+          "ratio": 0.26,
+          "code": "BP"
+        },
+        {
+          "name": "西班牙恩德萨国家电力公司",
+          "ratio": 0.24,
+          "code": "ELE"
+        },
+        {
+          "name": "VESUVIUS PLC ORD 10P",
+          "ratio": 0.24,
+          "code": "VSVS"
+        },
+        {
+          "name": "GAMES WORKSHOP GROUP PLC ORD 5P",
+          "ratio": 0.23,
+          "code": "GAW"
+        },
+        {
+          "name": "富信集团",
+          "ratio": 0.23,
+          "code": "INTER"
+        },
+        {
+          "name": "慕尼黑再保险公司",
+          "ratio": 0.23,
+          "code": "MUV2"
+        },
+        {
+          "name": "Actelios股份公司",
+          "ratio": 0.23,
+          "code": "FKR"
+        },
+        {
+          "name": "Cramo公司",
+          "ratio": 0.23,
+          "code": "CRA1V"
+        },
+        {
+          "name": "德科集团股份公司",
+          "ratio": 0.22,
+          "code": "ADEN"
+        },
+        {
+          "name": "拜耳股份公司",
+          "ratio": 0.21,
+          "code": "BAYN"
+        },
+        {
+          "name": "欧莱雅",
+          "ratio": 0.21,
+          "code": "OR"
+        },
+        {
+          "name": "麦德龙股份公司",
+          "ratio": 0.2,
+          "code": "B4B"
+        },
+        {
+          "name": "液化空气集团",
+          "ratio": 0.18,
+          "code": "AI"
+        },
+        {
+          "name": "Corestate资本控股股份公司",
+          "ratio": 0.17,
+          "code": "CCAP"
+        },
+        {
+          "name": "菲亚特克莱斯勒汽车集团",
+          "ratio": 0.17,
+          "code": "FCA"
+        },
+        {
+          "name": "瑞典火柴公司",
+          "ratio": 0.16,
+          "code": "SWMA"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 0.16,
+          "code": "RKT"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 0.15,
+          "code": "LLOY"
+        }
+      ]
+    },
+    {
+      "date": "2019年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 4.33,
+          "code": "NESNSW"
+        },
+        {
+          "name": "罗氏",
+          "ratio": 4.13,
+          "code": "ROGSW"
+        },
+        {
+          "name": "吉利德科学",
+          "ratio": 3.79,
+          "code": "GILD"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 2.41,
+          "code": "ALVGY"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 2.34,
+          "code": "RIO"
+        },
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 2.21,
+          "code": "RDSA"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 2.16,
+          "code": "GSK"
+        },
+        {
+          "name": "Neste公共",
+          "ratio": 2.09,
+          "code": "NESTEFH"
+        },
+        {
+          "name": "恩耐股份",
+          "ratio": 2.07,
+          "code": "ENELIM"
+        },
+        {
+          "name": "开云集团",
+          "ratio": 1.89,
+          "code": "KERFP"
+        }
+      ]
+    },
+    {
+      "date": "2018年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "雀巢",
+          "ratio": 1.03,
+          "code": "NESN"
+        },
+        {
+          "name": "罗杰斯",
+          "ratio": 1.03,
+          "code": "ROG"
+        },
+        {
+          "name": "安联保险",
+          "ratio": 0.63,
+          "code": "ALV"
+        },
+        {
+          "name": "葛兰素史克(UK)",
+          "ratio": 0.62,
+          "code": "GSK"
+        },
+        {
+          "name": "SHELL PLC 'A' ORD EUR0.07",
+          "ratio": 0.61,
+          "code": "RDSA"
+        },
+        {
+          "name": "力拓(UK)",
+          "ratio": 0.47,
+          "code": "RIO"
+        },
+        {
+          "name": "道达尔",
+          "ratio": 0.45,
+          "code": "FP"
+        },
+        {
+          "name": "诺和诺德",
+          "ratio": 0.43,
+          "code": "NOVOB"
+        },
+        {
+          "name": "苏黎世保险",
+          "ratio": 0.42,
+          "code": "ZURN"
+        },
+        {
+          "name": "Deutsche Telekom AG (Registere d)",
+          "ratio": 0.42,
+          "code": "DTE"
+        },
+        {
+          "name": "Neste Oyj",
+          "ratio": 0.42,
+          "code": "NESTE"
+        },
+        {
+          "name": "汇丰控股",
+          "ratio": 0.39,
+          "code": "HSBA"
+        },
+        {
+          "name": "Thales SA",
+          "ratio": 0.37,
+          "code": "HO"
+        },
+        {
+          "name": "Vinci SA",
+          "ratio": 0.37,
+          "code": "DG"
+        },
+        {
+          "name": "ING Groep NV",
+          "ratio": 0.37,
+          "code": "INGA"
+        },
+        {
+          "name": "Safran SA",
+          "ratio": 0.36,
+          "code": "SAF"
+        },
+        {
+          "name": "Enel SpA",
+          "ratio": 0.36,
+          "code": "ENEL"
+        },
+        {
+          "name": "Kering",
+          "ratio": 0.36,
+          "code": "KER"
+        },
+        {
+          "name": "Engie SA (FR Listing)",
+          "ratio": 0.34,
+          "code": "ENGI"
+        },
+        {
+          "name": "ABN AMRO Group NV CVA",
+          "ratio": 0.33,
+          "code": "ABN"
+        },
+        {
+          "name": "ENI SpA",
+          "ratio": 0.32,
+          "code": "ENI"
+        },
+        {
+          "name": "Repsol SA",
+          "ratio": 0.31,
+          "code": "REP"
+        },
+        {
+          "name": "LVMH Moet Hennessy Louis Vuitton SE",
+          "ratio": 0.3,
+          "code": "MC"
+        },
+        {
+          "name": "帝国烟草",
+          "ratio": 0.3,
+          "code": "IMB"
+        },
+        {
+          "name": "Tele2AB 'B'",
+          "ratio": 0.29,
+          "code": "TEL2B"
+        },
+        {
+          "name": "ASR Nederland NV",
+          "ratio": 0.28,
+          "code": "ASRNL"
+        },
+        {
+          "name": "Ericsson (LM) Telefonakt iebolaget 'B'",
+          "ratio": 0.28,
+          "code": "ERICB"
+        },
+        {
+          "name": "KBC Group NV",
+          "ratio": 0.28,
+          "code": "KBC"
+        },
+        {
+          "name": "Airbus SE (France Listing)",
+          "ratio": 0.28,
+          "code": "AIR"
+        },
+        {
+          "name": "阿斯麦",
+          "ratio": 0.28,
+          "code": "ASML"
+        },
+        {
+          "name": "Peugeot SA",
+          "ratio": 0.27,
+          "code": "UG"
+        },
+        {
+          "name": "Deutsche Wohnen SE (Bearer)",
+          "ratio": 0.27,
+          "code": "DWNI"
+        },
+        {
+          "name": "英国电信集团",
+          "ratio": 0.26,
+          "code": "BT.A"
+        },
+        {
+          "name": "VolvoAB 'B'",
+          "ratio": 0.25,
+          "code": "VOLVB"
+        },
+        {
+          "name": "Sunrise Communi cations AG",
+          "ratio": 0.25,
+          "code": "SRCG"
+        },
+        {
+          "name": "Koninklij keAhold Delhaize NV",
+          "ratio": 0.24,
+          "code": "AD"
+        },
+        {
+          "name": "培生",
+          "ratio": 0.24,
+          "code": "PSON"
+        },
+        {
+          "name": "帝亚吉欧(UK)",
+          "ratio": 0.23,
+          "code": "DGE"
+        },
+        {
+          "name": "ACS Actividad es de Construcc ion y Servicios SA",
+          "ratio": 0.22,
+          "code": "ACS"
+        },
+        {
+          "name": "Capgemin i SE",
+          "ratio": 0.21,
+          "code": "CAP"
+        },
+        {
+          "name": "RELX集团",
+          "ratio": 0.2,
+          "code": "REL"
+        },
+        {
+          "name": "Eiffage SA",
+          "ratio": 0.2,
+          "code": "FGR"
+        },
+        {
+          "name": "HIKMA PHARMACEUTICALS PLC ORD SHS 10P",
+          "ratio": 0.2,
+          "code": "HIK"
+        },
+        {
+          "name": "Royal Unibrew A/S",
+          "ratio": 0.19,
+          "code": "RBREW"
+        },
+        {
+          "name": "UPM-Ky mmene Oyj",
+          "ratio": 0.19,
+          "code": "UPM"
+        },
+        {
+          "name": "Knorr-Bre mseAG",
+          "ratio": 0.19,
+          "code": "KBX"
+        },
+        {
+          "name": "Swedbank AB 'A'",
+          "ratio": 0.19,
+          "code": "SWEDA"
+        },
+        {
+          "name": "Volkswag enAG Preferenc e",
+          "ratio": 0.19,
+          "code": "VOW3"
+        },
+        {
+          "name": "Ashtead集团",
+          "ratio": 0.18,
+          "code": "AHT"
+        },
+        {
+          "name": "康帕斯集团",
+          "ratio": 0.17,
+          "code": "CPG"
+        },
+        {
+          "name": "NN Group NV",
+          "ratio": 0.17,
+          "code": "NN"
+        },
+        {
+          "name": "Fiat Chrysler Automobi les NV",
+          "ratio": 0.17,
+          "code": "FCA"
+        },
+        {
+          "name": "安赛乐米塔尔",
+          "ratio": 0.16,
+          "code": "MT"
+        },
+        {
+          "name": "SAP SE",
+          "ratio": 0.16,
+          "code": "SAP"
+        },
+        {
+          "name": "Air Liquide SA",
+          "ratio": 0.16,
+          "code": "AI"
+        },
+        {
+          "name": "Teleperfor mance",
+          "ratio": 0.16,
+          "code": "TEP"
+        },
+        {
+          "name": "英国森特理克",
+          "ratio": 0.16,
+          "code": "CNA"
+        },
+        {
+          "name": "Carlsberg A/S 'B'",
+          "ratio": 0.16,
+          "code": "CARLB"
+        },
+        {
+          "name": "伯福德资本",
+          "ratio": 0.15,
+          "code": "BUR"
+        },
+        {
+          "name": "Linde plc (DE Listing)",
+          "ratio": 0.15,
+          "code": "LIN"
+        },
+        {
+          "name": "Hannover Rueckvers icherung SE (Registere d)",
+          "ratio": 0.15,
+          "code": "HNR1"
+        },
+        {
+          "name": "BayerAG",
+          "ratio": 0.15,
+          "code": "BAYN"
+        },
+        {
+          "name": "巴克莱",
+          "ratio": 0.14,
+          "code": "BARC"
+        },
+        {
+          "name": "BHP GROUP LIMITED ORD NPV (DI)",
+          "ratio": 0.14,
+          "code": "BHP"
+        },
+        {
+          "name": "A2ASpA",
+          "ratio": 0.13,
+          "code": "A2A"
+        },
+        {
+          "name": "Verbund AG",
+          "ratio": 0.13,
+          "code": "VER"
+        },
+        {
+          "name": "Logitech Intl SA (Registere d)",
+          "ratio": 0.13,
+          "code": "LOGN"
+        },
+        {
+          "name": "利洁时",
+          "ratio": 0.13,
+          "code": "RKT"
+        },
+        {
+          "name": "Erste Group BankAG",
+          "ratio": 0.11,
+          "code": "EBS"
+        },
+        {
+          "name": "Iren SpA",
+          "ratio": 0.11,
+          "code": "IRE"
+        },
+        {
+          "name": "柿子公司",
+          "ratio": 0.11,
+          "code": "PSN"
+        },
+        {
+          "name": "耐斯特",
+          "ratio": 0.11,
+          "code": "NXT"
+        },
+        {
+          "name": "COMPUTACENTER PLC ORD 7 5/9P",
+          "ratio": 0.1,
+          "code": "CCC"
+        },
+        {
+          "name": "Sanofi",
+          "ratio": 0.1,
+          "code": "SAN"
+        },
+        {
+          "name": "Telenor ASA",
+          "ratio": 0.1,
+          "code": "TEL"
+        },
+        {
+          "name": "MORGAN SINDALL GROUP PLC ORD 5P",
+          "ratio": 0.1,
+          "code": "MGNS"
+        },
+        {
+          "name": "法通保险",
+          "ratio": 0.1,
+          "code": "LGEN"
+        },
+        {
+          "name": "Wirecard AG",
+          "ratio": 0.09,
+          "code": "WDI"
+        },
+        {
+          "name": "泰勒温佩",
+          "ratio": 0.08,
+          "code": "TW."
+        },
+        {
+          "name": "ADO Properties SA",
+          "ratio": 0.08,
+          "code": "ADJ"
+        },
+        {
+          "name": "英美资源公司",
+          "ratio": 0.08,
+          "code": "AAL"
+        },
+        {
+          "name": "劳埃德银行(UK)",
+          "ratio": 0.07,
+          "code": "LLOY"
+        },
+        {
+          "name": "Intl Consolida ted Airlines Group SA",
+          "ratio": 0.07,
+          "code": "IAG"
+        },
+        {
+          "name": "英国石油(US)",
+          "ratio": 0.07,
+          "code": "BP"
+        },
+        {
+          "name": "VESUVIUS PLC ORD 10P",
+          "ratio": 0.07,
+          "code": "VSVS"
+        },
+        {
+          "name": "Adyen NV",
+          "ratio": 0.07,
+          "code": "ADYEN"
+        },
+        {
+          "name": "西班牙电信",
+          "ratio": 0.07,
+          "code": "TEF"
+        },
+        {
+          "name": "Partners Group Holding AG (Registere d)",
+          "ratio": 0.07,
+          "code": "PGHN"
+        },
+        {
+          "name": "Hochtief AG",
+          "ratio": 0.06,
+          "code": "HOT"
+        },
+        {
+          "name": "森科能源",
+          "ratio": 0.06,
+          "code": "SU"
+        },
+        {
+          "name": "AUTO TRADER GROUP PLC ORD 1P",
+          "ratio": 0.05,
+          "code": "AUTO"
+        },
+        {
+          "name": "AMG Advanced Metallurgi cal Group NV",
+          "ratio": 0.05,
+          "code": "AMG"
+        },
+        {
+          "name": "L'oreal SA",
+          "ratio": 0.05,
+          "code": "OR"
+        },
+        {
+          "name": "Corestate Capital Hldg S.A.",
+          "ratio": 0.05,
+          "code": "CCAP"
+        },
+        {
+          "name": "Stora Enso Oyj 'R'",
+          "ratio": 0.05,
+          "code": "STERV"
+        },
+        {
+          "name": "京东",
+          "ratio": 0.05,
+          "code": "JD"
+        },
+        {
+          "name": "沃达丰(US)",
+          "ratio": 0.05,
+          "code": "VOD"
+        },
+        {
+          "name": "联合利华",
+          "ratio": 0.05,
+          "code": "ULVR"
+        },
+        {
+          "name": "Endesa SA",
+          "ratio": 0.04,
+          "code": "ELE"
+        },
+        {
+          "name": "英国保诚",
+          "ratio": 0.04,
+          "code": "PRU"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3407 @@
+{
+  "_v": 2,
+  "probed_min_year": 2017,
+  "history_exhausted": true,
+  "periods": [
+    {
+      "date": "2026年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 7.25,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "印度住房开发金融银行",
+          "ratio": 4.27,
+          "code": "HDFCB"
+        },
+        {
+          "name": "信实工业有限公司",
+          "ratio": 4.2,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.74,
+          "code": "MM"
+        },
+        {
+          "name": "印度国家银行",
+          "ratio": 3.44,
+          "code": "SBIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 3.26,
+          "code": "BHARTI"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.94,
+          "code": "AXSB"
+        },
+        {
+          "name": "泰坦公司",
+          "ratio": 2.68,
+          "code": "TTAN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.56,
+          "code": "APHS"
+        },
+        {
+          "name": "Eternal有限公司",
+          "ratio": 2.5,
+          "code": "ETERNAL"
+        }
+      ]
+    },
+    {
+      "date": "2026年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.11,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "印度住房开发金融银行",
+          "ratio": 4.72,
+          "code": "HDFCB"
+        },
+        {
+          "name": "信实工业有限公司",
+          "ratio": 4.5,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 3.83,
+          "code": "BHARTI"
+        },
+        {
+          "name": "印度国家银行",
+          "ratio": 3.62,
+          "code": "SBIN"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.61,
+          "code": "MM"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 3.17,
+          "code": "AXSB"
+        },
+        {
+          "name": "Larsen&Toubro有限公司",
+          "ratio": 2.85,
+          "code": "LT"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 2.75,
+          "code": "BHE"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.67,
+          "code": "APHS"
+        },
+        {
+          "name": "Eternal有限公司",
+          "ratio": 2.58,
+          "code": "ETERNAL"
+        },
+        {
+          "name": "泰坦公司",
+          "ratio": 2.52,
+          "code": "TTAN"
+        },
+        {
+          "name": "Shriram金融有限公司",
+          "ratio": 2.44,
+          "code": "SHFL"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 1.82,
+          "code": "CIFC"
+        },
+        {
+          "name": "AcutaasChemicals有限公司",
+          "ratio": 1.7,
+          "code": "ACUTAAS"
+        },
+        {
+          "name": "Grasim工业有限公司",
+          "ratio": 1.69,
+          "code": "GRASIM"
+        },
+        {
+          "name": "TVSMotor有限公司",
+          "ratio": 1.69,
+          "code": "TVSL"
+        },
+        {
+          "name": "CG电力与工业解决方案有限公司",
+          "ratio": 1.69,
+          "code": "CGPOWER"
+        },
+        {
+          "name": "印度多种商品交易所",
+          "ratio": 1.69,
+          "code": "MCX"
+        },
+        {
+          "name": "AU小型金融银行有限公司",
+          "ratio": 1.69,
+          "code": "AUBANK"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 1.67,
+          "code": "DIVI"
+        },
+        {
+          "name": "RadicoKhaitan有限公司",
+          "ratio": 1.6,
+          "code": "RDCK"
+        },
+        {
+          "name": "KEI工业有限公司",
+          "ratio": 1.53,
+          "code": "KEII"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 1.52,
+          "code": "SBILIFE"
+        },
+        {
+          "name": "DLF有限公司",
+          "ratio": 1.48,
+          "code": "DLFU"
+        },
+        {
+          "name": "康明斯印度有限公司",
+          "ratio": 1.44,
+          "code": "KKC"
+        },
+        {
+          "name": "LodhaDevelopers有限公司",
+          "ratio": 1.44,
+          "code": "LODHA"
+        },
+        {
+          "name": "Coforge有限公司",
+          "ratio": 1.43,
+          "code": "COFORGE"
+        },
+        {
+          "name": "HindustanAeronautics有限公司",
+          "ratio": 1.42,
+          "code": "HNAL"
+        },
+        {
+          "name": "西门子有限公司/印度",
+          "ratio": 1.42,
+          "code": "SIEM"
+        },
+        {
+          "name": "塔塔电力有限公司",
+          "ratio": 1.4,
+          "code": "TPWR"
+        },
+        {
+          "name": "印孚瑟斯技术公司",
+          "ratio": 1.37,
+          "code": "INFO"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 1.35,
+          "code": "TRP"
+        },
+        {
+          "name": "LGElectronicsIndia有限公司",
+          "ratio": 1.34,
+          "code": "LGEL"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 1.22,
+          "code": "APNT"
+        },
+        {
+          "name": "联邦银行有限公司",
+          "ratio": 1.15,
+          "code": "FB"
+        },
+        {
+          "name": "金达尔钢铁有限公司",
+          "ratio": 1.06,
+          "code": "JINDALST"
+        },
+        {
+          "name": "LenskartSolutions有限公司",
+          "ratio": 0.99,
+          "code": "LENSKART"
+        },
+        {
+          "name": "AmberEnterprisesIndia有限公司",
+          "ratio": 0.98,
+          "code": "AMBER"
+        },
+        {
+          "name": "SterliteTechnologies有限公",
+          "ratio": 0.92,
+          "code": "SOTL"
+        },
+        {
+          "name": "PersistentSystems有限公司",
+          "ratio": 0.86,
+          "code": "PSYS"
+        },
+        {
+          "name": "TataMotors有限公司/新",
+          "ratio": 0.82,
+          "code": "TMCV"
+        },
+        {
+          "name": "PremierEnergies有限公司",
+          "ratio": 0.81,
+          "code": "PREMIERE"
+        },
+        {
+          "name": "AtherEnergy有限公司",
+          "ratio": 0.8,
+          "code": "ATHERENE"
+        },
+        {
+          "name": "印度电网有限公司",
+          "ratio": 0.77,
+          "code": "PWGR"
+        },
+        {
+          "name": "Delhivery有限公司",
+          "ratio": 0.74,
+          "code": "DELHIVER"
+        },
+        {
+          "name": "AcmeSolarHoldings有限公司",
+          "ratio": 0.59,
+          "code": "ACMESOLA"
+        },
+        {
+          "name": "塔塔通信有限公司",
+          "ratio": 0.52,
+          "code": "TCOM"
+        },
+        {
+          "name": "AnthemBiosciences有限公司",
+          "ratio": 0.51,
+          "code": "ANTHEM"
+        },
+        {
+          "name": "GMR机场有限公司",
+          "ratio": 0.41,
+          "code": "GMRAIRPO"
+        },
+        {
+          "name": "VedantaPower有限公司",
+          "ratio": 0.12,
+          "code": "VEDPOWER"
+        },
+        {
+          "name": "VedantaIronandSteel有限公司",
+          "ratio": 0.11,
+          "code": "VISL"
+        },
+        {
+          "name": "VedantaOilandGas有限公司",
+          "ratio": 0.1,
+          "code": "VOGL"
+        },
+        {
+          "name": "KwalityWall'sIndia有限公司",
+          "ratio": 0.01,
+          "code": "KWIL"
+        }
+      ]
+    },
+    {
+      "date": "2026年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 6.52,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "信实工业有限公司",
+          "ratio": 5.19,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.1,
+          "code": "BHARTI"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.86,
+          "code": "MM"
+        },
+        {
+          "name": "印度住房开发金融银行",
+          "ratio": 3.59,
+          "code": "HDFCB"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 3.04,
+          "code": "AXSB"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 2.84,
+          "code": "SBIN"
+        },
+        {
+          "name": "泰坦公司",
+          "ratio": 2.51,
+          "code": "TTAN"
+        },
+        {
+          "name": "BAJAJ金融有限公司",
+          "ratio": 2.47,
+          "code": "BAF"
+        },
+        {
+          "name": "Shriram金融有限公司",
+          "ratio": 2.27,
+          "code": "SHFL"
+        }
+      ]
+    },
+    {
+      "date": "2025年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度住房开发金融银行",
+          "ratio": 7.6,
+          "code": "HDFCB"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 7.28,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 5.66,
+          "code": "BHARTI"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 5.36,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 5.16,
+          "code": "MM"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 4.52,
+          "code": "INFO"
+        },
+        {
+          "name": "BAJAJ金融有限公司",
+          "ratio": 3.24,
+          "code": "BAF"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 2.71,
+          "code": "KMB"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.69,
+          "code": "UTCEM"
+        },
+        {
+          "name": "TVSMotor有限公司",
+          "ratio": 2.66,
+          "code": "TVSL"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.62,
+          "code": "AXSB"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.23,
+          "code": "APHS"
+        },
+        {
+          "name": "PBFintech有限公司",
+          "ratio": 2.21,
+          "code": "POLICYBZ"
+        },
+        {
+          "name": "Eternal有限公司",
+          "ratio": 2.07,
+          "code": "ETERNAL"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.02,
+          "code": "SUNP"
+        },
+        {
+          "name": "DLF有限公司",
+          "ratio": 1.93,
+          "code": "DLFU"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 1.92,
+          "code": "DIVI"
+        },
+        {
+          "name": "Coforge有限公司",
+          "ratio": 1.91,
+          "code": "COFORGE"
+        },
+        {
+          "name": "AU小型金融银行有限公司",
+          "ratio": 1.91,
+          "code": "AUBANK"
+        },
+        {
+          "name": "VishalMegaMart有限公司",
+          "ratio": 1.78,
+          "code": "VMM"
+        },
+        {
+          "name": "Marico有限公司",
+          "ratio": 1.63,
+          "code": "MRCO"
+        },
+        {
+          "name": "SAILifeSciences有限公司",
+          "ratio": 1.57,
+          "code": "SAILIFE"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 1.56,
+          "code": "CIFC"
+        },
+        {
+          "name": "KEI工业有限公司",
+          "ratio": 1.49,
+          "code": "KEII"
+        },
+        {
+          "name": "LenskartSolutions有限公司",
+          "ratio": 1.48,
+          "code": "LENSKART"
+        },
+        {
+          "name": "埃迪亚贝拉资本有限公司",
+          "ratio": 1.41,
+          "code": "ABCAP"
+        },
+        {
+          "name": "360ONEWAM有限公司",
+          "ratio": 1.41,
+          "code": "360ONE"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 1.4,
+          "code": "BHE"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 1.33,
+          "code": "TRP"
+        },
+        {
+          "name": "BillionbrainsGarageVenture有限公司",
+          "ratio": 1.29,
+          "code": "GROWW"
+        },
+        {
+          "name": "HindustanAeronautics有限公司",
+          "ratio": 1.28,
+          "code": "HNAL"
+        },
+        {
+          "name": "PineLabs有限公司",
+          "ratio": 1.21,
+          "code": "PINELABS"
+        },
+        {
+          "name": "PhoenixMills有限公司",
+          "ratio": 1.19,
+          "code": "PHNX"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 1.09,
+          "code": "HCLT"
+        },
+        {
+          "name": "AmberEnterprisesIndia有限公司",
+          "ratio": 1.06,
+          "code": "AMBER"
+        },
+        {
+          "name": "印度多种商品交易所",
+          "ratio": 1.02,
+          "code": "MCX"
+        },
+        {
+          "name": "PrestigeEstatesProjects有限公司",
+          "ratio": 0.98,
+          "code": "PEPL"
+        },
+        {
+          "name": "Mphasis有限公司",
+          "ratio": 0.89,
+          "code": "MPHL"
+        },
+        {
+          "name": "Britannia实业有限公司",
+          "ratio": 0.56,
+          "code": "BRIT"
+        },
+        {
+          "name": "塔塔电力有限公司",
+          "ratio": 0.5,
+          "code": "TPWR"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 0.44,
+          "code": "GCPL"
+        },
+        {
+          "name": "RadicoKhaitan有限公司",
+          "ratio": 0.42,
+          "code": "RDCK"
+        },
+        {
+          "name": "AcutaasChemicals有限公司",
+          "ratio": 0.22,
+          "code": "ACUTAAS"
+        },
+        {
+          "name": "KwalityWall'sIndia有限公司",
+          "ratio": 0.02,
+          "code": "2543741D"
+        }
+      ]
+    },
+    {
+      "date": "2025年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度住房开发金融银行",
+          "ratio": 7.55,
+          "code": "HDFCB"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 7.12,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 5.27,
+          "code": "BHARTI"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 4.99,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 4.09,
+          "code": "MM"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 3.56,
+          "code": "INFO"
+        },
+        {
+          "name": "BAJAJ金融有限公司",
+          "ratio": 3.35,
+          "code": "BAF"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 2.83,
+          "code": "KMB"
+        },
+        {
+          "name": "Eternal有限公司",
+          "ratio": 2.6,
+          "code": "ETERNAL"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.49,
+          "code": "UTCEM"
+        }
+      ]
+    },
+    {
+      "date": "2025年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 6.75,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 6.34,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 6.07,
+          "code": "HDFCB"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 5.65,
+          "code": "BHARTI"
+        },
+        {
+          "name": "BAJAJ金融有限公司",
+          "ratio": 3.67,
+          "code": "BAF"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 3.5,
+          "code": "KMB"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 3.0,
+          "code": "INFO"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 2.79,
+          "code": "DIVI"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.6,
+          "code": "AXSB"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 2.56,
+          "code": "MSIL"
+        },
+        {
+          "name": "Eternal有限公司",
+          "ratio": 2.54,
+          "code": "ETERNAL"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.5,
+          "code": "UTCEM"
+        },
+        {
+          "name": "DLF有限公司",
+          "ratio": 2.44,
+          "code": "DLFU"
+        },
+        {
+          "name": "Shriram金融有限公司",
+          "ratio": 2.36,
+          "code": "SHFL"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 2.33,
+          "code": "BHE"
+        },
+        {
+          "name": "塔塔电力有限公司",
+          "ratio": 2.26,
+          "code": "TPWR"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.18,
+          "code": "APHS"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 2.02,
+          "code": "CIFC"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 1.98,
+          "code": "SUNP"
+        },
+        {
+          "name": "360ONEWAM有限公司",
+          "ratio": 1.95,
+          "code": "360ONE"
+        },
+        {
+          "name": "PBFintech有限公司",
+          "ratio": 1.88,
+          "code": "POLICYBZ"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 1.87,
+          "code": "GCPL"
+        },
+        {
+          "name": "Coforge有限公司",
+          "ratio": 1.86,
+          "code": "COFORGE"
+        },
+        {
+          "name": "InterGlobe航空有限公司",
+          "ratio": 1.82,
+          "code": "INDIGO"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 1.78,
+          "code": "TRP"
+        },
+        {
+          "name": "KEI工业有限公司",
+          "ratio": 1.76,
+          "code": "KEII"
+        },
+        {
+          "name": "Marico有限公司",
+          "ratio": 1.62,
+          "code": "MRCO"
+        },
+        {
+          "name": "Hexaware科技有限公司",
+          "ratio": 1.59,
+          "code": "HEXT"
+        },
+        {
+          "name": "MankindPharma有限公司",
+          "ratio": 1.55,
+          "code": "MANKIND"
+        },
+        {
+          "name": "VishalMegaMart有限公司",
+          "ratio": 1.54,
+          "code": "VMM"
+        },
+        {
+          "name": "VarunBeverages有限公司",
+          "ratio": 1.46,
+          "code": "VBL"
+        },
+        {
+          "name": "JyotiCNCAutomation有限公司",
+          "ratio": 1.36,
+          "code": "JYOTICNC"
+        },
+        {
+          "name": "PersistentSystems有限公司",
+          "ratio": 1.33,
+          "code": "PSYS"
+        },
+        {
+          "name": "Jindal钢铁公司",
+          "ratio": 1.27,
+          "code": "JSP"
+        },
+        {
+          "name": "TVSMotor有限公司",
+          "ratio": 1.27,
+          "code": "TVSL"
+        },
+        {
+          "name": "PhoenixMills有限公司",
+          "ratio": 1.24,
+          "code": "PHNX"
+        },
+        {
+          "name": "HonasaConsumer有限公司",
+          "ratio": 0.98,
+          "code": "HONASA"
+        }
+      ]
+    },
+    {
+      "date": "2025年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 6.34,
+          "code": "HDFCB"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 6.32,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 6.25,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 5.3,
+          "code": "BHARTI"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 3.42,
+          "code": "KMB"
+        },
+        {
+          "name": "BAJAJ金融有限公司",
+          "ratio": 3.39,
+          "code": "BAF"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 2.84,
+          "code": "INFO"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.67,
+          "code": "UTCEM"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.54,
+          "code": "AXSB"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 2.4,
+          "code": "MSIL"
+        }
+      ]
+    },
+    {
+      "date": "2024年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 8.65,
+          "code": "HDFCB"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 6.34,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 5.03,
+          "code": "INFO"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.77,
+          "code": "BHARTI"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 4.51,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.19,
+          "code": "MM"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 2.78,
+          "code": "DIVI"
+        },
+        {
+          "name": "VarunBeverages有限公司",
+          "ratio": 2.71,
+          "code": "VBL"
+        },
+        {
+          "name": "Zomato有限公司",
+          "ratio": 2.64,
+          "code": "ZOMATO"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.6,
+          "code": "UTCEM"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.42,
+          "code": "AXSB"
+        },
+        {
+          "name": "MankindPharma有限公司",
+          "ratio": 2.22,
+          "code": "MANKIND"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 2.12,
+          "code": "TRP"
+        },
+        {
+          "name": "Shriram金融有限公司",
+          "ratio": 2.02,
+          "code": "SHFL"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 2.01,
+          "code": "HCLT"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 1.82,
+          "code": "TCS"
+        },
+        {
+          "name": "PBFintech有限公司",
+          "ratio": 1.82,
+          "code": "POLICYBZ"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 1.77,
+          "code": "SBIN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 1.76,
+          "code": "APHS"
+        },
+        {
+          "name": "DLF有限公司",
+          "ratio": 1.73,
+          "code": "DLFU"
+        },
+        {
+          "name": "Bajaj汽车有限公司",
+          "ratio": 1.63,
+          "code": "BJAUT"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 1.62,
+          "code": "KMB"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 1.62,
+          "code": "SUNP"
+        },
+        {
+          "name": "HindustanUnilever有限公司",
+          "ratio": 1.59,
+          "code": "HUVR"
+        },
+        {
+          "name": "KEI工业有限公司",
+          "ratio": 1.57,
+          "code": "KEII"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 1.55,
+          "code": "ITC"
+        },
+        {
+          "name": "HavellsIndia有限公司",
+          "ratio": 1.48,
+          "code": "HAVL"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 1.38,
+          "code": "HNDL"
+        },
+        {
+          "name": "360ONEWAM有限公司",
+          "ratio": 1.37,
+          "code": "360ONE"
+        },
+        {
+          "name": "PersistentSystems有限公司",
+          "ratio": 1.35,
+          "code": "PSYS"
+        },
+        {
+          "name": "PiramalPharma企业有限公司",
+          "ratio": 1.34,
+          "code": "PIRPHARM"
+        },
+        {
+          "name": "Coforge有限公司",
+          "ratio": 1.34,
+          "code": "COFORGE"
+        },
+        {
+          "name": "JyotiCNCAutomation有限公司",
+          "ratio": 1.34,
+          "code": "JYOTICNC"
+        },
+        {
+          "name": "西门子有限公司/印度",
+          "ratio": 1.32,
+          "code": "SIEM"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 1.31,
+          "code": "GCPL"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 1.26,
+          "code": "BHE"
+        },
+        {
+          "name": "AU小型金融银行有限公司",
+          "ratio": 1.25,
+          "code": "AUBANK"
+        },
+        {
+          "name": "SamvardhanaMotherson国际有限公司",
+          "ratio": 1.16,
+          "code": "MOTHERSO"
+        },
+        {
+          "name": "ComputerAgeManagementServ有限公司",
+          "ratio": 1.15,
+          "code": "CAMS"
+        },
+        {
+          "name": "Supreme实业公司",
+          "ratio": 1.13,
+          "code": "SI"
+        },
+        {
+          "name": "铁姆肯(印度)有限公司",
+          "ratio": 1.1,
+          "code": "TMKN"
+        },
+        {
+          "name": "HonasaConsumer有限公司",
+          "ratio": 0.72,
+          "code": "HONASA"
+        }
+      ]
+    },
+    {
+      "date": "2024年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 5.36,
+          "code": "HDFCB"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 5.21,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 5.21,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.88,
+          "code": "BHARTI"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 4.76,
+          "code": "INFO"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.58,
+          "code": "MM"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.66,
+          "code": "AXSB"
+        },
+        {
+          "name": "Zomato有限公司",
+          "ratio": 2.6,
+          "code": "ZOMATO"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.55,
+          "code": "UTCEM"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 2.24,
+          "code": "HNDL"
+        }
+      ]
+    },
+    {
+      "date": "2024年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度信实工业公司",
+          "ratio": 6.46,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 5.97,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 3.75,
+          "code": "INFO"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 3.67,
+          "code": "BHARTI"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.66,
+          "code": "MM"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 3.62,
+          "code": "UTCEM"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 3.21,
+          "code": "AXSB"
+        },
+        {
+          "name": "HindustanUnilever有限公司",
+          "ratio": 3.05,
+          "code": "HUVR"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 2.82,
+          "code": "SBIN"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 2.59,
+          "code": "MSIL"
+        },
+        {
+          "name": "Zomato有限公司",
+          "ratio": 2.42,
+          "code": "ZOMATO"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 2.19,
+          "code": "HNDL"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 2.09,
+          "code": "HDFCB"
+        },
+        {
+          "name": "西门子有限公司/印度",
+          "ratio": 1.97,
+          "code": "SIEM"
+        },
+        {
+          "name": "SamvardhanaMotherson国际有限公司",
+          "ratio": 1.89,
+          "code": "MOTHERSO"
+        },
+        {
+          "name": "NTPC有限公司",
+          "ratio": 1.81,
+          "code": "NTPC"
+        },
+        {
+          "name": "印度石油天然气有限公司",
+          "ratio": 1.81,
+          "code": "ONGC"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 1.8,
+          "code": "CIFC"
+        },
+        {
+          "name": "印度电网有限公司",
+          "ratio": 1.8,
+          "code": "PWGR"
+        },
+        {
+          "name": "DLF有限公司",
+          "ratio": 1.78,
+          "code": "DLFU"
+        },
+        {
+          "name": "AU小型金融银行有限公司",
+          "ratio": 1.78,
+          "code": "AUBANK"
+        },
+        {
+          "name": "HDFC资产管理有限公司",
+          "ratio": 1.77,
+          "code": "HDFCAMC"
+        },
+        {
+          "name": "马辛德拉技术有限公司",
+          "ratio": 1.73,
+          "code": "TECHM"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 1.7,
+          "code": "GCPL"
+        },
+        {
+          "name": "Escorts久保田有限公司",
+          "ratio": 1.7,
+          "code": "ESCORTS"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 1.68,
+          "code": "APHS"
+        },
+        {
+          "name": "IndusInd银行有限公司",
+          "ratio": 1.66,
+          "code": "IIB"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 1.65,
+          "code": "TCS"
+        },
+        {
+          "name": "PBFintech有限公司",
+          "ratio": 1.65,
+          "code": "POLICYBZ"
+        },
+        {
+          "name": "BhartiHexacom有限公司",
+          "ratio": 1.63,
+          "code": "BHARTIHE"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 1.52,
+          "code": "ITC"
+        },
+        {
+          "name": "铁姆肯(印度)有限公司",
+          "ratio": 1.51,
+          "code": "TMKN"
+        },
+        {
+          "name": "Jindal钢铁公司",
+          "ratio": 1.45,
+          "code": "JSP"
+        },
+        {
+          "name": "联合酒业有限公司",
+          "ratio": 1.44,
+          "code": "UNITDSPR"
+        },
+        {
+          "name": "KEI工业有限公司",
+          "ratio": 1.44,
+          "code": "KEII"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 1.39,
+          "code": "SUNP"
+        },
+        {
+          "name": "增厦科技有限公司",
+          "ratio": 1.36,
+          "code": "ZENT"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 1.35,
+          "code": "TRP"
+        },
+        {
+          "name": "MankindPharma有限公司",
+          "ratio": 1.32,
+          "code": "MANKIND"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 1.29,
+          "code": "HCLT"
+        },
+        {
+          "name": "L&T金融控股有限公司",
+          "ratio": 1.23,
+          "code": "LTF"
+        },
+        {
+          "name": "Ramkrishna锻造有限公司",
+          "ratio": 1.18,
+          "code": "RMKF"
+        },
+        {
+          "name": "Delhivery有限公司",
+          "ratio": 0.93,
+          "code": "DELHIVER"
+        }
+      ]
+    },
+    {
+      "date": "2024年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度信实工业公司",
+          "ratio": 7.63,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 6.86,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 4.6,
+          "code": "INFO"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 3.42,
+          "code": "AXSB"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 3.21,
+          "code": "SBIN"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 3.13,
+          "code": "MM"
+        },
+        {
+          "name": "Zomato有限公司",
+          "ratio": 2.82,
+          "code": "ZOMATO"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 2.82,
+          "code": "BHARTI"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.51,
+          "code": "UTCEM"
+        },
+        {
+          "name": "印度石油天然气有限公司",
+          "ratio": 2.42,
+          "code": "ONGC"
+        }
+      ]
+    },
+    {
+      "date": "2023年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 5.39,
+          "code": "ICICIBC"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 4.75,
+          "code": "RELIANCE"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 3.74,
+          "code": "AXSB"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 3.66,
+          "code": "INFO"
+        },
+        {
+          "name": "UltratechCement",
+          "ratio": 2.71,
+          "code": "UTCEM"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 2.66,
+          "code": "HDFCB"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 2.65,
+          "code": "BHARTI"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 1.91,
+          "code": "MM"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限",
+          "ratio": 1.81,
+          "code": "CIFC"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 1.78,
+          "code": "SBIN"
+        },
+        {
+          "name": "Bajaj汽车有限公司",
+          "ratio": 1.45,
+          "code": "BJAUT"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 1.44,
+          "code": "HNDL"
+        },
+        {
+          "name": "印度石油天然气有限公司",
+          "ratio": 1.44,
+          "code": "ONGC"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 1.39,
+          "code": "SUNP"
+        },
+        {
+          "name": "IndusInd银行有限公司",
+          "ratio": 1.38,
+          "code": "IIB"
+        },
+        {
+          "name": "NTPC有限公司",
+          "ratio": 1.38,
+          "code": "NTPC"
+        },
+        {
+          "name": "Zomato有限公司",
+          "ratio": 1.29,
+          "code": "ZOMATO"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 1.26,
+          "code": "GCPL"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 1.25,
+          "code": "APHS"
+        },
+        {
+          "name": "西门子有限公司/印度",
+          "ratio": 1.14,
+          "code": "SIEM"
+        },
+        {
+          "name": "CraftsmanAutomation有限公司",
+          "ratio": 1.14,
+          "code": "CRAFTSMA"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 1.13,
+          "code": "HCLT"
+        },
+        {
+          "name": "京德勒西南能源有限公司",
+          "ratio": 1.1,
+          "code": "JSW"
+        },
+        {
+          "name": "CIE汽车印度有限公司",
+          "ratio": 1.09,
+          "code": "CIEINDIA"
+        },
+        {
+          "name": "KEI工业有限公司",
+          "ratio": 1.03,
+          "code": "KEII"
+        },
+        {
+          "name": "MankindPharma有限公司",
+          "ratio": 1.01,
+          "code": "MANKIND"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 0.99,
+          "code": "BHE"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 0.98,
+          "code": "SBILIFE"
+        },
+        {
+          "name": "CG电力与工业解决方案有限公司",
+          "ratio": 0.95,
+          "code": "CGPOWER"
+        },
+        {
+          "name": "PBFintech有限公司",
+          "ratio": 0.94,
+          "code": "POLICYBZ"
+        },
+        {
+          "name": "AurobindoPharma有限公司",
+          "ratio": 0.93,
+          "code": "ARBP"
+        },
+        {
+          "name": "L&TTechnologyServices有限公司",
+          "ratio": 0.92,
+          "code": "LTTS"
+        },
+        {
+          "name": "Cyient有限公司",
+          "ratio": 0.91,
+          "code": "CYL"
+        },
+        {
+          "name": "增厦科技有限公司",
+          "ratio": 0.88,
+          "code": "ZENT"
+        },
+        {
+          "name": "GlobalHealth有限公司/印度",
+          "ratio": 0.81,
+          "code": "MEDANTA"
+        },
+        {
+          "name": "联合酒业有限公司",
+          "ratio": 0.77,
+          "code": "UNSP"
+        },
+        {
+          "name": "LTIMindtree有限公司",
+          "ratio": 0.75,
+          "code": "LTIM"
+        },
+        {
+          "name": "LandmarkCars有限公司",
+          "ratio": 0.73,
+          "code": "LANDMARK"
+        },
+        {
+          "name": "BikajiFoodsInternational有限公司",
+          "ratio": 0.72,
+          "code": "BIKAJI"
+        },
+        {
+          "name": "Titagarh铁路系统有限公司",
+          "ratio": 0.68,
+          "code": "TITAGARH"
+        },
+        {
+          "name": "AmberEnterprises印度有限公司",
+          "ratio": 0.66,
+          "code": "AMBER"
+        },
+        {
+          "name": "Delhivery有限公司",
+          "ratio": 0.64,
+          "code": "DELHIVER"
+        },
+        {
+          "name": "RolexRings有限公司",
+          "ratio": 0.49,
+          "code": "ROLEXRIN"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 0.46,
+          "code": "ITC"
+        },
+        {
+          "name": "Cipla有限公司/印度",
+          "ratio": 0.34,
+          "code": "CIPLA"
+        }
+      ]
+    },
+    {
+      "date": "2023年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 6.9,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度信实工业公司",
+          "ratio": 4.8,
+          "code": "RELIANCEIN"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 4.53,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 4.46,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.34,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 4.04,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.45,
+          "code": "SUNPIN"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 2.37,
+          "code": "MMIN"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 2.34,
+          "code": "CIFCIN"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 2.24,
+          "code": "SBININ"
+        }
+      ]
+    },
+    {
+      "date": "2023年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.11,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 5.29,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 5.17,
+          "code": "RILIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.88,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "轴线银行有限公司",
+          "ratio": 4.85,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 4.83,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 2.58,
+          "code": "CIFCIN"
+        },
+        {
+          "name": "TVSMotor有限公司",
+          "ratio": 2.55,
+          "code": "TVSLIN"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 2.53,
+          "code": "ITCIN"
+        },
+        {
+          "name": "印孚瑟斯技术有限公司",
+          "ratio": 2.49,
+          "code": "INFOIN"
+        },
+        {
+          "name": "马亨德拉有限公司",
+          "ratio": 2.48,
+          "code": "MMIN"
+        },
+        {
+          "name": "泰坦公司",
+          "ratio": 2.43,
+          "code": "TTANIN"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 2.38,
+          "code": "GCPLIN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.35,
+          "code": "APHSIN"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 2.34,
+          "code": "SBILIFEIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 2.33,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "印度石油天然气有限公司",
+          "ratio": 2.32,
+          "code": "ONGCIN"
+        },
+        {
+          "name": "AU小型金融银行有限公司",
+          "ratio": 2.29,
+          "code": "AUBANKIN"
+        },
+        {
+          "name": "IndusInd银行有限公司",
+          "ratio": 2.28,
+          "code": "IIBIN"
+        },
+        {
+          "name": "西门子有限公司/印度",
+          "ratio": 2.23,
+          "code": "SIEMIN"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.22,
+          "code": "SUNPIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 2.11,
+          "code": "TCSIN"
+        },
+        {
+          "name": "Jindal钢铁公司",
+          "ratio": 2.03,
+          "code": "JSPIN"
+        },
+        {
+          "name": "InterGlobe航空有限公司",
+          "ratio": 1.77,
+          "code": "INDIGOIN"
+        },
+        {
+          "name": "CIE汽车印度有限公司",
+          "ratio": 1.68,
+          "code": "CIEINDIAIN"
+        },
+        {
+          "name": "AshokLeyland有限公司",
+          "ratio": 1.61,
+          "code": "ALIN"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 1.54,
+          "code": "BHEIN"
+        },
+        {
+          "name": "康明斯印度有限公司",
+          "ratio": 1.53,
+          "code": "KKCIN"
+        },
+        {
+          "name": "LTIMindtree有限公司",
+          "ratio": 1.5,
+          "code": "LTIMIN"
+        },
+        {
+          "name": "One97Communications有限公司",
+          "ratio": 1.37,
+          "code": "PAYTMIN"
+        },
+        {
+          "name": "HavellsIndia有限公司",
+          "ratio": 1.26,
+          "code": "HAVLIN"
+        },
+        {
+          "name": "Kajaria陶瓷有限公司",
+          "ratio": 1.22,
+          "code": "KJCIN"
+        },
+        {
+          "name": "MothersonSumiWiring印度有限公司",
+          "ratio": 0.95,
+          "code": "MSUMIIN"
+        },
+        {
+          "name": "Zomato有限公司",
+          "ratio": 0.85,
+          "code": "ZOMATOIN"
+        }
+      ]
+    },
+    {
+      "date": "2023年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 9.47,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 9.36,
+          "code": "RILIN"
+        },
+        {
+          "name": "印孚瑟斯技术有限公司",
+          "ratio": 8.96,
+          "code": "INFOIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 5.67,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 5.44,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "轴线银行有限公司",
+          "ratio": 4.93,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 3.83,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "印度石油天然气有限公司",
+          "ratio": 2.85,
+          "code": "ONGCIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 2.82,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 2.79,
+          "code": "ITCIN"
+        }
+      ]
+    },
+    {
+      "date": "2022年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印孚瑟斯技术有限公司",
+          "ratio": 8.55,
+          "code": "INFOIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.42,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 8.09,
+          "code": "RILIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 5.02,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "轴线银行有限公司",
+          "ratio": 4.89,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.73,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "Ambuja水泥有限公司",
+          "ratio": 2.97,
+          "code": "ACEMIN"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 2.62,
+          "code": "ITCIN"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.57,
+          "code": "SUNPIN"
+        },
+        {
+          "name": "巴勒特锻造有限公司",
+          "ratio": 2.5,
+          "code": "BHFCIN"
+        },
+        {
+          "name": "泰坦公司",
+          "ratio": 2.5,
+          "code": "TTANIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 2.38,
+          "code": "TCSIN"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 2.37,
+          "code": "KMBIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 2.33,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "Cipla印度有限公司",
+          "ratio": 2.33,
+          "code": "CIPLAIN"
+        },
+        {
+          "name": "Eicher汽车有限公司",
+          "ratio": 2.32,
+          "code": "EIMIN"
+        },
+        {
+          "name": "西门子有限公司/印度",
+          "ratio": 2.32,
+          "code": "SIEMIN"
+        },
+        {
+          "name": "孟买消费品有限公司",
+          "ratio": 2.25,
+          "code": "GCPLIN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.19,
+          "code": "APHSIN"
+        },
+        {
+          "name": "AshokLeyland汽车有限公司",
+          "ratio": 2.13,
+          "code": "ALIN"
+        },
+        {
+          "name": "MothersonSumiWiring印度有限公司",
+          "ratio": 1.95,
+          "code": "MSUMIIN"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 1.87,
+          "code": "SBILIFEIN"
+        },
+        {
+          "name": "印度酒店有限公司",
+          "ratio": 1.77,
+          "code": "IHIN"
+        },
+        {
+          "name": "Grasim工业有限公司",
+          "ratio": 1.6,
+          "code": "GRASIMIN"
+        },
+        {
+          "name": "Kajaria陶瓷有限公司",
+          "ratio": 1.49,
+          "code": "KJCIN"
+        },
+        {
+          "name": "印度集装箱公司",
+          "ratio": 1.45,
+          "code": "CCRIIN"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 1.45,
+          "code": "BHEIN"
+        },
+        {
+          "name": "PageIndustries有限公司",
+          "ratio": 1.4,
+          "code": "PAGIN"
+        },
+        {
+          "name": "索纳集团",
+          "ratio": 1.37,
+          "code": "SONACOMSIN"
+        },
+        {
+          "name": "LTIMindtree有限公司",
+          "ratio": 1.36,
+          "code": "LTIMIN"
+        },
+        {
+          "name": "铁姆肯(印度)有限公司",
+          "ratio": 1.32,
+          "code": "TMKNIN"
+        },
+        {
+          "name": "AngelOne有限公司",
+          "ratio": 1.29,
+          "code": "ANGELONEIN"
+        }
+      ]
+    },
+    {
+      "date": "2022年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.54,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 7.94,
+          "code": "INFOIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 7.91,
+          "code": "RILIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.92,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 4.43,
+          "code": "SBININ"
+        },
+        {
+          "name": "Ambuja水泥有限公司",
+          "ratio": 3.07,
+          "code": "ACEMIN"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 2.75,
+          "code": "ITCIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 2.6,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "Hindustan Unilever有限公司",
+          "ratio": 2.58,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.55,
+          "code": "SUNPIN"
+        }
+      ]
+    },
+    {
+      "date": "2022年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 9.3,
+          "code": "RILIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 8.84,
+          "code": "INFOIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.53,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 5.05,
+          "code": "SBININ"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 4.65,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.54,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 4.22,
+          "code": "KMBIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 3.2,
+          "code": "TCSIN"
+        },
+        {
+          "name": "Grasim工业有限公司",
+          "ratio": 2.77,
+          "code": "GRASIMIN"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 2.64,
+          "code": "MSILIN"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 2.56,
+          "code": "SBILIFEIN"
+        },
+        {
+          "name": "AshokLeyland有限公司",
+          "ratio": 2.48,
+          "code": "ALIN"
+        },
+        {
+          "name": "BajajFinserv有限公司",
+          "ratio": 2.46,
+          "code": "BJFININ"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 2.44,
+          "code": "ITCIN"
+        },
+        {
+          "name": "Marico有限公司",
+          "ratio": 2.32,
+          "code": "MRCOIN"
+        },
+        {
+          "name": "Cipla印度有限公司",
+          "ratio": 2.31,
+          "code": "CIPLAIN"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 2.2,
+          "code": "GCPLIN"
+        },
+        {
+          "name": "ABB印度有限公司",
+          "ratio": 2.14,
+          "code": "ABBIN"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.12,
+          "code": "SUNPIN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.04,
+          "code": "APHSIN"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 1.93,
+          "code": "TRPIN"
+        },
+        {
+          "name": "Minda工业有限公司",
+          "ratio": 1.67,
+          "code": "MNDAIN"
+        },
+        {
+          "name": "Piramal企业有限公司",
+          "ratio": 1.6,
+          "code": "PIELIN"
+        },
+        {
+          "name": "MothersonSumiWiring印度有限公司",
+          "ratio": 1.59,
+          "code": "MSUMIIN"
+        },
+        {
+          "name": "SRF有限公司",
+          "ratio": 1.45,
+          "code": "SRFIN"
+        },
+        {
+          "name": "Mphasis有限公司",
+          "ratio": 1.44,
+          "code": "MPHLIN"
+        },
+        {
+          "name": "Ambuja水泥有限公司",
+          "ratio": 1.41,
+          "code": "ACEMIN"
+        },
+        {
+          "name": "印度酒店有限公司",
+          "ratio": 1.41,
+          "code": "IHIN"
+        },
+        {
+          "name": "Zee娱乐企业有限公司",
+          "ratio": 1.27,
+          "code": "ZIN"
+        },
+        {
+          "name": "PB金融科技有限公司",
+          "ratio": 1.08,
+          "code": "POLICYBZIN"
+        },
+        {
+          "name": "印度拉森特博洛有限公司",
+          "ratio": 0.46,
+          "code": "LTIIN"
+        }
+      ]
+    },
+    {
+      "date": "2022年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 9.83,
+          "code": "INFOIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 9.35,
+          "code": "RILIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.72,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "BajajFinserv有限公司",
+          "ratio": 4.52,
+          "code": "BJFININ"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 4.2,
+          "code": "TTM"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 3.75,
+          "code": "SBININ"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 3.21,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 3.01,
+          "code": "HNDLIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 2.65,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 2.62,
+          "code": "SBILIFEIN"
+        }
+      ]
+    },
+    {
+      "date": "2021年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 9.66,
+          "code": "INFOIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 9.19,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 8.32,
+          "code": "RILIN"
+        },
+        {
+          "name": "Ultratech Cement有限公司",
+          "ratio": 5.31,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "Larsen & Toubro 有限公司",
+          "ratio": 5.1,
+          "code": "LTIN"
+        },
+        {
+          "name": "塔塔汽车",
+          "ratio": 4.84,
+          "code": "TTM"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 4.62,
+          "code": "SBININ"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 4.29,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "Minda工业有限公司",
+          "ratio": 4.08,
+          "code": "MNDAIN"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 2.71,
+          "code": "HNDLIN"
+        },
+        {
+          "name": "巴拉特电子有限公司",
+          "ratio": 1.37,
+          "code": "BHEIN"
+        }
+      ]
+    },
+    {
+      "date": "2021年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印孚瑟斯技术有限公司",
+          "ratio": 9.11,
+          "code": "INFOIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.83,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 5.63,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 5.52,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 5.1,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 4.01,
+          "code": "TCSIN"
+        },
+        {
+          "name": "迪维实验室有限公司",
+          "ratio": 3.92,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "轴线银行有限公司",
+          "ratio": 3.56,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 3.07,
+          "code": "HNDLIN"
+        }
+      ]
+    },
+    {
+      "date": "2021年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 9.76,
+          "code": "INFOIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.22,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 6.29,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 6.0,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 5.72,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "Cipla有限公司/印度",
+          "ratio": 3.84,
+          "code": "CIPLAIN"
+        },
+        {
+          "name": "GAIL印度有限公司",
+          "ratio": 3.05,
+          "code": "GAILIN"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 2.54,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "印度集装箱公司",
+          "ratio": 2.4,
+          "code": "CCRIIN"
+        },
+        {
+          "name": "DrReddysLaboratories有限公司",
+          "ratio": 2.39,
+          "code": "DRRDIN"
+        },
+        {
+          "name": "马辛德拉技术有限公司",
+          "ratio": 2.35,
+          "code": "TECHMIN"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 2.32,
+          "code": "GCPLIN"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 2.15,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "Kajaria陶瓷有限公司",
+          "ratio": 2.13,
+          "code": "KJCIN"
+        },
+        {
+          "name": "AshokLeyland有限公司",
+          "ratio": 1.93,
+          "code": "ALIN"
+        },
+        {
+          "name": "CromptonGreaves电子消费有限公司",
+          "ratio": 1.83,
+          "code": "CROMPTONIN"
+        },
+        {
+          "name": "伦巴第综合保险有限公司",
+          "ratio": 1.78,
+          "code": "ICICIGIIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 1.75,
+          "code": "TCSIN"
+        },
+        {
+          "name": "MothersonSumi系统有限公司",
+          "ratio": 1.7,
+          "code": "MSSIN"
+        },
+        {
+          "name": "印度琥珀企业有限公司",
+          "ratio": 1.62,
+          "code": "AMBERIN"
+        },
+        {
+          "name": "PI实业有限公司",
+          "ratio": 1.53,
+          "code": "PIIN"
+        }
+      ]
+    },
+    {
+      "date": "2021年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 9.79,
+          "code": "INFOIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 9.22,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 9.11,
+          "code": "RILIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 7.49,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 7.01,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 6.75,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "Cipla有限公司/印度",
+          "ratio": 3.67,
+          "code": "CIPLAIN"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限",
+          "ratio": 3.37,
+          "code": "CIFCIN"
+        },
+        {
+          "name": "GAIL印度有限公司",
+          "ratio": 3.1,
+          "code": "GAILIN"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 3.0,
+          "code": "HNDLIN"
+        }
+      ]
+    },
+    {
+      "date": "2020年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.36,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 8.3,
+          "code": "INFOIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 6.95,
+          "code": "RILIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 5.93,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 4.13,
+          "code": "MSILIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 4.11,
+          "code": "UTCEMIN"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 3.31,
+          "code": "APNTIN"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 2.98,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 2.92,
+          "code": "KMBIN"
+        },
+        {
+          "name": "Cipla有限公司/印度",
+          "ratio": 2.44,
+          "code": "CIPLAIN"
+        },
+        {
+          "name": "迪克森技术印度有限公司",
+          "ratio": 2.35,
+          "code": "DIXONIN"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 2.29,
+          "code": "HCLTIN"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 2.13,
+          "code": "SBILIFEIN"
+        },
+        {
+          "name": "印度拉森特博洛有限公司",
+          "ratio": 2.08,
+          "code": "LTIIN"
+        },
+        {
+          "name": "伦巴第综合保险有限公司",
+          "ratio": 2.01,
+          "code": "ICICIGIIN"
+        },
+        {
+          "name": "Hindalco工业有限公司",
+          "ratio": 2.01,
+          "code": "HNDLIN"
+        },
+        {
+          "name": "Jindal钢铁公司",
+          "ratio": 1.94,
+          "code": "JSPIN"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 1.88,
+          "code": "GCPLIN"
+        },
+        {
+          "name": "CromptonGreaves电子消费有限公司",
+          "ratio": 1.86,
+          "code": "CROMPTONIN"
+        },
+        {
+          "name": "Kajaria陶瓷有限公司",
+          "ratio": 1.78,
+          "code": "KJCIN"
+        },
+        {
+          "name": "Cholamandalam投资与金融有限公司",
+          "ratio": 1.76,
+          "code": "CIFCIN"
+        },
+        {
+          "name": "Apollo轮胎有限公司",
+          "ratio": 1.75,
+          "code": "APTYIN"
+        },
+        {
+          "name": "AshokLeyland有限公司",
+          "ratio": 1.75,
+          "code": "ALIN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 1.7,
+          "code": "APHSIN"
+        },
+        {
+          "name": "GAIL印度有限公司",
+          "ratio": 1.69,
+          "code": "GAILIN"
+        },
+        {
+          "name": "印度琥珀企业有限公司",
+          "ratio": 1.51,
+          "code": "AMBERIN"
+        },
+        {
+          "name": "BalkrishnaIndustries有限公司",
+          "ratio": 1.35,
+          "code": "BILIN"
+        },
+        {
+          "name": "PI实业有限公司",
+          "ratio": 1.35,
+          "code": "PIIN"
+        },
+        {
+          "name": "IPCA实验室有限公司",
+          "ratio": 1.32,
+          "code": "IPCAIN"
+        },
+        {
+          "name": "关西尼禄拉可涂料有限公司",
+          "ratio": 1.19,
+          "code": "KNPLIN"
+        },
+        {
+          "name": "Voltas有限公司",
+          "ratio": 0.63,
+          "code": "VOLTIN"
+        }
+      ]
+    },
+    {
+      "date": "2020年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 9.9,
+          "code": "INFOIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 9.32,
+          "code": "RILIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.29,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 5.68,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 4.53,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 3.51,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "HCL科技",
+          "ratio": 3.31,
+          "code": "HCLTIN"
+        },
+        {
+          "name": "印度拉森特博洛有限公司",
+          "ratio": 2.94,
+          "code": "LTIIN"
+        },
+        {
+          "name": "GodrejConsumerProducts有限公司",
+          "ratio": 2.9,
+          "code": "GCPLIN"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 2.69,
+          "code": "APNTIN"
+        }
+      ]
+    },
+    {
+      "date": "2020年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 9.33,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 8.73,
+          "code": "RILIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.63,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 5.13,
+          "code": "INFOIN"
+        },
+        {
+          "name": "印度斯坦联合利华有限公司",
+          "ratio": 5.02,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 4.9,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 4.49,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "HeroMotorcorp有限公司",
+          "ratio": 2.61,
+          "code": "HMCLIN"
+        },
+        {
+          "name": "雀巢印度有限公司",
+          "ratio": 2.48,
+          "code": "NestIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 2.45,
+          "code": "TCSIN"
+        },
+        {
+          "name": "Marico有限公司",
+          "ratio": 2.41,
+          "code": "MRCOIN"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 2.4,
+          "code": "APNTIN"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 2.39,
+          "code": "HCLTIN"
+        },
+        {
+          "name": "印度拉森特博洛有限公司",
+          "ratio": 2.38,
+          "code": "LTIIN"
+        },
+        {
+          "name": "KotakMahindra银行有限公司",
+          "ratio": 2.37,
+          "code": "KMBIN"
+        },
+        {
+          "name": "Ambuja水泥有限公司",
+          "ratio": 2.33,
+          "code": "ACEMIN"
+        },
+        {
+          "name": "Cipla印度有限公司",
+          "ratio": 2.26,
+          "code": "CIPLAIN"
+        },
+        {
+          "name": "SBI人寿保险有限公司",
+          "ratio": 2.26,
+          "code": "SBILIFEIN"
+        },
+        {
+          "name": "Shree水泥有限公司",
+          "ratio": 2.24,
+          "code": "SRCMIN"
+        },
+        {
+          "name": "伦巴第综合保险",
+          "ratio": 1.99,
+          "code": "ICICIGIIN"
+        },
+        {
+          "name": "IPCA实验室有限公司",
+          "ratio": 1.2,
+          "code": "IPCAIN"
+        },
+        {
+          "name": "迪克森技术印度有限公司",
+          "ratio": 1.2,
+          "code": "DIXONIN"
+        },
+        {
+          "name": "AurobindoPharma有限公司",
+          "ratio": 1.1,
+          "code": "ARBPIN"
+        },
+        {
+          "name": "印度琥珀企业有限公司",
+          "ratio": 1.1,
+          "code": "AMBERIN"
+        },
+        {
+          "name": "PI实业有限公司",
+          "ratio": 1.1,
+          "code": "PIIN"
+        },
+        {
+          "name": "AstralPolytechnik有限公司",
+          "ratio": 0.98,
+          "code": "ASTRAIN"
+        },
+        {
+          "name": "Aarti工业有限公司",
+          "ratio": 0.82,
+          "code": "ARTOIN"
+        }
+      ]
+    },
+    {
+      "date": "2020年1季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 6.72,
+          "code": "RILIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 6.17,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 5.75,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 5.25,
+          "code": "INFOIN"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 3.45,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "Avenue超市有限公司",
+          "ratio": 3.39,
+          "code": "DMARTIN"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 3.13,
+          "code": "TRPIN"
+        },
+        {
+          "name": "HindustanUnilever有限公司",
+          "ratio": 2.9,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 2.76,
+          "code": "APNTIN"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 2.53,
+          "code": "HCLTIN"
+        }
+      ]
+    },
+    {
+      "date": "2019年4季度股票投资明细",
+      "holdings": [
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 8.88,
+          "code": "RILIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 8.85,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 6.07,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 5.81,
+          "code": "INFOIN"
+        },
+        {
+          "name": "Larsen&Toubro有限公司",
+          "ratio": 4.77,
+          "code": "LTIN"
+        },
+        {
+          "name": "BajajFinserv有限公司",
+          "ratio": 3.51,
+          "code": "BJFININ"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 3.24,
+          "code": "APNTIN"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 3.21,
+          "code": "HCLTIN"
+        },
+        {
+          "name": "Divi'sLaboratories有限公司",
+          "ratio": 3.11,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "SBILifeInsuranceCo有限公司",
+          "ratio": 3.1,
+          "code": "SBILIFEIN"
+        },
+        {
+          "name": "马辛德拉技术有限公司",
+          "ratio": 3.08,
+          "code": "TECHMIN"
+        },
+        {
+          "name": "MarutiSuzuki印度有限公司",
+          "ratio": 2.97,
+          "code": "MSILIN"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 2.85,
+          "code": "TRPIN"
+        },
+        {
+          "name": "Avenue超市有限公司",
+          "ratio": 2.77,
+          "code": "DMARTIN"
+        },
+        {
+          "name": "GAIL印度有限公司",
+          "ratio": 2.6,
+          "code": "GAILIN"
+        },
+        {
+          "name": "阿波罗医院企业有限公司",
+          "ratio": 2.59,
+          "code": "APHSIN"
+        },
+        {
+          "name": "HindustanUnilever有限公司",
+          "ratio": 2.36,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 2.35,
+          "code": "BHARTIIN"
+        },
+        {
+          "name": "IndusInd银行有限公司",
+          "ratio": 2.24,
+          "code": "IIBIN"
+        },
+        {
+          "name": "Larsen&ToubroInfotech有限公司",
+          "ratio": 2.01,
+          "code": "LTIIN"
+        },
+        {
+          "name": "UltratechCement有限公司",
+          "ratio": 1.86,
+          "code": "UTCEMIN"
+        }
+      ]
+    },
+    {
+      "date": "2019年3季度股票投资明细",
+      "holdings": [
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.71,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 7.58,
+          "code": "RILIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 6.12,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 5.74,
+          "code": "INFOIN"
+        },
+        {
+          "name": "Axis银行有限公司",
+          "ratio": 3.94,
+          "code": "AXSBIN"
+        },
+        {
+          "name": "Avenue超市有限公司",
+          "ratio": 3.42,
+          "code": "DMARTIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 3.38,
+          "code": "TCSIN"
+        },
+        {
+          "name": "HindustanUnilever有限公司",
+          "ratio": 2.99,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 2.86,
+          "code": "APNTIN"
+        },
+        {
+          "name": "Larsen&Toubro有限公司",
+          "ratio": 2.86,
+          "code": "LTIN"
+        }
+      ]
+    },
+    {
+      "date": "2019年2季度股票投资明细",
+      "holdings": [
+        {
+          "name": "Axis 银行有限公司",
+          "ratio": 8.31,
+          "code": "AXSB"
+        },
+        {
+          "name": "爱西爱西爱银行有限公司",
+          "ratio": 8.03,
+          "code": "ICICIBCIN"
+        },
+        {
+          "name": "HDFC银行有限公司",
+          "ratio": 6.88,
+          "code": "HDFCBIN"
+        },
+        {
+          "name": "印度瑞来斯实业公司",
+          "ratio": 5.73,
+          "code": "RILIN"
+        },
+        {
+          "name": "Larsen & Toubro 有限公司",
+          "ratio": 4.97,
+          "code": "LTIN"
+        },
+        {
+          "name": "印度房产开发融资公司",
+          "ratio": 4.87,
+          "code": "HDFCIN"
+        },
+        {
+          "name": "Infosys科技有限公司",
+          "ratio": 4.77,
+          "code": "INFOIN"
+        },
+        {
+          "name": "HCL科技有限公司",
+          "ratio": 3.88,
+          "code": "HCLTIN"
+        },
+        {
+          "name": "塔塔咨询服务有限公司",
+          "ratio": 3.82,
+          "code": "TCSIN"
+        },
+        {
+          "name": "印度国家银行有限公司",
+          "ratio": 3.74,
+          "code": "SBININ"
+        },
+        {
+          "name": "泰坦公司",
+          "ratio": 3.07,
+          "code": "TTANIN"
+        },
+        {
+          "name": "Bajaj Finserv 有限公司",
+          "ratio": 2.92,
+          "code": "BJFININ"
+        },
+        {
+          "name": "Ambuja 水泥有限公司",
+          "ratio": 2.89,
+          "code": "ACEMIN"
+        },
+        {
+          "name": "ICICI保诚人寿保险股份有限公",
+          "ratio": 2.52,
+          "code": "IPRUIN"
+        },
+        {
+          "name": "Hindustan Unilever有限公司",
+          "ratio": 2.47,
+          "code": "HUVRIN"
+        },
+        {
+          "name": "RBL银行有限公司",
+          "ratio": 2.26,
+          "code": "RBKIN"
+        },
+        {
+          "name": "太阳药业有限公司",
+          "ratio": 2.22,
+          "code": "SUNPIN"
+        },
+        {
+          "name": "ITC有限公司",
+          "ratio": 2.19,
+          "code": "ITCIN"
+        },
+        {
+          "name": "印度石油天然气有限公司",
+          "ratio": 2.12,
+          "code": "ONGCIN"
+        },
+        {
+          "name": "亚洲涂料有限公司",
+          "ratio": 2.02,
+          "code": "APNTIN"
+        },
+        {
+          "name": "Divi's Laboratories有限公司",
+          "ratio": 1.92,
+          "code": "DIVIIN"
+        },
+        {
+          "name": "Havells India有限公司",
+          "ratio": 1.62,
+          "code": "HAVLIN"
+        },
+        {
+          "name": "Torrent制药有限公司",
+          "ratio": 1.43,
+          "code": "TRPIN"
+        },
+        {
+          "name": "CESC 有限公司",
+          "ratio": 1.38,
+          "code": "CESCIN"
+        },
+        {
+          "name": "Kotak Mahindra 银行有限公司",
+          "ratio": 1.25,
+          "code": "KMBIN"
+        },
+        {
+          "name": "Kajaria陶瓷有限公司",
+          "ratio": 1.21,
+          "code": "KJCIN"
+        },
+        {
+          "name": "Pantaloons时尚和零售有限公司",
+          "ratio": 1.17,
+          "code": "ABFRLIN"
+        },
+        {
+          "name": "巴帝电信有限公司",
+          "ratio": 0.87,
+          "code": "BHARTIIN"
+        }
+      ]
+    }
+  ]
+}
