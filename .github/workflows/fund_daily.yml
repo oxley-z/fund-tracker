@@ -22,8 +22,8 @@ jobs:
     # ★ 显式作业超时。默认 360 分钟太长：主程序一旦卡在某个网络请求上，
     #   会白占 6 小时，还会一直占着 "pages" 并发组，把后面的部署全挡住
     #   （2026-11-21 11:23 与 11-22 04:36 两次全量构建就是这样挂掉的）。
-    #   main.py 内部预算 90 分钟，这里留到 120 分钟。
-    timeout-minutes: 120
+    #   main.py 内部预算 130 分钟，这里留到 170 分钟。
+    timeout-minutes: 170
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -40,12 +40,16 @@ jobs:
           pip install -r requirements.txt
 
       # ★ 加速缓存（12-22）：cache/ 不入库，CI 每次冷启动都要全量抓 nav/fees/country/
-      #   holder/annual_returns，350 只需 ~80 分钟。用 actions/cache 缓存 cache/，
+      #   holder/annual_returns，350 只冷构建需 80~120 分钟。用 actions/cache 缓存 cache/，
       #   暖缓存下可大幅缩短；key 用 run_id 保证每次都保存新版本，restore-keys 取最近一份。
-      #   缓存失效（7 天未用被清 / 超配额淘汰）会退化为冷构建，由 main.py 的 90 分钟
-      #   预算 + 120 分钟作业超时兜底。
+      #   ★ 用 restore / save 拆开：内置 actions/cache 的保存步骤只在 job 成功时执行，
+      #     构建失败（如 exit 3）时已抓到的部分缓存会白丢；save 步骤设 if: always()，
+      #     即使本轮失败也把部分缓存存下来，下轮可少抓已完成的份额。
+      #   缓存失效（7 天未用被清 / 超配额淘汰）会退化为冷构建，由 main.py 的 130 分钟
+      #   预算 + 170 分钟作业超时兜底。
       - name: Restore fund data cache
-        uses: actions/cache@v4
+        id: fund_cache
+        uses: actions/cache/restore@v4
         with:
           path: cache
           key: fund-cache-${{ github.run_id }}
@@ -111,6 +115,14 @@ jobs:
           # -u：不缓冲输出。以前不带 -u，进度是整块落盘的，
           # 日志里看到「119 行同一毫秒」且卡死后一行都没有，很难判断停在哪。
           python -u main.py --out index.html
+
+      # ★ 无论构建成功与否都保存本轮 cache/（失败时也保留已抓部分，下轮可直接复用）
+      - name: Save fund data cache
+        if: always() && steps.fund_cache.outputs.cache-primary-key != ''
+        uses: actions/cache/save@v4
+        with:
+          path: cache
+          key: ${{ steps.fund_cache.outputs.cache-primary-key }}
 
       # ★ data/holdings 是季报持仓缓存：必须提交，否则每天 CI 都是空缓存、全量重抓，
       #   且「只在季报披露窗口内刷新」的策略会失效。
