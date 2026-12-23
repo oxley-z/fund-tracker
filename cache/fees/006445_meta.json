@@ -8,10 +8,10 @@
   "fee_source": "1.00%",
   "fee_purchase": "0.10%",
   "fee_redemption": "小于7天: 1.50% | 大于等于7天，小于1年: 0.50% | 大于等于1年，小于2年: 0.30% | 大于等于2年: 0.00%",
-  "buy_status": "限大额",
+  "buy_status": "暂停申购",
   "buy_limit": "10万元",
   "buy_limit_val": 100000.0,
   "fee_total": "1.40%",
   "fee_val": 1.4,
-  "fetched_at": "2026-12-22 20:02:35"
+  "fetched_at": "2026-12-23 19:42:35"
 }
