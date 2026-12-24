@@ -1,269 +1,269 @@
 {
   "year": 2026,
-  "updated_date": "2026-12-24",
-  "updated_at": "2026-12-24 03:36",
+  "updated_date": "2026-12-25",
+  "updated_at": "2026-12-25 03:31",
   "source": "东方财富行业板块",
   "items": [
     {
       "code": "BK0459",
       "name": "元件",
       "raw_name": "元件",
-      "ytd_pct": 17.77,
-      "today_pct": -4.23,
-      "latest_close": 41649.59,
-      "mcap_yi": 17861.0
+      "ytd_pct": 19.17,
+      "today_pct": 1.19,
+      "latest_close": 42145.31,
+      "mcap_yi": 18024.0
     },
     {
       "code": "BK1250",
       "name": "煤炭开采",
       "raw_name": "煤炭开采",
-      "ytd_pct": 14.42,
-      "today_pct": -0.49,
-      "latest_close": 1742.24,
-      "mcap_yi": 23638.0
+      "ytd_pct": 12.77,
+      "today_pct": -1.44,
+      "latest_close": 1717.07,
+      "mcap_yi": 23307.0
     },
     {
       "code": "BK0475",
       "name": "银行",
       "raw_name": "银行Ⅱ",
-      "ytd_pct": 10.85,
-      "today_pct": 1.18,
-      "latest_close": 4604.07,
-      "mcap_yi": 174025.0
-    },
-    {
-      "code": "BK0450",
-      "name": "航运港口",
-      "raw_name": "航运港口",
-      "ytd_pct": 3.71,
-      "today_pct": 0.03,
-      "latest_close": 11926.52,
-      "mcap_yi": 12771.0
+      "ytd_pct": 10.39,
+      "today_pct": -0.42,
+      "latest_close": 4584.96,
+      "mcap_yi": 173762.0
     },
     {
       "code": "BK1036",
       "name": "半导体",
       "raw_name": "半导体",
-      "ytd_pct": 3.04,
-      "today_pct": -3.55,
-      "latest_close": 2031.36,
-      "mcap_yi": 107512.0
+      "ytd_pct": 4.24,
+      "today_pct": 1.16,
+      "latest_close": 2054.94,
+      "mcap_yi": 108596.0
+    },
+    {
+      "code": "BK0450",
+      "name": "航运港口",
+      "raw_name": "航运港口",
+      "ytd_pct": 3.3,
+      "today_pct": -0.4,
+      "latest_close": 11878.58,
+      "mcap_yi": 12807.0
     },
     {
       "code": "BK0732",
       "name": "贵金属",
       "raw_name": "贵金属",
-      "ytd_pct": -3.28,
-      "today_pct": -1.06,
-      "latest_close": 1930.53,
-      "mcap_yi": 11818.0
+      "ytd_pct": -1.33,
+      "today_pct": 2.01,
+      "latest_close": 1969.38,
+      "mcap_yi": 11950.0
     },
     {
       "code": "BK0428",
       "name": "电力",
       "raw_name": "电力",
-      "ytd_pct": -4.73,
-      "today_pct": -1.79,
-      "latest_close": 16654.79,
-      "mcap_yi": 38357.0
-    },
-    {
-      "code": "BK1276",
-      "name": "油气开采",
-      "raw_name": "油气开采Ⅱ",
-      "ytd_pct": -5.53,
-      "today_pct": -0.72,
-      "latest_close": 2939.77,
-      "mcap_yi": 15503.0
+      "ytd_pct": -4.97,
+      "today_pct": -0.26,
+      "latest_close": 16611.98,
+      "mcap_yi": 38417.0
     },
     {
       "code": "BK1237",
       "name": "自动化设备",
       "raw_name": "自动化设备",
-      "ytd_pct": -8.55,
-      "today_pct": -3.49,
-      "latest_close": 9070.26,
-      "mcap_yi": 14009.0
+      "ytd_pct": -5.79,
+      "today_pct": 3.01,
+      "latest_close": 9343.68,
+      "mcap_yi": 14643.0
     },
     {
-      "code": "BK1274",
-      "name": "炼化及贸易",
-      "raw_name": "炼化及贸易",
-      "ytd_pct": -14.27,
-      "today_pct": -1.91,
-      "latest_close": 2881.7,
-      "mcap_yi": 34479.0
-    },
-    {
-      "code": "BK1239",
-      "name": "白色家电",
-      "raw_name": "白色家电",
-      "ytd_pct": -14.57,
-      "today_pct": 0.43,
-      "latest_close": 3261.21,
-      "mcap_yi": 12143.0
+      "code": "BK1276",
+      "name": "油气开采",
+      "raw_name": "油气开采Ⅱ",
+      "ytd_pct": -6.6,
+      "today_pct": -1.13,
+      "latest_close": 2906.42,
+      "mcap_yi": 15304.0
     },
     {
       "code": "BK0545",
       "name": "通用设备",
       "raw_name": "通用设备",
-      "ytd_pct": -15.21,
-      "today_pct": -3.04,
-      "latest_close": 42211.96,
-      "mcap_yi": 17075.0
+      "ytd_pct": -13.21,
+      "today_pct": 2.35,
+      "latest_close": 43205.03,
+      "mcap_yi": 17567.0
+    },
+    {
+      "code": "BK1274",
+      "name": "炼化及贸易",
+      "raw_name": "炼化及贸易",
+      "ytd_pct": -14.74,
+      "today_pct": -0.55,
+      "latest_close": 2865.87,
+      "mcap_yi": 33792.0
     },
     {
       "code": "BK1037",
       "name": "消费电子",
       "raw_name": "消费电子",
-      "ytd_pct": -15.96,
-      "today_pct": -3.7,
-      "latest_close": 1658.88,
-      "mcap_yi": 23622.0
+      "ytd_pct": -14.98,
+      "today_pct": 1.17,
+      "latest_close": 1678.25,
+      "mcap_yi": 24039.0
     },
     {
-      "code": "BK0457",
-      "name": "电网设备",
-      "raw_name": "电网设备",
-      "ytd_pct": -16.84,
-      "today_pct": -2.58,
-      "latest_close": 29169.11,
-      "mcap_yi": 13542.0
+      "code": "BK1239",
+      "name": "白色家电",
+      "raw_name": "白色家电",
+      "ytd_pct": -15.45,
+      "today_pct": -1.04,
+      "latest_close": 3227.41,
+      "mcap_yi": 12063.0
     },
     {
       "code": "BK1041",
       "name": "医疗器械",
       "raw_name": "医疗器械",
-      "ytd_pct": -17.28,
-      "today_pct": -1.91,
-      "latest_close": 800.03,
-      "mcap_yi": 12422.0
+      "ytd_pct": -16.65,
+      "today_pct": 0.75,
+      "latest_close": 806.06,
+      "mcap_yi": 12482.0
+    },
+    {
+      "code": "BK0457",
+      "name": "电网设备",
+      "raw_name": "电网设备",
+      "ytd_pct": -16.77,
+      "today_pct": 0.08,
+      "latest_close": 29192.65,
+      "mcap_yi": 13557.0
     },
     {
       "code": "BK0448",
       "name": "通信设备",
       "raw_name": "通信设备",
-      "ytd_pct": -18.29,
-      "today_pct": -3.83,
-      "latest_close": 17335.21,
-      "mcap_yi": 23659.0
-    },
-    {
-      "code": "BK0538",
-      "name": "化学制品",
-      "raw_name": "化学制品",
-      "ytd_pct": -18.43,
-      "today_pct": -2.17,
-      "latest_close": 25686.48,
-      "mcap_yi": 14778.0
+      "ytd_pct": -17.58,
+      "today_pct": 0.87,
+      "latest_close": 17485.81,
+      "mcap_yi": 23775.0
     },
     {
       "code": "BK0465",
       "name": "化学制药",
       "raw_name": "化学制药",
-      "ytd_pct": -18.44,
-      "today_pct": -1.86,
-      "latest_close": 30113.41,
-      "mcap_yi": 21078.0
+      "ytd_pct": -18.13,
+      "today_pct": 0.38,
+      "latest_close": 30227.02,
+      "mcap_yi": 21052.0
+    },
+    {
+      "code": "BK0538",
+      "name": "化学制品",
+      "raw_name": "化学制品",
+      "ytd_pct": -18.4,
+      "today_pct": 0.04,
+      "latest_close": 25695.56,
+      "mcap_yi": 14716.0
     },
     {
       "code": "BK0474",
       "name": "保险",
       "raw_name": "保险Ⅱ",
-      "ytd_pct": -18.67,
-      "today_pct": 1.12,
-      "latest_close": 1309.18,
-      "mcap_yi": 27568.0
-    },
-    {
-      "code": "BK1277",
-      "name": "白酒",
-      "raw_name": "白酒Ⅱ",
-      "ytd_pct": -19.4,
-      "today_pct": -1.77,
-      "latest_close": 4491.46,
-      "mcap_yi": 28158.0
+      "ytd_pct": -19.47,
+      "today_pct": -0.99,
+      "latest_close": 1296.25,
+      "mcap_yi": 27310.0
     },
     {
       "code": "BK0735",
       "name": "计算机设备",
       "raw_name": "计算机设备",
-      "ytd_pct": -20.67,
-      "today_pct": -2.78,
-      "latest_close": 1403.64,
-      "mcap_yi": 12440.0
+      "ytd_pct": -19.48,
+      "today_pct": 1.5,
+      "latest_close": 1424.68,
+      "mcap_yi": 12554.0
     },
     {
-      "code": "BK0473",
-      "name": "证券",
-      "raw_name": "证券Ⅱ",
-      "ytd_pct": -21.73,
-      "today_pct": -1.06,
-      "latest_close": 121123.42,
-      "mcap_yi": 31407.0
+      "code": "BK1277",
+      "name": "白酒",
+      "raw_name": "白酒Ⅱ",
+      "ytd_pct": -20.73,
+      "today_pct": -1.64,
+      "latest_close": 4417.61,
+      "mcap_yi": 27964.0
     },
     {
       "code": "BK0910",
       "name": "专用设备",
       "raw_name": "专用设备",
-      "ytd_pct": -21.78,
-      "today_pct": -2.66,
-      "latest_close": 2748.64,
-      "mcap_yi": 12675.0
+      "ytd_pct": -21.11,
+      "today_pct": 0.85,
+      "latest_close": 2772.07,
+      "mcap_yi": 12827.0
     },
     {
-      "code": "BK1287",
-      "name": "工业金属",
-      "raw_name": "工业金属",
-      "ytd_pct": -23.81,
-      "today_pct": -1.72,
-      "latest_close": 2478.44,
-      "mcap_yi": 15016.0
+      "code": "BK0473",
+      "name": "证券",
+      "raw_name": "证券Ⅱ",
+      "ytd_pct": -21.64,
+      "today_pct": 0.11,
+      "latest_close": 121255.2,
+      "mcap_yi": 31379.0
     },
     {
       "code": "BK0737",
       "name": "软件开发",
       "raw_name": "软件开发",
-      "ytd_pct": -23.93,
-      "today_pct": -3.28,
-      "latest_close": 959.51,
-      "mcap_yi": 14240.0
+      "ytd_pct": -22.37,
+      "today_pct": 2.06,
+      "latest_close": 979.26,
+      "mcap_yi": 14565.0
     },
     {
       "code": "BK1238",
       "name": "IT服务",
       "raw_name": "IT服务Ⅱ",
-      "ytd_pct": -24.56,
-      "today_pct": -3.08,
-      "latest_close": 6837.95,
-      "mcap_yi": 11413.0
+      "ytd_pct": -23.78,
+      "today_pct": 1.04,
+      "latest_close": 6908.83,
+      "mcap_yi": 11571.0
     },
     {
-      "code": "BK0736",
-      "name": "通信服务",
-      "raw_name": "通信服务",
-      "ytd_pct": -25.91,
-      "today_pct": -3.13,
-      "latest_close": 894.66,
-      "mcap_yi": 33510.0
+      "code": "BK1287",
+      "name": "工业金属",
+      "raw_name": "工业金属",
+      "ytd_pct": -24.0,
+      "today_pct": -0.24,
+      "latest_close": 2472.45,
+      "mcap_yi": 14944.0
     },
     {
       "code": "BK0481",
       "name": "汽车零部件",
       "raw_name": "汽车零部件",
-      "ytd_pct": -27.38,
-      "today_pct": -2.37,
-      "latest_close": 38289.18,
-      "mcap_yi": 22863.0
+      "ytd_pct": -25.47,
+      "today_pct": 2.63,
+      "latest_close": 39296.06,
+      "mcap_yi": 23603.0
+    },
+    {
+      "code": "BK0736",
+      "name": "通信服务",
+      "raw_name": "通信服务",
+      "ytd_pct": -25.66,
+      "today_pct": 0.33,
+      "latest_close": 897.65,
+      "mcap_yi": 33324.0
     },
     {
       "code": "BK1033",
       "name": "电池",
       "raw_name": "电池",
-      "ytd_pct": -27.69,
-      "today_pct": -1.98,
-      "latest_close": 1043.1,
-      "mcap_yi": 22607.0
+      "ytd_pct": -27.18,
+      "today_pct": 0.71,
+      "latest_close": 1050.54,
+      "mcap_yi": 22580.0
     }
   ]
 }
