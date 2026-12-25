@@ -2135,6 +2135,9 @@ __DUAL_THEME_JS__
   .chip.on{background:var(--chip-on);color:var(--text);border-color:transparent}
   .chip.off{opacity:.45}
   .chip.off .cd{background:var(--muted)!important}
+  /* 未勾选标的悬停预览：临时单独显示它的走势 */
+  .chip.off.preview{opacity:.95;color:var(--text);border-color:var(--blue);box-shadow:0 0 0 1px var(--blue) inset}
+  .chip.off.preview .cd{background:var(--muted)}
   .chipall{font-size:11px;color:var(--blue);cursor:pointer;border:0;background:transparent;padding:3px 4px}
   /* 聚焦单只：下拉 + chips 联动 */
   .fsel{font:inherit;font-size:11.5px;color:var(--text);background:var(--surface);
@@ -3583,7 +3586,7 @@ var SNAP = __SNAP_JSON__;
   }
 
   // ============ 份额走势（Plotly） ============
-  var st = {range:'M6', mode:'ABS', index:true, hidden:{}, focus:null, cat:''};
+  var st = {range:'M6', mode:'ABS', index:true, hidden:{}, focus:null, cat:'', preview:null};
   // 单位为「交易日」，不是自然日：一月按 21 日、一年按 250 日折算
   // （近1周/近2周已按需求移除：样本点太少，20 条线在 5~10 个点上几乎不可读）
   var RLEN = {M1:21, M3:63, M6:126, Y1:250, Y2:500, Y3:750, ALL:1e9};
@@ -3598,6 +3601,8 @@ var SNAP = __SNAP_JSON__;
     return CODES.filter(function(c){ return byCode[c] && byCode[c].index === st.cat; });
   }
   function activeCodes(){
+    // 未勾选标的的悬停预览：只画这一只（不叠加上证指数）
+    if(st.preview) return [st.preview];
     // 聚焦单只时只画这一条（上证指数由 chartData 单独叠加）
     if(st.focus) return [st.focus];
     return catCodes().filter(function(c){ return !st.hidden[c]; });
@@ -3618,12 +3623,12 @@ var SNAP = __SNAP_JSON__;
       }
       out.push({
         x: xs, y: y, name: byCode[c].name, type: 'scatter', mode: 'lines',
-        line: {color: COLOR[c], width: 1.7},
+        line: {color: COLOR[c], width: st.preview===c ? 2.4 : 1.7},
         connectgaps: true, yaxis: 'y',
         hovertemplate: '<b>'+byCode[c].name+'</b><br>%{x}<br>%{y:.2f}<extra></extra>'
       });
     });
-    if(st.mode!=='LOG' && st.index && SNAP.index && Object.keys(SNAP.index).length){
+    if(!st.preview && st.mode!=='LOG' && st.index && SNAP.index && Object.keys(SNAP.index).length){
       var iy = xs.map(function(d){
         var v = SNAP.index[d];
         return (v===undefined||v===null) ? null : v;
@@ -3672,7 +3677,7 @@ var SNAP = __SNAP_JSON__;
   function layoutConfig(){
     var grid = cssVar('--grid','#eef2f7'), border = cssVar('--border','#e2e7ee'),
         muted = cssVar('--muted','#65707e'), red = cssVar('--red','#cf3b2e');
-    var hasIdx = !!(st.index && SNAP.index && Object.keys(SNAP.index).length);
+    var hasIdx = !st.preview && !!(st.index && SNAP.index && Object.keys(SNAP.index).length);
     return {
       margin: {t: 12, r: (st.mode==='ABS' && hasIdx) ? 66 : 22, b: 40, l: 60},
       paper_bgcolor: 'rgba(0,0,0,0)', plot_bgcolor: 'rgba(0,0,0,0)',
@@ -3864,7 +3869,9 @@ var SNAP = __SNAP_JSON__;
     var catHint = st.cat ? ('种类：'+st.cat+'（'+catCodes().length+' 只）· ') : '';
     el('chartNote').textContent = st.focus
       ? '聚焦 '+byCode[st.focus].name+'（'+st.focus+'）· 仅显示该只与上证指数 · 下拉可切回全部标的'
-      : (catHint + modeHint);
+      : (st.preview
+          ? '预览 '+byCode[st.preview].name+'（'+st.preview+'）· 该标的当前未勾选，仅显示它的走势 · 移开鼠标恢复'
+          : (catHint + modeHint));
     var cfg = {responsive:true, displayModeBar:false, scrollZoom:false, doubleClick:'reset'};
     Plotly.react('chart', chartData(), layoutConfig(), cfg).then(function(g){
       bindCross(g);
@@ -3889,7 +3896,24 @@ var SNAP = __SNAP_JSON__;
   }
 
   // ============ 标的开关 ============
+  // 未勾选标的的悬停预览：鼠标移到 off 状态的 chip 上时，临时只画这一只的走势；
+  // 移开后恢复原图（不改变 st.hidden，不影响已勾选状态）
+  function setPreview(code){
+    if(code && !st.hidden[code]) code = null;
+    code = code || null;
+    if(st.preview === code) return;
+    st.preview = code;
+    var box = el('chips');
+    if(box){
+      box.querySelectorAll('.chip').forEach(function(b){
+        b.classList.toggle('preview', !!st.preview && b.getAttribute('data-c') === st.preview);
+      });
+    }
+    drawChart();
+  }
+
   function setFocus(code){
+    st.preview = null;
     st.focus = code || null;
     // 聚焦的标的若不在当前种类里，把种类同步过去，避免下拉与种类筛选显示不一致
     if(st.focus && byCode[st.focus] && st.cat && byCode[st.focus].index !== st.cat){
@@ -3924,6 +3948,7 @@ var SNAP = __SNAP_JSON__;
   // ============ 种类筛选（按跟踪指数：沪深300 / 中证500 / 科创50 / 创业板指…） ============
   function setCat(cat){
     st.cat = cat || '';
+    st.preview = null;
     // 切换种类时退出不在该种类的聚焦，并恢复该种类下全部标的可见
     if(st.focus && st.cat && byCode[st.focus] && byCode[st.focus].index !== st.cat){
       st.focus = null;
@@ -3977,17 +4002,28 @@ var SNAP = __SNAP_JSON__;
     box.querySelectorAll('.chip').forEach(function(b){
       b.addEventListener('click', function(){
         var c = b.getAttribute('data-c');
+        st.preview = null;
         // 聚焦状态下点别的标的就是换聚焦对象，点自己则退出
         if(st.focus){ setFocus(st.focus===c ? null : c); return; }
         st.hidden[c] = !st.hidden[c];
         renderChips(); drawChart();
       });
-      // 20 条线叠在一起很难对上颜色，悬停某个标的名就把它单独点亮
-      b.addEventListener('mouseenter', function(){ if(!st.focus) highlight(b.getAttribute('data-c')); });
-      b.addEventListener('mouseleave', function(){ if(!st.focus) highlight(null); });
+      // 已勾选的标的：悬停点亮该条、其余淡化；
+      // 未勾选的标的：悬停临时单独显示它的走势（预览），移开恢复
+      b.addEventListener('mouseenter', function(){
+        if(st.focus) return;
+        var c = b.getAttribute('data-c');
+        if(st.hidden[c]) setPreview(c); else highlight(c);
+      });
+      b.addEventListener('mouseleave', function(){
+        if(st.focus) return;
+        var c = b.getAttribute('data-c');
+        if(st.preview === c) setPreview(null); else highlight(null);
+      });
     });
     var all = el('chipAll');
     if(all) all.addEventListener('click', function(){
+      st.preview = null;
       if(st.focus){ st.hidden = {}; setFocus(null); return; }
       var cur = catCodes();
       var allOn = cur.length > 0 && cur.every(function(c){ return !st.hidden[c]; });
