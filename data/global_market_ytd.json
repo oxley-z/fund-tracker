@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "saved_date": "2026-12-25",
-  "updated_at": "2026-12-25 03:31:04",
+  "saved_date": "2026-12-26",
+  "updated_at": "2026-12-26 03:18:50",
   "latest_date": "2026-12-24",
   "items": [
     {
@@ -9,10 +9,10 @@
       "market": "中国台湾",
       "index_name": "台湾加权",
       "source": "yahoo:^TWII",
-      "ytd_pct": 28.68,
-      "latest_close": 37271.13,
+      "ytd_pct": 31.34,
+      "latest_close": 38040.02,
       "prev_close": 28963.6,
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
     },
     {
@@ -31,10 +31,10 @@
       "market": "韩国",
       "index_name": "韩国KOSPI",
       "source": "yahoo:^KS11",
-      "ytd_pct": 23.95,
-      "latest_close": 5223.44,
+      "ytd_pct": 24.49,
+      "latest_close": 5246.43,
       "prev_close": 4214.17,
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "prev_date": "2025-12-30"
     },
     {
@@ -49,6 +49,17 @@
       "prev_date": "2025-12-31"
     },
     {
+      "key": "n225",
+      "market": "日本",
+      "index_name": "日经225",
+      "source": "yahoo:^N225",
+      "ytd_pct": 20.41,
+      "latest_close": 60615.39,
+      "prev_close": 50339.48,
+      "latest_date": "2026-12-24",
+      "prev_date": "2025-12-30"
+    },
+    {
       "key": "aex",
       "market": "荷兰",
       "index_name": "荷兰AEX",
@@ -58,17 +69,6 @@
       "prev_close": 951.29,
       "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
-    },
-    {
-      "key": "n225",
-      "market": "日本",
-      "index_name": "日经225",
-      "source": "yahoo:^N225",
-      "ytd_pct": 19.58,
-      "latest_close": 60196.63,
-      "prev_close": 50339.48,
-      "latest_date": "2026-12-23",
-      "prev_date": "2025-12-30"
     },
     {
       "key": "atx",
@@ -131,7 +131,7 @@
       "index_name": "加拿大TSX",
       "source": "yahoo:^GSPTSE",
       "ytd_pct": 11.82,
-      "latest_close": 35460.25,
+      "latest_close": 35460.3,
       "prev_close": 31712.8,
       "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
@@ -203,6 +203,17 @@
       "prev_date": "2025-12-31"
     },
     {
+      "key": "sti",
+      "market": "新加坡",
+      "index_name": "海峡时报",
+      "source": "yahoo:^STI",
+      "ytd_pct": 3.86,
+      "latest_close": 4825.7,
+      "prev_close": 4646.21,
+      "latest_date": "2026-12-24",
+      "prev_date": "2025-12-31"
+    },
+    {
       "key": "bvsp",
       "market": "巴西",
       "index_name": "巴西IBOV",
@@ -212,17 +223,6 @@
       "prev_close": 161125.0,
       "latest_date": "2026-12-23",
       "prev_date": "2025-12-30"
-    },
-    {
-      "key": "sti",
-      "market": "新加坡",
-      "index_name": "海峡时报",
-      "source": "yahoo:^STI",
-      "ytd_pct": 3.44,
-      "latest_close": 4806.12,
-      "prev_close": 4646.21,
-      "latest_date": "2026-12-23",
-      "prev_date": "2025-12-31"
     },
     {
       "key": "fchi",
@@ -240,10 +240,10 @@
       "market": "印度",
       "index_name": "印度SENSEX",
       "source": "yahoo:^BSESN",
-      "ytd_pct": -2.65,
-      "latest_close": 82965.33,
+      "ytd_pct": -3.57,
+      "latest_close": 82179.2,
       "prev_close": 85220.6,
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
     },
     {
@@ -262,10 +262,10 @@
       "market": "中国内地",
       "index_name": "上证指数",
       "source": "yahoo:000001.SS",
-      "ytd_pct": -9.83,
-      "latest_close": 3578.63,
+      "ytd_pct": -9.7,
+      "latest_close": 3583.72,
       "prev_close": 3968.84,
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
     },
     {
@@ -273,10 +273,10 @@
       "market": "中国香港",
       "index_name": "恒生指数",
       "source": "yahoo:^HSI",
-      "ytd_pct": -11.85,
-      "latest_close": 22593.49,
+      "ytd_pct": -11.44,
+      "latest_close": 22697.41,
       "prev_close": 25630.54,
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
     },
     {
@@ -284,10 +284,10 @@
       "market": "中国内地",
       "index_name": "深证成指",
       "source": "yahoo:399001.SZ",
-      "ytd_pct": -22.83,
-      "latest_close": 10437.29,
+      "ytd_pct": -22.53,
+      "latest_close": 10478.06,
       "prev_close": 13525.02,
-      "latest_date": "2026-12-23",
+      "latest_date": "2026-12-24",
       "prev_date": "2025-12-31"
     },
     {
