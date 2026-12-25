@@ -2439,6 +2439,7 @@ __DUAL_THEME_CSS__
       <p id="chartNote">左轴：亿份 · 右轴：上证指数点位 · 2023 年起</p>
     </div>
     <div class="ctrls">
+      <select class="fsel" id="catSel" title="按种类（跟踪指数）筛选：沪深300 / 中证500 / 科创50 / 创业板指…"></select>
       <select class="fsel" id="focusSel" title="只看某一只 ETF（与上证指数叠加）"></select>
       <div class="segmented" id="rangeCtrl">
         <button data-v="M1">近1月</button><button data-v="M3">近3月</button>
@@ -3582,7 +3583,7 @@ var SNAP = __SNAP_JSON__;
   }
 
   // ============ 份额走势（Plotly） ============
-  var st = {range:'M6', mode:'ABS', index:true, hidden:{}, focus:null};
+  var st = {range:'M6', mode:'ABS', index:true, hidden:{}, focus:null, cat:''};
   // 单位为「交易日」，不是自然日：一月按 21 日、一年按 250 日折算
   // （近1周/近2周已按需求移除：样本点太少，20 条线在 5~10 个点上几乎不可读）
   var RLEN = {M1:21, M3:63, M6:126, Y1:250, Y2:500, Y3:750, ALL:1e9};
@@ -3591,10 +3592,15 @@ var SNAP = __SNAP_JSON__;
     var n = Math.min(RLEN[st.range] || 126, SNAP.dates.length);
     return Math.max(0, SNAP.dates.length - n);
   }
+  function catCodes(){
+    // 当前「种类」（跟踪指数）下的全部标的；st.cat 为空 = 全部 20 只
+    if(!st.cat) return CODES.slice();
+    return CODES.filter(function(c){ return byCode[c] && byCode[c].index === st.cat; });
+  }
   function activeCodes(){
     // 聚焦单只时只画这一条（上证指数由 chartData 单独叠加）
     if(st.focus) return [st.focus];
-    return CODES.filter(function(c){ return !st.hidden[c]; });
+    return catCodes().filter(function(c){ return !st.hidden[c]; });
   }
 
   function chartData(){
@@ -3851,12 +3857,14 @@ var SNAP = __SNAP_JSON__;
            '线暂时画到 ' + sd + '；数据一发布，下次构建会自动补上。')
         : ('份额数据日期 ' + sd);
     }
+    var modeHint = st.mode==='ABS'
+      ? '左轴：亿份 · 右轴：上证指数点位 · 悬停看当日各只份额 · 右上角下拉可只看某一只'
+      : (st.mode==='LOG' ? '左轴：亿份（对数坐标）· 规模差 100 倍时也能看清小份额标的'
+                         : '所有序列以所选区间首个有效值归一为 100');
+    var catHint = st.cat ? ('种类：'+st.cat+'（'+catCodes().length+' 只）· ') : '';
     el('chartNote').textContent = st.focus
       ? '聚焦 '+byCode[st.focus].name+'（'+st.focus+'）· 仅显示该只与上证指数 · 下拉可切回全部标的'
-      : (st.mode==='ABS'
-          ? '左轴：亿份 · 右轴：上证指数点位 · 悬停看当日各只份额 · 右上角下拉可只看某一只'
-          : (st.mode==='LOG' ? '左轴：亿份（对数坐标）· 规模差 100 倍时也能看清小份额标的'
-                             : '所有序列以所选区间首个有效值归一为 100'));
+      : (catHint + modeHint);
     var cfg = {responsive:true, displayModeBar:false, scrollZoom:false, doubleClick:'reset'};
     Plotly.react('chart', chartData(), layoutConfig(), cfg).then(function(g){
       bindCross(g);
@@ -3883,6 +3891,12 @@ var SNAP = __SNAP_JSON__;
   // ============ 标的开关 ============
   function setFocus(code){
     st.focus = code || null;
+    // 聚焦的标的若不在当前种类里，把种类同步过去，避免下拉与种类筛选显示不一致
+    if(st.focus && byCode[st.focus] && st.cat && byCode[st.focus].index !== st.cat){
+      st.cat = byCode[st.focus].index || '';
+      var cs = el('catSel');
+      if(cs) cs.value = st.cat;
+    }
     try{
       if(st.focus) localStorage.setItem('etf.focus', st.focus);
       else localStorage.removeItem('etf.focus');
@@ -3907,16 +3921,58 @@ var SNAP = __SNAP_JSON__;
     s.addEventListener('change', function(){ setFocus(this.value || null); });
   }
 
+  // ============ 种类筛选（按跟踪指数：沪深300 / 中证500 / 科创50 / 创业板指…） ============
+  function setCat(cat){
+    st.cat = cat || '';
+    // 切换种类时退出不在该种类的聚焦，并恢复该种类下全部标的可见
+    if(st.focus && st.cat && byCode[st.focus] && byCode[st.focus].index !== st.cat){
+      st.focus = null;
+      try{ localStorage.removeItem('etf.focus'); }catch(e){}
+      var fs = el('focusSel');
+      if(fs) fs.value = '';
+    }
+    st.hidden = {};
+    renderChips(); drawChart();
+  }
+
+  function initCatSel(){
+    var s = el('catSel');
+    if(!s) return;
+    var seen = {}, cats = [];
+    ITEMS.forEach(function(it){
+      var k = it.index || '';
+      if(!k) return;
+      if(!seen[k]){ seen[k] = 0; cats.push(k); }
+      seen[k]++;
+    });
+    // 按标的数降序，数量相同保持名单顺序
+    cats = cats.map(function(k, i){ return {k:k, n:seen[k], i:i}; })
+      .sort(function(a, b){ return b.n - a.n || a.i - b.i; })
+      .map(function(o){ return o.k; });
+    var opts = ['<option value="">全部种类（'+ITEMS.length+' 只）</option>'];
+    cats.forEach(function(k){
+      opts.push('<option value="'+k+'">'+k+'（'+seen[k]+' 只）</option>');
+    });
+    s.innerHTML = opts.join('');
+    s.value = st.cat || '';
+    s.addEventListener('change', function(){ setCat(this.value || ''); });
+  }
+
   function renderChips(){
     var box = el('chips');
-    var html = ITEMS.map(function(it){
-      var off = st.hidden[it.code];
+    var scope = catCodes();
+    var html = scope.map(function(code){
+      var it = byCode[code];
+      var off = st.hidden[code];
       var cls = 'chip ' + (off ? 'off' : 'on');
       if(st.focus) cls += (st.focus===it.code ? ' focus' : ' dim');
       return '<button class="'+cls+'" data-c="'+it.code+'">'+
         '<span class="cd" style="background:'+COLOR[it.code]+'"></span>'+it.name+'</button>';
     }).join('');
-    html += '<button class="chipall" id="chipAll">'+(st.focus?'返回全部':'全选')+'</button>';
+    // 全选按钮：作用域（当前种类）内已全部显示 → 再点即「全不选」；否则点一下「全选」
+    var allShown = scope.length > 0 && scope.every(function(c){ return !st.hidden[c]; });
+    var btnLabel = st.focus ? '返回全部' : (allShown ? '全不选' : '全选');
+    html += '<button class="chipall" id="chipAll" title="点击一次全选，再点一次全部不选（仅保留上证指数）">'+btnLabel+'</button>';
     box.innerHTML = html;
     box.querySelectorAll('.chip').forEach(function(b){
       b.addEventListener('click', function(){
@@ -3932,8 +3988,13 @@ var SNAP = __SNAP_JSON__;
     });
     var all = el('chipAll');
     if(all) all.addEventListener('click', function(){
-      st.hidden = {};
-      if(st.focus){ setFocus(null); return; }
+      if(st.focus){ st.hidden = {}; setFocus(null); return; }
+      var cur = catCodes();
+      var allOn = cur.length > 0 && cur.every(function(c){ return !st.hidden[c]; });
+      // 全选 / 全不选 互切：全不选时只留下上证指数（由 #idxToggle 控制）
+      cur.forEach(function(c){
+        if(allOn) st.hidden[c] = true; else delete st.hidden[c];
+      });
       renderChips(); drawChart();
     });
   }
@@ -4131,6 +4192,7 @@ var SNAP = __SNAP_JSON__;
   renderVerdict();
   renderCharts();
   initFocusSel();
+  initCatSel();
   renderChips();
   renderTable();
   renderCrypto();
