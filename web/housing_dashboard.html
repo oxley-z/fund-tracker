@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>中/美/日长期房价超级 K 线面板</title>
+<script>
+(function () {
+  var t = 'light';
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    if (qs.get('theme') === 'dark') t = 'dark';
+    else if (qs.get('theme') === 'light') t = 'light';
+    else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+  } catch (e) {}
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root {
+  /* 与 ETF 份额 / CFTC 看板同一套设计变量 */
+  --bg: #eef1f5;
+  --card: #ffffff;
+  --card-soft: #f7f9fb;
+  --chip: #f2f5f9;
+  --chip-on: #e7eefb;
+  --border: #e2e7ee;
+  --text: #141b24;
+  --sub: #5c6775;
+  --muted: #65707e;
+  --accent: #1a6dd4;
+  --up: #d93a2b;
+  --up-bg: rgba(217, 58, 43, 0.10);
+  --down: #0f8a5f;
+  --down-bg: rgba(15, 138, 95, 0.10);
+  --warm: #b45309;
+  --warm-bg: rgba(180, 83, 9, 0.10);
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --radius: 10px;
+  --grid: #eef2f7;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #14161a;
+  --card: #1b1e24;
+  --card-soft: #20242c;
+  --chip: #1e242c;
+  --chip-on: #22303f;
+  --border: #2c313a;
+  --text: #d7dae0;
+  --sub: #9aa3b2;
+  --muted: #8b93a1;
+  --accent: #69a8ff;
+  --up: #ff6f5f;
+  --up-bg: rgba(255, 111, 95, 0.14);
+  --down: #3ecf8e;
+  --down-bg: rgba(62, 207, 142, 0.14);
+  --warm: #f5a524;
+  --warm-bg: rgba(245, 165, 36, 0.14);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --grid: #232932;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 18px 20px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ---------- 页头：标题 + 副标题 + 右侧状态/按钮（同 ETF 份额看板 .hd） ---------- */
+.hd {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 2px 2px 0;
+}
+.hd h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.hd h1 .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+  box-shadow: 0 0 0 3px rgba(26, 109, 212, 0.14);
+}
+.hd .sub {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.hd-side {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--chip);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.badge i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex: none;
+}
+.btn-ghost, .reset-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 11.5px;
+  padding: 5px 11px;
+  border-radius: 7px;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.reset-btn.show { display: inline-flex; }
+.btn-ghost:hover, .reset-btn:hover { background: var(--chip-on); border-color: var(--accent); }
+
+/* ---------- 页签（同 ETF 份额看板 .viewtabs / .vtab） ---------- */
+.top-bar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 1px solid var(--border);
+  padding: 0 2px;
+}
+.sub-tabs { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.sub-tab {
+  position: relative;
+  top: 1px;
+  border: 1px solid transparent;
+  border-bottom: none;
+  background: transparent;
+  color: var(--muted);
+  padding: 8px 16px;
+  border-radius: 9px 9px 0 0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  transition: color 0.16s ease, background 0.16s ease;
+}
+.sub-tab:hover { color: var(--text); }
+.sub-tab.active { background: var(--card); border-color: var(--border); color: var(--text); }
+.sub-tab.active::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: -1px;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ---------- 卡片 ---------- */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 14px 16px;
+}
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.card-head > div { min-width: 0; }
+.card-head h3 {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.card-sub {
+  margin: 3px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- KPI 带（同 ETF 份额看板 .mgrid：1px 分隔的整条） ---------- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.kpi-card {
+  background: var(--card);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.kpi-label { font-size: 11.5px; color: var(--muted); }
+.kpi-val {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  line-height: 1.3;
+}
+.kpi-val.up { color: var(--up); }
+.kpi-val.down { color: var(--down); }
+.kpi-sub { font-size: 10.5px; color: var(--muted); line-height: 1.5; }
+
+/* ---------- 主图 ---------- */
+.chart-card { padding: 14px 16px 10px; }
+.chart-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.chart-legend-note {
+  font-size: 11px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.lg-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  margin-right: 4px;
+  vertical-align: -1px;
+}
+.cmp-mode-group {
+  display: none;
+  gap: 2px;
+  flex-wrap: wrap;
+  background: var(--chip);
+  border-radius: 7px;
+  padding: 2px;
+}
+.cmp-mode-group.show { display: inline-flex; }
+.cmp-mode-btn {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 11.5px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+  line-height: 1.5;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.cmp-mode-btn:hover { color: var(--text); }
+.cmp-mode-btn.active {
+  background: var(--card);
+  color: var(--text);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.10);
+}
+#mainChart { width: 100%; height: 490px; }
+
+/* ---------- 阶段卡片 ---------- */
+.phases-grid {
+  display: grid;
+  /* 默认视图下六个阶段卡必须同处一行（窄屏再逐级降列） */
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 1280px) { .phases-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px)  { .phases-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px)  { .phases-grid { grid-template-columns: 1fr; } }
+.phase-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 11px 12px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+.phase-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.phase-card.active { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(26, 109, 212, 0.22); }
+.phase-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.phase-badge {
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--card-soft);
+  color: var(--sub);
+  border: 1px solid var(--border);
+}
+.phase-card.tone-up .phase-badge { background: var(--up-bg); color: var(--up); border-color: transparent; }
+.phase-card.tone-down .phase-badge { background: var(--down-bg); color: var(--down); border-color: transparent; }
+.phase-card.tone-warm .phase-badge { background: var(--warm-bg); color: var(--warm); border-color: transparent; }
+.phase-name { font-size: 13.5px; font-weight: 700; margin-top: 2px; }
+.phase-list { margin: 0; padding-left: 16px; font-size: 11.5px; color: var(--sub); }
+.phase-list li { margin: 2px 0; }
+.phase-stats {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px dashed var(--border);
+  padding-top: 7px;
+  font-size: 11px;
+  color: var(--sub);
+}
+.phase-stats b { display: block; font-size: 13.5px; color: var(--text); margin-top: 1px; }
+.phase-card.tone-up .phase-stats b { color: var(--up); }
+.phase-card.tone-down .phase-stats b { color: var(--down); }
+
+/* ---------- 三国对比表 ---------- */
+.cmp-table-wrap {
+  display: none;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 4px 0 0;
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+.cmp-table-wrap.show { display: block; }
+.cmp-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.cmp-table th,
+.cmp-table td {
+  padding: 9px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+.cmp-table th {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--card-soft);
+}
+.cmp-table tbody tr:last-child td { border-bottom: none; }
+.cmp-table tbody tr:hover td { background: var(--card-soft); }
+
+/* ---------- 数据源 + 脚注 ---------- */
+.sources-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-size: 11.5px;
+  color: var(--sub);
+  line-height: 1.8;
+  box-shadow: var(--shadow);
+}
+.sources-card b { color: var(--text); }
+.footnote {
+  font-size: 10.5px;
+  color: var(--muted);
+  text-align: right;
+  padding: 0 2px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .page { padding: 12px 12px 24px; gap: 12px; }
+  .hd h1 { font-size: 19px; }
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sub-tab { padding: 7px 11px; font-size: 12px; }
+  #mainChart { height: 380px; }
+  .card { padding: 12px 13px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="hd">
+    <div>
+      <h1><span class="dot"></span>房价周期面板</h1>
+      <p class="sub">中国 40 年 / 美国 50 年 / 日本 70 年长期房价超级 K 线 · 口径与数据源见文末</p>
+    </div>
+    <div class="hd-side">
+      <span class="badge"><i></i><span id="updatedNote"></span></span>
+      <button class="reset-btn" id="resetZoomBtn" type="button">🔄 还原全区间</button>
+    </div>
+  </header>
+
+  <div class="top-bar">
+    <div class="sub-tabs" id="subTabs">
+      <button class="sub-tab active" data-market="cn" type="button">🇨🇳 中国房价 40 年</button>
+      <button class="sub-tab" data-market="us" type="button">🇺🇸 美国房价 50 年</button>
+      <button class="sub-tab" data-market="jp" type="button">🇯🇵 日本房价 70 年</button>
+      <button class="sub-tab" data-market="compare" type="button">🌐 三国周期对比</button>
+    </div>
+  </div>
+
+  <div class="kpi-grid" id="kpiGrid"></div>
+
+  <div class="card chart-card">
+    <div class="card-head">
+      <div>
+        <h3 id="heroTitle"></h3>
+        <p class="card-sub" id="heroSub"></p>
+      </div>
+      <div class="cmp-mode-group" id="cmpModeGroup">
+        <button class="cmp-mode-btn active" data-mode="peak" type="button">以周期顶峰对齐（峰值=100）</button>
+        <button class="cmp-mode-btn" data-mode="calendar" type="button">1988–2026 同步时间轴（1988=100）</button>
+      </div>
+    </div>
+    <div class="chart-toolbar">
+      <div class="chart-legend-note" id="legendNote"></div>
+    </div>
+    <div id="mainChart"></div>
+  </div>
+
+  <div class="phases-grid" id="phasesGrid"></div>
+
+  <div class="cmp-table-wrap" id="cmpTableWrap">
+    <table class="cmp-table">
+      <thead>
+        <tr>
+          <th>市场</th>
+          <th>统计区间</th>
+          <th>指数基期</th>
+          <th>泡沫/周期顶峰</th>
+          <th>顶峰后最大回撤</th>
+          <th>调整时长</th>
+          <th>2026 年状态</th>
+        </tr>
+      </thead>
+      <tbody id="cmpTableBody"></tbody>
+    </table>
+  </div>
+
+  <div class="sources-card">
+    <div><b>📎 数据源说明与权威口径链接：</b></div>
+    <div>• <b>🇨🇳 中国房价 40 年（1988–2026，1998=100）</b>：参考 <a href="https://data.stats.gov.cn/" target="_blank" rel="noopener">国家统计局 · 商品住宅销售价格指数 ↗</a> 与历年全国商品房平均销售价格，按 1998 年房改市场化起点归一化整理。</div>
+    <div>• <b>🇺🇸 美国房价 50 年（1975–2026，1980年3月=100）</b>：对应 <a href="https://fred.stlouisfed.org/series/USSTHPI" target="_blank" rel="noopener">FRED · FHFA 全交易住宅价格指数 (USSTHPI) ↗</a>（美国联邦住房金融局官方口径，2026 年 3 月指数 713.09）。</div>
+    <div>• <b>🇯🇵 日本房价 70 年（1955–2026，1955=100）</b>：参考 <a href="https://www.reinet.or.jp/" target="_blank" rel="noopener">日本不动产研究所 (JREI) 市街地价格指数 ↗</a>、<a href="https://www.mlit.go.jp/totikensangyo/totikensangyo_fr4_000234.html" target="_blank" rel="noopener">日本国土交通省 (MLIT) 不动产价格指数 ↗</a> 及 <a href="https://data.bis.org/topics/SPP" target="_blank" rel="noopener">BIS 国际清算银行住宅价格数据库 ↗</a>。</div>
+  </div>
+  <div class="footnote" id="footnote"></div>
+</div>
+
+<script>
+(function () {
+  var RAW = {"updated_at":"2026-12-07","note":"中/美/日长期住宅价格指数历史数据集（年度 K 线 OHLC：开盘/收盘/最低/最高），用于超级 K 线图与三国周期对比。","markets":{"cn":{"id":"cn","flag":"🇨🇳","tab_name":"中国房价 40 年","title":"中国房价 40 年超级 K 线图","subtitle":"全国商品住宅价格指数（1998年=100 · 1988–2026）","base_label":"1998年=100","unit":"价格指数","kpis":[{"label":"指数口径","value":"1998=100","sub":"全国商品住宅价格指数"},{"label":"历史最高点","value":"约 845","sub":"2021 年周期顶峰"},{"label":"2026 年指数","value":"约 512","sub":"市场寻找新平衡"},{"label":"较峰值回撤","value":"-39.4%","sub":"2021–2026 深度调整期","tone":"down"}],"series":[["1988",72,76,70,79],["1989",76,80,74,83],["1990",80,84,78,87],["1991",84,89,82,92],["1992",89,95,87,99],["1993",95,101,93,106],["1994",101,108,99,113],["1995",108,117,105,122],["1996",117,127,114,132],["1997",127,137,124,142],["1998",137,148,134,154],["1999",148,158,144,164],["2000",158,171,154,178],["2001",171,185,167,192],["2002",185,202,180,210],["2003",202,224,196,234],["2004",224,255,218,268],["2005",255,288,248,302],["2006",288,316,280,328],["2007",316,362,308,382],["2008",362,348,328,386],["2009",348,412,342,428],["2010",412,438,398,456],["2011",438,456,426,472],["2012",456,480,442,496],["2013",480,518,468,535],["2014",518,502,488,532],["2015",502,558,495,578],["2016",558,636,548,658],["2017",636,705,622,728],["2018",705,768,690,792],["2019",768,808,750,832],["2020",808,822,782,842],["2021",822,790,768,845],["2022",790,718,702,804],["2023",718,656,638,734],["2024",656,598,580,672],["2025",598,548,528,612],["2026",548,512,492,560]],"events":[{"year":"1988","title":"1988 住房商品化改革","desc":"市场化起点，试点城镇住房商品化"},{"year":"1994","title":"1994 城镇住房制度改革","desc":"住房分配逐步货币化，建立公积金体系"},{"year":"1998","title":"1998 住房市场化启动","desc":"停止福利分房，商品房销售快速增长"},{"year":"2003","title":"2003 房地产成为支柱产业","desc":"国发18号文定调支柱产业，城市化提速"},{"year":"2008","title":"2008 “四万亿”刺激","desc":"金融危机后强刺激，市场迅速反转上行"},{"year":"2015","title":"2015 棚改货币化","desc":"货币大幅释放与去库存，三四线全面普涨"},{"year":"2019","title":"2019 房住不炒","desc":"定调稳地价、稳房价、稳预期"},{"year":"2021","title":"2021 房地产进入调整期","desc":"三道红线去杠杆，行业见顶转入下行"},{"year":"2026","title":"2026 市场寻找新平衡","desc":"一线核心区企稳分化，行业迈向新模式"}],"phases":[{"index":1,"range":["1988","1994"],"name":"萌芽期","points":["改革探索","试点商品房"],"cagr":"11.0%","cum":"约 50%","tone":"neutral"},{"index":2,"range":["1994","1998"],"name":"起步期","points":["房改推进","市场初步形成"],"cagr":"13.6%","cum":"约 67%","tone":"neutral"},{"index":3,"range":["1998","2003"],"name":"发展期","points":["市场化启动","需求逐步释放"],"cagr":"16.5%","cum":"约 125%","tone":"warm"},{"index":4,"range":["2003","2015"],"name":"快速上升期","points":["城市化加速","房价持续上涨"],"cagr":"17.1%","cum":"约 330%","tone":"up"},{"index":5,"range":["2015","2021"],"name":"高位期","points":["政策调控","分化加剧"],"cagr":"0.2%","cum":"约 15%","tone":"neutral"},{"index":6,"range":["2021","2026"],"name":"调整期","points":["去杠杆","市场重构"],"cagr":"-4.4%","cum":"-16%","tone":"down"}]},"us":{"id":"us","flag":"🇺🇸","tab_name":"美国房价 50 年","title":"美国房价 50 年超级 K 线图","subtitle":"美国住宅价格指数（FHFA · 1980年3月=100 · 1975–2026）","base_label":"1980年3月=100","unit":"住宅价格指数","kpis":[{"label":"指数口径","value":"1980.03=100","sub":"FHFA 全交易住宅价格指数"},{"label":"2026 年 3 月指数","value":"713.09","sub":"续创历史新高","tone":"up"},{"label":"次贷最大回撤","value":"-36.4%","sub":"2006 顶峰 → 2012 探底","tone":"down"},{"label":"2012 以来涨幅","value":"+118.7%","sub":"QE 与疫情周期重定价","tone":"up"}],"series":[["1975",60,64,59,66],["1976",64,70,63,72],["1977",70,78,69,81],["1978",78,88,77,91],["1979",88,98,86,101],["1980",98,106,96,109],["1981",106,112,104,116],["1982",112,114,109,118],["1983",114,119,112,122],["1984",119,124,117,128],["1985",124,132,122,136],["1986",132,142,130,146],["1987",142,152,140,156],["1988",152,161,149,166],["1989",161,170,158,175],["1990",170,173,167,177],["1991",173,176,170,180],["1992",176,181,173,185],["1993",181,186,178,190],["1994",186,192,183,196],["1995",192,199,189,204],["1996",199,207,196,212],["1997",207,217,204,223],["1998",217,232,214,238],["1999",232,250,228,258],["2000",250,274,246,282],["2001",274,300,270,310],["2002",300,330,294,342],["2003",330,366,324,380],["2004",366,416,360,430],["2005",416,466,410,480],["2006",466,482,458,495],["2007",482,460,448,490],["2008",460,408,392,468],["2009",408,370,354,418],["2010",370,352,338,380],["2011",352,328,316,360],["2012",328,326,315,340],["2013",326,354,322,364],["2014",354,376,348,386],["2015",376,400,370,410],["2016",400,424,394,434],["2017",424,450,418,462],["2018",450,474,444,486],["2019",474,496,468,508],["2020",496,538,488,552],["2021",538,612,532,628],["2022",612,650,606,668],["2023",650,646,628,666],["2024",646,676,640,688],["2025",676,698,668,708],["2026",698,713.09,692,718]],"events":[{"year":"1981","title":"1981 沃尔克高利率","desc":"按揭利率飙升至 18% 以上，房价短期滞涨"},{"year":"1997","title":"1997 房贷扩张","desc":"住房金融创新与按揭普及，市场进入提速期"},{"year":"2006","title":"2006 房地产泡沫顶点","desc":"次贷杠杆推升房价至历史阶段性顶峰"},{"year":"2008","title":"2008 次贷危机","desc":"全球金融危机爆发，法拍激增、房价深幅回调"},{"year":"2012","title":"2012 市场探底","desc":"库存出清完毕，QE 流动性开启新一轮长牛"},{"year":"2020","title":"2020 超低利率","desc":"疫情后零利率与远程办公掀起住房抢购热潮"},{"year":"2022","title":"2022 美联储激进加息","desc":"按揭利率重返 7%，成交冻结但供给稀缺托底价格"},{"year":"2026","title":"2026 再创新高 (713.09)","desc":"2026 年 3 月指数达 713.09，续创历史新高"}],"phases":[{"index":1,"range":["1975","1985"],"name":"高通胀时代","points":["高利率、按揭压力","房价缓涨"],"cagr":"8.2%","cum":"+120%","tone":"neutral"},{"index":2,"range":["1985","1997"],"name":"平稳扩张","points":["经济增长、信贷普及","房价稳步抬升"],"cagr":"4.2%","cum":"+64%","tone":"warm"},{"index":3,"range":["1997","2006"],"name":"泡沫上行期","points":["低利率、次贷扩张","房价快速冲顶"],"cagr":"9.3%","cum":"+122%","tone":"up"},{"index":4,"range":["2006","2012"],"name":"危机调整期","points":["泡沫破裂、法拍增加","房价深度回调"],"cagr":"-6.3%","cum":"-32%","tone":"down"},{"index":5,"range":["2012","2026"],"name":"复苏与重定价","points":["QE、低利率、疫情热潮","加息后冷却，续创新高"],"cagr":"5.8%","cum":"+119%","tone":"up"}]},"jp":{"id":"jp","flag":"🇯🇵","tab_name":"日本房价 70 年","title":"日本房价 70 年超级 K 线图","subtitle":"日本全国住宅价格指数（基期 1955年=100 · 1955–2026）","base_label":"1955年=100","unit":"价格指数","kpis":[{"label":"基期口径","value":"1955=100","sub":"日本全国住宅价格指数"},{"label":"70 年涨幅","value":"6.13 倍","sub":"1955年 100 → 2026年 613","tone":"up"},{"label":"最高点（1990年）","value":"约 1,800","sub":"泡沫顶峰（历史极值）"},{"label":"2026 年指数","value":"约 613","sub":"较顶峰 -65.9% · 东京复苏","tone":"down"}],"series":[["1955",100,112,98,118],["1956",112,126,109,132],["1957",126,142,122,149],["1958",142,158,138,165],["1959",158,176,154,184],["1960",176,196,171,205],["1961",196,218,190,228],["1962",218,236,212,246],["1963",236,252,230,262],["1964",252,268,245,280],["1965",268,282,260,294],["1966",282,298,275,310],["1967",298,318,290,330],["1968",318,340,310,354],["1969",340,366,332,380],["1970",366,396,358,412],["1971",396,428,386,444],["1972",428,464,418,482],["1973",464,498,452,520],["1974",498,486,468,512],["1975",486,512,478,528],["1976",512,542,502,558],["1977",542,576,530,594],["1978",576,616,564,636],["1979",616,662,604,684],["1980",662,712,648,736],["1981",712,766,698,792],["1982",766,824,750,852],["1983",824,886,808,916],["1984",886,956,868,990],["1985",956,1042,940,1085],["1986",1042,1148,1020,1198],["1987",1148,1285,1125,1345],["1988",1285,1440,1255,1510],["1989",1440,1620,1410,1710],["1990",1620,1735,1580,1800],["1991",1735,1490,1420,1765],["1992",1490,1295,1230,1525],["1993",1295,1135,1080,1330],["1994",1135,995,945,1165],["1995",995,885,840,1020],["1996",885,790,752,912],["1997",790,715,682,815],["1998",715,650,622,738],["1999",650,598,574,670],["2000",598,560,540,616],["2001",560,538,520,576],["2002",538,522,506,552],["2003",522,508,492,536],["2004",508,496,482,520],["2005",496,486,472,508],["2006",486,476,464,496],["2007",476,468,456,488],["2008",468,456,444,478],["2009",456,445,434,466],["2010",445,436,425,455],["2011",436,426,416,446],["2012",426,418,408,435],["2013",418,432,414,442],["2014",432,444,426,454],["2015",444,456,438,466],["2016",456,468,450,478],["2017",468,482,462,492],["2018",482,494,476,504],["2019",494,506,488,518],["2020",506,516,496,528],["2021",516,532,510,544],["2022",532,550,524,562],["2023",550,568,542,580],["2024",568,586,560,598],["2025",586,600,578,612],["2026",600,613,592,624]],"events":[{"year":"1955","title":"1955 战后复兴","desc":"住宅严重不足，大规模重建开始"},{"year":"1964","title":"1964 东京奥运会","desc":"基础设施集中建设，房地产需求增长"},{"year":"1973","title":"1973 第一次石油危机","desc":"经济增速放缓，但房价仍保持稳步上升"},{"year":"1985","title":"1985 广场协议","desc":"日元大幅升值、央行降息，信贷扩张开始"},{"year":"1990","title":"1989–1991 泡沫顶峰 (~1,800)","desc":"东京土地价格疯涨，“东京一块地可买下整个加州”"},{"year":"1991","title":"1991 泡沫破裂","desc":"央行连续加息刺破泡沫，地价暴跌、银行坏账爆发"},{"year":"2000","title":"2000 “失去的十年”延续","desc":"经济长期停滞，全国房价持续阴跌"},{"year":"2013","title":"2013 安倍经济学","desc":"大规模货币宽松，东京核心区率先触底复苏"},{"year":"2026","title":"2026 分化复苏 (约 613)","desc":"东京核心区上涨，地方城市分化、人口减少压力仍在"}],"phases":[{"index":1,"range":["1955","1973"],"name":"战后复兴期","points":["住宅短缺","需求推动上涨"],"cagr":"9.3%","cum":"+398%","tone":"warm"},{"index":2,"range":["1973","1985"],"name":"稳步上升期","points":["城市化加速","土地金融化"],"cagr":"6.3%","cum":"+109%","tone":"warm"},{"index":3,"range":["1985","1991"],"name":"泡沫狂热期","points":["低利率+信贷扩张","资金涌入地产"],"cagr":"10.7%","cum":"+66%（峰值+73%）","tone":"up"},{"index":4,"range":["1991","2000"],"name":"泡沫破裂期","points":["地价暴跌","银行危机爆发"],"cagr":"-10.3%","cum":"-62%","tone":"down"},{"index":5,"range":["2000","2012"],"name":"长期调整期","points":["经济停滞","房价持续下行"],"cagr":"-2.4%","cum":"-25%","tone":"down"},{"index":6,"range":["2013","2026"],"name":"分化复苏期","points":["东京核心区复苏","地方持续分化"],"cagr":"2.7%","cum":"+42%","tone":"up"}]}}};
+  var currentMarket = 'cn';
+  var compareMode = 'peak';
+  var activePhaseIdx = null;
+  var chart = echarts.init(document.getElementById('mainChart'));
+  var lastWide = chart.getWidth() >= 720;
+
+  function isDark() {
+    return document.documentElement.getAttribute('data-theme') === 'dark';
+  }
+
+  function themeColors() {
+    var dark = isDark();
+    return {
+      text: dark ? '#d7dae0' : '#141b24',
+      sub: dark ? '#9aa3b2' : '#5c6775',
+      grid: dark ? '#232932' : '#eef2f7',
+      axis: dark ? '#3b4354' : '#d9e0e9',
+      up: dark ? '#ff6f5f' : '#d93a2b',
+      down: dark ? '#3ecf8e' : '#0f8a5f',
+      ma: dark ? '#f5a524' : '#b45309',
+      tipBg: dark ? '#20242c' : '#ffffff',
+      tipBorder: dark ? '#2c313a' : '#e2e7ee',
+      evLine: dark ? 'rgba(148,163,184,0.42)' : 'rgba(100,116,139,0.45)',
+      evBg: dark ? 'rgba(30,34,42,0.92)' : 'rgba(255,255,255,0.94)',
+      evBorder: dark ? '#3b4354' : '#d9e0e9',
+      areaHi: dark ? 'rgba(105,168,255,0.14)' : 'rgba(26,109,212,0.10)'
+    };
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  function calcMA(series, period) {
+    var out = [];
+    for (var i = 0; i < series.length; i++) {
+      if (i < period - 1) {
+        out.push(null);
+        continue;
+      }
+      var sum = 0;
+      for (var j = 0; j < period; j++) sum += series[i - j][2];
+      out.push(Number((sum / period).toFixed(2)));
+    }
+    return out;
+  }
+
+  function findPhase(phases, year) {
+    var y = parseInt(year, 10);
+    for (var i = 0; i < phases.length; i++) {
+      var a = parseInt(phases[i].range[0], 10);
+      var b = parseInt(phases[i].range[1], 10);
+      if (y >= a && y <= b) return phases[i];
+    }
+    return null;
+  }
+
+  function renderKPIs(kpis) {
+    var host = document.getElementById('kpiGrid');
+    host.innerHTML = kpis.map(function (k) {
+      var cls = k.tone === 'up' ? ' up' : (k.tone === 'down' ? ' down' : '');
+      return '<div class="kpi-card">' +
+        '<div class="kpi-label">' + esc(k.label) + '</div>' +
+        '<div class="kpi-val' + cls + '">' + esc(k.value) + '</div>' +
+        '<div class="kpi-sub">' + esc(k.sub) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function renderPhases(m) {
+    var host = document.getElementById('phasesGrid');
+    host.style.display = 'grid';
+    host.innerHTML = m.phases.map(function (p, idx) {
+      var tone = p.tone ? (' tone-' + p.tone) : '';
+      var act = (activePhaseIdx === idx) ? ' active' : '';
+      var pts = (p.points || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+      return '<div class="phase-card' + tone + act + '" data-pidx="' + idx + '" title="点击聚焦图表该阶段区间">' +
+        '<div>' +
+          '<div class="phase-top"><span class="phase-badge">' + ('①②③④⑤⑥'.charAt(Math.max(0, (p.index || 1) - 1)) || String(p.index)) + ' ' + esc(p.range[0]) + '–' + esc(p.range[1]) + '</span></div>' +
+          '<div class="phase-name">' + esc(p.name) + '</div>' +
+          '<ul class="phase-list">' + pts + '</ul>' +
+        '</div>' +
+        '<div class="phase-stats">' +
+          '<div>年均涨幅<b>' + esc(p.cagr) + '</b></div>' +
+          '<div style="text-align:right">累计涨幅<b>' + esc(p.cum) + '</b></div>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+
+    host.querySelectorAll('.phase-card').forEach(function (el) {
+      el.addEventListener('click', function () {
+        var idx = parseInt(this.getAttribute('data-pidx'), 10);
+        if (activePhaseIdx === idx) {
+          activePhaseIdx = null;
+        } else {
+          activePhaseIdx = idx;
+        }
+        renderSingleMarket(currentMarket);
+      });
+    });
+  }
+
+  function renderSingleMarket(key) {
+    var m = RAW.markets[key];
+    if (!m) return;
+    var tc = themeColors();
+    var series = m.series;
+    var years = series.map(function (r) { return r[0]; });
+    var ohlc = series.map(function (r) { return [r[1], r[2], r[3], r[4]]; });
+    var ma10 = calcMA(series, 10);
+    var evMap = {};
+    (m.events || []).forEach(function (ev) { evMap[ev.year] = ev; });
+
+    document.getElementById('heroTitle').textContent = m.flag + ' ' + m.title;
+    document.getElementById('heroSub').textContent = m.subtitle + ' · 点击下方阶段卡片可快速聚焦对应周期';
+    document.getElementById('cmpModeGroup').classList.remove('show');
+    document.getElementById('cmpTableWrap').classList.remove('show');
+    document.getElementById('resetZoomBtn').classList.toggle('show', activePhaseIdx !== null);
+    document.getElementById('legendNote').innerHTML =
+      '<span><i class="lg-dot" style="background:' + tc.up + '"></i>上涨K线</span>' +
+      '<span><i class="lg-dot" style="background:' + tc.down + '"></i>下跌K线</span>' +
+      '<span><i class="lg-dot" style="background:' + tc.ma + ';height:3px;vertical-align:3px"></i>长期趋势线（10年均线）</span>' +
+      '<span>💡 滚轮可缩放，点击下方周期卡片高亮对应区间</span>';
+
+    renderKPIs(m.kpis);
+    renderPhases(m);
+
+    // 关键历史事件标注（上下错位，避免相互遮挡）
+    var maxHigh = 0;
+    series.forEach(function (r) { if (r[4] > maxHigh) maxHigh = r[4]; });
+    var markPoints = [];
+    var markLines = [];
+    // 窄屏下 12 个事件标签必然互相压盖：只保留定位点，标签交给 tooltip
+    var showEvLabel = (chart.getWidth() || 900) >= 720;
+    (m.events || []).forEach(function (ev, i) {
+      var idx = years.indexOf(ev.year);
+      if (idx < 0) return;
+      var highVal = series[idx][4];
+      var offsetY = (i % 2 === 0) ? -28 : -54;
+      markPoints.push({
+        name: ev.title,
+        coord: [ev.year, highVal],
+        symbol: 'circle',
+        symbolSize: 7,
+        itemStyle: { color: tc.text, borderColor: tc.tipBg, borderWidth: 1.5 },
+        label: {
+          show: showEvLabel,
+          position: 'top',
+          distance: Math.abs(offsetY) - 18,
+          formatter: ev.title,
+          fontSize: 11,
+          fontWeight: 600,
+          color: tc.text,
+          backgroundColor: tc.evBg,
+          borderColor: tc.evBorder,
+          borderWidth: 1,
+          borderRadius: 4,
+          padding: [3, 6]
+        }
+      });
+      markLines.push({
+        xAxis: ev.year,
+        lineStyle: { type: 'dashed', color: tc.evLine, width: 1 },
+        label: { show: false }
+      });
+    });
+
+    // 若选中了某个阶段卡片，计算区间高亮与缩放范围
+    var markAreas = [];
+    var dzStart = 0, dzEnd = 100;
+    if (activePhaseIdx !== null && m.phases[activePhaseIdx]) {
+      var ph = m.phases[activePhaseIdx];
+      var i0 = Math.max(0, years.indexOf(ph.range[0]));
+      var i1 = years.indexOf(ph.range[1]);
+      if (i1 < 0) i1 = years.length - 1;
+      markAreas.push([
+        { xAxis: years[i0], itemStyle: { color: tc.areaHi } },
+        { xAxis: years[i1] }
+      ]);
+      var pad = Math.max(2, Math.round(years.length * 0.06));
+      dzStart = Math.max(0, ((i0 - pad) / (years.length - 1)) * 100);
+      dzEnd = Math.min(100, ((i1 + pad) / (years.length - 1)) * 100);
+    }
+
+    var option = {
+      animationDuration: 360,
+      backgroundColor: 'transparent',
+      grid: { left: 56, right: 24, top: 64, bottom: 64 },
+      tooltip: {
+        trigger: 'axis',
+        axisPointer: { type: 'cross', lineStyle: { color: tc.sub, type: 'dashed' } },
+        backgroundColor: tc.tipBg,
+        borderColor: tc.tipBorder,
+        borderWidth: 1,
+        textStyle: { color: tc.text, fontSize: 12 },
+        formatter: function (params) {
+          if (!params || !params.length) return '';
+          var yr = params[0].axisValue;
+          var idx = years.indexOf(yr);
+          if (idx < 0) return '';
+          var row = series[idx];
+          var o = row[1], c = row[2], l = row[3], h = row[4];
+          var pct = o > 0 ? ((c - o) / o * 100) : 0;
+          var pCol = pct >= 0 ? tc.up : tc.down;
+          var pTxt = (pct >= 0 ? '+' : '') + pct.toFixed(2) + '%';
+          var maVal = ma10[idx];
+          var ph = findPhase(m.phases, yr);
+          var ev = evMap[yr];
+          var html = '<div style="font-weight:700;font-size:13px;margin-bottom:4px">' + esc(yr) + ' 年' +
+            (ph ? (' <span style="font-weight:500;color:' + tc.sub + '">· ' + esc(ph.name) + '</span>') : '') + '</div>' +
+            '<div>当年涨跌：<b style="color:' + pCol + '">' + pTxt + '</b></div>' +
+            '<div style="color:' + tc.sub + ';margin-top:2px">开 ' + o + ' &nbsp;|&nbsp; 高 ' + h + ' &nbsp;|&nbsp; 低 ' + l + ' &nbsp;|&nbsp; 收 <b style="color:' + tc.text + '">' + c + '</b></div>';
+          if (maVal != null) {
+            var dev = ((c - maVal) / maVal * 100).toFixed(1);
+            html += '<div style="color:' + tc.sub + '">10年均线：' + maVal + '（偏离 ' + (Number(dev) >= 0 ? '+' : '') + dev + '%）</div>';
+          }
+          if (ev) {
+            html += '<div style="margin-top:6px;padding-top:5px;border-top:1px dashed ' + tc.tipBorder + ';max-width:260px;white-space:normal">' +
+              '<b style="color:' + tc.up + '">📌 ' + esc(ev.title) + '</b><br>' +
+              '<span style="color:' + tc.sub + '">' + esc(ev.desc) + '</span></div>';
+          }
+          return html;
+        }
+      },
+      xAxis: {
+        type: 'category',
+        data: years,
+        boundaryGap: true,
+        axisLine: { lineStyle: { color: tc.axis } },
+        axisLabel: { color: tc.sub, fontSize: 11 }
+      },
+      yAxis: {
+        type: 'value',
+        name: m.unit + ' (' + m.base_label + ')',
+        nameTextStyle: { color: tc.sub, fontSize: 11, padding: [0, 0, 0, 12] },
+        scale: true,
+        max: function (v) { return Math.ceil(v.max * 1.16); },
+        axisLabel: { color: tc.sub, fontSize: 11 },
+        splitLine: { lineStyle: { color: tc.grid, type: 'solid', width: 1 } }
+      },
+      dataZoom: [
+        { type: 'inside', start: dzStart, end: dzEnd },
+        {
+          type: 'slider',
+          height: 20,
+          bottom: 12,
+          start: dzStart,
+          end: dzEnd,
+          borderColor: tc.grid,
+          textStyle: { color: tc.sub }
+        }
+      ],
+      series: [
+        {
+          name: '年度K线',
+          type: 'candlestick',
+          data: ohlc,
+          itemStyle: {
+            color: tc.up,
+            color0: tc.down,
+            borderColor: tc.up,
+            borderColor0: tc.down
+          },
+          markPoint: { data: markPoints, animation: false },
+          markLine: { silent: true, symbol: 'none', data: markLines, animation: false },
+          markArea: { silent: true, data: markAreas, animation: false }
+        },
+        {
+          name: '长期趋势线(10年均线)',
+          type: 'line',
+          data: ma10,
+          smooth: true,
+          showSymbol: false,
+          lineStyle: { color: tc.ma, width: 2 },
+          z: 5
+        }
+      ]
+    };
+
+    chart.clear();
+    chart.setOption(option, true);
+  }
+
+  function renderCompare() {
+    var tc = themeColors();
+    var cn = RAW.markets.cn, us = RAW.markets.us, jp = RAW.markets.jp;
+    document.getElementById('heroTitle').textContent = '🌐 中 / 美 / 日 房价周期对比';
+    document.getElementById('heroSub').textContent = compareMode === 'peak'
+      ? '以三轮泡沫/周期顶峰（日本 1990 / 美国 2006 / 中国 2021）为 T=0 且峰值=100 对齐，直观比较见顶前后走势'
+      : '1988–2026 同步自然年时间轴，以 1988 年收盘=100 归一化对比三国长期表现';
+    document.getElementById('cmpModeGroup').classList.add('show');
+    document.getElementById('cmpTableWrap').classList.add('show');
+    document.getElementById('phasesGrid').style.display = 'none';
+    document.getElementById('resetZoomBtn').classList.remove('show');
+
+    var cCN = isDark() ? '#f87171' : '#d93025';
+    var cUS = isDark() ? '#60a5fa' : '#1a73e8';
+    var cJP = isDark() ? '#fbbf24' : '#d97706';
+
+    document.getElementById('legendNote').innerHTML =
+      '<span><i class="lg-dot" style="background:' + cCN + '"></i>🇨🇳 中国（顶峰 2021）</span>' +
+      '<span><i class="lg-dot" style="background:' + cUS + '"></i>🇺🇸 美国（次贷顶峰 2006）</span>' +
+      '<span><i class="lg-dot" style="background:' + cJP + '"></i>🇯🇵 日本（泡沫顶峰 1990）</span>';
+
+    renderKPIs([
+      { label: '🇯🇵 日本顶峰后最大回撤', value: '-75.9%', sub: '1990 顶峰 → 2012 谷底（历时 22 年）', tone: 'down' },
+      { label: '🇺🇸 美国顶峰后最大回撤', value: '-32.4%', sub: '2006 顶峰 → 2012 谷底（历时 6 年）', tone: 'down' },
+      { label: '🇨🇳 中国当前较顶峰回撤', value: '-35.2%', sub: '2021 收盘 → 2026（已调整 5 年）', tone: 'down' },
+      { label: '🇺🇸 美国最新 vs 2006 顶峰', value: '+47.9%', sub: '2026 年 713.09 远超 2006 年高点', tone: 'up' }
+    ]);
+
+    var xLabels = [], sCN = [], sUS = [], sJP = [];
+    if (compareMode === 'peak') {
+      function alignPeak(m, peakYear) {
+        var map = {};
+        m.series.forEach(function (r) { map[parseInt(r[0], 10)] = r[2]; });
+        var base = map[peakYear];
+        var out = [];
+        for (var off = -15; off <= 36; off++) {
+          var v = map[peakYear + off];
+          out.push(v != null && base ? Number((v / base * 100).toFixed(1)) : null);
+        }
+        return out;
+      }
+      for (var off = -15; off <= 36; off++) {
+        xLabels.push(off === 0 ? 'T=0(顶峰)' : (off > 0 ? 'T+' + off + '年' : 'T' + off + '年'));
+      }
+      sCN = alignPeak(cn, 2021);
+      sUS = alignPeak(us, 2006);
+      sJP = alignPeak(jp, 1990);
+    } else {
+      function alignYear(m, baseYear) {
+        var map = {};
+        m.series.forEach(function (r) { map[parseInt(r[0], 10)] = r[2]; });
+        var base = map[baseYear];
+        var out = [];
+        for (var y = 1988; y <= 2026; y++) {
+          var v = map[y];
+          out.push(v != null && base ? Number((v / base * 100).toFixed(1)) : null);
+        }
+        return out;
+      }
+      for (var y = 1988; y <= 2026; y++) xLabels.push(String(y));
+      sCN = alignYear(cn, 1988);
+      sUS = alignYear(us, 1988);
+      sJP = alignYear(jp, 1988);
+    }
+
+    var option = {
+      animationDuration: 360,
+      backgroundColor: 'transparent',
+      grid: { left: 56, right: 24, top: 38, bottom: 56 },
+      tooltip: {
+        trigger: 'axis',
+        backgroundColor: tc.tipBg,
+        borderColor: tc.tipBorder,
+        borderWidth: 1,
+        textStyle: { color: tc.text, fontSize: 12 }
+      },
+      xAxis: {
+        type: 'category',
+        data: xLabels,
+        axisLine: { lineStyle: { color: tc.axis } },
+        axisLabel: { color: tc.sub, fontSize: 11 }
+      },
+      yAxis: {
+        type: 'value',
+        name: compareMode === 'peak' ? '指数（顶峰年=100）' : '指数（1988年=100）',
+        nameTextStyle: { color: tc.sub, fontSize: 11, padding: [0, 0, 0, 10] },
+        axisLabel: { color: tc.sub, fontSize: 11 },
+        splitLine: { lineStyle: { color: tc.grid, type: 'solid', width: 1 } }
+      },
+      dataZoom: [
+        { type: 'inside', start: 0, end: 100 },
+        { type: 'slider', height: 20, bottom: 10, borderColor: tc.grid, textStyle: { color: tc.sub } }
+      ],
+      series: [
+        {
+          name: '🇨🇳 中国',
+          type: 'line',
+          data: sCN,
+          smooth: 0.2,
+          symbolSize: 5,
+          lineStyle: { color: cCN, width: 2.6 },
+          itemStyle: { color: cCN },
+          markLine: compareMode === 'peak' ? {
+            silent: true,
+            symbol: 'none',
+            data: [
+              { xAxis: 'T=0(顶峰)', lineStyle: { type: 'dashed', color: tc.sub, width: 1.3 }, label: { formatter: '周期顶峰', color: tc.text } },
+              { yAxis: 100, lineStyle: { type: 'dotted', color: tc.axis }, label: { show: false } }
+            ]
+          } : undefined
+        },
+        {
+          name: '🇺🇸 美国',
+          type: 'line',
+          data: sUS,
+          smooth: 0.2,
+          symbolSize: 5,
+          lineStyle: { color: cUS, width: 2.6 },
+          itemStyle: { color: cUS }
+        },
+        {
+          name: '🇯🇵 日本',
+          type: 'line',
+          data: sJP,
+          smooth: 0.2,
+          symbolSize: 5,
+          lineStyle: { color: cJP, width: 2.6 },
+          itemStyle: { color: cJP }
+        }
+      ]
+    };
+
+    chart.clear();
+    chart.setOption(option, true);
+
+    document.getElementById('cmpTableBody').innerHTML = [
+      ['🇨🇳 中国', '1988–2026（约40年）', '1998年=100', '2021 年（约 845）', '较峰值约 -35%~-39%', '2021 至今（5年）', '核心区企稳分化，寻找新平衡'],
+      ['🇺🇸 美国', '1975–2026（约50年）', '1980年3月=100', '2006 年（次贷前 495）', '2006→2012 约 -32%~-36%', '6 年（2012 探底）', '713.09 续创历史新高（超 2006 年 +48%）'],
+      ['🇯🇵 日本', '1955–2026（约70年）', '1955年=100', '1990 年（约 1,800）', '1990→2012 约 -76%', '22 年（2012 探底）', '约 613，东京核心区复苏、地方持续分化']
+    ].map(function (r) {
+      return '<tr>' + r.map(function (c, i) { return '<td>' + (i === 0 ? '<b>' + esc(c) + '</b>' : esc(c)) + '</td>'; }).join('') + '</tr>';
+    }).join('');
+  }
+
+  function renderCurrent() {
+    if (currentMarket === 'compare') renderCompare();
+    else renderSingleMarket(currentMarket);
+  }
+
+  // 事件绑定
+  document.getElementById('subTabs').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('.sub-tab') : null;
+    if (!btn) return;
+    var m = btn.getAttribute('data-market');
+    if (!m || m === currentMarket) return;
+    currentMarket = m;
+    activePhaseIdx = null;
+    document.querySelectorAll('.sub-tab').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-market') === m);
+    });
+    renderCurrent();
+  });
+
+  document.getElementById('cmpModeGroup').addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('.cmp-mode-btn') : null;
+    if (!btn) return;
+    var mode = btn.getAttribute('data-mode');
+    if (!mode || mode === compareMode) return;
+    compareMode = mode;
+    document.querySelectorAll('.cmp-mode-btn').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-mode') === mode);
+    });
+    renderCompare();
+  });
+
+  document.getElementById('resetZoomBtn').addEventListener('click', function () {
+    activePhaseIdx = null;
+    renderCurrent();
+  });
+
+  window.addEventListener('message', function (ev) {
+    var d = ev && ev.data;
+    if (d && d.type === 'cftc-theme' && (d.theme === 'dark' || d.theme === 'light')) {
+      document.documentElement.setAttribute('data-theme', d.theme);
+      renderCurrent();
+    }
+  });
+
+  window.addEventListener('resize', function () {
+    chart.resize();
+    // 跨过 720px 阈值时重建，让事件标签显隐跟随宽度
+    var wide = chart.getWidth() >= 720;
+    if (wide !== lastWide) { lastWide = wide; renderCurrent(); }
+  });
+
+  document.getElementById('updatedNote').textContent = '数据基准: ' + (RAW.updated_at || '');
+  document.getElementById('footnote').textContent = RAW.note || '';
+  renderCurrent();
+})();
+</script>
+</body>
+</html>
